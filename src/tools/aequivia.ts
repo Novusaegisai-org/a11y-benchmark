@@ -1,10 +1,10 @@
 /**
  * Aequivia, run through its published command line (the npm package "aequivia"), as any user would:
  * `aequivia scan <url> --json <file>`. A black box like every other tool: nothing here reads its
- * source. Barriers the engine itself tags with a criterion are failures; barriers Aequivia maps to a
- * criterion itself, other criteria a barrier is also evidence for (`alsoEvidences`, which mixes
- * both kinds), and checks it could not decide, ask a person to review. A criterion the scan did
- * not examine on a case is "not tested" there.
+ * source. A barrier is a failure unless it carries a `confirm` question, which is Aequivia asking a
+ * person to check it; then it is review. Other criteria a barrier is also evidence for
+ * (`alsoEvidences`, which do not say which kind they are) and checks it could not decide are review.
+ * A criterion the scan did not examine on a case is "not tested" there.
  */
 
 import { execFile } from 'node:child_process';
@@ -23,7 +23,7 @@ const cli = join(dirname(pkg), (require(pkg) as { bin: Record<string, string> })
 
 interface Report {
   readonly scan: {
-    readonly barriers: readonly { criterion: string; ruleId: string; selector: string; basis: string; alsoEvidences?: readonly string[] }[];
+    readonly barriers: readonly { criterion: string; ruleId: string; selector: string; basis: string; confirm?: string; alsoEvidences?: readonly string[] }[];
     readonly unresolved: readonly { criterion: string; ruleId: string; selector: string }[];
     readonly criteriaExamined: readonly string[];
   };
@@ -51,7 +51,9 @@ export function aequiviaTool(): Tool {
       const scan = raw as Report['scan'];
       const findings: Finding[] = [
         ...scan.barriers.flatMap((b): Finding[] => [
-          { criterion: b.criterion, kind: b.basis === 'engine-tag' ? 'fail' : 'review', rule: b.ruleId, selector: b.selector },
+          // A barrier that asks a person to confirm it carries the question (`confirm`); one that
+          // does not is a failure Aequivia asserts, from the engine or its own probe.
+          { criterion: b.criterion, kind: b.confirm === undefined ? 'fail' : 'review', rule: b.ruleId, selector: b.selector },
           // Other criteria the same barrier is evidence for. The report does not say which of
           // them the engine tags and which Aequivia maps itself, so none is read as a failure.
           ...(b.alsoEvidences ?? []).map((criterion): Finding => ({ criterion, kind: 'review', rule: b.ruleId, selector: b.selector })),
