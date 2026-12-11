@@ -1,0 +1,124 @@
+{
+ "case": {
+  "id": "act:qt1vmo:bac67a5a2ada971100bbec89961ad3e6c869f268",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/qt1vmo/bac67a5a2ada971100bbec89961ad3e6c869f268.html",
+  "criteria": [
+   "1.1.1"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "qt1vmo",
+   "title": "Image accessible name is descriptive: Failed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/qt1vmo/bac67a5a2ada971100bbec89961ad3e6c869f268.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 68,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "page_title_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_2",
+   "message": "Missing <title> element in <head> element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 68,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 52,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "canvas_content_described",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/canvas[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify accessibility of the <canvas> element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 48,
+    "width": 72
+   },
+   "snippet": "<canvas aria-label=\"HTML 5 logo\" height=\"48\" width=\"72\" id=\"logo\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

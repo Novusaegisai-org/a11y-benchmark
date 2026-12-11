@@ -1,0 +1,83 @@
+{
+ "case": {
+  "id": "act:2ee8b8:6b4b31eda2d3dc72d5b5d7dc18f594336ce3de7d",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/2ee8b8/6b4b31eda2d3dc72d5b5d7dc18f594336ce3de7d.html",
+  "criteria": [
+   "2.5.3"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "2ee8b8",
+   "title": "Visible label is part of accessible name: Passed Example 10",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/2ee8b8/6b4b31eda2d3dc72d5b5d7dc18f594336ce3de7d.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "a"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "bypass",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ]
+ }
+}

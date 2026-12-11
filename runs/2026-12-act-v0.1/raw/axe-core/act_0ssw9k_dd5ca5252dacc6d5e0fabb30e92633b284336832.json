@@ -1,0 +1,83 @@
+{
+ "case": {
+  "id": "act:0ssw9k:dd5ca5252dacc6d5e0fabb30e92633b284336832",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/0ssw9k/dd5ca5252dacc6d5e0fabb30e92633b284336832.html",
+  "criteria": [
+   "2.1.1",
+   "2.1.3"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "0ssw9k",
+   "title": "Scrollable content can be reached with sequential focus navigation: Inapplicable Example 6",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/0ssw9k/dd5ca5252dacc6d5e0fabb30e92633b284336832.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "frame-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.i",
+     "TTv5",
+     "TT12.d",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-2.1.1"
+    ],
+    "targets": [
+     [
+      "iframe"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "frame-tested",
+    "tags": [
+     "cat.structure",
+     "best-practice",
+     "review-item"
+    ],
+    "targets": [
+     [
+      "iframe"
+     ]
+    ]
+   }
+  ]
+ }
+}

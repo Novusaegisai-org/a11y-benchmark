@@ -1,0 +1,37 @@
+{
+ "case": {
+  "id": "act:6cfa84:9cc94f9f9549ef0c9fc0433e22e4fe59843d1b2a",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/6cfa84/9cc94f9f9549ef0c9fc0433e22e4fe59843d1b2a.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "6cfa84",
+   "title": "Element with aria-hidden has no content in sequential focus navigation: Failed Example 5",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/6cfa84/9cc94f9f9549ef0c9fc0433e22e4fe59843d1b2a.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r17",
+   "criteria": [
+    "4.1.2"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

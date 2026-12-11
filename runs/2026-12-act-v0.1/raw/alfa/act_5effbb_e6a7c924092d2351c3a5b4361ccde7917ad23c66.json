@@ -1,0 +1,32 @@
+{
+ "case": {
+  "id": "act:5effbb:e6a7c924092d2351c3a5b4361ccde7917ad23c66",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/5effbb/e6a7c924092d2351c3a5b4361ccde7917ad23c66.html",
+  "criteria": [
+   "2.4.4"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "5effbb",
+   "title": "Link in context is descriptive: Failed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/e6a7c924092d2351c3a5b4361ccde7917ad23c66.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  }
+ ]
+}

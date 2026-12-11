@@ -1,0 +1,48 @@
+{
+ "case": {
+  "id": "act:c487ae:7b6b235a0fd8bf9b2023a5d0e446f7ed46e1a40f",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/c487ae/7b6b235a0fd8bf9b2023a5d0e446f7ed46e1a40f.html",
+  "criteria": [
+   "4.1.2",
+   "2.4.4",
+   "2.4.9"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "c487ae",
+   "title": "Link has non-empty accessible name: Failed Example 7",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c487ae/7b6b235a0fd8bf9b2023a5d0e446f7ed46e1a40f.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r11",
+   "criteria": [
+    "2.4.4",
+    "2.4.9",
+    "4.1.2"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r2",
+   "criteria": [
+    "1.1.1"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

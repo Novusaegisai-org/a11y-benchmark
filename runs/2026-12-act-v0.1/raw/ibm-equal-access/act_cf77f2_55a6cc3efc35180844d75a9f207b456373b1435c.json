@@ -1,0 +1,150 @@
+{
+ "case": {
+  "id": "act:cf77f2:55a6cc3efc35180844d75a9f207b456373b1435c",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/cf77f2/55a6cc3efc35180844d75a9f207b456373b1435c.html",
+  "criteria": [
+   "2.4.1"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "cf77f2",
+   "title": "Bypass Blocks of Repeated Content: Failed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/cf77f2/55a6cc3efc35180844d75a9f207b456373b1435c.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 121,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/a[1]",
+    "aria": "/document[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 17,
+    "width": 100
+   },
+   "snippet": "<a href=\"/WAI/content-assets/wcag-act-rules/test-assets/bypass-blocks-cf77f2/chapter2.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_complementary_labelled",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/aside[1]",
+    "aria": "/document[1]/complementary[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Element with \"complementary\" role does not have a label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 26,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<aside id=\"about-book\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/strong[1]",
+    "aria": "/document[1]/strong[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 44,
+    "height": 26,
+    "width": 667
+   },
+   "snippet": "<strong style=\"font-size: 18pt\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[1]",
+    "aria": "/document[1]/paragraph[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 87,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

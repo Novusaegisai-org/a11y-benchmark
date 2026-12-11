@@ -1,0 +1,62 @@
+{
+ "case": {
+  "id": "act:0va7u6:372b4acc620b897e8fa5e22607121407399f5e07",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/0va7u6/372b4acc620b897e8fa5e22607121407399f5e07.html",
+  "criteria": [
+   "1.4.5",
+   "1.4.9"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "0va7u6",
+   "title": "HTML images contain no text: Passed Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/0va7u6/372b4acc620b897e8fa5e22607121407399f5e07.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "object"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

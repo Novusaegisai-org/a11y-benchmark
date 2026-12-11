@@ -1,0 +1,64 @@
+{
+ "case": {
+  "id": "act:off6ek:ffcbd35493c91b4d8ee42c3a7fba9c2356144257",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/off6ek/ffcbd35493c91b4d8ee42c3a7fba9c2356144257.html",
+  "criteria": [
+   "3.1.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "off6ek",
+   "title": "HTML element language subtag matches language: Failed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/off6ek/ffcbd35493c91b4d8ee42c3a7fba9c2356144257.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "blockquote"
+     ],
+     [
+      "p[lang=\"en\"]"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

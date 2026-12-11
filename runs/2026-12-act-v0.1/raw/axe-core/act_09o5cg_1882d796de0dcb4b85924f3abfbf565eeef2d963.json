@@ -1,0 +1,82 @@
+{
+ "case": {
+  "id": "act:09o5cg:1882d796de0dcb4b85924f3abfbf565eeef2d963",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/09o5cg/1882d796de0dcb4b85924f3abfbf565eeef2d963.html",
+  "criteria": [
+   "1.4.6"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "09o5cg",
+   "title": "Text has enhanced contrast: Failed Example 10",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/09o5cg/1882d796de0dcb4b85924f3abfbf565eeef2d963.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#backgroundSplit"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      "#backgroundSplit"
+     ]
+    ]
+   }
+  ]
+ }
+}

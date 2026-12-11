@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:80af7b:6e3dcc2f3612826dd3d8589c4e2951ad7a3e4dd7",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/80af7b/6e3dcc2f3612826dd3d8589c4e2951ad7a3e4dd7.html",
+  "criteria": [
+   "2.1.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "80af7b",
+   "title": "Focusable element has no keyboard trap: Inapplicable Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/6e3dcc2f3612826dd3d8589c4e2951ad7a3e4dd7.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

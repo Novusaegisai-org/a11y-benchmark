@@ -1,0 +1,84 @@
+{
+ "case": {
+  "id": "act:qt1vmo:9f373a7eca6b3dc1089e76fa275cdb63c7a8d4b6",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/qt1vmo/9f373a7eca6b3dc1089e76fa275cdb63c7a8d4b6.html",
+  "criteria": [
+   "1.1.1"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "qt1vmo",
+   "title": "Image accessible name is descriptive: Inapplicable Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/qt1vmo/9f373a7eca6b3dc1089e76fa275cdb63c7a8d4b6.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "document-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag242",
+     "TTv5",
+     "TT12.a",
+     "EN-301-549",
+     "EN-9.2.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.5.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "p"
+     ],
+     [
+      "#newyear"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

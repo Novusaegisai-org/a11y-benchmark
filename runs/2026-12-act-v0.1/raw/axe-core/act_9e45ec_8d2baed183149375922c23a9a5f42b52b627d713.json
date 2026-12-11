@@ -1,0 +1,61 @@
+{
+ "case": {
+  "id": "act:9e45ec:8d2baed183149375922c23a9a5f42b52b627d713",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/9e45ec/8d2baed183149375922c23a9a5f42b52b627d713.html",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "9e45ec",
+   "title": "Important word spacing in style attributes is wide enough: Passed Example 6",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/9e45ec/8d2baed183149375922c23a9a5f42b52b627d713.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "div"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "case": {
+  "id": "act:akn7bn:1e3939d9f8e0f78f9c564ec6feb12cc5635c0acb",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/akn7bn/1e3939d9f8e0f78f9c564ec6feb12cc5635c0acb.html",
+  "criteria": [
+   "2.1.1"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "akn7bn",
+   "title": "Iframe with interactive elements is not excluded from tab-order: Passed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/akn7bn/1e3939d9f8e0f78f9c564ec6feb12cc5635c0acb.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "frame-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.i",
+     "TTv5",
+     "TT12.d",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-2.1.1"
+    ],
+    "targets": [
+     [
+      "iframe"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "frame-tested",
+    "tags": [
+     "cat.structure",
+     "best-practice",
+     "review-item"
+    ],
+    "targets": [
+     [
+      "iframe"
+     ]
+    ]
+   }
+  ]
+ }
+}

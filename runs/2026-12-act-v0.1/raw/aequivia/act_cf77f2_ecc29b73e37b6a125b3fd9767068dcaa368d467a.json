@@ -1,0 +1,125 @@
+{
+ "case": {
+  "id": "act:cf77f2:ecc29b73e37b6a125b3fd9767068dcaa368d467a",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/cf77f2/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg",
+  "criteria": [
+   "2.4.1"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "cf77f2",
+   "title": "Bypass Blocks of Repeated Content: Inapplicable Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/cf77f2/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg"
+  }
+ },
+ "tool": "aequivia",
+ "version": "0.5.0",
+ "output": {
+  "barriers": [],
+  "unresolved": [],
+  "journeyRun": {
+   "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/cf77f2/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg",
+   "steps": [
+    {
+     "kind": "not-reached",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/cf77f2/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg",
+     "reason": "nothing rendered at http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/cf77f2/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg — only 0 characters of text, and expected body to be present. A low barrier count here would mean the page never loaded, not that it is clean.",
+     "at": "2026-12-11T19:49:48.366Z",
+     "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/cf77f2/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg"
+    }
+   ],
+   "completed": false
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [],
+  "criteriaNotExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.7",
+   "3.3.8",
+   "4.1.2",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {},
+  "checksRunByStep": {},
+  "incompleteChecks": [],
+  "rulePackVersion": "not-run",
+  "engineVersion": "not-run",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 136.97934900000007
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/cf77f2/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg",
+     "ms": 15.67594100000008
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/cf77f2/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg",
+     "ms": 30402.240168
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/cf77f2/ecc29b73e37b6a125b3fd9767068dcaa368d467a.svg",
+     "ms": 10000.932623000004
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 4.4013990000021295
+    }
+   ],
+   "totalMs": 40560.22948,
+   "measuredSteps": 0
+  }
+ }
+}

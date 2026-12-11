@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "act:307n5z:61a402c2eb82ccb8614aa62918cff81b8306ddf2",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/307n5z/61a402c2eb82ccb8614aa62918cff81b8306ddf2.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "307n5z",
+   "title": "Element with presentational children has no focusable content: Failed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/307n5z/61a402c2eb82ccb8614aa62918cff81b8306ddf2.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "label",
+    "tags": [
+     "cat.forms",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.n",
+     "TTv5",
+     "TT5.c",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-11.1.1"
+    ],
+    "targets": [
+     [
+      "input"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "nested-interactive",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag412",
+     "TTv5",
+     "TT6.a",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-7.1.1"
+    ],
+    "targets": [
+     [
+      "li"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "ul"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

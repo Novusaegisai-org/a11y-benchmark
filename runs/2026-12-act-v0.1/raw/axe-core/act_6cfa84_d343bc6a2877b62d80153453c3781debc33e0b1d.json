@@ -1,0 +1,63 @@
+{
+ "case": {
+  "id": "act:6cfa84:d343bc6a2877b62d80153453c3781debc33e0b1d",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/6cfa84/d343bc6a2877b62d80153453c3781debc33e0b1d.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "6cfa84",
+   "title": "Element with aria-hidden has no content in sequential focus navigation: Passed Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/6cfa84/d343bc6a2877b62d80153453c3781debc33e0b1d.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "aria-hidden-focus",
+    "tags": [
+     "cat.name-role-value",
+     "wcag2a",
+     "wcag412",
+     "TTv5",
+     "TT6.a",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-10.8.1"
+    ],
+    "targets": [
+     [
+      "div[aria-hidden=\"true\"]"
+     ]
+    ]
+   },
+   {
+    "id": "bypass",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ]
+ }
+}

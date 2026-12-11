@@ -1,0 +1,67 @@
+{
+ "case": {
+  "id": "act:2779a5:7f9f315b5041f3726662bf269613c43678af99d4",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/2779a5/7f9f315b5041f3726662bf269613c43678af99d4.html",
+  "criteria": [
+   "2.4.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "2779a5",
+   "title": "HTML page has non-empty title: Passed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/2779a5/7f9f315b5041f3726662bf269613c43678af99d4.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "html-has-lang",
+    "tags": [
+     "cat.language",
+     "wcag2a",
+     "wcag311",
+     "TTv5",
+     "TT11.a",
+     "EN-301-549",
+     "EN-9.3.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.3.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

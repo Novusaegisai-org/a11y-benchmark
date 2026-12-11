@@ -1,0 +1,95 @@
+{
+ "case": {
+  "id": "act:9bd38c:f435059abb93ebf8727962b7601eae3cacad532b",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/9bd38c/f435059abb93ebf8727962b7601eae3cacad532b.html",
+  "criteria": [
+   "1.3.3"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "9bd38c",
+   "title": "Content has alternative for visual reference: Passed Example 10",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/9bd38c/f435059abb93ebf8727962b7601eae3cacad532b.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "document-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag242",
+     "TTv5",
+     "TT12.a",
+     "EN-301-549",
+     "EN-9.2.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.5.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "p"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "frame-tested",
+    "tags": [
+     "cat.structure",
+     "best-practice",
+     "review-item"
+    ],
+    "targets": [
+     [
+      "iframe"
+     ]
+    ]
+   }
+  ]
+ }
+}

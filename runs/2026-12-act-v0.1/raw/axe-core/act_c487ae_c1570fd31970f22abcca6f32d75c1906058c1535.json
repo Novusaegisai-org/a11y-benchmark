@@ -1,0 +1,87 @@
+{
+ "case": {
+  "id": "act:c487ae:c1570fd31970f22abcca6f32d75c1906058c1535",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/c487ae/c1570fd31970f22abcca6f32d75c1906058c1535.html",
+  "criteria": [
+   "4.1.2",
+   "2.4.4",
+   "2.4.9"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "c487ae",
+   "title": "Link has non-empty accessible name: Failed Example 9",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c487ae/c1570fd31970f22abcca6f32d75c1906058c1535.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "area-alt",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag244",
+     "wcag412",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT6.a",
+     "EN-301-549",
+     "EN-9.2.4.4",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-1.1.2"
+    ],
+    "targets": [
+     [
+      "area"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "img"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

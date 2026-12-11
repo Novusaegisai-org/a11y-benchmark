@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "act:4b1c6c:f8d3c1afa946cf4fc97ef799aad6d9d090de6e8f",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/f8d3c1afa946cf4fc97ef799aad6d9d090de6e8f.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "4b1c6c",
+   "title": "Iframe elements with identical accessible names have equivalent purpose: Passed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/f8d3c1afa946cf4fc97ef799aad6d9d090de6e8f.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "document-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag242",
+     "TTv5",
+     "TT12.a",
+     "EN-301-549",
+     "EN-9.2.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.5.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#desc-for-title"
+     ],
+     [
+      "#desc-for-title1"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "frame-tested",
+    "tags": [
+     "cat.structure",
+     "best-practice",
+     "review-item"
+    ],
+    "targets": [
+     [
+      "iframe[aria-labelledby=\"desc-for-title\"]"
+     ],
+     [
+      "iframe[aria-labelledby=\"desc-for-title1\"]"
+     ]
+    ]
+   }
+  ]
+ }
+}

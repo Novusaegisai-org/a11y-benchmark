@@ -1,0 +1,87 @@
+{
+ "case": {
+  "id": "act:b5c3f8:98681b2a7949e49b2da1b353f70e688528fe7ddc",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/b5c3f8/98681b2a7949e49b2da1b353f70e688528fe7ddc.html",
+  "criteria": [
+   "3.1.1"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "b5c3f8",
+   "title": "HTML page has lang attribute: Failed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b5c3f8/98681b2a7949e49b2da1b353f70e688528fe7ddc.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "document-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag242",
+     "TTv5",
+     "TT12.a",
+     "EN-301-549",
+     "EN-9.2.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.5.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "html-has-lang",
+    "tags": [
+     "cat.language",
+     "wcag2a",
+     "wcag311",
+     "TTv5",
+     "TT11.a",
+     "EN-301-549",
+     "EN-9.3.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.3.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

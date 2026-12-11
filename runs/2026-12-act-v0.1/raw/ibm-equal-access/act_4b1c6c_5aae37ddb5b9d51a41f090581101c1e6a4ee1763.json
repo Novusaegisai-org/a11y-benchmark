@@ -1,0 +1,184 @@
+{
+ "case": {
+  "id": "act:4b1c6c:5aae37ddb5b9d51a41f090581101c1e6a4ee1763",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/5aae37ddb5b9d51a41f090581101c1e6a4ee1763.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "4b1c6c",
+   "title": "Iframe elements with identical accessible names have equivalent purpose: Inapplicable Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/5aae37ddb5b9d51a41f090581101c1e6a4ee1763.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 174,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "page_title_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_2",
+   "message": "Missing <title> element in <head> element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 174,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_lang_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": {
+    "ownerElement": "ref: <Node>"
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[1]/html[1]",
+    "aria": "/document[1]/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_3",
+   "message": "Page detected as HTML, but does not have a 'lang' attribute",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 94,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": {
+    "ownerElement": "ref: <Node>"
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[1]/html[1]",
+    "aria": "/document[1]/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 94,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_lang_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": {
+    "ownerElement": "ref: <Node>"
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[2]/html[1]",
+    "aria": "/document[1]/document[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_3",
+   "message": "Page detected as HTML, but does not have a 'lang' attribute",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 34,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": {
+    "ownerElement": "ref: <Node>"
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[2]/html[1]",
+    "aria": "/document[1]/document[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 34,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

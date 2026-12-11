@@ -1,0 +1,61 @@
+{
+ "case": {
+  "id": "act:akn7bn:62673162e22ee1e95e962522b1d1c3b549dbfc49",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/akn7bn/62673162e22ee1e95e962522b1d1c3b549dbfc49.html",
+  "criteria": [
+   "2.1.1"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "akn7bn",
+   "title": "Iframe with interactive elements is not excluded from tab-order: Failed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/akn7bn/62673162e22ee1e95e962522b1d1c3b549dbfc49.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "frame-tested",
+    "tags": [
+     "cat.structure",
+     "best-practice",
+     "review-item"
+    ],
+    "targets": [
+     [
+      "iframe"
+     ]
+    ]
+   }
+  ]
+ }
+}

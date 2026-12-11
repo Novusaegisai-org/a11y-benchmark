@@ -1,0 +1,80 @@
+{
+ "case": {
+  "id": "act:8fc3b6:a2525d7f2db0db246df0a702416606c56085a17a",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/8fc3b6/a2525d7f2db0db246df0a702416606c56085a17a.html",
+  "criteria": [
+   "1.1.1"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "8fc3b6",
+   "title": "Object element rendering non-text content has non-empty accessible name: Failed Example 5",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/8fc3b6/a2525d7f2db0db246df0a702416606c56085a17a.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "object-alt",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag111",
+     "section508",
+     "section508.22.a",
+     "EN-301-549",
+     "EN-9.1.1.1",
+     "RGAAv4",
+     "RGAA-1.1.6"
+    ],
+    "targets": [
+     [
+      "object"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "object"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

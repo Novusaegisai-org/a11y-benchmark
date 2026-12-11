@@ -20,7 +20,7 @@ interface IbmOut { readonly results: readonly { ruleId: string; value: readonly 
 export function ibmTool(): Tool {
   let browser: Browser | undefined;
   let source: string | undefined;
-  let cached: { coverage: Set<string>; version: string } | undefined;
+  let cached: { coverage: Set<string>; ruleCriteria: Record<string, string[]> } | undefined;
   const check = async (url: string): Promise<IbmOut> => {
     browser ??= await chromium.launch();
     const page = await browser.newPage();
@@ -47,20 +47,25 @@ export function ibmTool(): Tool {
     async coverage() {
       if (!cached) {
         const out = await check('data:text/html,<html lang="en"><title>t</title><body></body></html>');
-        cached = { coverage: new Set(Object.values(out.ruleCriteria).flat()), version: out.version };
+        cached = { coverage: new Set(Object.values(out.ruleCriteria).flat()), ruleCriteria: out.ruleCriteria };
       }
       return cached.coverage;
     },
     async run(c: Case) {
-      const out = await check(c.url);
+      return (await check(c.url)).results.filter(r => r.value[1] !== 'PASS');
+    },
+    findings(raw) {
+      // Which criteria a rule reports comes from the engine's own WCAG_2_2 guideline, read once by
+      // coverage(), so it is the same for every case.
+      if (!cached) throw new Error('call coverage() before findings()');
       const findings: Finding[] = [];
-      for (const r of out.results) {
+      for (const r of raw as IbmOut['results']) {
         const [level, result] = r.value;
         if (level !== 'VIOLATION' || result === 'PASS') continue;
         const kind = result === 'FAIL' ? 'fail' : 'review';
-        for (const criterion of out.ruleCriteria[r.ruleId] ?? []) findings.push({ criterion, kind, rule: r.ruleId, selector: r.path.dom });
+        for (const criterion of cached.ruleCriteria[r.ruleId] ?? []) findings.push({ criterion, kind, rule: r.ruleId, selector: r.path.dom });
       }
-      return { findings, raw: out.results.filter(r => r.value[1] !== 'PASS') };
+      return { findings };
     },
     async close() { await browser?.close(); },
   };

@@ -41,15 +41,18 @@ export function aequiviaTool(): Tool {
       try {
         const out = join(dir, 'report.json');
         await run(process.execPath, [cli, 'scan', c.url, '--json', out], { timeout: 180_000, maxBuffer: 16 * 1024 * 1024 });
-        const report = JSON.parse(await readFile(out, 'utf8')) as Report;
-        const findings: Finding[] = [
-          ...report.scan.barriers.map((b): Finding => ({ criterion: b.criterion, kind: b.basis === 'engine-tag' ? 'fail' : 'review', rule: b.ruleId, selector: b.selector })),
-          ...report.scan.unresolved.map((u): Finding => ({ criterion: u.criterion, kind: 'review', rule: u.ruleId, selector: u.selector })),
-        ];
-        return { findings, examined: report.scan.criteriaExamined, raw: report.scan };
+        return (JSON.parse(await readFile(out, 'utf8')) as Report).scan;
       } finally {
         await rm(dir, { recursive: true, force: true });
       }
+    },
+    findings(raw) {
+      const scan = raw as Report['scan'];
+      const findings: Finding[] = [
+        ...scan.barriers.map((b): Finding => ({ criterion: b.criterion, kind: b.basis === 'engine-tag' ? 'fail' : 'review', rule: b.ruleId, selector: b.selector })),
+        ...scan.unresolved.map((u): Finding => ({ criterion: u.criterion, kind: 'review', rule: u.ruleId, selector: u.selector })),
+      ];
+      return { findings, examined: scan.criteriaExamined };
     },
   };
 }

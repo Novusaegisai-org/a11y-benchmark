@@ -30,12 +30,15 @@ export function pa11yTool(): Tool {
     async coverage() { return new Set(ALL_AA); },
     async run(c: Case) {
       const out = await pa11y(c.url, { standard: 'WCAG2AA', includeWarnings: true, includeNotices: true, timeout: 60_000, chromeLaunchConfig: { executablePath: chromium.executablePath(), args: ['--no-sandbox'] } });
+      return out.issues;
+    },
+    findings(raw) {
       const findings: Finding[] = [];
-      for (const i of out.issues) {
+      for (const i of raw as Pa11yIssue[]) {
         const criterion = criterionOfCode(i.code);
         if (criterion) findings.push({ criterion, kind: i.type === 'error' ? 'fail' : 'review', rule: i.code, selector: i.selector });
       }
-      return { findings, raw: out.issues };
+      return { findings };
     },
   };
 }

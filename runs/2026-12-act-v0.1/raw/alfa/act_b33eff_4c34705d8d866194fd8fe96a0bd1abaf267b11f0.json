@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:b33eff:4c34705d8d866194fd8fe96a0bd1abaf267b11f0",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/b33eff/4c34705d8d866194fd8fe96a0bd1abaf267b11f0.html",
+  "criteria": [
+   "1.3.4"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "b33eff",
+   "title": "Orientation of the page is not restricted using CSS transforms: Inapplicable Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b33eff/4c34705d8d866194fd8fe96a0bd1abaf267b11f0.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

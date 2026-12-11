@@ -1,0 +1,68 @@
+{
+ "case": {
+  "id": "act:80f0bf:968b12b14eb008b424f050ab74277426b2ea81bf",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/80f0bf/968b12b14eb008b424f050ab74277426b2ea81bf.html",
+  "criteria": [
+   "1.4.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "80f0bf",
+   "title": "Audio or video element avoids automatically playing audio: Failed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80f0bf/968b12b14eb008b424f050ab74277426b2ea81bf.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "no-autoplay-audio",
+    "tags": [
+     "cat.time-and-media",
+     "wcag2a",
+     "wcag142",
+     "TTv5",
+     "TT2.a",
+     "EN-301-549",
+     "EN-9.1.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-4.10.1"
+    ],
+    "targets": [
+     [
+      "audio"
+     ]
+    ]
+   }
+  ]
+ }
+}

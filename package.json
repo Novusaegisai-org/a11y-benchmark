@@ -10,7 +10,8 @@
   },
   "scripts": {
     "benchmark": "node --import tsx src/run.ts",
-    "test": "node --import tsx --test test/*.test.ts"
+    "test": "node --import tsx --test test/*.test.ts",
+    "rescore": "node --import tsx src/rescore.ts"
   },
   "dependencies": {
     "@siteimprove/alfa-act": "0.121.0",

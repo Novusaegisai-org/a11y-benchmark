@@ -1,0 +1,78 @@
+{
+ "case": {
+  "id": "act:0va7u6:5b1f5cf021116b02ca9a1846b18fa3e48860646b",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/0va7u6/5b1f5cf021116b02ca9a1846b18fa3e48860646b.html",
+  "criteria": [
+   "1.4.5",
+   "1.4.9"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "0va7u6",
+   "title": "HTML images contain no text: Inapplicable Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/0va7u6/5b1f5cf021116b02ca9a1846b18fa3e48860646b.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      "text[x=\"20\"]"
+     ],
+     [
+      "text[x=\"45\"]"
+     ],
+     [
+      "text[x=\"55\"]"
+     ],
+     [
+      "text[x=\"70\"]"
+     ]
+    ]
+   }
+  ]
+ }
+}

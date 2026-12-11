@@ -1,0 +1,106 @@
+{
+ "case": {
+  "id": "act:1a02b0:8ebc51b6599b22345051dc57d2c7649724f58f0b",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/1a02b0/8ebc51b6599b22345051dc57d2c7649724f58f0b.html",
+  "criteria": [
+   "1.2.8"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "1a02b0",
+   "title": "Audio and visuals of video element have transcript: Passed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/1a02b0/8ebc51b6599b22345051dc57d2c7649724f58f0b.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "document-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag242",
+     "TTv5",
+     "TT12.a",
+     "EN-301-549",
+     "EN-9.2.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.5.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "video"
+     ],
+     [
+      "p"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "video-caption",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag122",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT17.a",
+     "EN-301-549",
+     "EN-9.1.2.2",
+     "RGAAv4",
+     "RGAA-4.3.1"
+    ],
+    "targets": [
+     [
+      "video"
+     ]
+    ]
+   }
+  ]
+ }
+}

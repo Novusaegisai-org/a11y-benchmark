@@ -15,6 +15,9 @@
  * The expert layer adds the element match ("right element and right reason").
  */
 
+import { mkdir, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+
 import { emptyTally, type Case, type Tally, type ToolCaseResult } from './model.ts';
 
 export interface Metrics {
@@ -83,6 +86,19 @@ export function markdownTable(byTool: ReadonlyMap<string, readonly Metrics[]>, v
     `|---|${tools.map(() => '---').join('|')}|`,
     ...criteria.map(c => `| ${c} | ${tools.map(t => cell(byTool.get(t)!.find(m => m.criterion === c))).join(' | ')} |`),
     '',
-    'TPR: true-positive rate. FDR: false-discovery rate. J: Youden\'s J. n: cases scored for the criterion. "not tested": the tool cannot report this criterion. "review": cases where the tool asked a person to check instead of answering. There is no overall score.',
+    'TPR: true-positive rate. FDR: false-discovery rate. J: Youden\'s J. n: cases scored for the criterion. "not tested": the tool, as shipped with its default settings, does not report this criterion. "review": cases where the tool asked a person to check instead of answering. "not examined": cases where the tool said it did not check the criterion there. "errors": cases the tool could not run on. None of these count as right or wrong. There is no overall score.',
   ].join('\n');
+}
+
+/**
+ * Write a run's published files: table.md, metrics.json and meta.json. `meta` is recorded as given:
+ * a run's own facts, plus for a rescore the reason and the date. Returns the table.
+ */
+export async function publish(outDir: string, byTool: ReadonlyMap<string, readonly Metrics[]>, versions: ReadonlyMap<string, string>, meta: { readonly label: string; readonly layer: string } & Record<string, unknown>): Promise<string> {
+  await mkdir(outDir, { recursive: true });
+  const table = markdownTable(byTool, versions);
+  await writeFile(join(outDir, 'table.md'), `# Results: ${meta.label}, layer ${meta.layer}\n\n${table}\n`);
+  await writeFile(join(outDir, 'metrics.json'), `${JSON.stringify(Object.fromEntries(byTool), null, 1)}\n`);
+  await writeFile(join(outDir, 'meta.json'), `${JSON.stringify(meta, null, 1)}\n`);
+  return table;
 }
