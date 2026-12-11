@@ -36,6 +36,7 @@ npx playwright install chromium
 git clone --depth 1 https://github.com/w3c/wcag-act-rules ../wcag-act-rules   # the W3C's source of the ACT test cases
 npm run benchmark -- --act-dir ../wcag-act-rules/content-assets/wcag-act-rules  # every tool, layer 1, writes runs/<date>/
 npm run benchmark -- --rules 23a2a8,97a4e1 --label try   # two ACT rules only
+npm run benchmark -- --layer seeded                # layer 2: the seeded pages in seeded/
 npm run rescore -- --label 2026-12-act-v0.1 --reason "why"   # recompute a release's table from its kept raw outputs
 npm test                                           # the scoring's own tests
 ```
@@ -48,6 +49,23 @@ how a correction is applied to a release and how anyone can check one. It refuse
 tool's version differs from the run's. The W3C ACT test cases are read from a clone of the W3C's own
 repository, so a run needs no network access and puts no load on www.w3.org; `meta.json` records the
 commit. Without `--act-dir`, they are fetched once, one request at a time, into `cache/act/`.
+
+## Layer 2: the seeded pages
+
+[seeded/pages/](seeded/pages/) holds one small page per case. Each plants one defect for one
+criterion, or is that defect's correct twin: the same page with only the defect taken out.
+[seeded/cases.json](seeded/cases.json) gives every page's criterion, expected outcome, the reason,
+and the WCAG document (a failure technique or the Understanding page) behind it.
+
+The labels are checked, not taken on trust: [src/seeded/verify.ts](src/seeded/verify.ts) measures
+each page the way its criterion is tested (sideways scrolling at 320 CSS pixels for 1.4.10, the
+contrast ratio for 1.4.11, clipping under WCAG's text spacing for 1.4.12, size and spacing for
+2.5.8, Tab order for 2.4.3, shown order against DOM order for 1.3.2), and `npm test` fails if a
+page does not measure as labelled. A few pages only a person can judge are marked `measured: false`.
+
+Version 0.1 has 38 pages for 1.3.2, 1.4.10, 1.4.11, 1.4.12, 2.4.3 and 2.5.8. Consistent navigation
+and identification (3.2.3, 3.2.4) and journeys need several pages each and come next. A page that
+seems mislabelled can be disputed like any result ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Tools
 
@@ -122,15 +140,17 @@ Known limits of this release:
      adapter had ignored them. They are now read as review, because the report does not say
      which are the engine's and which are Aequivia's own mapping.
 
-  Every other number is as the first run produced it.
+  Every other number is as the first run produced it. Corrections since publication are in
+  [ERRATA.md](ERRATA.md).
 
 Aequivia makes one of the tools measured, and runs axe-core inside it, so on most criteria the two
 give the same answer. Where they differ, the table shows both directions: Aequivia's own checks find
 more on 1.4.4 and 2.4.4, and it adds false positives axe-core does not make on 1.3.1 (FDR 5% against
-0%) and 4.1.2 (17% against 13%); its checks for 2.4.6 and 3.3.1 decide none of the ACT cases. Its
+0%) and 4.1.2 (19% against 13%); its check for 2.4.6 decides none of the ACT cases, and on 3.3.1
+it finds 1 of 5 failures with as many false positives. Its
 2.1.1 false positives are axe-core's own (`frame-focusable-content`), and axe-core shows the same.
 
 ## Status
 
-Layer 1 (W3C ACT) is published. Layer 2 (seeded site) is being built. Layer 3 (expert labels) waits
+Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) version 0.1 is built; its first result follows. Layer 3 (expert labels) waits
 for an independent academic co-owner.

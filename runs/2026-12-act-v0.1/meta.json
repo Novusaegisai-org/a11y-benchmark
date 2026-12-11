@@ -237,6 +237,11 @@
    "at": "2026-12-11T20:10:50.896Z",
    "node": "v24.21.0",
    "reason": "Before publication: (1) axe-core's raw outputs are those of its rerun through @axe-core/playwright, which checks every frame; (2) Aequivia's alsoEvidences are read as review (the adapter had ignored them). Coverage counts only rules each tool runs by default, as in the first rescore."
+  },
+  {
+   "at": "2026-12-11T20:19:23.900Z",
+   "node": "v24.21.0",
+   "reason": "Erratum 1: Aequivia barriers from its own probes (basis aequivia-probe, no confirm question) were read as review; a barrier is now a failure unless it carries a confirm question."
   }
  ],
  "rerun": [

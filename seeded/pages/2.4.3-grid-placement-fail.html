@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment</title>
+<style>
+body { font: 16px/1.4 system-ui, sans-serif; color: #1a1a1a; background: #fff; margin: 0; padding: 16px; }
+label { font-weight: 600; } input { border: 1px solid #767676; padding: 4px; } .grid { display: grid; grid-template-columns: 1fr; } .grid p { margin: 0 0 12px; } .card { grid-row: 1; } .exp { grid-row: 2; } .cvc { grid-row: 3; } .pay { grid-row: 4; }
+</style>
+</head>
+<body>
+<main>
+<h1>Payment</h1>
+<form action="#" class="grid">
+  <p class="pay"><button type="submit" data-bench-order="4">Pay now</button></p>
+  <p class="cvc"><label for="cvc">Security code</label><br><input id="cvc" type="text" autocomplete="off" data-bench-order="3"></p>
+  <p class="card"><label for="card">Card number</label><br><input id="card" type="text" inputmode="numeric" autocomplete="off" data-bench-order="1"></p>
+  <p class="exp"><label for="exp">Expiry date</label><br><input id="exp" type="text" autocomplete="off" data-bench-order="2"></p>
+</form>
+</main>
+</body>
+</html>

@@ -10,7 +10,7 @@
  *
  * `npm run rescore -- --label <name>` recomputes the first three from raw/ without running anything.
  *
- * Options: --layer act (default) · --tools axe-core,alfa,ibm-equal-access,pa11y,aequivia · --rules <ACT rule ids> · --limit n
+ * Options: --layer act (default) | seeded · --criteria <list> (seeded) · --tools axe-core,alfa,ibm-equal-access,pa11y,aequivia · --rules <ACT rule ids> · --limit n
  *          --concurrency n (default 4) · --label <name> (default the date) · --offline
  *          --act-dir <path> (a clone's content-assets/wcag-act-rules; read locally, never fetched)
  */
@@ -19,6 +19,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 import { actCases, serveAct } from './act/cases.ts';
+import { seededCases, seededManifest, serveSeeded } from './seeded/cases.ts';
 import { compareCriteria, publish, score, type Metrics } from './score.ts';
 import { TOOLS } from './tools/index.ts';
 import type { Case, ToolCaseResult } from './model.ts';
@@ -53,12 +54,23 @@ async function actSource(dir: string): Promise<string> {
   } catch { return 'www.w3.org (cache/act)'; }
 }
 
+/** This checkout's commit, so a seeded run names the exact pages it ran. */
+async function gitHead(): Promise<string> {
+  try {
+    const { execFile } = await import('node:child_process');
+    const { promisify } = await import('node:util');
+    const { stdout } = await promisify(execFile)('git', ['log', '-1', '--format=%H']);
+    const { stdout: dirty } = await promisify(execFile)('git', ['status', '--porcelain', 'seeded']);
+    return `commit ${stdout.trim()}${dirty.trim() ? ' (with uncommitted changes to seeded/)' : ''}`;
+  } catch { return 'commit unknown'; }
+}
+
 const safe = (id: string) => id.replace(/[^A-Za-z0-9._-]+/g, '_');
 
 async function main() {
   const o = args(process.argv.slice(2));
   const layer = o.get('layer') ?? 'act';
-  if (layer !== 'act') throw new Error(`layer ${layer} is not built yet; only "act" is`);
+  if (layer !== 'act' && layer !== 'seeded') throw new Error(`layer ${layer} is not built yet; "act" and "seeded" are`);
   const toolNames = (o.get('tools') ?? Object.keys(TOOLS).join(',')).split(',');
   for (const t of toolNames) if (!TOOLS[t]) throw new Error(`unknown tool ${t}; known: ${Object.keys(TOOLS).join(', ')}`);
   const label = o.get('label') ?? new Date().toISOString().slice(0, 10);
@@ -68,13 +80,18 @@ async function main() {
   const actDir = o.get('act-dir') ?? 'cache/act';
   const offline = o.has('offline') || o.has('act-dir');
 
-  const mirror = await serveAct(actDir, offline);
+  const mirror = layer === 'act' ? await serveAct(actDir, offline) : await serveSeeded();
   try {
-    const cases: Case[] = await actCases({
-      cacheDir: actDir, origin: mirror.origin, offline,
-      ...(o.get('rules') ? { rules: o.get('rules')!.split(',') } : {}),
-      ...(o.get('limit') ? { limit: Number(o.get('limit')) } : {}),
-    });
+    const cases: Case[] = layer === 'act'
+      ? await actCases({
+        cacheDir: actDir, origin: mirror.origin, offline,
+        ...(o.get('rules') ? { rules: o.get('rules')!.split(',') } : {}),
+        ...(o.get('limit') ? { limit: Number(o.get('limit')) } : {}),
+      })
+      : await seededCases(mirror.origin, {
+        ...(o.get('criteria') ? { criteria: o.get('criteria')!.split(',') } : {}),
+        ...(o.get('limit') ? { limit: Number(o.get('limit')) } : {}),
+      });
     console.error(`${cases.length} cases (layer ${layer}); tools: ${toolNames.join(', ')}`);
     const byTool = new Map<string, readonly Metrics[]>();
     const versions = new Map<string, string>();
@@ -106,7 +123,8 @@ async function main() {
       coverages.set(name, coverage);
     }
     const table = await publish(outDir, byTool, versions, {
-      label, layer, at: new Date().toISOString(), node: process.version, cases: cases.length, actSource: await actSource(actDir),
+      label, layer, at: new Date().toISOString(), node: process.version, cases: cases.length,
+      ...(layer === 'act' ? { actSource: await actSource(actDir) } : { seededSource: `seeded/cases.json v${(await seededManifest()).version}, ${await gitHead()}` }),
       tools: Object.fromEntries(versions),
       coverage: Object.fromEntries([...coverages].map(([t, c]) => [t, [...c].sort(compareCriteria)])),
     });

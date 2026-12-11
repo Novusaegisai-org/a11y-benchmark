@@ -20,7 +20,7 @@
 | 1.4.9 | not tested | not tested | not tested | not tested | not tested |
 | 1.4.12 | TPR 100% · FDR 0% · J 1.00 (n=62) | TPR 100% · FDR 7% · J 0.98 (n=62) | TPR 100% · FDR 0% · J 1.00 (n=59, errors 3) | TPR n/a · FDR n/a · J n/a (n=0, review 62) | TPR 100% · FDR 0% · J 1.00 (n=59, not examined 3) |
 | 2.1.1 | TPR 100% · FDR 40% · J 0.91 (n=25) | TPR 100% · FDR 63% · J 0.77 (n=25) | TPR 33% · FDR 0% · J 0.33 (n=23, review 2) | TPR 0% · FDR n/a · J 0.00 (n=25) | TPR 100% · FDR 40% · J 0.91 (n=25) |
-| 2.1.2 | not tested | not tested | TPR 0% · FDR n/a · J 0.00 (n=16) | TPR 0% · FDR n/a · J 0.00 (n=16) | TPR n/a · FDR n/a · J n/a (n=7, review 9) |
+| 2.1.2 | not tested | not tested | TPR 0% · FDR n/a · J 0.00 (n=16) | TPR 0% · FDR n/a · J 0.00 (n=16) | TPR 100% · FDR 0% · J 1.00 (n=9, review 7) |
 | 2.1.3 | TPR 100% · FDR 0% · J 1.00 (n=16) | TPR 100% · FDR 50% · J 0.86 (n=16) | not tested | not tested | not tested |
 | 2.1.4 | not tested | not tested | not tested | TPR n/a · FDR n/a · J n/a (n=0, review 10) | TPR n/a · FDR n/a · J n/a (n=0, review 10) |
 | 2.2.1 | TPR 100% · FDR 0% · J 1.00 (n=13, errors 2) | TPR 100% · FDR 0% · J 1.00 (n=13, errors 2) | TPR n/a · FDR n/a · J n/a (n=8, review 5, errors 2) | TPR 100% · FDR 20% · J 0.90 (n=14, errors 1) | TPR 100% · FDR 0% · J 1.00 (n=15) |
@@ -30,14 +30,14 @@
 | 2.4.2 | TPR 67% · FDR 0% · J 0.67 (n=20) | TPR 67% · FDR 0% · J 0.67 (n=20) | TPR 67% · FDR 0% · J 0.67 (n=18, errors 2) | TPR 100% · FDR 25% · J 0.50 (n=10, review 10) | TPR 67% · FDR 0% · J 0.67 (n=18, not examined 2) |
 | 2.4.4 | TPR 44% · FDR 0% · J 0.44 (n=70) | TPR 61% · FDR 0% · J 0.61 (n=55, review 15) | TPR 44% · FDR 0% · J 0.44 (n=70) | TPR 0% · FDR n/a · J 0.00 (n=11, review 59) | TPR 50% · FDR 0% · J 0.50 (n=66, review 4) |
 | 2.4.6 | not tested | not tested | TPR 0% · FDR n/a · J 0.00 (n=28) | TPR n/a · FDR n/a · J n/a (n=0, review 28) | TPR 0% · FDR n/a · J 0.00 (n=28) |
-| 2.4.7 | not tested | TPR n/a · FDR n/a · J n/a (n=5, review 4) | TPR 0% · FDR n/a · J 0.00 (n=9) | TPR n/a · FDR n/a · J n/a (n=2, review 7) | TPR n/a · FDR n/a · J n/a (n=8, review 1) |
+| 2.4.7 | not tested | TPR n/a · FDR n/a · J n/a (n=5, review 4) | TPR 0% · FDR n/a · J 0.00 (n=9) | TPR n/a · FDR n/a · J n/a (n=2, review 7) | TPR 100% · FDR 0% · J 1.00 (n=9) |
 | 2.4.9 | not tested | TPR 69% · FDR 0% · J 0.69 (n=48, review 13) | not tested | not tested | not tested |
 | 2.5.3 | TPR 100% · FDR 0% · J 1.00 (n=35, review 1) | TPR 81% · FDR 19% · J 0.66 (n=36) | TPR 94% · FDR 12% · J 0.83 (n=35, review 1) | TPR n/a · FDR n/a · J n/a (n=0, review 36) | TPR 100% · FDR 0% · J 1.00 (n=35, review 1) |
 | 2.5.4 | not tested | not tested | not tested | TPR n/a · FDR n/a · J n/a (n=0, review 11) | TPR n/a · FDR n/a · J n/a (n=0, not examined 11) |
 | 3.1.1 | TPR 62% · FDR 38% · J 0.30 (n=29) | TPR 62% · FDR 38% · J 0.30 (n=29) | TPR 62% · FDR 38% · J 0.20 (n=25, errors 4) | TPR 31% · FDR 50% · J 0.06 (n=29) | TPR 62% · FDR 38% · J 0.23 (n=26, not examined 3) |
 | 3.1.2 | TPR 69% · FDR 0% · J 0.69 (n=33) | TPR 69% · FDR 0% · J 0.69 (n=33) | TPR 69% · FDR 10% · J 0.64 (n=32, errors 1) | TPR 100% · FDR 50% · J 0.00 (n=4, review 29) | TPR 69% · FDR 0% · J 0.69 (n=32, not examined 1) |
 | 3.2.5 | not tested | TPR 100% · FDR 13% · J 0.94 (n=24, errors 4) | not tested | not tested | not tested |
-| 3.3.1 | not tested | not tested | TPR 0% · FDR n/a · J 0.00 (n=9) | TPR n/a · FDR n/a · J n/a (n=1, review 8) | TPR 0% · FDR n/a · J 0.00 (n=7, review 2) |
-| 4.1.2 | TPR 96% · FDR 13% · J 0.89 (n=149, review 11) | TPR 98% · FDR 13% · J 0.91 (n=152, review 8) | TPR 83% · FDR 26% · J 0.70 (n=156, review 4) | TPR 33% · FDR 35% · J 0.25 (n=157, review 3) | TPR 94% · FDR 17% · J 0.87 (n=134, review 26) |
+| 3.3.1 | not tested | not tested | TPR 0% · FDR n/a · J 0.00 (n=9) | TPR n/a · FDR n/a · J n/a (n=1, review 8) | TPR 20% · FDR 50% · J -0.05 (n=9) |
+| 4.1.2 | TPR 96% · FDR 13% · J 0.89 (n=149, review 11) | TPR 98% · FDR 13% · J 0.91 (n=152, review 8) | TPR 83% · FDR 26% · J 0.70 (n=156, review 4) | TPR 33% · FDR 35% · J 0.25 (n=157, review 3) | TPR 94% · FDR 19% · J 0.86 (n=135, review 25) |
 
 TPR: true-positive rate. FDR: false-discovery rate. J: Youden's J. n: cases scored for the criterion. "not tested": the tool, as shipped with its default settings, does not report this criterion. "review": cases where the tool asked a person to check instead of answering. "not examined": cases where the tool said it did not check the criterion there. "errors": cases the tool could not run on. None of these count as right or wrong. There is no overall score.

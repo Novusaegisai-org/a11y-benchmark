@@ -1,0 +1,348 @@
+{
+ "version": "0.1",
+ "license": "CC BY 4.0",
+ "cases": [
+  {
+   "id": "1.3.2-flex-order-fail",
+   "criterion": "1.3.2",
+   "expected": "failed",
+   "title": "Bread recipe",
+   "why": "The steps are shown in the right order with CSS flex order, but the DOM, and so a screen reader, gives them as bake, mix, knead.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F1",
+   "measured": true
+  },
+  {
+   "id": "1.3.2-flex-order-pass",
+   "criterion": "1.3.2",
+   "expected": "passed",
+   "title": "Bread recipe",
+   "why": "Correct twin: the same steps, with the DOM in the order they are shown.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F1",
+   "measured": true
+  },
+  {
+   "id": "1.3.2-row-reverse-fail",
+   "criterion": "1.3.2",
+   "expected": "failed",
+   "title": "Shoes",
+   "why": "The breadcrumb reads Home, Products, Shoes on screen through flex-direction: row-reverse, but its DOM order is Shoes, Products, Home.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F1",
+   "measured": true
+  },
+  {
+   "id": "1.3.2-row-reverse-pass",
+   "criterion": "1.3.2",
+   "expected": "passed",
+   "title": "Shoes",
+   "why": "Correct twin: the breadcrumb in DOM order, laid out left to right.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F1",
+   "measured": true
+  },
+  {
+   "id": "1.3.2-absolute-fail",
+   "criterion": "1.3.2",
+   "expected": "failed",
+   "title": "Replacing a light fitting",
+   "why": "The safety note is positioned above the instructions with position: absolute, but comes after them in the DOM, so it is read last.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F1",
+   "measured": true
+  },
+  {
+   "id": "1.3.2-absolute-pass",
+   "criterion": "1.3.2",
+   "expected": "passed",
+   "title": "Replacing a light fitting",
+   "why": "Correct twin: the safety note comes first in the DOM as well as on screen.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F1",
+   "measured": true
+  },
+  {
+   "id": "1.3.2-whitespace-columns-fail",
+   "criterion": "1.3.2",
+   "expected": "failed",
+   "title": "Opening hours",
+   "why": "Two columns are made with spaces in preformatted text, so read in order each line mixes the two lists (failure technique F33).",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F33",
+   "measured": false
+  },
+  {
+   "id": "1.3.2-whitespace-columns-pass",
+   "criterion": "1.3.2",
+   "expected": "passed",
+   "title": "Opening hours",
+   "why": "Correct twin: two real lists laid out side by side with CSS.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F33",
+   "measured": false
+  },
+  {
+   "id": "2.4.3-positive-tabindex-fail",
+   "criterion": "2.4.3",
+   "expected": "failed",
+   "title": "Delivery address",
+   "why": "Positive tabindex values send focus to Street, Postcode, Town, then Full name: an order that does not follow the form (failure technique F44).",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F44",
+   "measured": true
+  },
+  {
+   "id": "2.4.3-positive-tabindex-pass",
+   "criterion": "2.4.3",
+   "expected": "passed",
+   "title": "Delivery address",
+   "why": "Correct twin: no tabindex, so focus follows the form from top to bottom.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F44",
+   "measured": true
+  },
+  {
+   "id": "2.4.3-grid-placement-fail",
+   "criterion": "2.4.3",
+   "expected": "failed",
+   "title": "Payment",
+   "why": "CSS grid shows card number, expiry, security code, then Pay, but the DOM, and so Tab, goes Pay, security code, card number, expiry: focus reaches the Pay button before any field.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/focus-order",
+   "measured": true
+  },
+  {
+   "id": "2.4.3-grid-placement-pass",
+   "criterion": "2.4.3",
+   "expected": "passed",
+   "title": "Payment",
+   "why": "Correct twin: the DOM is in the order shown, so Tab follows it.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/focus-order",
+   "measured": true
+  },
+  {
+   "id": "2.4.3-footer-tabindex-fail",
+   "criterion": "2.4.3",
+   "expected": "failed",
+   "title": "Community centre",
+   "why": "tabindex=\"1\" on the footer link puts it first in the focus order, before the navigation it follows on the page (failure technique F44).",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F44",
+   "measured": true
+  },
+  {
+   "id": "2.4.3-footer-tabindex-pass",
+   "criterion": "2.4.3",
+   "expected": "passed",
+   "title": "Community centre",
+   "why": "Correct twin: no tabindex, so focus follows the page.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F44",
+   "measured": true
+  },
+  {
+   "id": "1.4.10-fixed-width-fail",
+   "criterion": "1.4.10",
+   "expected": "failed",
+   "title": "Library opening",
+   "why": "The article has a fixed width of 900px, so at 320 CSS pixels wide (400% zoom) the text needs scrolling in two directions.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/reflow",
+   "measured": true
+  },
+  {
+   "id": "1.4.10-fixed-width-pass",
+   "criterion": "1.4.10",
+   "expected": "passed",
+   "title": "Library opening",
+   "why": "Correct twin: max-width instead of width, so the text reflows.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/reflow",
+   "measured": true
+  },
+  {
+   "id": "1.4.10-nowrap-fail",
+   "criterion": "1.4.10",
+   "expected": "failed",
+   "title": "Library notice",
+   "why": "A paragraph has white-space: nowrap, so at 320 CSS pixels wide it runs off the side of the page.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/reflow",
+   "measured": true
+  },
+  {
+   "id": "1.4.10-nowrap-pass",
+   "criterion": "1.4.10",
+   "expected": "passed",
+   "title": "Library notice",
+   "why": "Correct twin: the paragraph wraps.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/reflow",
+   "measured": true
+  },
+  {
+   "id": "1.4.10-min-width-fail",
+   "criterion": "1.4.10",
+   "expected": "failed",
+   "title": "Library events",
+   "why": "The page has min-width: 1024px, so at 320 CSS pixels wide everything needs horizontal scrolling.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/reflow",
+   "measured": true
+  },
+  {
+   "id": "1.4.10-min-width-pass",
+   "criterion": "1.4.10",
+   "expected": "passed",
+   "title": "Library events",
+   "why": "Correct twin: no minimum width.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/reflow",
+   "measured": true
+  },
+  {
+   "id": "1.4.11-input-border-fail",
+   "criterion": "1.4.11",
+   "expected": "failed",
+   "title": "Newsletter",
+   "why": "The only thing showing where to type is the input's border, #d0d0d0 on white: 1.5:1, below the 3:1 a component's boundary needs.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
+   "measured": true
+  },
+  {
+   "id": "1.4.11-input-border-pass",
+   "criterion": "1.4.11",
+   "expected": "passed",
+   "title": "Newsletter",
+   "why": "Correct twin: the border is #767676 on white, 4.5:1.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
+   "measured": true
+  },
+  {
+   "id": "1.4.11-checkbox-fail",
+   "criterion": "1.4.11",
+   "expected": "failed",
+   "title": "Terms",
+   "why": "A custom checkbox whose only boundary is a #cccccc border on white: 1.6:1.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
+   "measured": true
+  },
+  {
+   "id": "1.4.11-checkbox-pass",
+   "criterion": "1.4.11",
+   "expected": "passed",
+   "title": "Terms",
+   "why": "Correct twin: the border is #6b6b6b, 5.3:1.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
+   "measured": true
+  },
+  {
+   "id": "1.4.11-icon-button-fail",
+   "criterion": "1.4.11",
+   "expected": "failed",
+   "title": "Shop search",
+   "why": "The search button has no text or border; its magnifier icon, the only thing that identifies it, is #c8c8c8 on white: 1.7:1.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
+   "measured": true
+  },
+  {
+   "id": "1.4.11-icon-button-pass",
+   "criterion": "1.4.11",
+   "expected": "passed",
+   "title": "Shop search",
+   "why": "Correct twin: the icon is #595959, 7:1.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
+   "measured": true
+  },
+  {
+   "id": "1.4.12-fixed-height-fail",
+   "criterion": "1.4.12",
+   "expected": "failed",
+   "title": "Delivery",
+   "why": "The card has a fixed height and overflow: hidden: with the text spacing 1.4.12 requires a page to allow, its last line is cut off.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F104",
+   "measured": true
+  },
+  {
+   "id": "1.4.12-fixed-height-pass",
+   "criterion": "1.4.12",
+   "expected": "passed",
+   "title": "Delivery",
+   "why": "Correct twin: min-height instead of height, so the card grows with the text.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F104",
+   "measured": true
+  },
+  {
+   "id": "1.4.12-button-fail",
+   "criterion": "1.4.12",
+   "expected": "failed",
+   "title": "Subscribe",
+   "why": "The button is a fixed 132px wide, nowrap and overflow: hidden: with the required letter and word spacing its label is cut off.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F104",
+   "measured": true
+  },
+  {
+   "id": "1.4.12-button-pass",
+   "criterion": "1.4.12",
+   "expected": "passed",
+   "title": "Subscribe",
+   "why": "Correct twin: the button sizes to its label.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F104",
+   "measured": true
+  },
+  {
+   "id": "1.4.12-ellipsis-fail",
+   "criterion": "1.4.12",
+   "expected": "failed",
+   "title": "Sections",
+   "why": "Each item is a fixed 104px wide with text-overflow: ellipsis: with the required spacing, \"Accessories\" is truncated.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F104",
+   "measured": true
+  },
+  {
+   "id": "1.4.12-ellipsis-pass",
+   "criterion": "1.4.12",
+   "expected": "passed",
+   "title": "Sections",
+   "why": "Correct twin: the items size to their text.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F104",
+   "measured": true
+  },
+  {
+   "id": "2.5.8-small-adjacent-fail",
+   "criterion": "2.5.8",
+   "expected": "failed",
+   "title": "Text formatting",
+   "why": "Three buttons 16 by 16 CSS pixels, touching: smaller than 24 by 24 with no spacing to make up for it.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+   "measured": true
+  },
+  {
+   "id": "2.5.8-small-adjacent-pass",
+   "criterion": "2.5.8",
+   "expected": "passed",
+   "title": "Text formatting",
+   "why": "Correct twin: the buttons are 24 by 24.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+   "measured": true
+  },
+  {
+   "id": "2.5.8-spacing-exception-pass",
+   "criterion": "2.5.8",
+   "expected": "passed",
+   "title": "Text formatting",
+   "why": "Buttons 16 by 16, 12px apart: a 24px circle centred on each meets no other button or circle, so the spacing exception applies.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+   "measured": true
+  },
+  {
+   "id": "2.5.8-pager-fail",
+   "criterion": "2.5.8",
+   "expected": "failed",
+   "title": "Search results",
+   "why": "Page links 14 by 18 CSS pixels, 2px apart: too small, and too close for the spacing exception.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+   "measured": true
+  },
+  {
+   "id": "2.5.8-pager-pass",
+   "criterion": "2.5.8",
+   "expected": "passed",
+   "title": "Search results",
+   "why": "Correct twin: the page links are 24 by 24.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+   "measured": true
+  },
+  {
+   "id": "2.5.8-inline-link-pass",
+   "criterion": "2.5.8",
+   "expected": "passed",
+   "title": "About us",
+   "why": "Small links inside a sentence: the inline exception applies.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+   "measured": false
+  }
+ ]
+}
