@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_2.5.8-spacing-exception-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.5.8-spacing-exception-pass.html",
+  "criteria": [
+   "2.5.8"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Text formatting",
+   "origin": "seeded/cases.json v0.2: Buttons 16 by 16, 12px apart: a 24px circle centred on each meets no other button or circle, so the spacing exception applies."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

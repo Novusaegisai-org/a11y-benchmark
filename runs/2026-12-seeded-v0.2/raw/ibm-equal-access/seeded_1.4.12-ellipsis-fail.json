@@ -1,0 +1,71 @@
+{
+ "case": {
+  "id": "seeded_1.4.12-ellipsis-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.12-ellipsis-fail.html",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Sections",
+   "origin": "seeded/cases.json v0.2: Each item is plain text, a fixed 104px wide with text-overflow: ellipsis. With the required spacing \"Accessories\" is truncated, and nothing reveals it. The ellipsis exception covers only truncated text that can be revealed, such as by a link to a page showing it (Understanding 1.4.12)."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

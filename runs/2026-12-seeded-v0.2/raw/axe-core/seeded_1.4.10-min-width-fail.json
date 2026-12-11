@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.10-min-width-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.10-min-width-fail.html",
+  "criteria": [
+   "1.4.10"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Library events",
+   "origin": "seeded/cases.json v0.2: The page has min-width: 1024px, so at 320 CSS pixels wide everything needs horizontal scrolling."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

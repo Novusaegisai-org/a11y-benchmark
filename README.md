@@ -157,7 +157,31 @@ more on 1.4.4 and 2.4.4, and it adds false positives axe-core does not make on 1
 it finds 1 of 5 failures with as many false positives. Its
 2.1.1 false positives are axe-core's own (`frame-focusable-content`), and axe-core shows the same.
 
+### 2026-12-seeded-v0.2: layer 2, the seeded pages
+
+**[The full table](runs/2026-12-seeded-v0.2/table.md)** · [every count](runs/2026-12-seeded-v0.2/metrics.json) ·
+[versions, coverage and source](runs/2026-12-seeded-v0.2/meta.json) · [raw outputs](runs/2026-12-seeded-v0.2/raw/)
+
+The 38 pages of seeded/cases.json v0.2 (commit 2e30bc5), run on 12 December 2026 with the same tool
+versions as layer 1.
+
+How to read it:
+
+- **The numbers are small.** Each criterion has 6 to 8 pages, 3 or 4 of them failing, so one page
+  moves a rate by 25 to 33 points. Read this layer as which kinds of defect each tool catches, and
+  look at the raw outputs per page, more than at the percentages.
+- Most of these criteria are not tested by most tools as shipped: that, more than any rate, is what
+  this layer shows. axe-core's target-size rule is off by default, so it is "not tested" on 2.5.8.
+- Pa11y asks a person to review almost all of these criteria rather than answering.
+
+Aequivia makes one of the tools measured. On these pages its reflow check finds a page with a
+minimum width but not a fixed-width article or unwrapped text; its non-text contrast check misses
+the low-contrast icon button; its text-spacing check finds the fixed-height box but not the clipped
+button or the truncated text; it does not examine 1.3.2; and on focus order it asks a person to
+confirm both positive-tabindex pages and misses the grid-placement page. The next release will show
+whether these are fixed.
+
 ## Status
 
-Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) version 0.1 is built; its first result follows. Layer 3 (expert labels) waits
+Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) v0.2 is published; consistent navigation (3.2.3, 3.2.4) and journeys come next. Layer 3 (expert labels) waits
 for an independent academic co-owner.

@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.3.2-flex-order-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.3.2-flex-order-fail.html",
+  "criteria": [
+   "1.3.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Bread recipe",
+   "origin": "seeded/cases.json v0.2: The steps are shown in the right order with CSS flex order, but the DOM, and so a screen reader, gives them as bake, mix, knead."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

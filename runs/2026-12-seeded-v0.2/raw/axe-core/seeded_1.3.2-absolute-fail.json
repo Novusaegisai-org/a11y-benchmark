@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.3.2-absolute-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.3.2-absolute-fail.html",
+  "criteria": [
+   "1.3.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Replacing a light fitting",
+   "origin": "seeded/cases.json v0.2: The instruction to switch off the power is shown first with position: absolute, but comes after the next step in the DOM, so it is read after it. Nothing in the words says which comes first."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

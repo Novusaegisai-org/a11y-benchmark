@@ -1,0 +1,71 @@
+{
+ "case": {
+  "id": "seeded_2.4.3-footer-tabindex-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.4.3-footer-tabindex-fail.html",
+  "criteria": [
+   "2.4.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Community centre",
+   "origin": "seeded/cases.json v0.2: tabindex=\"1\" on the footer link puts it first in the focus order, before the navigation it follows on the page (failure technique F44)."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

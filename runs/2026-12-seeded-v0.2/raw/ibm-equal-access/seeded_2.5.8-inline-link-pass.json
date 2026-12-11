@@ -1,0 +1,99 @@
+{
+ "case": {
+  "id": "seeded_2.5.8-inline-link-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.5.8-inline-link-pass.html",
+  "criteria": [
+   "2.5.8"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "About us",
+   "origin": "seeded/cases.json v0.2: Small links inside a sentence: the inline exception applies."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_sensory_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/p[1]",
+    "aria": "/document[1]/main[1]/paragraph[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_other",
+   "message": "Confirm the user instruction is still understandable without the word(s) 'small'",
+   "messageArgs": [
+    "small"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 104,
+    "height": 20,
+    "width": 1248
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "case": {
+  "id": "seeded_1.4.11-input-border-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.11-input-border-pass.html",
+  "criteria": [
+   "1.4.11"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Newsletter",
+   "origin": "seeded/cases.json v0.2: Correct twin: the same unlabelled input with a #767676 border, 4.5:1, the W3C's passing example."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[2]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[2]/textbox[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 143,
+    "height": 29,
+    "width": 191
+   },
+   "snippet": "<input data-bench-color=\"#767676\" data-bench-component=\"\" aria-label=\"Email address\" autocomplete=\"off\" type=\"email\" id=\"email\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[2]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[2]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 143,
+    "height": 29,
+    "width": 191
+   },
+   "snippet": "<input data-bench-color=\"#767676\" data-bench-component=\"\" aria-label=\"Email address\" autocomplete=\"off\" type=\"email\" id=\"email\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[3]/button[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[3]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 188,
+    "height": 31,
+    "width": 70
+   },
+   "snippet": "<button type=\"submit\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.11-icon-button-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.11-icon-button-fail.html",
+  "criteria": [
+   "1.4.11"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Shop search",
+   "origin": "seeded/cases.json v0.2: The search button has no text or border; its magnifier icon, the only thing that identifies it, is #c8c8c8 on white: 1.7:1."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "case": {
+  "id": "seeded_2.5.8-inline-link-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.5.8-inline-link-pass.html",
+  "criteria": [
+   "2.5.8"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "About us",
+   "origin": "seeded/cases.json v0.2: Small links inside a sentence: the inline exception applies."
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+   "criteria": [
+    "1.4.6"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+   "criteria": [
+    "1.4.6"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+   "criteria": [
+    "1.4.6"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+   "criteria": [
+    "1.4.6"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r74",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

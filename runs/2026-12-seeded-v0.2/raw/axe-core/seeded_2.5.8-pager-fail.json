@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_2.5.8-pager-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.5.8-pager-fail.html",
+  "criteria": [
+   "2.5.8"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Search results",
+   "origin": "seeded/cases.json v0.2: Page links 14 by 18 CSS pixels, 2px apart: too small, and too close for the spacing exception."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

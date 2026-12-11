@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.12-ellipsis-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.12-ellipsis-pass.html",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Sections",
+   "origin": "seeded/cases.json v0.2: Correct twin: the items size to their text."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

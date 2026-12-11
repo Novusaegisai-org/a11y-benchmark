@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.10-fixed-width-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.10-fixed-width-pass.html",
+  "criteria": [
+   "1.4.10"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Library opening",
+   "origin": "seeded/cases.json v0.2: Correct twin: max-width instead of width, so the text reflows."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "case": {
+  "id": "seeded_2.5.8-small-adjacent-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.5.8-small-adjacent-fail.html",
+  "criteria": [
+   "2.5.8"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Text formatting",
+   "origin": "seeded/cases.json v0.2: Three buttons 16 by 16 CSS pixels, touching: smaller than 24 by 24 with no spacing to make up for it."
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r113",
+   "criteria": [
+    "2.5.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r113",
+   "criteria": [
+    "2.5.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r113",
+   "criteria": [
+    "2.5.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

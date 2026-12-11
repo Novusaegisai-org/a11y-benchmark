@@ -1,0 +1,642 @@
+{
+ "case": {
+  "id": "seeded_2.4.3-positive-tabindex-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+  "criteria": [
+   "2.4.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Delivery address",
+   "origin": "seeded/cases.json v0.2: Positive tabindex values send focus to Street, Postcode, Town, then Full name: an order that does not follow the form (failure technique F44)."
+  }
+ },
+ "tool": "aequivia",
+ "version": "0.5.0",
+ "output": {
+  "barriers": [
+   {
+    "id": "b9f6689a990d8275",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+    "ruleId": "tabindex",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "selector": "#name",
+    "html": "<input id=\"name\" type=\"text\" autocomplete=\"off\" tabindex=\"4\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "7f2c24812ffd2a41",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+    "ruleId": "tabindex",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "selector": "#street",
+    "html": "<input id=\"street\" type=\"text\" autocomplete=\"off\" tabindex=\"1\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "fe4b43580e886614",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+    "ruleId": "tabindex",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "selector": "#city",
+    "html": "<input id=\"city\" type=\"text\" autocomplete=\"off\" tabindex=\"3\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "491ef4d159d0a30c",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+    "ruleId": "tabindex",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "selector": "#postcode",
+    "html": "<input id=\"postcode\" type=\"text\" autocomplete=\"off\" tabindex=\"2\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "a82da6c1ab7f6eba",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+    "ruleId": "tabindex",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "selector": "button",
+    "html": "<button type=\"submit\" tabindex=\"5\">…</button>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "7cdcd88d64cafd20",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "2e305febe23d2ecb",
+    "criterion": "1.3.5",
+    "basis": "aequivia-mapping",
+    "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+    "detail": "this field appears to collect the user's own name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+    "ruleId": "input-purpose-unidentified",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "selector": "#name",
+    "html": "<input id=\"name\" type=\"text\" autocomplete=\"off\" tabindex=\"4\" data-aeq-probe=\"0\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "df829b7c3280fe96",
+    "criterion": "1.3.5",
+    "basis": "aequivia-mapping",
+    "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+    "detail": "this field appears to collect the user's own address level2 but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"address-level2\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+    "ruleId": "input-purpose-unidentified",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "selector": "#city",
+    "html": "<input id=\"city\" type=\"text\" autocomplete=\"off\" tabindex=\"3\" data-aeq-probe=\"2\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "b33bbb54ac082bf5",
+    "criterion": "1.3.5",
+    "basis": "aequivia-mapping",
+    "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+    "detail": "this field appears to collect the user's own postal code but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"postal-code\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+    "ruleId": "input-purpose-unidentified",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "selector": "#postcode",
+    "html": "<input id=\"postcode\" type=\"text\" autocomplete=\"off\" tabindex=\"2\" data-aeq-probe=\"3\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   }
+  ],
+  "unresolved": [
+   {
+    "ruleId": "p-as-heading",
+    "criterion": "1.3.1",
+    "selector": "p:nth-child(4)",
+    "html": "<p><label for=\"postcode\">…</label><br><input id=\"postcode\" type=\"text\" autocomplete=\"off\" tabindex=\"2\"></p>",
+    "pageUrl": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+    "journey": "page:/2.4.3-positive-tabindex-fail.html",
+    "reason": "Styled <p> elements must not be used as headings"
+   }
+  ],
+  "journeyRun": {
+   "journey": "page:/2.4.3-positive-tabindex-fail.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "url": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+     "scanned": true,
+     "at": "2026-12-11T20:32:40.056Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/2.4.3-positive-tabindex-fail.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/2.4.3-positive-tabindex-fail.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/2.4.3-positive-tabindex-fail.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/2.4.3-positive-tabindex-fail.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/2.4.3-positive-tabindex-fail.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/2.4.3-positive-tabindex-fail.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 123.57757500000002
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 15.871745000000033
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 2046.355517
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 4.08262300000024
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 470.51577700000007
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 524.976154
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 2.2197400000000016
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.3112049999999726
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.1391530000000785
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 106.017879
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.7971880000000056
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.1393729999999778
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.371548999999959
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 2.038666999999805
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.076567999999952
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.436696000000211
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 0.8635259999996379
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.1842750000000706
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.4481319999999869
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.0809100000001308
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.8683940000000803
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 0.9257729999999356
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.655018000000382
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 0.9538750000001528
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 249.47422000000006
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.3825149999997848
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 12.633486000000175
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 4.467439000000013
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/2.4.3-positive-tabindex-fail.html",
+     "ms": 1.6346870000002127
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 1.047172000000046
+    }
+   ],
+   "totalMs": 3585.546831000001,
+   "measuredSteps": 1
+  }
+ }
+}

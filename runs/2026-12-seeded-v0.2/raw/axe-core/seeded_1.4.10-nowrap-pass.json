@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.10-nowrap-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.10-nowrap-pass.html",
+  "criteria": [
+   "1.4.10"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Library notice",
+   "origin": "seeded/cases.json v0.2: Correct twin: the paragraph wraps."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

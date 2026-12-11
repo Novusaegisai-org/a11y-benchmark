@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_2.4.3-grid-placement-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.4.3-grid-placement-fail.html",
+  "criteria": [
+   "2.4.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Payment",
+   "origin": "seeded/cases.json v0.2: CSS grid shows card number, expiry, security code, then Pay, but the DOM, and so Tab, goes Pay, security code, card number, expiry: focus reaches the Pay button before any field. Understanding 2.4.3: focus order need not follow the layout, but must not impede operation or be illogical, and reaching Pay before any field is both."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}
