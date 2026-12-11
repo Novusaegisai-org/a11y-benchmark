@@ -1,0 +1,29 @@
+{
+ "case": {
+  "id": "seeded_1.3.2-whitespace-columns-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.3.2-whitespace-columns-fail.html",
+  "criteria": [
+   "1.3.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Opening hours",
+   "origin": "seeded/cases.json v0.2: Two columns are made with spaces in preformatted text, so read in order each line mixes the two lists (failure technique F33). F33 is also a failure of 1.3.1; this case is scored on 1.3.2 only."
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r79",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

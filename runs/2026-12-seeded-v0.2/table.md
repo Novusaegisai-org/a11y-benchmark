@@ -1,0 +1,12 @@
+# Results: 2026-12-seeded-v0.2, layer seeded
+
+| Criterion | axe-core 4.14.1 | alfa 0.121.0 | ibm-equal-access 4.0.35 | pa11y 10.0.0 | aequivia 0.5.0 |
+|---|---|---|---|---|---|
+| 1.3.2 | not tested | not tested | TPR 0% · FDR n/a · J 0.00 (n=8) | TPR n/a · FDR n/a · J n/a (n=0, review 8) | TPR n/a · FDR n/a · J n/a (n=0, not examined 8) |
+| 1.4.10 | not tested | not tested | TPR 0% · FDR n/a · J 0.00 (n=6) | TPR n/a · FDR n/a · J n/a (n=0, review 6) | TPR 33% · FDR 0% · J 0.33 (n=6) |
+| 1.4.11 | not tested | not tested | TPR 0% · FDR n/a · J 0.00 (n=6) | TPR n/a · FDR n/a · J n/a (n=0, review 6) | TPR 67% · FDR 0% · J 0.67 (n=6) |
+| 1.4.12 | TPR 0% · FDR n/a · J 0.00 (n=6) | TPR 0% · FDR n/a · J 0.00 (n=6) | TPR 0% · FDR n/a · J 0.00 (n=6) | TPR n/a · FDR n/a · J n/a (n=0, review 6) | TPR 33% · FDR 0% · J 0.33 (n=6) |
+| 2.4.3 | not tested | not tested | TPR 0% · FDR n/a · J 0.00 (n=6) | TPR 0% · FDR n/a · J 0.00 (n=4, review 2) | TPR 0% · FDR n/a · J 0.00 (n=4, review 2) |
+| 2.5.8 | not tested | TPR 100% · FDR 0% · J 1.00 (n=6) | TPR 100% · FDR 0% · J 1.00 (n=6) | TPR 0% · FDR n/a · J 0.00 (n=6) | TPR 100% · FDR 0% · J 1.00 (n=6) |
+
+TPR: true-positive rate. FDR: false-discovery rate. J: Youden's J. n: cases scored for the criterion. "not tested": the tool, as shipped with its default settings, does not report this criterion. "review": cases where the tool asked a person to check instead of answering. "not examined": cases where the tool said it did not check the criterion there. "errors": cases the tool could not run on. None of these count as right or wrong. There is no overall score.

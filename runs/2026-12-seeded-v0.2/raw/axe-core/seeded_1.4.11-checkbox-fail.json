@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.11-checkbox-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.11-checkbox-fail.html",
+  "criteria": [
+   "1.4.11"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Terms",
+   "origin": "seeded/cases.json v0.2: A custom checkbox whose only boundary is a #cccccc border on white: 1.6:1."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_2.5.8-small-adjacent-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.5.8-small-adjacent-pass.html",
+  "criteria": [
+   "2.5.8"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Text formatting",
+   "origin": "seeded/cases.json v0.2: Correct twin: the buttons are 24 by 24."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

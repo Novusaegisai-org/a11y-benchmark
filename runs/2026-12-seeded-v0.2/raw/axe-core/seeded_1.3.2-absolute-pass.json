@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.3.2-absolute-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.3.2-absolute-pass.html",
+  "criteria": [
+   "1.3.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Replacing a light fitting",
+   "origin": "seeded/cases.json v0.2: Correct twin: the safety note comes first in the DOM as well as on screen."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

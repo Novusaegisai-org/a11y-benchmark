@@ -1,0 +1,216 @@
+{
+ "case": {
+  "id": "seeded_2.5.8-pager-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.5.8-pager-fail.html",
+  "criteria": [
+   "2.5.8"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Search results",
+   "origin": "seeded/cases.json v0.2: Page links 14 by 18 CSS pixels, 2px apart: too small, and too close for the spacing exception."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "target_spacing_sufficient",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/nav[1]/ul[1]/li[1]/a[1]",
+    "aria": "/document[1]/main[1]/navigation[1]/list[1]/listitem[1]/link[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "violation_spacing",
+   "message": "Undersized target \"a\" does not have sufficient spacing of 12 CSS pixels from another target \"a\"",
+   "messageArgs": [
+    "a",
+    "a"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 143,
+    "height": 18,
+    "width": 14
+   },
+   "snippet": "<a data-bench-target=\"\" href=\"#p1\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "target_spacing_sufficient",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/nav[1]/ul[1]/li[2]/a[1]",
+    "aria": "/document[1]/main[1]/navigation[1]/list[1]/listitem[2]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "violation_spacing",
+   "message": "Undersized target \"a\" does not have sufficient spacing of 12 CSS pixels from another target \"a\"",
+   "messageArgs": [
+    "a",
+    "a"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 32,
+    "top": 143,
+    "height": 18,
+    "width": 14
+   },
+   "snippet": "<a data-bench-target=\"\" href=\"#p2\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "target_spacing_sufficient",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/nav[1]/ul[1]/li[3]/a[1]",
+    "aria": "/document[1]/main[1]/navigation[1]/list[1]/listitem[3]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "violation_spacing",
+   "message": "Undersized target \"a\" does not have sufficient spacing of 12 CSS pixels from another target \"a\"",
+   "messageArgs": [
+    "a",
+    "a"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 48,
+    "top": 143,
+    "height": 18,
+    "width": 14
+   },
+   "snippet": "<a data-bench-target=\"\" href=\"#p3\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "target_spacing_sufficient",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/nav[1]/ul[1]/li[4]/a[1]",
+    "aria": "/document[1]/main[1]/navigation[1]/list[1]/listitem[4]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "violation_spacing",
+   "message": "Undersized target \"a\" does not have sufficient spacing of 12 CSS pixels from another target \"a\"",
+   "messageArgs": [
+    "a",
+    "a"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 64,
+    "top": 143,
+    "height": 18,
+    "width": 14
+   },
+   "snippet": "<a data-bench-target=\"\" href=\"#p4\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "target_spacing_sufficient",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/nav[1]/ul[1]/li[5]/a[1]",
+    "aria": "/document[1]/main[1]/navigation[1]/list[1]/listitem[5]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "violation_spacing",
+   "message": "Undersized target \"a\" does not have sufficient spacing of 12 CSS pixels from another target \"a\"",
+   "messageArgs": [
+    "a",
+    "a"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 80,
+    "top": 143,
+    "height": 18,
+    "width": 14
+   },
+   "snippet": "<a data-bench-target=\"\" href=\"#p5\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}
