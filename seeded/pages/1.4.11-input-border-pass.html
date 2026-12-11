@@ -6,14 +6,15 @@
 <title>Newsletter</title>
 <style>
 body { font: 16px/1.4 system-ui, sans-serif; color: #1a1a1a; background: #fff; margin: 0; padding: 16px; }
-label { font-weight: 600; } input { border: 1px solid #767676; background: #fff; padding: 6px; } button { background: #1a1a1a; color: #fff; border: 0; padding: 8px 12px; }
+input { border: 1px solid #767676; background: #fff; padding: 6px; } button { background: #1a1a1a; color: #fff; border: 0; padding: 8px 12px; }
 </style>
 </head>
 <body>
 <main>
 <h1>Newsletter</h1>
 <form action="#">
-  <p><label for="email">Email address</label><br><input id="email" type="email" autocomplete="off" data-bench-component data-bench-color="#767676"></p>
+  <p>Get our monthly newsletter.</p>
+  <p><input id="email" type="email" autocomplete="off" aria-label="Email address" data-bench-component data-bench-color="#767676"></p>
   <p><button type="submit">Sign up</button></p>
 </form>
 </main>
