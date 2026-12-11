@@ -7,7 +7,7 @@
  *   meta.json      when, on what, with which exact tool versions, how many cases
  *   raw/<tool>/    each tool's unedited output for each case, for anyone to check a number against
  *
- * Options: --layer act (default) · --tools axe-core,aequivia · --rules <ACT rule ids> · --limit n
+ * Options: --layer act (default) · --tools axe-core,alfa,ibm-equal-access,pa11y,aequivia · --rules <ACT rule ids> · --limit n
  *          --concurrency n (default 4) · --label <name> (default the date) · --offline
  */
 
@@ -18,9 +18,12 @@ import { actCases, serveAct } from './act/cases.ts';
 import { markdownTable, score, type Metrics } from './score.ts';
 import { axeTool } from './tools/axe.ts';
 import { aequiviaTool } from './tools/aequivia.ts';
+import { alfaTool } from './tools/alfa.ts';
+import { ibmTool } from './tools/ibm.ts';
+import { pa11yTool } from './tools/pa11y.ts';
 import type { Case, Tool, ToolCaseResult } from './model.ts';
 
-const TOOLS: Record<string, () => Tool> = { 'axe-core': axeTool, aequivia: aequiviaTool };
+const TOOLS: Record<string, () => Tool> = { 'axe-core': axeTool, alfa: alfaTool, 'ibm-equal-access': ibmTool, pa11y: pa11yTool, aequivia: aequiviaTool };
 
 function args(argv: readonly string[]) {
   const o = new Map<string, string>();
@@ -100,4 +103,5 @@ async function main() {
   }
 }
 
-main().catch(e => { console.error(e instanceof Error ? e.message : e); process.exit(1); });
+// Exit when done: a tool's library may leave a timer or socket open, and a run must end.
+main().then(() => process.exit(0), e => { console.error(e instanceof Error ? e.message : e); process.exit(1); });

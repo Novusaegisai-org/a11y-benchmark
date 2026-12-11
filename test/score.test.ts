@@ -49,3 +49,11 @@ test('an ACT rule counts only where it maps to a criterion for conformance', () 
     'wcag20:1.1.1': { forConformance: true }, 'wcag20:4.1.2': {}, 'wcag-technique:ARIA4': { forConformance: true }, 'wcag21:1.4.10': { forConformance: true },
   }), ['1.1.1', '1.4.10']);
 });
+
+test('a Pa11y code names its criterion', async () => {
+  const { criterionOfCode } = await import('../src/tools/pa11y.ts');
+  assert.equal(criterionOfCode('WCAG2AA.Principle1.Guideline1_1.1_1_1.H37'), '1.1.1');
+  assert.equal(criterionOfCode('WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail'), '1.4.3');
+  assert.equal(criterionOfCode('WCAG2AA.Principle2.Guideline2_4.2_4_10'), '2.4.10');
+  assert.equal(criterionOfCode('something.else'), undefined);
+});
