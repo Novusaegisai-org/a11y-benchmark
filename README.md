@@ -33,15 +33,17 @@ Node 22 or later.
 ```bash
 npm install
 npx playwright install chromium
-npm run benchmark                                  # every tool, layer 1 (ACT), writes runs/<date>/
+git clone --depth 1 https://github.com/w3c/wcag-act-rules ../wcag-act-rules   # the W3C's source of the ACT test cases
+npm run benchmark -- --act-dir ../wcag-act-rules/content-assets/wcag-act-rules  # every tool, layer 1, writes runs/<date>/
 npm run benchmark -- --rules 23a2a8,97a4e1 --label try   # two ACT rules only
 npm test                                           # the scoring's own tests
 ```
 
 Each run writes `runs/<label>/table.md` (the published table), `metrics.json` (every count behind
 it), `meta.json` (exact tool versions, date, case count) and `raw/<tool>/<case>.json` (each tool's
-unedited output for each case). The W3C ACT test cases are fetched once, one request at a time, into
-`cache/act/` (not committed).
+unedited output for each case). The W3C ACT test cases are read from a clone of the W3C's own
+repository, so a run needs no network access and puts no load on www.w3.org; `meta.json` records the
+commit. Without `--act-dir`, they are fetched once, one request at a time, into `cache/act/`.
 
 ## Tools
 

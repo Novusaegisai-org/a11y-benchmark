@@ -9,6 +9,7 @@
  *
  * Options: --layer act (default) · --tools axe-core,alfa,ibm-equal-access,pa11y,aequivia · --rules <ACT rule ids> · --limit n
  *          --concurrency n (default 4) · --label <name> (default the date) · --offline
+ *          --act-dir <path> (a clone's content-assets/wcag-act-rules; read locally, never fetched)
  */
 
 import { mkdir, writeFile } from 'node:fs/promises';
@@ -45,6 +46,16 @@ async function pool<T, R>(items: readonly T[], n: number, work: (t: T) => Promis
   return out;
 }
 
+/** Which W3C source the cases came from: the clone's commit when it is one. */
+async function actSource(dir: string): Promise<string> {
+  try {
+    const { execFile } = await import('node:child_process');
+    const { promisify } = await import('node:util');
+    const { stdout } = await promisify(execFile)('git', ['-C', dir, 'log', '-1', '--format=%H %cs']);
+    return `github.com/w3c/wcag-act-rules @ ${stdout.trim()}`;
+  } catch { return 'www.w3.org (cache/act)'; }
+}
+
 const safe = (id: string) => id.replace(/[^A-Za-z0-9._-]+/g, '_');
 
 async function main() {
@@ -55,12 +66,15 @@ async function main() {
   for (const t of toolNames) if (!TOOLS[t]) throw new Error(`unknown tool ${t}; known: ${Object.keys(TOOLS).join(', ')}`);
   const label = o.get('label') ?? new Date().toISOString().slice(0, 10);
   const outDir = join('runs', label);
-  const offline = o.has('offline');
+  // The W3C's own source (a clone of github.com/w3c/wcag-act-rules) when given: read locally, never
+  // fetched. Otherwise cache/act, filled from www.w3.org one request at a time.
+  const actDir = o.get('act-dir') ?? 'cache/act';
+  const offline = o.has('offline') || o.has('act-dir');
 
-  const mirror = await serveAct('cache/act', offline);
+  const mirror = await serveAct(actDir, offline);
   try {
     const cases: Case[] = await actCases({
-      cacheDir: 'cache/act', origin: mirror.origin, offline,
+      cacheDir: actDir, origin: mirror.origin, offline,
       ...(o.get('rules') ? { rules: o.get('rules')!.split(',') } : {}),
       ...(o.get('limit') ? { limit: Number(o.get('limit')) } : {}),
     });
@@ -94,7 +108,7 @@ async function main() {
     await writeFile(join(outDir, 'table.md'), `# Results: ${label}, layer ${layer}\n\n${table}\n`);
     await writeFile(join(outDir, 'metrics.json'), `${JSON.stringify(Object.fromEntries(byTool), null, 1)}\n`);
     await writeFile(join(outDir, 'meta.json'), `${JSON.stringify({
-      label, layer, at: new Date().toISOString(), node: process.version, cases: cases.length,
+      label, layer, at: new Date().toISOString(), node: process.version, cases: cases.length, actSource: await actSource(actDir),
       tools: Object.fromEntries(versions), source: layer === 'act' ? 'https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases.json' : undefined,
     }, null, 1)}\n`);
     console.log(table);
