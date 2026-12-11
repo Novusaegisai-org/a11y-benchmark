@@ -1,0 +1,84 @@
+{
+ "case": {
+  "id": "act:c249d5:0c6bdb9bd6aa5ccc33b456cd8ca3ad6407ae7f2e",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/c249d5/0c6bdb9bd6aa5ccc33b456cd8ca3ad6407ae7f2e.html",
+  "criteria": [
+   "2.5.4"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "c249d5",
+   "title": "Device motion based changes to the content can be disabled: Passed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c249d5/0c6bdb9bd6aa5ccc33b456cd8ca3ad6407ae7f2e.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "html-has-lang",
+    "tags": [
+     "cat.language",
+     "wcag2a",
+     "wcag311",
+     "TTv5",
+     "TT11.a",
+     "EN-301-549",
+     "EN-9.3.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.3.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "p:nth-child(1)"
+     ],
+     [
+      "p:nth-child(2)"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

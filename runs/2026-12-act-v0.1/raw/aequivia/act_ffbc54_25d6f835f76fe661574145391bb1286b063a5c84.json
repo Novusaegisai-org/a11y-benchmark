@@ -1,0 +1,538 @@
+{
+ "case": {
+  "id": "act:ffbc54:25d6f835f76fe661574145391bb1286b063a5c84",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+  "criteria": [
+   "2.1.4"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "ffbc54",
+   "title": "No keyboard shortcut uses only printable characters: Inapplicable Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html"
+  }
+ },
+ "tool": "aequivia",
+ "version": "0.5.0",
+ "output": {
+  "barriers": [
+   {
+    "id": "48fe6155bcc66069",
+    "criterion": "3.1.1",
+    "basis": "engine-tag",
+    "ruleId": "html-has-lang",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "selector": "html",
+    "html": "<html>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "df3513f93b1f67ed",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "e4a859b81f2b7a31",
+    "criterion": "2.1.4",
+    "basis": "aequivia-mapping",
+    "confirm": "find what settings.shortcutKey holds. If it is a single character, check whether the shortcut can be turned off or remapped onto a modifier; either satisfies 2.1.4.",
+    "detail": "a keydown handler on body acts when the pressed key matches settings.shortcutKey, a value set outside the handler, so which keys it acts on cannot be read from the page. If any is a single character with no modifier, it fires on any stray keystroke wherever focus is (WCAG 2.1.4).",
+    "ruleId": "character-key-shortcut",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "selector": "document.body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no source information available for this node"
+    }
+   }
+  ],
+  "unresolved": [
+   {
+    "ruleId": "css-orientation-lock",
+    "criterion": "1.3.4",
+    "selector": "html",
+    "html": "<html>",
+    "pageUrl": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "reason": "CSS Media queries must not lock display orientation"
+   }
+  ],
+  "journeyRun": {
+   "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "scanned": true,
+     "at": "2026-12-11T19:53:48.829Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 99.27983799999998
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 14.445322000000033
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 2033.5035460000001
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 4.167124999999942
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 397.4514769999996
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 295.0574099999999
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.861080000000129
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.3546400000000176
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.0660029999999097
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 106.65543699999989
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 2.2589649999999892
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.662666000000172
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.8809339999997974
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.1186550000002171
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.9238940000000184
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.8591440000000148
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.5190370000000257
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.7338969999996152
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.6953370000001087
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.4302319999997053
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 2.5493099999998776
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.6300920000003316
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 3.178559999999834
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 2.1548579999998765
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 249.63717599999973
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.6717389999998886
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 7.955249999999978
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 14.332364999999754
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html",
+     "ms": 1.4290920000003098
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 1.1514029999998456
+    }
+   ],
+   "totalMs": 3257.614483999999,
+   "measuredSteps": 1
+  }
+ }
+}

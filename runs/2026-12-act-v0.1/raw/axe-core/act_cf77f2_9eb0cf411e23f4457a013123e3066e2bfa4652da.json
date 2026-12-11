@@ -1,0 +1,55 @@
+{
+ "case": {
+  "id": "act:cf77f2:9eb0cf411e23f4457a013123e3066e2bfa4652da",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/cf77f2/9eb0cf411e23f4457a013123e3066e2bfa4652da.html",
+  "criteria": [
+   "2.4.1"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "cf77f2",
+   "title": "Bypass Blocks of Repeated Content: Passed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/cf77f2/9eb0cf411e23f4457a013123e3066e2bfa4652da.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "html-has-lang",
+    "tags": [
+     "cat.language",
+     "wcag2a",
+     "wcag311",
+     "TTv5",
+     "TT11.a",
+     "EN-301-549",
+     "EN-9.3.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.3.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

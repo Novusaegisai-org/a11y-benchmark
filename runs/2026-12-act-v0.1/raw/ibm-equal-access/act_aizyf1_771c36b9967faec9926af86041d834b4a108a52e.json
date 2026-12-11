@@ -1,0 +1,72 @@
+{
+ "case": {
+  "id": "act:aizyf1:771c36b9967faec9926af86041d834b4a108a52e",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/aizyf1/771c36b9967faec9926af86041d834b4a108a52e.html",
+  "criteria": [
+   "2.4.9"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "aizyf1",
+   "title": "Link is descriptive: Failed Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/aizyf1/771c36b9967faec9926af86041d834b4a108a52e.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "skip_main_described",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify that if this hyperlink skips content, the description communicates where it links to",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 52,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/p[1]",
+    "aria": "/document[1]/paragraph[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

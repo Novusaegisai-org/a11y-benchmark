@@ -1,0 +1,61 @@
+{
+ "case": {
+  "id": "act:24afc2:92e706402d8f8cb13d73ffb759ce35ec910d272c",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/24afc2/92e706402d8f8cb13d73ffb759ce35ec910d272c.html",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "24afc2",
+   "title": "Important letter spacing in style attributes is wide enough: Inapplicable Example 5",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/24afc2/92e706402d8f8cb13d73ffb759ce35ec910d272c.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "p"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

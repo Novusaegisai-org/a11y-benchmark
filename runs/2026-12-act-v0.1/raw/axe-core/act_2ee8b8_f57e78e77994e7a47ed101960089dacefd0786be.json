@@ -1,0 +1,78 @@
+{
+ "case": {
+  "id": "act:2ee8b8:f57e78e77994e7a47ed101960089dacefd0786be",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/2ee8b8/f57e78e77994e7a47ed101960089dacefd0786be.html",
+  "criteria": [
+   "2.5.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "2ee8b8",
+   "title": "Visible label is part of accessible name: Failed Example 13",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/2ee8b8/f57e78e77994e7a47ed101960089dacefd0786be.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "label-content-name-mismatch",
+    "tags": [
+     "cat.semantics",
+     "wcag21a",
+     "wcag253",
+     "EN-301-549",
+     "EN-9.2.5.3",
+     "RGAAv4",
+     "RGAA-6.1.5"
+    ],
+    "targets": [
+     [
+      "a"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "a"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:e086e5:933cad4e69415e2a2970832d2d60e2b854bca1b4",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/e086e5/933cad4e69415e2a2970832d2d60e2b854bca1b4.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "e086e5",
+   "title": "Form field has non-empty accessible name: Passed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/e086e5/933cad4e69415e2a2970832d2d60e2b854bca1b4.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "case": {
+  "id": "act:97a4e1:ffe1796f06e1082a8ddae54a471dcca66c783c4e",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/97a4e1/ffe1796f06e1082a8ddae54a471dcca66c783c4e.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "97a4e1",
+   "title": "Button has non-empty accessible name: Failed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/97a4e1/ffe1796f06e1082a8ddae54a471dcca66c783c4e.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "aria-command-name",
+    "tags": [
+     "cat.aria",
+     "wcag2a",
+     "wcag412",
+     "TTv5",
+     "TT6.a",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-11.9.1"
+    ],
+    "targets": [
+     [
+      "span"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

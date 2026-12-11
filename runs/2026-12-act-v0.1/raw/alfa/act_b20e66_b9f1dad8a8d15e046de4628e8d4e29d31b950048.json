@@ -1,0 +1,37 @@
+{
+ "case": {
+  "id": "act:b20e66:b9f1dad8a8d15e046de4628e8d4e29d31b950048",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/b20e66/b9f1dad8a8d15e046de4628e8d4e29d31b950048.html",
+  "criteria": [
+   "2.4.9"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "b20e66",
+   "title": "Links with identical accessible names have equivalent purpose: Passed Example 10",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b20e66/b9f1dad8a8d15e046de4628e8d4e29d31b950048.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

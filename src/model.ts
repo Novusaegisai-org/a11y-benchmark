@@ -43,9 +43,19 @@ export interface Tool {
   readonly name: string;
   /** The exact version run, recorded with every result. */
   version(): Promise<string>;
-  /** The WCAG success criteria this tool can report at all; others are "not tested". */
+  /**
+   * The WCAG success criteria this tool reports as shipped, with its default configuration: a rule
+   * that is off by default does not count. Others are "not tested".
+   */
   coverage(): Promise<ReadonlySet<string>>;
-  run(c: Case): Promise<{ readonly findings: readonly Finding[]; readonly examined?: readonly string[]; readonly raw: unknown }>;
+  /** Run the tool on a case and return its output as it gave it (what raw/<tool>/<case>.json keeps). */
+  run(c: Case): Promise<unknown>;
+  /**
+   * Read the tool's findings from that raw output. Pure, and the only place a tool's output is
+   * interpreted, so `npm run rescore` recomputes a published table from the kept raw outputs by
+   * exactly the same step as the run that produced it. Call `coverage()` first: some tools need it.
+   */
+  findings(raw: unknown): { readonly findings: readonly Finding[]; readonly examined?: readonly string[] };
   close?(): Promise<void>;
 }
 

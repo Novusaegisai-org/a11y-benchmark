@@ -1,0 +1,19 @@
+{
+ "case": {
+  "id": "act:24afc2:eeca04eb6d00ab0aca01d460f0861f3328d4992d",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/24afc2/eeca04eb6d00ab0aca01d460f0861f3328d4992d.svg",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "24afc2",
+   "title": "Important letter spacing in style attributes is wide enough: Inapplicable Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/24afc2/eeca04eb6d00ab0aca01d460f0861f3328d4992d.svg"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": []
+}

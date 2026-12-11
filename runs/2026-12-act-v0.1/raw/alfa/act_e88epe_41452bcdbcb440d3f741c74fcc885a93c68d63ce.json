@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:e88epe:41452bcdbcb440d3f741c74fcc885a93c68d63ce",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/e88epe/41452bcdbcb440d3f741c74fcc885a93c68d63ce.html",
+  "criteria": [
+   "1.1.1"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "e88epe",
+   "title": "Image not in the accessibility tree is decorative: Inapplicable Example 5",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/e88epe/41452bcdbcb440d3f741c74fcc885a93c68d63ce.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

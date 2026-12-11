@@ -1,0 +1,44 @@
+{
+ "case": {
+  "id": "act:307n5z:837f998533e07e309d5f9a587b7a5ff013a73c7a",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/307n5z/837f998533e07e309d5f9a587b7a5ff013a73c7a.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "307n5z",
+   "title": "Element with presentational children has no focusable content: Inapplicable Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/307n5z/837f998533e07e309d5f9a587b7a5ff013a73c7a.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

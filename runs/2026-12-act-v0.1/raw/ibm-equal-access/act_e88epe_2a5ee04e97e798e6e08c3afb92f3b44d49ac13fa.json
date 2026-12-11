@@ -1,0 +1,127 @@
+{
+ "case": {
+  "id": "act:e88epe:2a5ee04e97e798e6e08c3afb92f3b44d49ac13fa",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/e88epe/2a5ee04e97e798e6e08c3afb92f3b44d49ac13fa.html",
+  "criteria": [
+   "1.1.1"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "e88epe",
+   "title": "Image not in the accessibility tree is decorative: Passed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/e88epe/2a5ee04e97e798e6e08c3afb92f3b44d49ac13fa.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 322,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 298,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/p[1]",
+    "aria": "/document[1]/paragraph[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_role_valid",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/img[1]",
+    "aria": "/document[1]/img[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The ARIA role 'img' is not valid for the element <img>",
+   "messageArgs": [
+    "img",
+    "img"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 50,
+    "height": 260,
+    "width": 260
+   },
+   "snippet": "<img alt=\"\" role=\"img\" aria-hidden=\"true\" src=\"/WAI/content-assets/wcag-act-rules/test-assets/shared/fireworks.jpg\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:80f0bf:7d3d7214d9fca81a8a09a819665871a474f85548",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/80f0bf/7d3d7214d9fca81a8a09a819665871a474f85548.html",
+  "criteria": [
+   "1.4.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "80f0bf",
+   "title": "Audio or video element avoids automatically playing audio: Inapplicable Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80f0bf/7d3d7214d9fca81a8a09a819665871a474f85548.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

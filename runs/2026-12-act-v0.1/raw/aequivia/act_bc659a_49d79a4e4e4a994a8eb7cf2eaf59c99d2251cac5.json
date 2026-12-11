@@ -1,0 +1,1478 @@
+{
+ "case": {
+  "id": "act:bc659a:49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+  "criteria": [
+   "2.2.1",
+   "2.2.4",
+   "3.2.5"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "bc659a",
+   "title": "Meta element has no refresh delay: Passed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html"
+  }
+ },
+ "tool": "aequivia",
+ "version": "0.5.0",
+ "output": {
+  "barriers": [
+   {
+    "id": "7f2ea4eedf2c230e",
+    "criterion": "1.3.1",
+    "basis": "engine-tag",
+    "ruleId": "p-as-heading",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": ".Testimonials__stat__Mnxlqt:nth-child(1) > .Primer_Brand__Text-module__Text--600___4BFh8.Testimonials__statValue__GX4gx-.Primer_Brand__Text-module__Text-font--monospace___QXHDQ",
+    "html": "<p class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--monospace___QXHDQ Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--600___4BFh8 Testimonials__statValue__GX4gx-\"><span>…</span><span aria-hidden=\"true\">…</span></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component C identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "7f2ea4eedf2c230e",
+    "criterion": "1.3.1",
+    "basis": "engine-tag",
+    "ruleId": "p-as-heading",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": ".Testimonials__stat__Mnxlqt:nth-child(2) > .Primer_Brand__Text-module__Text--600___4BFh8.Testimonials__statValue__GX4gx-.Primer_Brand__Text-module__Text-font--monospace___QXHDQ",
+    "html": "<p class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--monospace___QXHDQ Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--600___4BFh8 Testimonials__statValue__GX4gx-\"><span>…</span><span aria-hidden=\"true\">…</span></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component C identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "a5c09cea9c0077ae",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": ".Primer_Brand__CarouselPagination-module__CarouselPagination__indicator--active___vC6GZ",
+    "html": "<button aria-label=\"Go to testimonial 1\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv Primer_Brand__CarouselPagination-module__CarouselPagination__indicator--active___vC6GZ\" aria-current=\"true\" aria-disabled=\"true\"></button>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component Testimonials identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "3db85bc4e9e27cad",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "button[aria-label=\"Go to testimonial 2\"]",
+    "html": "<button aria-label=\"Go to testimonial 2\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv\"></button>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component Testimonials identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "37b83ab84bf71227",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "button[aria-label=\"Go to testimonial 3\"]",
+    "html": "<button aria-label=\"Go to testimonial 3\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv\"></button>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component Testimonials identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "471a2691748f55b0",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "button[aria-label=\"Go to testimonial 4\"]",
+    "html": "<button aria-label=\"Go to testimonial 4\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv\"></button>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component Testimonials identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "8dd4b285a6a8f083",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "button[aria-label=\"Go to testimonial 5\"]",
+    "html": "<button aria-label=\"Go to testimonial 5\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv\"></button>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component Testimonials identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "42d9a108cb6ee9ad",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://docs.github.com/integrations/concepts/about-building-integrations\" data-aeq-probe=\"73\"><span class=\"\"Primer\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "1440c0417d594145",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/education\" data-aeq-probe=\"74\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "63e62a0ac510ffc1",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://cli.github.com/\" data-aeq-probe=\"75\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "ac278c7cc8905f91",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.com/apps/desktop\" data-aeq-probe=\"76\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "b583a165fb63b7c0",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(2) > ul > li:nth-of-type(5) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/mobile\" data-aeq-probe=\"77\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "59024806fdc34e5f",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(2) > ul > li:nth-of-type(6) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/marketplace\" data-aeq-probe=\"78\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "1820dfca5ee1828a",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(2) > ul > li:nth-of-type(7) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/mcp\" data-aeq-probe=\"79\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "0fd6ff2da0cbc39f",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(2) > ul > li:nth-of-type(8) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://skills.github.com/\" data-aeq-probe=\"80\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "81646deb60e2109b",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(3) > ul > li:nth-of-type(1) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://docs.github.com/\" data-aeq-probe=\"82\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "02440b75c58176f7",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(3) > ul > li:nth-of-type(2) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.community/\" data-aeq-probe=\"83\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "24d0602f00e49cc9",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(3) > ul > li:nth-of-type(3) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.com/services\" data-aeq-probe=\"84\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "24150294dfea0261",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(3) > ul > li:nth-of-type(4) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/enterprise/premium-support\" data-aeq-probe=\"85\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "5fff08fc9218a2c5",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(3) > ul > li:nth-of-type(5) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://www.githubstatus.com/\" data-aeq-probe=\"86\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "a5194664853f04c1",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(3) > ul > li:nth-of-type(6) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://support.github.com/?…\" data-aeq-probe=\"87\"><span class=\"\"Primer_Brand__Text-module__Tex\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "693d20673dfbb880",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(3) > ul > li:nth-of-type(7) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/sitemap\" data-aeq-probe=\"88\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "db12dc5a6640e688",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(4) > ul > li:nth-of-type(1) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/about\" data-aeq-probe=\"89\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "6012f2349398c206",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(4) > ul > li:nth-of-type(2) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/why-github\" data-aeq-probe=\"90\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "a38b3fe561978ea5",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(4) > ul > li:nth-of-type(3) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/customer-stories?…\" data-aeq-probe=\"91\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "769bb26abff388e6",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(4) > ul > li:nth-of-type(4) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.blog/\" data-aeq-probe=\"92\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "d898ad6caa00a373",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(4) > ul > li:nth-of-type(5) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.careers/\" data-aeq-probe=\"93\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "d1b43c41679dee45",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(4) > ul > li:nth-of-type(6) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/about/diversity\" data-aeq-probe=\"94\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "400ac83bcbc34dd0",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(4) > ul > li:nth-of-type(7) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.com/partners\" data-aeq-probe=\"95\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "45e8fcc6c819a58c",
+    "criterion": "2.4.3",
+    "basis": "aequivia-probe",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > nav:nth-of-type(4) > ul > li:nth-of-type(8) > a",
+    "html": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://socialimpact.github.com/\" data-aeq-probe=\"96\"><span class=\"\"Primer_Brand__Text-module__Text___XeGJJ\"",
+    "focusOrderRegion": "div > div > footer > div:nth-of-type(1) > div > div",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ei identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "092bb4e5a0397a52",
+    "criterion": "2.4.4",
+    "basis": "aequivia-mapping",
+    "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+    "detail": "this link's entire accessible name is \"Learn more\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+    "ruleId": "link-purpose-vague",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "#FirstElement__WuwIpX-_R_3i5_ > div > div > a:nth-of-type(2)",
+    "html": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-medium___KFmzx Showcase__action__4Drxp3\" href=\"https://docs.github.com/copilot/concepts/models/copilot-fusion\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component Product identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "69762a840e9a3c46",
+    "criterion": "2.4.4",
+    "basis": "aequivia-mapping",
+    "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+    "detail": "this link's entire accessible name is \"Learn more\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+    "ruleId": "link-purpose-vague",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > section:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(1)",
+    "html": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--primary___MSbnU Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/platform\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component FeatureGrid identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "9f076cef663fb273",
+    "criterion": "2.4.4",
+    "basis": "aequivia-mapping",
+    "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+    "detail": "this link's entire accessible name is \"Learn more\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+    "ruleId": "link-purpose-vague",
+    "impact": "moderate",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > section:nth-of-type(2) > div > div:nth-of-type(2) > div > a:nth-of-type(1)",
+    "html": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--primary___MSbnU Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/features/copilot\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component FeatureGrid identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "4ca5853e264cd20c",
+    "criterion": "1.4.11",
+    "basis": "aequivia-probe",
+    "detail": "this control's visible border computes to 1.89:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+    "ruleId": "nontext-contrast",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > button",
+    "html": "<button class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--subtle___F7pEE Primer_Brand__Button-module__Button--size-small___zQrEw trigger__A07fH5\" type=\"button\" aria-haspopup=\"dialog\" aria-expanded=\"false\" aria-label=\"Search or jump to, type / to search\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component HeaderSearch identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "1e2ded78e46ef7fa",
+    "criterion": "1.4.11",
+    "basis": "aequivia-probe",
+    "detail": "this control's visible border computes to 1.44:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+    "ruleId": "nontext-contrast",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > button",
+    "html": "<button type=\"button\" class=\"PlayButton__8g3Kj4\" aria-label=\"Pause activity\" data-aeq-probe=\"32\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\"><path 2H6C6.26522 2 6.51957 2.10536 6.70711 2.29289C6.89464 2.48043 7 2.73478 7 3V13C7 13.2652 6.89464 13.5196 6.70711 13.7071C6",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component PlayButton identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "9b1c0ed8e28cd05e",
+    "criterion": "1.4.11",
+    "basis": "aequivia-probe",
+    "detail": "this control's visible border computes to 1.44:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+    "ruleId": "nontext-contrast",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > div > div > div > button",
+    "html": "<button type=\"button\" class=\"PlayButton__8g3Kj4\" aria-label=\"Pause video\" data-aeq-probe=\"35\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\"><path 2H6C6.26522 2 6.51957 2.10536 6.70711 2.29289C6.89464 2.48043 7 2.73478 7 3V13C7 13.2652 6.89464 13.5196 6.70711 13.7071C6.51",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component HeaderSearch identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "1ebd0ba9821cf796",
+    "criterion": "1.4.11",
+    "basis": "aequivia-probe",
+    "detail": "this control's visible border computes to 1.31:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+    "ruleId": "nontext-contrast",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > button:nth-of-type(1)",
+    "html": "<button class=\"\"Primer_Brand__Button-module__Button___scH9Z\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component HeaderSearch identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "1ebd0ba9821cf796",
+    "criterion": "1.4.11",
+    "basis": "aequivia-probe",
+    "detail": "this control's visible border computes to 1.31:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+    "ruleId": "nontext-contrast",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > button:nth-of-type(2)",
+    "html": "<button class=\"\"Primer_Brand__Button-module__Button___scH9Z\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component Testimonials identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "2bf517b9dff86f5f",
+    "criterion": "1.4.11",
+    "basis": "aequivia-probe",
+    "detail": "this control's visible border computes to 1.21:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+    "ruleId": "nontext-contrast",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div > div > div > div > div > button",
+    "html": "<button class=\"Primer_Brand__LogoSuite-module__LogoSuite__logobar-playPauseButton___KDfie\" type=\"button\" aria-label=\"Pause animation\" data-aeq-probe=\"52\"><svg aria-hidden=\"true\" class=\"octicon octicon-pause\" width=\"16\" height=\"16\" style=\"vertical-align:text-bottom\"><path",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component HeaderSearch identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "ec0a9e7c7a6b9b11",
+    "criterion": "1.4.11",
+    "basis": "aequivia-probe",
+    "detail": "this control's visible border computes to 1.31:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+    "ruleId": "nontext-contrast",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "#_R_ad_-button",
+    "html": "<button class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw Primer_Brand__ActionMenu-module__ActionMenu__button___vFLAF Primer_Brand__ActionMenu-module__ActionMenu__button--small___UAUPB Pri…",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component ep identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "adf08dcbb996dfe3",
+    "criterion": "2.5.2",
+    "basis": "aequivia-mapping",
+    "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+    "detail": "this control handles mousedown and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+    "ruleId": "pointer-acts-on-down",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div:nth-of-type(2) > div > nav > ul > li:nth-of-type(1) > div",
+    "html": "<div class=\"Container__emC4mW\" data-aeq-probe=\"4\" style=\"\"><button type=\"button\" class=\"Button__wfsCbG\" aria-expanded=\"false\" aria-controls=\"_R_nd_\" data-aeq-probe=\"5\" style=\"\">…<svg aria-hidden=\"true\" class=\"octicon octicon-triangle-right ButtonIcon__jioMke\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component NavDropdown identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "563ff8968b299469",
+    "criterion": "2.5.2",
+    "basis": "aequivia-mapping",
+    "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+    "detail": "this control handles mousedown and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+    "ruleId": "pointer-acts-on-down",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div:nth-of-type(2) > div > nav > ul > li:nth-of-type(2) > div",
+    "html": "<div class=\"Container__emC4mW\" data-aeq-probe=\"6\" style=\"\"><button type=\"button\" class=\"Button__wfsCbG\" aria-expanded=\"false\" aria-controls=\"_R_17d_\" data-aeq-probe=\"7\" style=\"\">…<svg aria-hidden=\"true\" class=\"octicon octicon-triangle-right ButtonIcon__jioMke\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component NavDropdown identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "2344cec7040dff78",
+    "criterion": "2.5.2",
+    "basis": "aequivia-mapping",
+    "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+    "detail": "this control handles mousedown and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+    "ruleId": "pointer-acts-on-down",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div:nth-of-type(2) > div > nav > ul > li:nth-of-type(3) > div",
+    "html": "<div class=\"Container__emC4mW\" data-aeq-probe=\"8\" style=\"\"><button type=\"button\" class=\"Button__wfsCbG\" aria-expanded=\"false\" aria-controls=\"_R_1nd_\" data-aeq-probe=\"9\" style=\"\">…<svg aria-hidden=\"true\" class=\"octicon octicon-triangle-right ButtonIcon__jioMke\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component NavDropdown identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   },
+   {
+    "id": "23d283d228d87945",
+    "criterion": "2.5.2",
+    "basis": "aequivia-mapping",
+    "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+    "detail": "this control handles mousedown and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+    "ruleId": "pointer-acts-on-down",
+    "impact": "serious",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "selector": "div:nth-of-type(2) > div > nav > ul > li:nth-of-type(4) > div",
+    "html": "<div class=\"Container__emC4mW\" data-aeq-probe=\"10\" style=\"\"><button type=\"button\" class=\"Button__wfsCbG\" aria-expanded=\"false\" aria-controls=\"_R_27d_\" data-aeq-probe=\"11\" style=\"\">…<svg aria-hidden=\"true\" class=\"octicon octicon-triangle-right ButtonIcon__jioMke\" 0 16 16",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "component NavDropdown identified, but no source line is available"
+    },
+    "method": "fiber-owner-chain"
+   }
+  ],
+  "unresolved": [
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(1) > .DataMarquee__event__kLHQ9M[href=\"/nowsecure/r2frida/pull/933\"] > .DataMarquee__event_label__JeRfgb.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--muted___rE6mh Primer_Brand__Text-module__Text--100___B2ueX DataMarquee__event_label_text__L1KhJp\">",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(1) > .DataMarquee__event__kLHQ9M[href=\"/nowsecure/r2frida/pull/933\"] > .DataMarquee__event_label__JeRfgb.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX:nth-child(1)",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX DataMarquee__event_label_text__L1KhJp\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(1) > .DataMarquee__event__kLHQ9M[href=\"/nowsecure/r2frida/pull/933\"] > .DataMarquee__event_label__JeRfgb.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX:nth-child(2)",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX DataMarquee__event_label_text__L1KhJp\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(1) > .DataMarquee__event__kLHQ9M[href=\"/nowsecure/r2frida/pull/933\"] > .DataMarquee__event_details__EszPbX.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > span:nth-child(1)",
+    "html": "<span>…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(1) > .DataMarquee__event__kLHQ9M[href=\"/nowsecure/r2frida/pull/933\"] > .DataMarquee__event_details__EszPbX.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX.Primer_Brand__Text-module__Text-font--mona-sans___a8XJD > .DataMarquee__event_separator__Y7uHX7[aria-hidden=\"true\"]",
+    "html": "<span class=\"DataMarquee__event_separator__Y7uHX7\" aria-hidden=\"true\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(1) > .DataMarquee__event__kLHQ9M[href=\"/nowsecure/r2frida/pull/933\"] > .DataMarquee__event_details__EszPbX.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX.Primer_Brand__Text-module__Text-font--mona-sans___a8XJD > relative-time[datetime=\"2026-12-11T19:35:39.000Z\"],span[part=\"root\"]",
+    "html": "<span>…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(2) > .DataMarquee__stat__mUqdMq > .Primer_Brand__Text-module__Text--500___PC29z.DataMarquee__stat_value__UlEd0y.Primer_Brand__Text-module__Text-font--monospace___QXHDQ > span[aria-hidden=\"true\"]",
+    "html": "<span aria-hidden=\"true\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(2) > .DataMarquee__stat__mUqdMq > .Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--monospace___QXHDQ Primer_Brand__Text-module__Text--muted___rE6mh Primer_Brand__Text-module__Text--100___B2ueX\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "a[href$=\"free-claude-code\"] > .DataMarquee__event_label__JeRfgb.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--muted___rE6mh Primer_Brand__Text-module__Text--100___B2ueX DataMarquee__event_label_text__L1KhJp\">",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "a[href$=\"free-claude-code\"] > .DataMarquee__event_label__JeRfgb.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX:nth-child(1)",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX DataMarquee__event_label_text__L1KhJp\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "a[href$=\"free-claude-code\"] > .DataMarquee__event_label__JeRfgb.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX:nth-child(2)",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX DataMarquee__event_label_text__L1KhJp\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "a[href$=\"free-claude-code\"] > .DataMarquee__event_details__EszPbX.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > span:nth-child(1)",
+    "html": "<span>…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "a[href$=\"free-claude-code\"] > .DataMarquee__event_details__EszPbX.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX.Primer_Brand__Text-module__Text-font--mona-sans___a8XJD > .DataMarquee__event_separator__Y7uHX7[aria-hidden=\"true\"]",
+    "html": "<span class=\"DataMarquee__event_separator__Y7uHX7\" aria-hidden=\"true\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "a[href$=\"free-claude-code\"] > .DataMarquee__event_details__EszPbX.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX.Primer_Brand__Text-module__Text-font--mona-sans___a8XJD > relative-time[datetime=\"2026-12-11T19:35:38.000Z\"],span[part=\"root\"]",
+    "html": "<span>…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(4) > .DataMarquee__event__kLHQ9M > .DataMarquee__event_label__JeRfgb.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--muted___rE6mh Primer_Brand__Text-module__Text--100___B2ueX DataMarquee__event_label_text__L1KhJp\">",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(4) > .DataMarquee__event__kLHQ9M > .DataMarquee__event_label__JeRfgb.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX:nth-child(1)",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX DataMarquee__event_label_text__L1KhJp\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(4) > .DataMarquee__event__kLHQ9M > .DataMarquee__event_label__JeRfgb.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--muted___rE6mh.Primer_Brand__Text-module__Text--100___B2ueX > .DataMarquee__event_label_text__L1KhJp.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX:nth-child(2)",
+    "html": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX DataMarquee__event_label_text__L1KhJp\">…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".DataMarquee__block__3A2TYk:nth-child(4) > .DataMarquee__event__kLHQ9M > .DataMarquee__event_details__EszPbX.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--100___B2ueX > span:nth-child(1)",
+    "html": "<span>…</span>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "a[href$=\"figma\"]",
+    "html": "<a href=\"/customer-stories/figma\" class=\"Primer_Brand__Card-module__Card__link___LyRm6\">…</a>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".CustomerStories__column__5ciDTE.Primer_Brand__Grid-module__Grid__column--large-span-4___XxQrJ.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM:nth-child(2) > .Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > .Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4.Primer_Brand__Card-module__Card--ctaVariant-arrow___vXAWH > .Primer_Brand__Heading-module__Heading--letter-spacing-none___VkInH.Primer_Brand__Card-module__Card__heading___vdQlj.Primer_Brand__Heading-module__Heading--textWrap-wrap___OlXJ0 > .Primer_Brand__Card-module__Card__link___LyRm6",
+    "html": "<a href=\"/customer-stories/mercedes-benz\" class=\"Primer_Brand__Card-module__Card__link___LyRm6\">…</a>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".CustomerStories__column__5ciDTE.Primer_Brand__Grid-module__Grid__column--large-span-4___XxQrJ.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM:nth-child(3) > .Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > .Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4.Primer_Brand__Card-module__Card--ctaVariant-arrow___vXAWH > .Primer_Brand__Heading-module__Heading--letter-spacing-none___VkInH.Primer_Brand__Card-module__Card__heading___vdQlj.Primer_Brand__Heading-module__Heading--textWrap-wrap___OlXJ0 > .Primer_Brand__Card-module__Card__link___LyRm6",
+    "html": "<a href=\"/customer-stories/mercado-libre\" class=\"Primer_Brand__Card-module__Card__link___LyRm6\">…</a>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Element's background color could not be determined due to a pseudo element"
+   },
+   {
+    "ruleId": "video-caption",
+    "criterion": "1.2.2",
+    "selector": ".HeroSequence__video__zxC1BE",
+    "html": "<video class=\"HeroSequence__video__zxC1BE\" src=\"https://github.githubassets.com/assets/hero-light-402fcc3b21efb4cd.mp4\" aria-labelledby=\"_R_95_\" aria-describedby=\"_R_595_\"></video>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Check that captions are available for the element"
+   },
+   {
+    "ruleId": "video-caption",
+    "criterion": "1.2.2",
+    "selector": ".Showcase__media__YyDmxE",
+    "html": "<video class=\"Showcase__media__YyDmxE Showcase__video__NrmV7-\" src=\"https://videos.ctfassets.net/8aevphvgewt8/2JnqcWo7XnsQEtzWTW5lGu/3c0f537b6d0be0a46609467369fc7b66/copilot-fusion-light-av1-crf60.mp4\" aria-label=\"GitHub Copilot desktop interface\"></video>",
+    "pageUrl": "https://github.com/",
+    "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "reason": "Check that captions are available for the element"
+   }
+  ],
+  "journeyRun": {
+   "journey": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "url": "https://github.com/",
+     "scanned": true,
+     "at": "2026-12-11T19:44:29.699Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "react",
+   "level": "supported",
+   "note": "React development build: source attribution measured at 27 of 27 correct lines."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 120.79100399999999
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 11.691825999999992
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 3154.932961
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 10.346932999999808
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 4588.486133999999
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 10839.347601
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 2.62207699999999
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 2.077643000000535
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 1.480304000000615
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 326.66805699999895
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 302.81900099999984
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 577.6971459999986
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 4.608064000000013
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 13.048600000001898
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 2.473829000002297
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 6.3441080000011425
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 5.299700999999914
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 3.1761489999989863
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 1.8741710000031162
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 2.946940000001632
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 3.8256299999993644
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 1.7015150000006543
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 2.995513000001665
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 175.6065520000011
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 632.7127890000011
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 47.08701099999962
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 425.95896800000264
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 46.838582000000315
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+     "ms": 6.797544000000926
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 2.271339999999327
+    }
+   ],
+   "totalMs": 21324.527693000015,
+   "measuredSteps": 1
+  }
+ }
+}

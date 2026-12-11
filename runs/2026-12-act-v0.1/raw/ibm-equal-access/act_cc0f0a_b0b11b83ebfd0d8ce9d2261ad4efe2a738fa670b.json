@@ -1,0 +1,332 @@
+{
+ "case": {
+  "id": "act:cc0f0a:b0b11b83ebfd0d8ce9d2261ad4efe2a738fa670b",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/cc0f0a/b0b11b83ebfd0d8ce9d2261ad4efe2a738fa670b.html",
+  "criteria": [
+   "2.4.6"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "cc0f0a",
+   "title": "Form field label is descriptive: Passed Example 5",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/cc0f0a/b0b11b83ebfd0d8ce9d2261ad4efe2a738fa670b.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 184,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "page_title_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_2",
+   "message": "Missing <title> element in <head> element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 184,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 20,
+    "height": 156,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/h2[1]",
+    "aria": "/document[1]/heading[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 20,
+    "height": 27,
+    "width": 1264
+   },
+   "snippet": "<h2>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/label[1]/input[1]",
+    "aria": "/document[1]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 47,
+    "top": 67,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input name=\"name\" type=\"text\" id=\"shipping-name\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/label[1]/input[1]",
+    "aria": "/document[1]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 47,
+    "top": 67,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input name=\"name\" type=\"text\" id=\"shipping-name\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/label[2]/input[1]",
+    "aria": "/document[1]/textbox[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 273,
+    "top": 67,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input name=\"street\" type=\"text\" id=\"shipping-street\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/label[2]/input[1]",
+    "aria": "/document[1]/textbox[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 273,
+    "top": 67,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input name=\"street\" type=\"text\" id=\"shipping-street\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/label[3]/input[1]",
+    "aria": "/document[1]/textbox[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 47,
+    "top": 155,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input name=\"name\" type=\"text\" id=\"billing-name\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/label[3]/input[1]",
+    "aria": "/document[1]/textbox[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 47,
+    "top": 155,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input name=\"name\" type=\"text\" id=\"billing-name\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/label[4]/input[1]",
+    "aria": "/document[1]/textbox[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 273,
+    "top": 155,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input name=\"street\" type=\"text\" id=\"billing-street\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/label[4]/input[1]",
+    "aria": "/document[1]/textbox[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 273,
+    "top": 155,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input name=\"street\" type=\"text\" id=\"billing-street\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

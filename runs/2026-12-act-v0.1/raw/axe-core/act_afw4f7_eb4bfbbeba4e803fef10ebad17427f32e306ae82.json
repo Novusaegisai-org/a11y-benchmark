@@ -1,0 +1,85 @@
+{
+ "case": {
+  "id": "act:afw4f7:eb4bfbbeba4e803fef10ebad17427f32e306ae82",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/afw4f7/eb4bfbbeba4e803fef10ebad17427f32e306ae82.html",
+  "criteria": [
+   "1.4.3"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "afw4f7",
+   "title": "Text has minimum contrast: Passed Example 7",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/eb4bfbbeba4e803fef10ebad17427f32e306ae82.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      "button"
+     ]
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "tags": [
+     "cat.semantics",
+     "wcag21a",
+     "wcag253",
+     "EN-301-549",
+     "EN-9.2.5.3",
+     "RGAAv4",
+     "RGAA-6.1.5"
+    ],
+    "targets": [
+     [
+      "button"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "case": {
+  "id": "act:307n5z:3798f2c4c821019fe59bbcc671d46b4e9d2c9d50",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/307n5z/3798f2c4c821019fe59bbcc671d46b4e9d2c9d50.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "307n5z",
+   "title": "Element with presentational children has no focusable content: Failed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/307n5z/3798f2c4c821019fe59bbcc671d46b4e9d2c9d50.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "nested-interactive",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag412",
+     "TTv5",
+     "TT6.a",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-7.1.1"
+    ],
+    "targets": [
+     [
+      "button"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      "span"
+     ]
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "tags": [
+     "cat.semantics",
+     "wcag21a",
+     "wcag253",
+     "EN-301-549",
+     "EN-9.2.5.3",
+     "RGAAv4",
+     "RGAA-6.1.5"
+    ],
+    "targets": [
+     [
+      "span"
+     ]
+    ]
+   }
+  ]
+ }
+}

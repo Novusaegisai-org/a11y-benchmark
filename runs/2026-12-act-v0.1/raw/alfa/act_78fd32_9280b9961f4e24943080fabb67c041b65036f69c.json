@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:78fd32:9280b9961f4e24943080fabb67c041b65036f69c",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/78fd32/9280b9961f4e24943080fabb67c041b65036f69c.html",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "78fd32",
+   "title": "Important line height in style attributes is wide enough: Passed Example 8",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/78fd32/9280b9961f4e24943080fabb67c041b65036f69c.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

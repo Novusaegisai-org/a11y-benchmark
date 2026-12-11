@@ -1,0 +1,82 @@
+{
+ "case": {
+  "id": "act:akn7bn:a13349ef619df6256bd52acb8008760c3711f5dd",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/akn7bn/a13349ef619df6256bd52acb8008760c3711f5dd.html",
+  "criteria": [
+   "2.1.1",
+   "2.1.3"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "akn7bn",
+   "title": "Iframe with interactive elements is not excluded from tab-order: Inapplicable Example 6",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/akn7bn/a13349ef619df6256bd52acb8008760c3711f5dd.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "frame-focusable-content",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag211",
+     "TTv5",
+     "TT4.a",
+     "EN-301-549",
+     "EN-9.2.1.1",
+     "RGAAv4",
+     "RGAA-7.3.2"
+    ],
+    "targets": [
+     [
+      "#myFrame",
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#myFrame",
+      "a"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "bypass",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
+    ],
+    "targets": [
+     [
+      "#myFrame",
+      "html"
+     ]
+    ]
+   }
+  ]
+ }
+}

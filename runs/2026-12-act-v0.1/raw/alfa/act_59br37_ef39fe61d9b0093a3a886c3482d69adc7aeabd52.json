@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:59br37:ef39fe61d9b0093a3a886c3482d69adc7aeabd52",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/59br37/ef39fe61d9b0093a3a886c3482d69adc7aeabd52.html",
+  "criteria": [
+   "1.4.4"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "59br37",
+   "title": "Zoomed text node is not clipped with CSS overflow: Failed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/59br37/ef39fe61d9b0093a3a886c3482d69adc7aeabd52.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

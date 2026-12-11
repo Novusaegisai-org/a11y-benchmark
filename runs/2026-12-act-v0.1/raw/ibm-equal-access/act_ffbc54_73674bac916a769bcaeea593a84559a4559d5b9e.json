@@ -1,0 +1,260 @@
+{
+ "case": {
+  "id": "act:ffbc54:73674bac916a769bcaeea593a84559a4559d5b9e",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/ffbc54/73674bac916a769bcaeea593a84559a4559d5b9e.html",
+  "criteria": [
+   "2.1.4"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "ffbc54",
+   "title": "No keyboard shortcut uses only printable characters: Passed Example 6",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/73674bac916a769bcaeea593a84559a4559d5b9e.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_lang_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_3",
+   "message": "Page detected as HTML, but does not have a 'lang' attribute",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 105,
+    "width": 1280
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 105,
+    "width": 1280
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/link[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<link href=\"/WAI/content-assets/wcag-act-rules/test-assets/ffbc54/styles.css\" type=\"text/css\" rel=\"stylesheet\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/link[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<link href=\"/WAI/content-assets/wcag-act-rules/test-assets/ffbc54/styles.css\" type=\"text/css\" rel=\"stylesheet\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 73,
+    "width": 1264
+   },
+   "snippet": "<body onload=\"registerShortcut({id: 'singleShortcut', shortcutKey: '+'}); activateShortcuts();\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/p[1]",
+    "aria": "/document[1]/paragraph[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_mouseevent_keyboard",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/input[1]",
+    "aria": "/document[1]/button[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm the <input> element with mouse event handler(s) 'onclick' has a corresponding keyboard handler(s)",
+   "messageArgs": [
+    "input",
+    "onclick"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 50,
+    "height": 21,
+    "width": 117
+   },
+   "snippet": "<input value=\"Control shortcuts\" onclick=\"openModal()\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/input[1]",
+    "aria": "/document[1]/button[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 50,
+    "height": 21,
+    "width": 117
+   },
+   "snippet": "<input value=\"Control shortcuts\" onclick=\"openModal()\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_child_valid",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/ul[1]",
+    "aria": "/document[1]/list[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_no_child",
+   "message": "The element with role \"list\" does not own any child element with any of the following role(s): \"listitem\"",
+   "messageArgs": [
+    "list",
+    "listitem"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 105,
+    "height": 0,
+    "width": 1264
+   },
+   "snippet": "<ul id=\"list\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

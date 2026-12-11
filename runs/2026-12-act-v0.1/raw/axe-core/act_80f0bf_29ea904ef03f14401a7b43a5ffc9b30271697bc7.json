@@ -1,0 +1,123 @@
+{
+ "case": {
+  "id": "act:80f0bf:29ea904ef03f14401a7b43a5ffc9b30271697bc7",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/80f0bf/29ea904ef03f14401a7b43a5ffc9b30271697bc7.html",
+  "criteria": [
+   "1.4.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "80f0bf",
+   "title": "Audio or video element avoids automatically playing audio: Passed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80f0bf/29ea904ef03f14401a7b43a5ffc9b30271697bc7.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "document-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag242",
+     "TTv5",
+     "TT12.a",
+     "EN-301-549",
+     "EN-9.2.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.5.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#video"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "video-caption",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag122",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT17.a",
+     "EN-301-549",
+     "EN-9.1.2.2",
+     "RGAAv4",
+     "RGAA-4.3.1"
+    ],
+    "targets": [
+     [
+      "#video"
+     ]
+    ]
+   },
+   {
+    "id": "no-autoplay-audio",
+    "tags": [
+     "cat.time-and-media",
+     "wcag2a",
+     "wcag142",
+     "TTv5",
+     "TT2.a",
+     "EN-301-549",
+     "EN-9.1.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-4.10.1"
+    ],
+    "targets": [
+     [
+      "#video"
+     ]
+    ]
+   }
+  ]
+ }
+}

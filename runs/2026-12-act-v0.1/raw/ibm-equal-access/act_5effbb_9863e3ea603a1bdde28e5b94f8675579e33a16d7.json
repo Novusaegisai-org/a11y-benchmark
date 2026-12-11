@@ -1,0 +1,46 @@
+{
+ "case": {
+  "id": "act:5effbb:9863e3ea603a1bdde28e5b94f8675579e33a16d7",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/5effbb/9863e3ea603a1bdde28e5b94f8675579e33a16d7.html",
+  "criteria": [
+   "2.4.4"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "5effbb",
+   "title": "Link in context is descriptive: Passed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/5effbb/9863e3ea603a1bdde28e5b94f8675579e33a16d7.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/a[1]",
+    "aria": "/document[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 98,
+    "height": 17,
+    "width": 370
+   },
+   "snippet": "<a href=\"#main\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

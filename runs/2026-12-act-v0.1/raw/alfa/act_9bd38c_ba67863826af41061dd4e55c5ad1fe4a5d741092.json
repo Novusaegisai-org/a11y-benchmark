@@ -1,0 +1,70 @@
+{
+ "case": {
+  "id": "act:9bd38c:ba67863826af41061dd4e55c5ad1fe4a5d741092",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/9bd38c/ba67863826af41061dd4e55c5ad1fe4a5d741092.html",
+  "criteria": [
+   "1.3.3"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "9bd38c",
+   "title": "Content has alternative for visual reference: Passed Example 13",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/9bd38c/ba67863826af41061dd4e55c5ad1fe4a5d741092.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r113",
+   "criteria": [
+    "2.5.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r113",
+   "criteria": [
+    "2.5.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r57",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

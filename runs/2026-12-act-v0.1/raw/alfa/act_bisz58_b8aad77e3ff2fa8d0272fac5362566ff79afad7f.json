@@ -1,0 +1,46 @@
+{
+ "case": {
+  "id": "act:bisz58:b8aad77e3ff2fa8d0272fac5362566ff79afad7f",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/bisz58/b8aad77e3ff2fa8d0272fac5362566ff79afad7f.html",
+  "criteria": [
+   "2.2.4",
+   "3.2.5"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "bisz58",
+   "title": "Meta element has no refresh delay (no exception): Failed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bisz58/b8aad77e3ff2fa8d0272fac5362566ff79afad7f.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r1",
+   "criteria": [
+    "2.4.2"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r96",
+   "criteria": [
+    "2.2.4",
+    "3.2.5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "case": {
+  "id": "act:c4a8a4:85469fd266d3e8706f551dcd65261709311123d0",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/c4a8a4/85469fd266d3e8706f551dcd65261709311123d0.svg",
+  "criteria": [
+   "2.4.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "c4a8a4",
+   "title": "HTML page title is descriptive: Inapplicable Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c4a8a4/85469fd266d3e8706f551dcd65261709311123d0.svg"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": []
+}

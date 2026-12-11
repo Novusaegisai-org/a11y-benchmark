@@ -36,12 +36,16 @@ npx playwright install chromium
 git clone --depth 1 https://github.com/w3c/wcag-act-rules ../wcag-act-rules   # the W3C's source of the ACT test cases
 npm run benchmark -- --act-dir ../wcag-act-rules/content-assets/wcag-act-rules  # every tool, layer 1, writes runs/<date>/
 npm run benchmark -- --rules 23a2a8,97a4e1 --label try   # two ACT rules only
+npm run rescore -- --label 2026-12-act-v0.1 --reason "why"   # recompute a release's table from its kept raw outputs
 npm test                                           # the scoring's own tests
 ```
 
 Each run writes `runs/<label>/table.md` (the published table), `metrics.json` (every count behind
 it), `meta.json` (exact tool versions, date, case count) and `raw/<tool>/<case>.json` (each tool's
-unedited output for each case). The W3C ACT test cases are read from a clone of the W3C's own
+unedited output for each case, or why it could not run there). `npm run rescore` recomputes the table,
+metrics and meta from those raw outputs without running any tool, by the same code a run uses: it is
+how a correction is applied to a release and how anyone can check one. It refuses if an installed
+tool's version differs from the run's. The W3C ACT test cases are read from a clone of the W3C's own
 repository, so a run needs no network access and puts no load on www.w3.org; `meta.json` records the
 commit. Without `--act-dir`, they are fetched once, one request at a time, into `cache/act/`.
 
@@ -68,9 +72,65 @@ list are welcome.
 ## Licences
 
 Code: [MIT](LICENSE). Data (test cases we add, labels, results): [CC BY 4.0](DATA_LICENSE.md).
-The W3C ACT Rules test cases remain under their own W3C licence and are fetched from the W3C,
-not copied here.
+The W3C ACT Rules test cases remain under their own W3C licence and are read from the W3C's own
+repository, not copied here (a tool's kept output may quote a fragment of a case it reports on).
+
+## Results
+
+### 2026-12-act-v0.1: layer 1, the W3C ACT test cases
+
+**[The full table](runs/2026-12-act-v0.1/table.md)** · [every count](runs/2026-12-act-v0.1/metrics.json) ·
+[versions, coverage and source](runs/2026-12-act-v0.1/meta.json) · [raw outputs](runs/2026-12-act-v0.1/raw/)
+
+966 test cases from the W3C ACT Rules (github.com/w3c/wcag-act-rules at commit 72ae720, 7 December
+2026), run on 11 December 2026 against axe-core 4.14.1, Siteimprove Alfa 0.121.0, IBM Equal Access
+4.0.35, Pa11y 10.0.0 and Aequivia 0.5.0, each with its default settings, in Playwright's Chromium.
+axe-core runs through its authors' own Playwright integration (@axe-core/playwright 4.14.1).
+
+How to read it:
+
+- Each cell is one tool on one criterion. Compare tools within a row, never across the table: the
+  number of cases per criterion ranges from a handful to 157, and a small n is shown as such.
+- A tool that does not report a criterion with its default settings is "not tested" there, not
+  zero. axe-core, for example, ships rules for AAA criteria such as 1.4.6 and 2.4.9 that are off
+  unless a user turns them on, so it is "not tested" on them.
+- "review" counts cases where a tool asked a person to check instead of answering. Pa11y (through
+  HTML_CodeSniffer) asks for review far more than the others: that is how it is designed, and its
+  numbers should be read with its review counts.
+- A "TPR 0%" with no false positives usually means a tool's rule for that criterion runs but does
+  not decide the ACT cases on its own (much of 1.2, captions and audio description, is like this).
+
+Known limits of this release:
+
+- ACT outcomes are per test case, not per element, so a tool that flags the right page for the
+  wrong element still counts as right here. The expert layer (3) will add the element match.
+- ACT covers only part of WCAG 2.2 A and AA, and some criteria only with a few cases. Layer 2, a
+  seeded site, will add reading order, focus order, reflow, non-text contrast, text spacing,
+  consistent navigation and target size.
+- The first run counted errors but did not keep their messages: 4 of 966 cases for Alfa, 15 for
+  IBM, 4 for Pa11y, 0 for Aequivia. axe-core's rerun keeps its 4 as `raw/axe-core/<case>.error.json`
+  (pages that navigate away while being checked), as every later run does for every tool.
+- Pa11y (HTML_CodeSniffer) checks only the top document, not the content of iframes. That is how
+  it ships, so it is measured that way; the other four tools check iframes.
+- Corrected before publication, each recorded in meta.json:
+  1. Coverage counts only the rules each tool runs by default, so axe-core's off-by-default rules
+     (AAA, experimental) no longer make their criteria count as tested and missed.
+  2. axe-core was first run with axe injected into the top frame only, so it never saw iframe
+     content. It was rerun through @axe-core/playwright, which checks every frame, as its
+     authors ship it.
+  3. Aequivia's report lists other criteria a barrier is evidence for (`alsoEvidences`); the
+     adapter had ignored them. They are now read as review, because the report does not say
+     which are the engine's and which are Aequivia's own mapping.
+
+  Every other number is as the first run produced it.
+
+Aequivia makes one of the tools measured, and runs axe-core inside it, so on most criteria the two
+give the same answer. Where they differ, the table shows both directions: Aequivia's own checks find
+more on 1.4.4 and 2.4.4, and it adds false positives axe-core does not make on 1.3.1 (FDR 5% against
+0%) and 4.1.2 (17% against 13%); its checks for 2.4.6 and 3.3.1 decide none of the ACT cases. Its
+2.1.1 false positives are axe-core's own (`frame-focusable-content`), and axe-core shows the same.
 
 ## Status
 
-Under construction. No results are published yet.
+Layer 1 (W3C ACT) is published. Layer 2 (seeded site) is being built. Layer 3 (expert labels) waits
+for an independent academic co-owner.

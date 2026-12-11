@@ -1,0 +1,19 @@
+{
+ "case": {
+  "id": "act:off6ek:433bdbdd7078af3ebddd933a3b1352c2d162b224",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/off6ek/433bdbdd7078af3ebddd933a3b1352c2d162b224.svg",
+  "criteria": [
+   "3.1.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "off6ek",
+   "title": "HTML element language subtag matches language: Inapplicable Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/off6ek/433bdbdd7078af3ebddd933a3b1352c2d162b224.svg"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": []
+}
