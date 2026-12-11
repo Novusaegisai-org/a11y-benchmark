@@ -232,6 +232,20 @@
    "at": "2026-12-11T20:01:56.588Z",
    "node": "v24.21.0",
    "reason": "Before publication: coverage now counts only the rules a tool runs with its default settings, so axe-core's off-by-default rules (AAA, experimental) no longer count their criteria (1.2.1, 1.3.4, 1.4.6, 2.2.4, 2.4.9, 3.2.5) as tested and missed. Every other number is unchanged."
+  },
+  {
+   "at": "2026-12-11T20:10:50.896Z",
+   "node": "v24.21.0",
+   "reason": "Before publication: (1) axe-core's raw outputs are those of its rerun through @axe-core/playwright, which checks every frame; (2) Aequivia's alsoEvidences are read as review (the adapter had ignored them). Coverage counts only rules each tool runs by default, as in the first rescore."
+  }
+ ],
+ "rerun": [
+  {
+   "tool": "axe-core",
+   "at": "2026-12-11T20:10:32.509Z",
+   "node": "v24.21.0",
+   "via": "@axe-core/playwright 4.14.1",
+   "reason": "Before publication: axe-core was first run injected into the top frame only, so it never saw iframe content. Rerun through its authors' Playwright integration, which checks every frame."
   }
  ]
 }

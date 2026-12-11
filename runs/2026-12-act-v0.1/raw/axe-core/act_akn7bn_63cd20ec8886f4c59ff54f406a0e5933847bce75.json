@@ -2,7 +2,7 @@
  "case": {
   "id": "act:akn7bn:63cd20ec8886f4c59ff54f406a0e5933847bce75",
   "layer": "act",
-  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/akn7bn/63cd20ec8886f4c59ff54f406a0e5933847bce75.html",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/akn7bn/63cd20ec8886f4c59ff54f406a0e5933847bce75.html",
   "criteria": [
    "2.1.1"
   ],
@@ -26,6 +26,10 @@
     "targets": [
      [
       "html"
+     ],
+     [
+      "iframe",
+      "html"
      ]
     ]
    },
@@ -38,21 +42,49 @@
     "targets": [
      [
       "html"
+     ],
+     [
+      "iframe",
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "iframe",
+      "a"
      ]
     ]
    }
   ],
   "incomplete": [
    {
-    "id": "frame-tested",
+    "id": "bypass",
     "tags": [
-     "cat.structure",
-     "best-practice",
-     "review-item"
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
     ],
     "targets": [
      [
-      "iframe"
+      "iframe",
+      "html"
      ]
     ]
    }

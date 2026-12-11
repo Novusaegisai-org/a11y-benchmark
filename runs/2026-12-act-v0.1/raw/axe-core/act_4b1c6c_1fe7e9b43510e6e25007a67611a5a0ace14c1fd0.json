@@ -2,7 +2,7 @@
  "case": {
   "id": "act:4b1c6c:1fe7e9b43510e6e25007a67611a5a0ace14c1fd0",
   "layer": "act",
-  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/1fe7e9b43510e6e25007a67611a5a0ace14c1fd0.html",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/1fe7e9b43510e6e25007a67611a5a0ace14c1fd0.html",
   "criteria": [
    "4.1.2"
   ],
@@ -46,6 +46,27 @@
     "targets": [
      [
       "html"
+     ],
+     [
+      "iframe:nth-child(1)",
+      "html"
+     ],
+     [
+      "iframe:nth-child(2)",
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-unique",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "iframe:nth-child(1)",
+      "nav"
      ]
     ]
    },
@@ -58,24 +79,38 @@
     "targets": [
      [
       "html"
+     ],
+     [
+      "iframe:nth-child(1)",
+      "html"
+     ],
+     [
+      "iframe:nth-child(2)",
+      "html"
      ]
     ]
    }
   ],
   "incomplete": [
    {
-    "id": "frame-tested",
+    "id": "bypass",
     "tags": [
-     "cat.structure",
-     "best-practice",
-     "review-item"
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
     ],
     "targets": [
      [
-      "iframe:nth-child(1)"
-     ],
-     [
-      "iframe:nth-child(2)"
+      "iframe:nth-child(1)",
+      "html"
      ]
     ]
    },

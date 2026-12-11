@@ -2,7 +2,7 @@
  "case": {
   "id": "act:9bd38c:b98e3574a99c86e8cc5b63c6f85868ab4427f4e9",
   "layer": "act",
-  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/9bd38c/b98e3574a99c86e8cc5b63c6f85868ab4427f4e9.html",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/9bd38c/b98e3574a99c86e8cc5b63c6f85868ab4427f4e9.html",
   "criteria": [
    "1.3.3"
   ],
@@ -67,6 +67,10 @@
     "targets": [
      [
       "html"
+     ],
+     [
+      "iframe",
+      "html"
      ]
     ]
    },
@@ -78,6 +82,10 @@
     ],
     "targets": [
      [
+      "html"
+     ],
+     [
+      "iframe",
       "html"
      ]
     ]
@@ -93,21 +101,59 @@
     "targets": [
      [
       "p"
+     ],
+     [
+      "iframe",
+      "p"
+     ],
+     [
+      "iframe",
+      "ul"
      ]
     ]
    }
   ],
   "incomplete": [
    {
-    "id": "frame-tested",
+    "id": "bypass",
     "tags": [
-     "cat.structure",
-     "best-practice",
-     "review-item"
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
     ],
     "targets": [
      [
-      "iframe"
+      "iframe",
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      "iframe",
+      "p"
      ]
     ]
    }

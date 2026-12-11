@@ -2,7 +2,7 @@
  "case": {
   "id": "act:cae760:99f10671a6d11813673cd05b0a0c82169c3ec821",
   "layer": "act",
-  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/cae760/99f10671a6d11813673cd05b0a0c82169c3ec821.html",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/cae760/99f10671a6d11813673cd05b0a0c82169c3ec821.html",
   "criteria": [
    "4.1.2"
   ],
@@ -26,17 +26,9 @@
     "targets": [
      [
       "html"
-     ]
-    ]
-   },
-   {
-    "id": "page-has-heading-one",
-    "tags": [
-     "cat.semantics",
-     "best-practice"
-    ],
-    "targets": [
+     ],
      [
+      "iframe",
       "html"
      ]
     ]
@@ -52,24 +44,18 @@
     "targets": [
      [
       "#frame-title-helper"
+     ],
+     [
+      "iframe",
+      "h1"
+     ],
+     [
+      "iframe",
+      "ul"
      ]
     ]
    }
   ],
-  "incomplete": [
-   {
-    "id": "frame-tested",
-    "tags": [
-     "cat.structure",
-     "best-practice",
-     "review-item"
-    ],
-    "targets": [
-     [
-      "iframe"
-     ]
-    ]
-   }
-  ]
+  "incomplete": []
  }
 }

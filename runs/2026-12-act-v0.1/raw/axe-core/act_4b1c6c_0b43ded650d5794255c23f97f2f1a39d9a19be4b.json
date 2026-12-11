@@ -2,7 +2,7 @@
  "case": {
   "id": "act:4b1c6c:0b43ded650d5794255c23f97f2f1a39d9a19be4b",
   "layer": "act",
-  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/0b43ded650d5794255c23f97f2f1a39d9a19be4b.html",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/0b43ded650d5794255c23f97f2f1a39d9a19be4b.html",
   "criteria": [
    "4.1.2"
   ],
@@ -46,39 +46,50 @@
     "targets": [
      [
       "html"
+     ],
+     [
+      "iframe:nth-child(1)",
+      "html"
+     ],
+     [
+      "iframe:nth-child(2)",
+      "html"
      ]
     ]
    },
    {
-    "id": "page-has-heading-one",
+    "id": "region",
     "tags": [
-     "cat.semantics",
-     "best-practice"
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
     ],
     "targets": [
      [
-      "html"
+      "iframe:nth-child(1)",
+      "h1"
+     ],
+     [
+      "iframe:nth-child(1)",
+      "p"
+     ],
+     [
+      "iframe:nth-child(2)",
+      "h1"
+     ],
+     [
+      "iframe:nth-child(2)",
+      "p:nth-child(2)"
+     ],
+     [
+      "iframe:nth-child(2)",
+      "p:nth-child(3)"
      ]
     ]
    }
   ],
   "incomplete": [
-   {
-    "id": "frame-tested",
-    "tags": [
-     "cat.structure",
-     "best-practice",
-     "review-item"
-    ],
-    "targets": [
-     [
-      "iframe:nth-child(1)"
-     ],
-     [
-      "iframe:nth-child(2)"
-     ]
-    ]
-   },
    {
     "id": "frame-title-unique",
     "tags": [

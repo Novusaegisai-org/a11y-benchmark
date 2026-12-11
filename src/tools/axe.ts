@@ -1,6 +1,7 @@
 /**
- * axe-core, run as its own authors document: injected into the page in Chromium and called with
- * axe.run() and its default options. Violations are failures; "incomplete" results are axe asking a
+ * axe-core, run through its authors' own Playwright integration (@axe-core/playwright, pinned to
+ * the same axe-core) with its default options: AxeBuilder injects axe into every frame and merges
+ * the results, as axe.run() alone in the top frame does not. Violations are failures; "incomplete" results are axe asking a
  * person to review. A criterion comes from axe's own wcagNNN tags; a rule with none (best practice)
  * is not counted under any criterion.
  *
@@ -10,13 +11,12 @@
  */
 
 import { createRequire } from 'node:module';
-import { readFile } from 'node:fs/promises';
+import { AxeBuilder } from '@axe-core/playwright';
 import { chromium, type Browser, type Page } from 'playwright';
 
 import type { Case, Finding, Tool } from '../model.ts';
 
 const require = createRequire(import.meta.url);
-const axePath = require.resolve('axe-core/axe.min.js');
 export const criterionOf = (tag: string): string | undefined => {
   const m = /^wcag(\d)(\d)(\d{1,2})$/.exec(tag);
   return m ? `${m[1]}.${m[2]}.${Number(m[3])}` : undefined;
@@ -41,42 +41,39 @@ export function axeFindings(raw: Raw): Finding[] {
   return findings;
 }
 
+type AxeResults = Record<'passes' | 'violations' | 'incomplete' | 'inapplicable', AxeRuleResult[]>;
+
 export function axeTool(): Tool {
   let browser: Browser | undefined;
-  let source: string | undefined;
   let covered: Set<string> | undefined;
-  const open = async (): Promise<Page> => (browser ??= await chromium.launch()).newPage();
-  const inject = async (page: Page) => page.addScriptTag({ content: (source ??= await readFile(axePath, 'utf8')) });
+  // A page in its own context, as AxeBuilder requires; closing the page's context closes both.
+  const open = async (): Promise<Page> => (await (browser ??= await chromium.launch()).newContext()).newPage();
+  const analyze = async (page: Page) => (await new AxeBuilder({ page }).analyze()) as unknown as AxeResults;
   const axe = require('axe-core') as { version: string };
   return {
     name: 'axe-core',
     async version() { return axe.version; },
     async coverage() {
       if (covered) return covered;
-      // Every rule axe.run() runs with no options reports itself in one of the four lists, even on
-      // an empty page; a rule that is off by default appears in none.
+      // Every rule axe runs with its default options reports itself in one of the four lists,
+      // even on an empty page; a rule that is off by default appears in none.
       const page = await open();
       try {
         await page.setContent('<!doctype html><html lang="en"><title>t</title><body><p>t</p></body></html>');
-        await inject(page);
-        const ran = await page.evaluate(async () => {
-          const o = await (globalThis as unknown as { axe: { run(): Promise<Record<'passes' | 'violations' | 'incomplete' | 'inapplicable', { tags: string[] }[]>> } }).axe.run();
-          return [...o.passes, ...o.violations, ...o.incomplete, ...o.inapplicable].map(r => r.tags);
-        });
-        return (covered = new Set(ran.flatMap(criteriaOf)));
+        const o = await analyze(page);
+        return (covered = new Set([...o.passes, ...o.violations, ...o.incomplete, ...o.inapplicable].flatMap(r => criteriaOf(r.tags))));
       } finally {
-        await page.close();
+        await page.context().close();
       }
     },
     async run(c: Case) {
       const page = await open();
       try {
         await page.goto(c.url, { waitUntil: 'load', timeout: 30_000 });
-        await inject(page);
-        const raw = await page.evaluate(() => (globalThis as unknown as { axe: { run(): Promise<unknown> } }).axe.run()) as { violations: AxeRuleResult[]; incomplete: AxeRuleResult[] };
+        const raw = await analyze(page);
         return { violations: raw.violations.map(slim), incomplete: raw.incomplete.map(slim) } satisfies Raw;
       } finally {
-        await page.close();
+        await page.context().close();
       }
     },
     findings(raw) { return { findings: axeFindings(raw as Raw) }; },

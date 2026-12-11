@@ -2,7 +2,7 @@
  "case": {
   "id": "act:bisz58:d0672e81d17313f7ef156f3bc6e43c68143a5f45",
   "layer": "act",
-  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/bisz58/d0672e81d17313f7ef156f3bc6e43c68143a5f45.html",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/bisz58/d0672e81d17313f7ef156f3bc6e43c68143a5f45.html",
   "criteria": [
    "2.2.4",
    "3.2.5"

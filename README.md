@@ -85,6 +85,7 @@ repository, not copied here (a tool's kept output may quote a fragment of a case
 966 test cases from the W3C ACT Rules (github.com/w3c/wcag-act-rules at commit 72ae720, 7 December
 2026), run on 11 December 2026 against axe-core 4.14.1, Siteimprove Alfa 0.121.0, IBM Equal Access
 4.0.35, Pa11y 10.0.0 and Aequivia 0.5.0, each with its default settings, in Playwright's Chromium.
+axe-core runs through its authors' own Playwright integration (@axe-core/playwright 4.14.1).
 
 How to read it:
 
@@ -106,16 +107,28 @@ Known limits of this release:
 - ACT covers only part of WCAG 2.2 A and AA, and some criteria only with a few cases. Layer 2, a
   seeded site, will add reading order, focus order, reflow, non-text contrast, text spacing,
   consistent navigation and target size.
-- Errors were counted but their messages were not kept in this release (later runs keep them as
-  `raw/<tool>/<case>.error.json`): 15 of 966 cases for axe-core, 4 for Alfa, 15 for IBM, 4 for
-  Pa11y, 0 for Aequivia.
-- Before publication, the table was rescored once to count only rules each tool runs by default
-  (meta.json records it). Every other number is as the run produced it.
+- The first run counted errors but did not keep their messages: 4 of 966 cases for Alfa, 15 for
+  IBM, 4 for Pa11y, 0 for Aequivia. axe-core's rerun keeps its 4 as `raw/axe-core/<case>.error.json`
+  (pages that navigate away while being checked), as every later run does for every tool.
+- Pa11y (HTML_CodeSniffer) checks only the top document, not the content of iframes. That is how
+  it ships, so it is measured that way; the other four tools check iframes.
+- Corrected before publication, each recorded in meta.json:
+  1. Coverage counts only the rules each tool runs by default, so axe-core's off-by-default rules
+     (AAA, experimental) no longer make their criteria count as tested and missed.
+  2. axe-core was first run with axe injected into the top frame only, so it never saw iframe
+     content. It was rerun through @axe-core/playwright, which checks every frame, as its
+     authors ship it.
+  3. Aequivia's report lists other criteria a barrier is evidence for (`alsoEvidences`); the
+     adapter had ignored them. They are now read as review, because the report does not say
+     which are the engine's and which are Aequivia's own mapping.
 
-Aequivia makes one of the tools measured. Its results here include its own weak points: on 4.1.2 it
-finds fewer failures than axe-core, which it runs internally, and on 2.1.1 its keyboard probe
-raises false alarms. Both are being worked on in Aequivia, and the next release will show whether
-they are fixed.
+  Every other number is as the first run produced it.
+
+Aequivia makes one of the tools measured, and runs axe-core inside it, so on most criteria the two
+give the same answer. Where they differ, the table shows both directions: Aequivia's own checks find
+more on 1.4.4 and 2.4.4, and it adds false positives axe-core does not make on 1.3.1 (FDR 5% against
+0%) and 4.1.2 (17% against 13%); its checks for 2.4.6 and 3.3.1 decide none of the ACT cases. Its
+2.1.1 false positives are axe-core's own (`frame-focusable-content`), and axe-core shows the same.
 
 ## Status
 
