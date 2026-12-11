@@ -1,0 +1,103 @@
+/**
+ * One command: `npm run benchmark -- [options]` runs the chosen tools over the chosen layer and
+ * writes, under runs/<label>/:
+ *
+ *   table.md       the published table: per criterion, per tool, no overall score
+ *   metrics.json   the same numbers with every count behind them
+ *   meta.json      when, on what, with which exact tool versions, how many cases
+ *   raw/<tool>/    each tool's unedited output for each case, for anyone to check a number against
+ *
+ * Options: --layer act (default) · --tools axe-core,aequivia · --rules <ACT rule ids> · --limit n
+ *          --concurrency n (default 4) · --label <name> (default the date) · --offline
+ */
+
+import { mkdir, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+
+import { actCases, serveAct } from './act/cases.ts';
+import { markdownTable, score, type Metrics } from './score.ts';
+import { axeTool } from './tools/axe.ts';
+import { aequiviaTool } from './tools/aequivia.ts';
+import type { Case, Tool, ToolCaseResult } from './model.ts';
+
+const TOOLS: Record<string, () => Tool> = { 'axe-core': axeTool, aequivia: aequiviaTool };
+
+function args(argv: readonly string[]) {
+  const o = new Map<string, string>();
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i]!;
+    if (!a.startsWith('--')) continue;
+    const next = argv[i + 1];
+    if (next !== undefined && !next.startsWith('--')) { o.set(a.slice(2), next); i++; } else o.set(a.slice(2), 'true');
+  }
+  return o;
+}
+
+async function pool<T, R>(items: readonly T[], n: number, work: (t: T) => Promise<R>): Promise<R[]> {
+  const out: R[] = new Array(items.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.max(1, n) }, async () => {
+    while (next < items.length) { const i = next++; out[i] = await work(items[i]!); }
+  }));
+  return out;
+}
+
+const safe = (id: string) => id.replace(/[^A-Za-z0-9._-]+/g, '_');
+
+async function main() {
+  const o = args(process.argv.slice(2));
+  const layer = o.get('layer') ?? 'act';
+  if (layer !== 'act') throw new Error(`layer ${layer} is not built yet; only "act" is`);
+  const toolNames = (o.get('tools') ?? Object.keys(TOOLS).join(',')).split(',');
+  for (const t of toolNames) if (!TOOLS[t]) throw new Error(`unknown tool ${t}; known: ${Object.keys(TOOLS).join(', ')}`);
+  const label = o.get('label') ?? new Date().toISOString().slice(0, 10);
+  const outDir = join('runs', label);
+  const offline = o.has('offline');
+
+  const mirror = await serveAct('cache/act', offline);
+  try {
+    const cases: Case[] = await actCases({
+      cacheDir: 'cache/act', origin: mirror.origin, offline,
+      ...(o.get('rules') ? { rules: o.get('rules')!.split(',') } : {}),
+      ...(o.get('limit') ? { limit: Number(o.get('limit')) } : {}),
+    });
+    console.error(`${cases.length} cases (layer ${layer}); tools: ${toolNames.join(', ')}`);
+    const byTool = new Map<string, readonly Metrics[]>();
+    const versions = new Map<string, string>();
+    for (const name of toolNames) {
+      const tool = TOOLS[name]!();
+      const version = await tool.version();
+      versions.set(name, version);
+      const coverage = await tool.coverage();
+      let done = 0;
+      const results = await pool(cases, Number(o.get('concurrency') ?? 4), async (c): Promise<ToolCaseResult> => {
+        let r: ToolCaseResult;
+        try {
+          const got = await tool.run(c);
+          await mkdir(join(outDir, 'raw', name), { recursive: true });
+          await writeFile(join(outDir, 'raw', name, `${safe(c.id)}.json`), `${JSON.stringify({ case: c, tool: name, version, output: got.raw }, null, 1)}\n`);
+          r = { tool: name, caseId: c.id, findings: got.findings, ...(got.examined ? { examined: got.examined } : {}) };
+        } catch (cause) {
+          r = { tool: name, caseId: c.id, findings: [], error: cause instanceof Error ? cause.message.slice(0, 300) : String(cause) };
+        }
+        if (++done % 50 === 0) console.error(`  ${name}: ${done}/${cases.length}`);
+        return r;
+      });
+      await tool.close?.();
+      byTool.set(name, score(cases, results, coverage));
+    }
+    await mkdir(outDir, { recursive: true });
+    const table = markdownTable(byTool, versions);
+    await writeFile(join(outDir, 'table.md'), `# Results: ${label}, layer ${layer}\n\n${table}\n`);
+    await writeFile(join(outDir, 'metrics.json'), `${JSON.stringify(Object.fromEntries(byTool), null, 1)}\n`);
+    await writeFile(join(outDir, 'meta.json'), `${JSON.stringify({
+      label, layer, at: new Date().toISOString(), node: process.version, cases: cases.length,
+      tools: Object.fromEntries(versions), source: layer === 'act' ? 'https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases.json' : undefined,
+    }, null, 1)}\n`);
+    console.log(table);
+  } finally {
+    mirror.server.close();
+  }
+}
+
+main().catch(e => { console.error(e instanceof Error ? e.message : e); process.exit(1); });

@@ -26,6 +26,23 @@ published number from this repository with one command.
 | 2 | A seeded multi-page site: reading order, focus order, reflow, non-text contrast, text spacing, consistent navigation, target size, journeys | Each planted defect has a correct twin |
 | 3 | Real web pages, snapshotted | Two independent expert labels, adjudicated, with agreement reported (Cohen's kappa); part held back and rotated each release |
 
+## Running it
+
+Node 22 or later.
+
+```bash
+npm install
+npx playwright install chromium
+npm run benchmark                                  # every tool, layer 1 (ACT), writes runs/<date>/
+npm run benchmark -- --rules 23a2a8,97a4e1 --label try   # two ACT rules only
+npm test                                           # the scoring's own tests
+```
+
+Each run writes `runs/<label>/table.md` (the published table), `metrics.json` (every count behind
+it), `meta.json` (exact tool versions, date, case count) and `raw/<tool>/<case>.json` (each tool's
+unedited output for each case). The W3C ACT test cases are fetched once, one request at a time, into
+`cache/act/` (not committed).
+
 ## Tools
 
 axe-core, Siteimprove Alfa, IBM Equal Access, Pa11y and Aequivia, each at a pinned version.
