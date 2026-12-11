@@ -1,0 +1,19 @@
+{
+  "name": "a11y-benchmark",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A maintained, per-criterion, open-submission benchmark of automated web accessibility checkers.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "benchmark": "node --import tsx src/run.ts",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "aequivia": "0.5.0",
+    "axe-core": "4.14.1",
+    "playwright": "1.62.1",
+    "tsx": "4.23.11"
+  }
+}
