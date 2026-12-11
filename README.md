@@ -63,7 +63,10 @@ contrast ratio for 1.4.11, clipping under WCAG's text spacing for 1.4.12, size a
 2.5.8, Tab order for 2.4.3, shown order against DOM order for 1.3.2), and `npm test` fails if a
 page does not measure as labelled. A few pages only a person can judge are marked `measured: false`.
 
-Version 0.1 has 38 pages for 1.3.2, 1.4.10, 1.4.11, 1.4.12, 2.4.3 and 2.5.8. Consistent navigation
+Each page was checked against the W3C's own documents (the failure techniques and Understanding
+pages, read from github.com/w3c/wcag; `cases.json` records the commit), and where the W3C gives a
+failing example, the page follows it. Version 0.2 has 38 pages for 1.3.2, 1.4.10, 1.4.11, 1.4.12,
+2.4.3 and 2.5.8. Consistent navigation
 and identification (3.2.3, 3.2.4) and journeys need several pages each and come next. A page that
 seems mislabelled can be disputed like any result ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
@@ -84,7 +87,11 @@ seeking an independent academic co-owner for the expert-labelled layer.
 
 This builds on, and does not claim to be the first of, earlier evaluations including:
 InterA11y (University of Washington, 2026), López-Gil and Pereira (2026, ACT-based), and the
-UK Government Digital Service's accessibility tool audit (archived 2026). Corrections to this
+UK Government Digital Service's accessibility tool audit (archived 2026), whose deliberately broken
+page is the model for layer 2's planted defects; layer 2 adds a correct twin for each, and covers
+reflow, text spacing and target size. Also Vigo, Brown and Conway, "Benchmarking web accessibility
+evaluation tools" (W4A 2013, doi:10.1145/2461121.2461124), and Fischer, Lundell and Gamalielsson's study of tool coverage, which
+calls for a benchmark suite. Corrections to this
 list are welcome.
 
 ## Licences
