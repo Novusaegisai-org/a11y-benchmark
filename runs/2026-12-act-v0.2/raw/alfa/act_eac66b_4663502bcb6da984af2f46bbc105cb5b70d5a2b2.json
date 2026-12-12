@@ -1,0 +1,37 @@
+{
+ "case": {
+  "id": "act:eac66b:4663502bcb6da984af2f46bbc105cb5b70d5a2b2",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/eac66b/4663502bcb6da984af2f46bbc105cb5b70d5a2b2.html",
+  "criteria": [
+   "1.2.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "eac66b",
+   "title": "Video element auditory content has accessible alternative: Inapplicable Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/eac66b/4663502bcb6da984af2f46bbc105cb5b70d5a2b2.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r1",
+   "criteria": [
+    "2.4.2"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

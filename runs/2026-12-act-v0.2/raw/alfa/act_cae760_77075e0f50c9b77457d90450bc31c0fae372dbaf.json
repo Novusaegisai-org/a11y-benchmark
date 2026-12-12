@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:cae760:77075e0f50c9b77457d90450bc31c0fae372dbaf",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/cae760/77075e0f50c9b77457d90450bc31c0fae372dbaf.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "cae760",
+   "title": "Iframe element has non-empty accessible name: Inapplicable Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/cae760/77075e0f50c9b77457d90450bc31c0fae372dbaf.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:7d6734:1f2223805c79c21fade3ebf0d9a29f979c16f581",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/7d6734/1f2223805c79c21fade3ebf0d9a29f979c16f581.html",
+  "criteria": [
+   "1.1.1"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "7d6734",
+   "title": "SVG element with explicit role has non-empty accessible name: Inapplicable Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/7d6734/1f2223805c79c21fade3ebf0d9a29f979c16f581.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

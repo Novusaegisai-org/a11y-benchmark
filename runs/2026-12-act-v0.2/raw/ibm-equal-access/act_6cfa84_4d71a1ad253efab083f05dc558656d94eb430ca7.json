@@ -1,0 +1,128 @@
+{
+ "case": {
+  "id": "act:6cfa84:4d71a1ad253efab083f05dc558656d94eb430ca7",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/6cfa84/4d71a1ad253efab083f05dc558656d94eb430ca7.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "6cfa84",
+   "title": "Element with aria-hidden has no content in sequential focus navigation: Inapplicable Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/6cfa84/4d71a1ad253efab083f05dc558656d94eb430ca7.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 50,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_attribute_value_valid",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]",
+    "aria": "/document[1]/generic[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The value \"yes\" specified for attribute 'aria-hidden' on element <div> is not valid",
+   "messageArgs": [
+    "yes",
+    "aria-hidden",
+    "div"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<div aria-hidden=\"yes\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[1]",
+    "aria": "/document[1]/generic[1]/paragraph[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

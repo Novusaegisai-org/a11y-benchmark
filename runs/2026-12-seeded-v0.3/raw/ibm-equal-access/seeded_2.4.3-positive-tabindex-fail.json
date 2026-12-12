@@ -1,0 +1,279 @@
+{
+ "case": {
+  "id": "seeded_2.4.3-positive-tabindex-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+  "criteria": [
+   "2.4.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Delivery address",
+   "origin": "seeded/cases.json v0.2: Positive tabindex values send focus to Street, Postcode, Town, then Full name: an order that does not follow the form (failure technique F44)."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[1]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[1]/textbox[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 127,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input tabindex=\"4\" data-bench-order=\"1\" autocomplete=\"off\" type=\"text\" id=\"name\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[1]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[1]/textbox[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 127,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input tabindex=\"4\" data-bench-order=\"1\" autocomplete=\"off\" type=\"text\" id=\"name\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[2]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[2]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 190,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input tabindex=\"1\" data-bench-order=\"2\" autocomplete=\"off\" type=\"text\" id=\"street\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[2]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[2]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 190,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input tabindex=\"1\" data-bench-order=\"2\" autocomplete=\"off\" type=\"text\" id=\"street\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[3]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[3]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 253,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input tabindex=\"3\" data-bench-order=\"3\" autocomplete=\"off\" type=\"text\" id=\"city\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[3]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[3]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 253,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input tabindex=\"3\" data-bench-order=\"3\" autocomplete=\"off\" type=\"text\" id=\"city\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[4]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[4]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 317,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input tabindex=\"2\" data-bench-order=\"4\" autocomplete=\"off\" type=\"text\" id=\"postcode\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[4]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[4]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 317,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input tabindex=\"2\" data-bench-order=\"4\" autocomplete=\"off\" type=\"text\" id=\"postcode\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "case": {
+  "id": "act:afw4f7:7507c8139cfda2c482c394fe00aaaf69e15acabb",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/afw4f7/7507c8139cfda2c482c394fe00aaaf69e15acabb.html",
+  "criteria": [
+   "1.4.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "afw4f7",
+   "title": "Text has minimum contrast: Failed Example 5",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/7507c8139cfda2c482c394fe00aaaf69e15acabb.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+   "criteria": [
+    "1.4.6"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r69",
+   "criteria": [
+    "1.4.3",
+    "1.4.6"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

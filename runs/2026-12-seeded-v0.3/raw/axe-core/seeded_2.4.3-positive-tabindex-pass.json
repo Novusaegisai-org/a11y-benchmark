@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_2.4.3-positive-tabindex-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.4.3-positive-tabindex-pass.html",
+  "criteria": [
+   "2.4.3"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Delivery address",
+   "origin": "seeded/cases.json v0.2: Correct twin: no tabindex, so focus follows the form from top to bottom."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

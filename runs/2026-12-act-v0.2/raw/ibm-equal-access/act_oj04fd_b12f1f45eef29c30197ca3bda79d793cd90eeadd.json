@@ -1,0 +1,154 @@
+{
+ "case": {
+  "id": "act:oj04fd:b12f1f45eef29c30197ca3bda79d793cd90eeadd",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/oj04fd/b12f1f45eef29c30197ca3bda79d793cd90eeadd.html",
+  "criteria": [
+   "2.4.7"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "oj04fd",
+   "title": "Element in sequential focus order has visible focus: Inapplicable Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/b12f1f45eef29c30197ca3bda79d793cd90eeadd.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 34,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/a[1]",
+    "aria": "/document[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 17,
+    "width": 67
+   },
+   "snippet": "<a href=\"https://act-rules.github.io/\" tabindex=\"-1\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "widget_tabbable_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/a[1]",
+    "aria": "/document[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "fail_no_tabbable",
+   "message": "Component with \"link\" role does not have a tabbable element",
+   "messageArgs": [
+    "link"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 17,
+    "width": 67
+   },
+   "snippet": "<a href=\"https://act-rules.github.io/\" tabindex=\"-1\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "widget_tabbable_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/a[2]",
+    "aria": "/document[1]/link[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "fail_no_tabbable",
+   "message": "Component with \"link\" role does not have a tabbable element",
+   "messageArgs": [
+    "link"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 79,
+    "top": 8,
+    "height": 17,
+    "width": 49
+   },
+   "snippet": "<a href=\"https://www.w3.org/TR/WCAG21/\" tabindex=\"-1\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

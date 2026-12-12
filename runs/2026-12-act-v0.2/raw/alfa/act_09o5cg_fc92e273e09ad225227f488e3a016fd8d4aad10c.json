@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:09o5cg:fc92e273e09ad225227f488e3a016fd8d4aad10c",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/09o5cg/fc92e273e09ad225227f488e3a016fd8d4aad10c.html",
+  "criteria": [
+   "1.4.6"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "09o5cg",
+   "title": "Text has enhanced contrast: Inapplicable Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/09o5cg/fc92e273e09ad225227f488e3a016fd8d4aad10c.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

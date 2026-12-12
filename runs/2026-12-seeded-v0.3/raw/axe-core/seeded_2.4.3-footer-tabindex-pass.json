@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_2.4.3-footer-tabindex-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.4.3-footer-tabindex-pass.html",
+  "criteria": [
+   "2.4.3"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Community centre",
+   "origin": "seeded/cases.json v0.2: Correct twin: no tabindex, so focus follows the page."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

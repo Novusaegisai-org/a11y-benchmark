@@ -1,0 +1,87 @@
+{
+ "case": {
+  "id": "act:oj04fd:dd9628d86628e285fe99ce98efdacbe441c20ca5",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/oj04fd/dd9628d86628e285fe99ce98efdacbe441c20ca5.html",
+  "criteria": [
+   "2.4.7"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "oj04fd",
+   "title": "Element in sequential focus order has visible focus: Passed Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/dd9628d86628e285fe99ce98efdacbe441c20ca5.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r41",
+   "criteria": [
+    "2.4.9"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r65",
+   "criteria": [
+    "2.4.7"
+   ]
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r65",
+   "criteria": [
+    "2.4.7"
+   ]
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r65",
+   "criteria": [
+    "2.4.7"
+   ]
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r81",
+   "criteria": [
+    "2.4.4",
+    "2.4.9"
+   ]
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

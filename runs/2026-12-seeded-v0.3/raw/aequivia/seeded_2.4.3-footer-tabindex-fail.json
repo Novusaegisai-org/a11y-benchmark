@@ -1,0 +1,539 @@
+{
+ "case": {
+  "id": "seeded_2.4.3-footer-tabindex-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:45663/2.4.3-footer-tabindex-fail.html",
+  "criteria": [
+   "2.4.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Community centre",
+   "origin": "seeded/cases.json v0.2: tabindex=\"1\" on the footer link puts it first in the focus order, before the navigation it follows on the page (failure technique F44)."
+  }
+ },
+ "tool": "aequivia",
+ "version": "0.6.0",
+ "output": {
+  "barriers": [
+   {
+    "id": "bf45fb21d952a473",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+    "ruleId": "tabindex",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:45663/2.4.3-footer-tabindex-fail.html",
+    "journey": "page:/2.4.3-footer-tabindex-fail.html",
+    "selector": "a[href$=\"#privacy\"]",
+    "html": "<a href=\"#privacy\" tabindex=\"1\">…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "21aefb749bb01447",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+    "detail": "pressing Tab moved focus to this <a>, positioned about 77px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside main, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:45663/2.4.3-footer-tabindex-fail.html",
+    "journey": "page:/2.4.3-footer-tabindex-fail.html",
+    "selector": "main > nav > ul > li:nth-of-type(1) > a",
+    "html": "<a href=\"#news\" data-aeq-probe=\"0\">…</a>",
+    "focusOrderRegion": "main",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <main> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "a3913a5f55301e12",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:45663/2.4.3-footer-tabindex-fail.html",
+    "journey": "page:/2.4.3-footer-tabindex-fail.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   }
+  ],
+  "unresolved": [],
+  "journeyRun": {
+   "journey": "page:/2.4.3-footer-tabindex-fail.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "url": "http://127.0.0.1:45663/2.4.3-footer-tabindex-fail.html",
+     "scanned": true,
+     "at": "2026-12-12T18:40:28.354Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.2",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/2.4.3-footer-tabindex-fail.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/2.4.3-footer-tabindex-fail.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/2.4.3-footer-tabindex-fail.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/2.4.3-footer-tabindex-fail.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/2.4.3-footer-tabindex-fail.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/2.4.3-footer-tabindex-fail.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 117.961276
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 11.994709
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 2035.742013
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 3.464277999999922
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 410.248885
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 508.5397899999998
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.5503249999997024
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.5228620000002593
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.0045939999999973
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 105.2333950000002
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 2.362305000000106
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.5279209999998784
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 2.209925999999996
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.6390160000000833
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.207365999999638
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.1164490000001024
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 0.9031479999998737
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.171479999999974
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 0.9914900000003399
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.6826660000001539
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.0986339999999473
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 2.0743579999998474
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 0.8460419999996702
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.1877810000000864
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 0.9973549999999705
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 248.84109000000035
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 1.66886599999998
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 11.33337500000016
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 5.6075190000001385
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/2.4.3-footer-tabindex-fail.html",
+     "ms": 0.9746760000002723
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 0.7875400000002628
+    }
+   ],
+   "totalMs": 3487.491130000001,
+   "measuredSteps": 1
+  }
+ }
+}

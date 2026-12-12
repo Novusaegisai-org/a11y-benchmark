@@ -1,0 +1,67 @@
+{
+ "case": {
+  "id": "act:efbfc7:9f538bf383d5cffaacb52ef47102b7b00ac9b5f4",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/efbfc7/9f538bf383d5cffaacb52ef47102b7b00ac9b5f4.html",
+  "criteria": [
+   "2.2.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "efbfc7",
+   "title": "Text content that changes automatically can be paused, stopped or hidden: Passed Example 5",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/9f538bf383d5cffaacb52ef47102b7b00ac9b5f4.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "body > p:nth-child(1)"
+     ],
+     [
+      "p:nth-child(2)"
+     ],
+     [
+      "p:nth-child(3)"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

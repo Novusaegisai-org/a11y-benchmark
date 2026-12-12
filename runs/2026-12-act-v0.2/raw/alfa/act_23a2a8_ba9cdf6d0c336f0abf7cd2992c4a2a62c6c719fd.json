@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:23a2a8:ba9cdf6d0c336f0abf7cd2992c4a2a62c6c719fd",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/23a2a8/ba9cdf6d0c336f0abf7cd2992c4a2a62c6c719fd.html",
+  "criteria": [
+   "1.1.1"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "23a2a8",
+   "title": "Image has non-empty accessible name: Passed Example 8",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/23a2a8/ba9cdf6d0c336f0abf7cd2992c4a2a62c6c719fd.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

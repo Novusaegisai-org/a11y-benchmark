@@ -1,0 +1,81 @@
+{
+ "case": {
+  "id": "act:de46e4:d8c5a59532ae0624edd875aea31ef39086873b7a",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/de46e4/d8c5a59532ae0624edd875aea31ef39086873b7a.html",
+  "criteria": [
+   "3.1.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "de46e4",
+   "title": "Element with lang attribute has valid language tag: Passed Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/de46e4/d8c5a59532ae0624edd875aea31ef39086873b7a.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "document-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag242",
+     "TTv5",
+     "TT12.a",
+     "EN-301-549",
+     "EN-9.2.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.5.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "article"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

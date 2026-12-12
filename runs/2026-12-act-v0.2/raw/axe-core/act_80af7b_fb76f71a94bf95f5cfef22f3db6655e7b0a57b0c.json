@@ -1,0 +1,73 @@
+{
+ "case": {
+  "id": "act:80af7b:fb76f71a94bf95f5cfef22f3db6655e7b0a57b0c",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/80af7b/fb76f71a94bf95f5cfef22f3db6655e7b0a57b0c.html",
+  "criteria": [
+   "2.1.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "80af7b",
+   "title": "Focusable element has no keyboard trap: Passed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/fb76f71a94bf95f5cfef22f3db6655e7b0a57b0c.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "div"
+     ]
+    ]
+   },
+   {
+    "id": "tabindex",
+    "tags": [
+     "cat.keyboard",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "div"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

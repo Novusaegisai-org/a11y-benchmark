@@ -1,0 +1,314 @@
+{
+ "case": {
+  "id": "seeded_2.5.8-small-adjacent-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.5.8-small-adjacent-fail.html",
+  "criteria": [
+   "2.5.8"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Text formatting",
+   "origin": "seeded/cases.json v0.2: Three buttons 16 by 16 CSS pixels, touching: smaller than 24 by 24 with no spacing to make up for it."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[1]",
+    "aria": "/document[1]/main[1]/button[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 143,
+    "height": 16,
+    "width": 16
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Bold\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "target_spacing_sufficient",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[1]",
+    "aria": "/document[1]/main[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "violation_spacing",
+   "message": "Undersized target \"button\" does not have sufficient spacing of 12 CSS pixels from another target \"button\"",
+   "messageArgs": [
+    "button",
+    "button"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 143,
+    "height": 16,
+    "width": 16
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Bold\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[1]",
+    "aria": "/document[1]/main[1]/button[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 143,
+    "height": 16,
+    "width": 16
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Bold\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[2]",
+    "aria": "/document[1]/main[1]/button[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 32,
+    "top": 143,
+    "height": 16,
+    "width": 16
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Italic\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "target_spacing_sufficient",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[2]",
+    "aria": "/document[1]/main[1]/button[2]"
+   },
+   "ruleTime": 1,
+   "reasonId": "violation_spacing",
+   "message": "Undersized target \"button\" does not have sufficient spacing of 12 CSS pixels from another target \"button\"",
+   "messageArgs": [
+    "button",
+    "button"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 32,
+    "top": 143,
+    "height": 16,
+    "width": 16
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Italic\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[2]",
+    "aria": "/document[1]/main[1]/button[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 32,
+    "top": 143,
+    "height": 16,
+    "width": 16
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Italic\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[3]",
+    "aria": "/document[1]/main[1]/button[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 48,
+    "top": 143,
+    "height": 16,
+    "width": 16
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Underline\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "target_spacing_sufficient",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[3]",
+    "aria": "/document[1]/main[1]/button[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "violation_spacing",
+   "message": "Undersized target \"button\" does not have sufficient spacing of 12 CSS pixels from another target \"button\"",
+   "messageArgs": [
+    "button",
+    "button"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 48,
+    "top": 143,
+    "height": 16,
+    "width": 16
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Underline\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[3]",
+    "aria": "/document[1]/main[1]/button[3]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 48,
+    "top": 143,
+    "height": 16,
+    "width": 16
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Underline\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

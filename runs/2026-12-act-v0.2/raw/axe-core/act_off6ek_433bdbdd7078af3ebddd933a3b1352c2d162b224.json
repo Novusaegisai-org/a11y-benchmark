@@ -1,0 +1,43 @@
+{
+ "case": {
+  "id": "act:off6ek:433bdbdd7078af3ebddd933a3b1352c2d162b224",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/off6ek/433bdbdd7078af3ebddd933a3b1352c2d162b224.svg",
+  "criteria": [
+   "3.1.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "off6ek",
+   "title": "HTML element language subtag matches language: Inapplicable Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/off6ek/433bdbdd7078af3ebddd933a3b1352c2d162b224.svg"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      "text"
+     ]
+    ]
+   }
+  ]
+ }
+}

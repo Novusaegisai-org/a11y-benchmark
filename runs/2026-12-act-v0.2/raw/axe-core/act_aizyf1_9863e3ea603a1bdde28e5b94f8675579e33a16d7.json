@@ -1,0 +1,35 @@
+{
+ "case": {
+  "id": "act:aizyf1:9863e3ea603a1bdde28e5b94f8675579e33a16d7",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/aizyf1/9863e3ea603a1bdde28e5b94f8675579e33a16d7.html",
+  "criteria": [
+   "2.4.9"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "aizyf1",
+   "title": "Link is descriptive: Passed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/aizyf1/9863e3ea603a1bdde28e5b94f8675579e33a16d7.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

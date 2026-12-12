@@ -1,0 +1,100 @@
+{
+ "case": {
+  "id": "act:c249d5:86eae98d063a0e3c7ed92d2708b1c8e29ae3e8e9",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/c249d5/86eae98d063a0e3c7ed92d2708b1c8e29ae3e8e9.html",
+  "criteria": [
+   "2.5.4"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "c249d5",
+   "title": "Device motion based changes to the content can be disabled: Failed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c249d5/86eae98d063a0e3c7ed92d2708b1c8e29ae3e8e9.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "html-has-lang",
+    "tags": [
+     "cat.language",
+     "wcag2a",
+     "wcag311",
+     "TTv5",
+     "TT11.a",
+     "EN-301-549",
+     "EN-9.3.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.3.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "label",
+    "tags": [
+     "cat.forms",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.n",
+     "TTv5",
+     "TT5.c",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-11.1.1"
+    ],
+    "targets": [
+     [
+      "#motionSlider"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "h1"
+     ],
+     [
+      "body > p:nth-child(3)"
+     ],
+     [
+      "p:nth-child(4)"
+     ],
+     [
+      "#motionSlider"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

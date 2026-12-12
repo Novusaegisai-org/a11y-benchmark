@@ -1,0 +1,120 @@
+{
+ "case": {
+  "id": "act:c487ae:cc73351605ff3dc9766ad28a1a267a96976ad77b",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/c487ae/cc73351605ff3dc9766ad28a1a267a96976ad77b.html",
+  "criteria": [
+   "4.1.2",
+   "2.4.4",
+   "2.4.9"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "c487ae",
+   "title": "Link has non-empty accessible name: Failed Example 10",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c487ae/cc73351605ff3dc9766ad28a1a267a96976ad77b.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "aria-allowed-role",
+    "tags": [
+     "cat.aria",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "a"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "link-name",
+    "tags": [
+     "cat.name-role-value",
+     "wcag2a",
+     "wcag244",
+     "wcag412",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT6.a",
+     "EN-301-549",
+     "EN-9.2.4.4",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-6.2.1"
+    ],
+    "targets": [
+     [
+      "a"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "presentation-role-conflict",
+    "tags": [
+     "cat.aria",
+     "best-practice",
+     "ACT"
+    ],
+    "targets": [
+     [
+      "a"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "bypass",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ]
+ }
+}

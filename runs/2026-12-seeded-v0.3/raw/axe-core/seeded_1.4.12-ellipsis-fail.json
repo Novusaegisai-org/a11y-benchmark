@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.12-ellipsis-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.12-ellipsis-fail.html",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Sections",
+   "origin": "seeded/cases.json v0.2: Each item is plain text, a fixed 104px wide with text-overflow: ellipsis. With the required spacing \"Accessories\" is truncated, and nothing reveals it. The ellipsis exception covers only truncated text that can be revealed, such as by a link to a page showing it (Understanding 1.4.12)."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "case": {
+  "id": "act:78fd32:e998ec72eef90b46574b39d2657ef278b61b51eb",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/78fd32/e998ec72eef90b46574b39d2657ef278b61b51eb.svg",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "78fd32",
+   "title": "Important line height in style attributes is wide enough: Inapplicable Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/78fd32/e998ec72eef90b46574b39d2657ef278b61b51eb.svg"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": []
+}

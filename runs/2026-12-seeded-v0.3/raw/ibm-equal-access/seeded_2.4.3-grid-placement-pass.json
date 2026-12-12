@@ -1,0 +1,227 @@
+{
+ "case": {
+  "id": "seeded_2.4.3-grid-placement-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.4.3-grid-placement-pass.html",
+  "criteria": [
+   "2.4.3"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Payment",
+   "origin": "seeded/cases.json v0.2: Correct twin: the DOM is in the order shown, so Tab follows it."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[1]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[1]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 127,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input data-bench-order=\"1\" autocomplete=\"off\" inputmode=\"numeric\" type=\"text\" id=\"card\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[1]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[1]/textbox[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 127,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input data-bench-order=\"1\" autocomplete=\"off\" inputmode=\"numeric\" type=\"text\" id=\"card\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[2]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[2]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 186,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input data-bench-order=\"2\" autocomplete=\"off\" type=\"text\" id=\"exp\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[2]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[2]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 186,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input data-bench-order=\"2\" autocomplete=\"off\" type=\"text\" id=\"exp\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[3]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[3]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 245,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input data-bench-order=\"3\" autocomplete=\"off\" type=\"text\" id=\"cvc\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[3]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[3]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 245,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input data-bench-order=\"3\" autocomplete=\"off\" type=\"text\" id=\"cvc\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

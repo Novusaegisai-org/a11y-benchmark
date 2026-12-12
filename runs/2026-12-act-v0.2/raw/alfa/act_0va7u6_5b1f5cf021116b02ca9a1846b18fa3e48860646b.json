@@ -1,0 +1,31 @@
+{
+ "case": {
+  "id": "act:0va7u6:5b1f5cf021116b02ca9a1846b18fa3e48860646b",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/0va7u6/5b1f5cf021116b02ca9a1846b18fa3e48860646b.html",
+  "criteria": [
+   "1.4.5",
+   "1.4.9"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "0va7u6",
+   "title": "HTML images contain no text: Inapplicable Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/0va7u6/5b1f5cf021116b02ca9a1846b18fa3e48860646b.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

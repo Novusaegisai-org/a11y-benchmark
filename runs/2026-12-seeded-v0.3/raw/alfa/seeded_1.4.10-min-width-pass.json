@@ -1,0 +1,31 @@
+{
+ "case": {
+  "id": "seeded_1.4.10-min-width-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.10-min-width-pass.html",
+  "criteria": [
+   "1.4.10"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Library events",
+   "origin": "seeded/cases.json v0.2: Correct twin: no minimum width."
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

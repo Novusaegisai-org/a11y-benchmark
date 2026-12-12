@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.12-fixed-height-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.12-fixed-height-pass.html",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Delivery",
+   "origin": "seeded/cases.json v0.2: Correct twin: min-height instead of height, so the card grows with the text."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

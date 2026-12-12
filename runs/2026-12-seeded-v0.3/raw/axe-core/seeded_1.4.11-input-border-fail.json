@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.11-input-border-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.11-input-border-fail.html",
+  "criteria": [
+   "1.4.11"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Newsletter",
+   "origin": "seeded/cases.json v0.2: The text input has no visible label; its only visual indication is its border, #d0d0d0 on white: 1.5:1, below 3:1. This is the W3C's own failing example (Understanding 1.4.11, \"Text input - no label or other indication, low contrast border\")."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

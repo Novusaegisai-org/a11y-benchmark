@@ -1,0 +1,96 @@
+{
+ "case": {
+  "id": "act:cc0f0a:b0b11b83ebfd0d8ce9d2261ad4efe2a738fa670b",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/cc0f0a/b0b11b83ebfd0d8ce9d2261ad4efe2a738fa670b.html",
+  "criteria": [
+   "2.4.6"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "cc0f0a",
+   "title": "Form field label is descriptive: Passed Example 5",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/cc0f0a/b0b11b83ebfd0d8ce9d2261ad4efe2a738fa670b.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "document-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag242",
+     "TTv5",
+     "TT12.a",
+     "EN-301-549",
+     "EN-9.2.4.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.5.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "h2:nth-child(1)"
+     ],
+     [
+      "label:nth-child(2)"
+     ],
+     [
+      "label:nth-child(3)"
+     ],
+     [
+      "h2:nth-child(4)"
+     ],
+     [
+      "label:nth-child(5)"
+     ],
+     [
+      "label:nth-child(6)"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}
