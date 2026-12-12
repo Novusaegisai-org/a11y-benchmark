@@ -1,0 +1,37 @@
+{
+ "case": {
+  "id": "act:c4a8a4:1844d7bce889d85a80b620468baa804eab3ff2c8",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/c4a8a4/1844d7bce889d85a80b620468baa804eab3ff2c8.html",
+  "criteria": [
+   "2.4.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "c4a8a4",
+   "title": "HTML page title is descriptive: Failed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c4a8a4/1844d7bce889d85a80b620468baa804eab3ff2c8.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

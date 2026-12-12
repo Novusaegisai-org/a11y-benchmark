@@ -1,0 +1,61 @@
+{
+ "case": {
+  "id": "act:aizyf1:b2a671d96ac510ccc6e34dd58a141d13bb196508",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/aizyf1/b2a671d96ac510ccc6e34dd58a141d13bb196508.html",
+  "criteria": [
+   "2.4.9"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "aizyf1",
+   "title": "Link is descriptive: Failed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/aizyf1/b2a671d96ac510ccc6e34dd58a141d13bb196508.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#desc"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

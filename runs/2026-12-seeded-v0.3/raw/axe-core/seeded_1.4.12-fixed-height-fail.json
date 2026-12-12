@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.12-fixed-height-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.12-fixed-height-fail.html",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Delivery",
+   "origin": "seeded/cases.json v0.2: The card has a fixed height and overflow: hidden: with the text spacing 1.4.12 requires a page to allow, its last line is cut off."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

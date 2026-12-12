@@ -1,0 +1,79 @@
+{
+ "case": {
+  "id": "act:cae760:0a18c94e7b8bd8d0a54c14acbc56958918fcad2b",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/cae760/0a18c94e7b8bd8d0a54c14acbc56958918fcad2b.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "cae760",
+   "title": "Iframe element has non-empty accessible name: Failed Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/cae760/0a18c94e7b8bd8d0a54c14acbc56958918fcad2b.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "frame-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.i",
+     "TTv5",
+     "TT12.d",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-2.1.1"
+    ],
+    "targets": [
+     [
+      "iframe"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ],
+     [
+      "iframe",
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "iframe",
+      "h1"
+     ],
+     [
+      "iframe",
+      "ul"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

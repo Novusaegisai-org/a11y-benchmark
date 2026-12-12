@@ -1,0 +1,46 @@
+{
+ "case": {
+  "id": "act:0ssw9k:5d06e0832a2a97d6dd2e5657f00dcb93c584135b",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/0ssw9k/5d06e0832a2a97d6dd2e5657f00dcb93c584135b.html",
+  "criteria": [
+   "2.1.1",
+   "2.1.3"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "0ssw9k",
+   "title": "Scrollable content can be reached with sequential focus navigation: Inapplicable Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/0ssw9k/5d06e0832a2a97d6dd2e5657f00dcb93c584135b.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r84",
+   "criteria": [
+    "2.1.1",
+    "2.1.3"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

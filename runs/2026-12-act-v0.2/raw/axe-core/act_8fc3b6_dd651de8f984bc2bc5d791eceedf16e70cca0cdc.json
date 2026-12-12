@@ -1,0 +1,61 @@
+{
+ "case": {
+  "id": "act:8fc3b6:dd651de8f984bc2bc5d791eceedf16e70cca0cdc",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/8fc3b6/dd651de8f984bc2bc5d791eceedf16e70cca0cdc.html",
+  "criteria": [
+   "1.1.1"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "8fc3b6",
+   "title": "Object element rendering non-text content has non-empty accessible name: Passed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/8fc3b6/dd651de8f984bc2bc5d791eceedf16e70cca0cdc.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "object"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

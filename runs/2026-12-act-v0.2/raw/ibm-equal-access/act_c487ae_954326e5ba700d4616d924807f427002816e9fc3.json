@@ -1,0 +1,100 @@
+{
+ "case": {
+  "id": "act:c487ae:954326e5ba700d4616d924807f427002816e9fc3",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/c487ae/954326e5ba700d4616d924807f427002816e9fc3.html",
+  "criteria": [
+   "4.1.2",
+   "2.4.4",
+   "2.4.9"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "c487ae",
+   "title": "Link has non-empty accessible name: Failed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c487ae/954326e5ba700d4616d924807f427002816e9fc3.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 68,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 52,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "a_text_purpose",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/a[1]",
+    "aria": "/document[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "fail_acc_name",
+   "message": "Hyperlink has no link text, label or image with a text alternative",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 42,
+    "height": 17,
+    "width": 72
+   },
+   "snippet": "<a href=\"http://www.w3.org/WAI\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

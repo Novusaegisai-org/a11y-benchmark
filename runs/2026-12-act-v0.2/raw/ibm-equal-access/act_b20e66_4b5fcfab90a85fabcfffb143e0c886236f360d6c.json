@@ -1,0 +1,124 @@
+{
+ "case": {
+  "id": "act:b20e66:4b5fcfab90a85fabcfffb143e0c886236f360d6c",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/b20e66/4b5fcfab90a85fabcfffb143e0c886236f360d6c.html",
+  "criteria": [
+   "2.4.9"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "b20e66",
+   "title": "Links with identical accessible names have equivalent purpose: Passed Example 7",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b20e66/4b5fcfab90a85fabcfffb143e0c886236f360d6c.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 34,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "page_title_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_2",
+   "message": "Missing <title> element in <head> element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 34,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/a[1]",
+    "aria": "/document[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 17,
+    "width": 68
+   },
+   "snippet": "<a href=\"/WAI/content-assets/wcag-act-rules/test-assets/links-with-identical-names-serve-equivalent-purpose-b20e66/page1.html\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

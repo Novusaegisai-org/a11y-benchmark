@@ -1,0 +1,153 @@
+{
+ "case": {
+  "id": "act:4b1c6c:21d4d4b931e9f06b5c4a008cb1989aa195c107b6",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/21d4d4b931e9f06b5c4a008cb1989aa195c107b6.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "4b1c6c",
+   "title": "Iframe elements with identical accessible names have equivalent purpose: Passed Example 10",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/21d4d4b931e9f06b5c4a008cb1989aa195c107b6.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "frame-title",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.i",
+     "TTv5",
+     "TT12.d",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-2.1.1"
+    ],
+    "targets": [
+     [
+      "#container"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ],
+     [
+      "#top-level",
+      "html"
+     ],
+     [
+      "#container",
+      "html"
+     ],
+     [
+      "#container",
+      "#nested",
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-unique",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "#top-level",
+      "nav"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ],
+     [
+      "#top-level",
+      "html"
+     ],
+     [
+      "#container",
+      "html"
+     ],
+     [
+      "#container",
+      "#nested",
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "bypass",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
+    ],
+    "targets": [
+     [
+      "#top-level",
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "frame-title-unique",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag412",
+     "TTv5",
+     "TT12.d",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-2.2.1"
+    ],
+    "targets": [
+     [
+      "#top-level"
+     ],
+     [
+      "#container",
+      "#nested"
+     ]
+    ]
+   }
+  ]
+ }
+}

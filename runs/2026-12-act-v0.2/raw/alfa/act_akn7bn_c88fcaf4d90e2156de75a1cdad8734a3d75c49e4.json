@@ -1,0 +1,58 @@
+{
+ "case": {
+  "id": "act:akn7bn:c88fcaf4d90e2156de75a1cdad8734a3d75c49e4",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/akn7bn/c88fcaf4d90e2156de75a1cdad8734a3d75c49e4.html",
+  "criteria": [
+   "2.1.1"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "akn7bn",
+   "title": "Iframe with interactive elements is not excluded from tab-order: Inapplicable Example 6",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/akn7bn/c88fcaf4d90e2156de75a1cdad8734a3d75c49e4.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r61",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "cantTell",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r95",
+   "criteria": [
+    "2.1.1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "case": {
+  "id": "act:9bd38c:83cffb1ea6a8411d7c4a021e64f4dead893f4875",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/9bd38c/83cffb1ea6a8411d7c4a021e64f4dead893f4875.html",
+  "criteria": [
+   "1.3.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "9bd38c",
+   "title": "Content has alternative for visual reference: Failed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/9bd38c/83cffb1ea6a8411d7c4a021e64f4dead893f4875.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-unique",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "body > nav"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      ".col-container > .col"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "bypass",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ]
+ }
+}

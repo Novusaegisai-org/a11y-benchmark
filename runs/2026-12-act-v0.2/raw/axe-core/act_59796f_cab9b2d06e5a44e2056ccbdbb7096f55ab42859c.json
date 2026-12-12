@@ -1,0 +1,48 @@
+{
+ "case": {
+  "id": "act:59796f:cab9b2d06e5a44e2056ccbdbb7096f55ab42859c",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/59796f/cab9b2d06e5a44e2056ccbdbb7096f55ab42859c.html",
+  "criteria": [
+   "1.1.1",
+   "4.1.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "59796f",
+   "title": "Image button has non-empty accessible name: Passed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/59796f/cab9b2d06e5a44e2056ccbdbb7096f55ab42859c.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

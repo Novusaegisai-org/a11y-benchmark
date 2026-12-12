@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.10-nowrap-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.10-nowrap-fail.html",
+  "criteria": [
+   "1.4.10"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Library notice",
+   "origin": "seeded/cases.json v0.2: A paragraph has white-space: nowrap, so at 320 CSS pixels wide it runs off the side of the page."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "case": {
+  "id": "act:akn7bn:63cd20ec8886f4c59ff54f406a0e5933847bce75",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/akn7bn/63cd20ec8886f4c59ff54f406a0e5933847bce75.html",
+  "criteria": [
+   "2.1.1"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "akn7bn",
+   "title": "Iframe with interactive elements is not excluded from tab-order: Inapplicable Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/akn7bn/63cd20ec8886f4c59ff54f406a0e5933847bce75.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ],
+     [
+      "iframe",
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ],
+     [
+      "iframe",
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "iframe",
+      "a"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "bypass",
+    "tags": [
+     "cat.keyboard",
+     "wcag2a",
+     "wcag241",
+     "section508",
+     "section508.22.o",
+     "TTv5",
+     "TT9.a",
+     "EN-301-549",
+     "EN-9.2.4.1",
+     "RGAAv4",
+     "RGAA-12.7.1"
+    ],
+    "targets": [
+     [
+      "iframe",
+      "html"
+     ]
+    ]
+   }
+  ]
+ }
+}

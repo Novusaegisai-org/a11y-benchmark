@@ -1,0 +1,30 @@
+{
+ "case": {
+  "id": "act:a25f45:c02748c85d58e188b3c13773986272df616b2f3c",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/a25f45/c02748c85d58e188b3c13773986272df616b2f3c.html",
+  "criteria": [
+   "1.3.1"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "a25f45",
+   "title": "Headers attribute specified on a cell refers to cells in the same table element: Passed Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/a25f45/c02748c85d58e188b3c13773986272df616b2f3c.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

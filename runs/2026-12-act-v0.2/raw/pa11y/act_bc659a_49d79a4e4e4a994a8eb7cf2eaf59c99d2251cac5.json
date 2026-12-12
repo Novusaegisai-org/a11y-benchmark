@@ -1,0 +1,2892 @@
+{
+ "case": {
+  "id": "act:bc659a:49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html",
+  "criteria": [
+   "2.2.1",
+   "2.2.4",
+   "3.2.5"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "bc659a",
+   "title": "Meta element has no refresh delay: Passed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html"
+  }
+ },
+ "tool": "pa11y",
+ "version": "10.0.0",
+ "output": [
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_2.H25.2",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the title element describes the document.",
+   "context": "<title>GitHub · Change is constant. Gi...</title>",
+   "selector": "html > head > title",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.FGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited background colour or image to complement the corresponding inline foreground colour.",
+   "context": "<link rel=\"mask-icon\" href=\"https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg\" color=\"#000000\">",
+   "selector": "html > head > link:nth-child(141)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<a href=\"#start-of-content\" data-skip-target-assigned=\"false\" class=\"px-2 tmp-py-4 color-bg-accent-emphasis color-fg-on-emphasis show-on-focus js-skip-to-content\">Skip to content</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"#start-of-content\" data-skip-target-assigned=\"false\" class=\"px-2 tmp-py-4 color-bg-accent-emphasis color-fg-on-emphasis show-on-focus js-skip-to-content\">Skip to content</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_10.C32,C31,C33,C38,SCR34,G206",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element has \"position: fixed\". This may require scrolling in two dimensions, which is considered a failure of this Success Criterion.",
+   "context": "<span data-view-component=\"true\" class=\"progress-pjax-loader Progress position-fixed width-full\">\n    <span style=\"width: 0%;\" d...</span>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/events/github-copilot-day/2026-12?utm_source=homepage-banner&amp;utm_medium=web&amp;utm_campaign=github-copilot-day-pre-event-dec-2026\" class=\"Primer_Brand__InlineLink-module__InlineLink___AAGDi link__mO-11U\" data-analytic...",
+   "selector": "#copilot_day_2026 > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button type=\"button\" aria-label=\"Close\" class=\"button__1uQE7N close__8UTZ05\" data-action=\"click:global-banner#close\" data-analytics-event=\"{&quot;category&quot;:&quot;global_banner&quot;,&quot;action&quot;:&quot;Dismiss global_banner_copilot_day_202...",
+   "selector": "#copilot_day_2026 > div > div > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1_A.G141",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "The heading structure is not logically nested. This h2 element appears to be the primary document heading, so should be an h1 element.",
+   "context": "<h2 class=\"visuallyHidden__TIbnmb\">Navigation Menu</h2>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1_A.G141",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "The heading structure is not logically nested. This h2 element should be an h1 to be properly nested.",
+   "context": "<h2 class=\"visuallyHidden__TIbnmb\">Navigation Menu</h2>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 3:1.",
+   "context": "<h2 class=\"visuallyHidden__TIbnmb\">Navigation Menu</h2>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_10.C32,C31,C33,C38,SCR34,G206",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element has \"position: fixed\". This may require scrolling in two dimensions, which is considered a failure of this Success Criterion.",
+   "context": "<button data-telemetry-action=\"global.marketing_header.close_menu\" type=\"button\" class=\"backdrop__rMNFxs\" aria-label=\"Close navigation menu\"></button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button data-telemetry-action=\"global.marketing_header.close_menu\" type=\"button\" class=\"backdrop__rMNFxs\" aria-label=\"Close navigation menu\"></button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button data-telemetry-action=\"global.marketing_header.toggle_menu\" type=\"button\" class=\"toggle__kPg75-\" aria-label=\"Toggle navigation\" aria-expanded=\"false\"><svg data-component=\"Octicon\" a...</button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"/\" aria-label=\"Homepage\" class=\"logo__bX9RKh\" data-analytics-event=\"{&quot;action&quot;:&quot;homepage&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;logo&quot;,&quot;location&quot;:&quot;header&quot;,&quot;label&quot;:&quo...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(1) > div:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--subtle___F7pEE Primer_Brand__Button-module__Button--size-small___zQrEw cta__xkenoh\" href=\"/login\" data-analytics-event=\"{&quot;action&quot;:&quot;sign_in&quot;...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(1) > div:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button data-telemetry-action=\"global.marketing_navigation.toggle_dropdown\" type=\"button\" class=\"Button__wfsCbG\" aria-expanded=\"false\" aria-controls=\"_R_nd_\">Products<svg data-component=\"Oc...</button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(2) > div > nav > ul > li:nth-child(1) > div > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/platform\" data-analytics-event=\"{&quot;action&quot;:&quot;github&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;products&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;github_link_p...",
+   "selector": "#_R_nd_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/features/copilot\" data-analytics-event=\"{&quot;action&quot;:&quot;copilot&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;products&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;copi...",
+   "selector": "#_R_nd_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/features/actions\" data-analytics-event=\"{&quot;action&quot;:&quot;actions&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;products&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;acti...",
+   "selector": "#_R_nd_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/features/code-quality\" data-analytics-event=\"{&quot;action&quot;:&quot;code_quality&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;products&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:...",
+   "selector": "#_R_nd_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/features/codespaces\" data-analytics-event=\"{&quot;action&quot;:&quot;codespaces&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;products&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quo...",
+   "selector": "#_R_nd_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/security/advanced-security/code-security\" data-analytics-event=\"{&quot;action&quot;:&quot;code_security&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;products&quot;,&quot;location&quot;:&quot;navbar&quot...",
+   "selector": "#_R_nd_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/security/advanced-security/secret-protection\" data-analytics-event=\"{&quot;action&quot;:&quot;secret_protection&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;products&quot;,&quot;location&quot;:&quot;nav...",
+   "selector": "#_R_nd_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/features\" data-analytics-event=\"{&quot;action&quot;:&quot;all_features&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;products&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;all_fea...",
+   "selector": "#_R_nd_ > div > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button data-telemetry-action=\"global.marketing_navigation.toggle_dropdown\" type=\"button\" class=\"Button__wfsCbG\" aria-expanded=\"false\" aria-controls=\"_R_17d_\">Developers<svg data-component=\"...</button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(2) > div > nav > ul > li:nth-child(2) > div > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://docs.github.com/en\" data-analytics-event=\"{&quot;action&quot;:&quot;documentation&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;developers&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;docum...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://learn.github.com/skills\" data-analytics-event=\"{&quot;action&quot;:&quot;training&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;developers&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;train...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://learn.github.com/credentials\" data-analytics-event=\"{&quot;action&quot;:&quot;certifications&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;developers&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/features/ai\" data-analytics-event=\"{&quot;action&quot;:&quot;build_with_copilot&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;developers&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&q...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview\" data-analytics-event=\"{&quot;action&quot;:&quot;customize_copilot&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;dev...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/marketplace\" data-analytics-event=\"{&quot;action&quot;:&quot;integrations&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;developers&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;in...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/trending\" data-analytics-event=\"{&quot;action&quot;:&quot;trending_repos&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;developers&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;tre...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/open-source/sponsors\" data-analytics-event=\"{&quot;action&quot;:&quot;github_sponsors&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;developers&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&qu...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/resources/articles\" data-analytics-event=\"{&quot;action&quot;:&quot;developer_articles&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;developers&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&q...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.blog/changelog/\" data-analytics-event=\"{&quot;action&quot;:&quot;changelog&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;developers&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;chang...",
+   "selector": "#_R_17d_ > div > ul > li:nth-child(4) > div > ul > li > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button data-telemetry-action=\"global.marketing_navigation.toggle_dropdown\" type=\"button\" class=\"Button__wfsCbG\" aria-expanded=\"false\" aria-controls=\"_R_1nd_\">Businesses<svg data-component=\"...</button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(2) > div > nav > ul > li:nth-child(3) > div > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/enterprise\" data-analytics-event=\"{&quot;action&quot;:&quot;enterprises&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;ente...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/team\" data-analytics-event=\"{&quot;action&quot;:&quot;small_and_medium_teams&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/enterprise/startups\" data-analytics-event=\"{&quot;action&quot;:&quot;startups&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quo...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/solutions/industry/nonprofits\" data-analytics-event=\"{&quot;action&quot;:&quot;nonprofits&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;labe...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/solutions/industry/healthcare\" data-analytics-event=\"{&quot;action&quot;:&quot;healthcare&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;labe...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/solutions/industry/financial-services\" data-analytics-event=\"{&quot;action&quot;:&quot;financial_services&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/solutions/industry/manufacturing\" data-analytics-event=\"{&quot;action&quot;:&quot;manufacturing&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quo...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/solutions/industry/government\" data-analytics-event=\"{&quot;action&quot;:&quot;government&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;labe...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/solutions/industry\" data-analytics-event=\"{&quot;action&quot;:&quot;see_all_industries&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&q...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/why-github\" data-analytics-event=\"{&quot;action&quot;:&quot;why_github&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;why_g...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/customer-stories\" data-analytics-event=\"{&quot;action&quot;:&quot;customer_stories&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/solutions/executive-insights\" data-analytics-event=\"{&quot;action&quot;:&quot;business_insights&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quo...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/trust-center\" data-analytics-event=\"{&quot;action&quot;:&quot;trust_center&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;t...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/security/advanced-security\" data-analytics-event=\"{&quot;action&quot;:&quot;github_advanced_security&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(4) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/features/copilot/copilot-business\" data-analytics-event=\"{&quot;action&quot;:&quot;copilot_for_business&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&qu...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(4) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/enterprise/premium-support\" data-analytics-event=\"{&quot;action&quot;:&quot;premium_support&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;businesses&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;la...",
+   "selector": "#_R_1nd_ > div > ul > li:nth-child(4) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button data-telemetry-action=\"global.marketing_navigation.toggle_dropdown\" type=\"button\" class=\"Button__wfsCbG\" aria-expanded=\"false\" aria-controls=\"_R_27d_\">Resources<svg data-component=\"O...</button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(2) > div > nav > ul > li:nth-child(4) > div > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://docs.github.com/en\" data-analytics-event=\"{&quot;action&quot;:&quot;documentation&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;docume...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/resources\" data-analytics-event=\"{&quot;action&quot;:&quot;resource_center&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;re...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.blog/\" data-analytics-event=\"{&quot;action&quot;:&quot;blog&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;blog_link_resources_n...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/resources/events\" data-analytics-event=\"{&quot;action&quot;:&quot;events__webinars&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/orgs/community/discussions\" data-analytics-event=\"{&quot;action&quot;:&quot;community_forum&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;lab...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/customer-stories\" data-analytics-event=\"{&quot;action&quot;:&quot;customer_stories&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/marketplace\" data-analytics-event=\"{&quot;action&quot;:&quot;integrations&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;int...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(1) > div > ul > li:nth-child(7) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://help.github.com/\" data-analytics-event=\"{&quot;action&quot;:&quot;customer_support&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;custo...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://learn.github.com/skills\" data-analytics-event=\"{&quot;action&quot;:&quot;training&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;traini...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://www.githubstatus.com/\" data-analytics-event=\"{&quot;action&quot;:&quot;github_status&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;git...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(2) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/about\" data-analytics-event=\"{&quot;action&quot;:&quot;about&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;about_link_resou...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/partners\" data-analytics-event=\"{&quot;action&quot;:&quot;partners&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;partners_l...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.blog/changelog/\" data-analytics-event=\"{&quot;action&quot;:&quot;changelog&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;change...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(3) > div > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://githubuniverse.com/\" data-analytics-event=\"{&quot;action&quot;:&quot;github_universe&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;resources&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;git...",
+   "selector": "#_R_27d_ > div > ul > li:nth-child(4) > div > ul > li > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/pricing\" data-analytics-event=\"{&quot;action&quot;:&quot;pricing&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;context&quot;:&quot;pricing&quot;,&quot;location&quot;:&quot;navbar&quot;,&quot;label&quot;:&quot;pricing_link_p...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(2) > div > nav > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--subtle___F7pEE Primer_Brand__Button-module__Button--size-small___zQrEw trigger__A07fH5\" type=\"button\" aria-haspopup=\"dialog\" aria-expanded=\"false\" aria-la...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(2) > div > div > div:nth-child(1) > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--subtle___F7pEE Primer_Brand__Button-module__Button--size-small___zQrEw cta__xkenoh desktopActionGap__qkQEsb hiddenBelowLg__f0ML96\" href=\"/login\" data-analytics...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(2) > div > div > div:nth-child(2) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--primary___MSbnU Primer_Brand__Button-module__Button--size-small___zQrEw cta__xkenoh\" href=\"/signup?ref_cta=Sign+up&amp;ref_loc=header+logged+out&amp;ref_page=%...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(8) > react-partial > div > div > header > div:nth-child(3) > div:nth-child(2) > div > div > div:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.Placeholder",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Anchor element found with link content, but no href, ID or name attribute has been supplied.",
+   "context": "<a class=\"Link--inTextBlock\" href=\"\">Reload</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(9) > div > span:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Link--inTextBlock\" href=\"\">Reload</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(9) > div > span:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.Placeholder",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Anchor element found with link content, but no href, ID or name attribute has been supplied.",
+   "context": "<a class=\"Link--inTextBlock\" href=\"\">Reload</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(9) > div > span:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Link--inTextBlock\" href=\"\">Reload</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(9) > div > span:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.Placeholder",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Anchor element found with link content, but no href, ID or name attribute has been supplied.",
+   "context": "<a class=\"Link--inTextBlock\" href=\"\">Reload</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(9) > div > span:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Link--inTextBlock\" href=\"\">Reload</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(2) > div:nth-child(9) > div > span:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button id=\"icon-button-8d9c4089-ba26-4ca1-88ed-b9bb17c78ee4\" aria-labelledby=\"tooltip-02752623-fe02-40b4-bf3b-d13d4ce4ca8e\" type=\"button\" data-view-component=\"true\" class=\"Button Button--iconOnly Button--invisible Button--medium flash-close js-flash...",
+   "selector": "#icon-button-8d9c4089-ba26-4ca1-88ed-b9bb17c78ee4",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/events/universe/recap?utm_source=homepage-eyebrow-banner-universe-recap&amp;utm_medium=web&amp;utm_campaign=universe-2026&amp;locale=en-US\" class=\"Primer_Brand__EyebrowBanner-module__EyebrowBanner___l0pH9 EyebrowBanner__dr...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(1) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_1.G83,G84,G85",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If an input error is automatically detected in this form, check that the item(s) in error are identified and the error(s) are described to the user in text.",
+   "context": "<form accept-charset=\"UTF-8\" aria-label=\"Sign up for GitHub\" class=\"SignUpForm__VDbyAG Intro__ctas_signUpForm__wZeXhA\" action=\"/signup\" method=\"get\"><input type=\"hidden\" name=\"sour...</form>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(2) > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_2.G131,G89,G184,H90",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that descriptive labels or instructions (including for required fields) are provided for user input in this form.",
+   "context": "<form accept-charset=\"UTF-8\" aria-label=\"Sign up for GitHub\" class=\"SignUpForm__VDbyAG Intro__ctas_signUpForm__wZeXhA\" action=\"/signup\" method=\"get\"><input type=\"hidden\" name=\"sour...</form>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(2) > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_3.G177",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that this form provides suggested corrections to errors in user input, unless it would jeopardize the security or purpose of the content.",
+   "context": "<form accept-charset=\"UTF-8\" aria-label=\"Sign up for GitHub\" class=\"SignUpForm__VDbyAG Intro__ctas_signUpForm__wZeXhA\" action=\"/signup\" method=\"get\"><input type=\"hidden\" name=\"sour...</form>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(2) > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_4.G98,G99,G155,G164,G168.LegalForms",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this form would bind a user to a financial or legal commitment, modify/delete user-controllable data, or submit test responses, ensure that submissions are either reversible, checked for input errors, and/or confirmed by the user.",
+   "context": "<form accept-charset=\"UTF-8\" aria-label=\"Sign up for GitHub\" class=\"SignUpForm__VDbyAG Intro__ctas_signUpForm__wZeXhA\" action=\"/signup\" method=\"get\"><input type=\"hidden\" name=\"sour...</form>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(2) > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"hidden\" name=\"source\" value=\"form-home-signup\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(2) > form > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"hidden\" name=\"source\" value=\"form-home-signup\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(2) > form > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<label for=\"_R_9j8l_\" class=\"Primer_Brand__FormControl-module__FormControl-label____oJE0 Primer_Brand__FormControl-module__FormControl-label--medium___bj84g SignUpForm__label__YNowRe\">Enter your email</label>",
+   "selector": "#FormControl--_R_9j8l_ > label",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"email\" class=\"Primer_Brand__TextInput-module__TextInput___d6r3B TextInput Primer_Brand__TextInput-module__TextInput--medium___fpyd0 Primer_Brand__TextInput-module__TextInput--fullWidth___95umM SignUpForm__input__JlFC3S\" placeholder=\"you@...",
+   "selector": "#_R_9j8l_",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"email\" class=\"Primer_Brand__TextInput-module__TextInput___d6r3B TextInput Primer_Brand__TextInput-module__TextInput--medium___fpyd0 Primer_Brand__TextInput-module__TextInput--fullWidth___95umM SignUpForm__input__JlFC3S\" placeholder=\"you@...",
+   "selector": "#_R_9j8l_",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--primary___MSbnU Primer_Brand__Button-module__Button--size-medium___KFmzx SignUpForm__submit__SOEuG7\" type=\"submit\" data-analytics-event=\"{&quot;action&quo...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(2) > form > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-medium___KFmzx Intro__ctas_button__GDDrky Intro__ctas_button--signUpSecondary__RoGFZz\" href=\"/featu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--200____P1wy Primer_Brand__Text-module__Text--antialiased___...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(1) > div:nth-child(1) > div > div > div > div:nth-child(1) > div:nth-child(2) > a > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 3:1.",
+   "context": "<h2 id=\"_R_95_\" class=\"visually-hidden\">Product walkthrough</h2>",
+   "selector": "#_R_95_",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_2.1_2_1.G159,G166",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this embedded object contains pre-recorded video only, and is not provided as an alternative for text content, check that an alternative text version is available, or an audio track is provided that presents equivalent information.",
+   "context": "<video class=\"HeroSequence__video__zxC1BE\" src=\"https://github.githubassets.com/assets/hero-light-402fcc3b21efb4cd.mp4\" aria-labelledby=\"_R_95_\" aria-describedby=\"_R_595_\" muted=\"\" playsinline=\"\" preload=\"metadata\"></video>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div > div > div:nth-child(2) > div > div > div > div > video",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_2.1_2_2.G87,G93",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this embedded object contains pre-recorded synchronised media and is not provided as an alternative for text content, check that captions are provided for audio content.",
+   "context": "<video class=\"HeroSequence__video__zxC1BE\" src=\"https://github.githubassets.com/assets/hero-light-402fcc3b21efb4cd.mp4\" aria-labelledby=\"_R_95_\" aria-describedby=\"_R_595_\" muted=\"\" playsinline=\"\" preload=\"metadata\"></video>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div > div > div:nth-child(2) > div > div > div > div > video",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_2.1_2_4.G9,G87,G93",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this embedded object contains synchronised media, check that captions are provided for live audio content.",
+   "context": "<video class=\"HeroSequence__video__zxC1BE\" src=\"https://github.githubassets.com/assets/hero-light-402fcc3b21efb4cd.mp4\" aria-labelledby=\"_R_95_\" aria-describedby=\"_R_595_\" muted=\"\" playsinline=\"\" preload=\"metadata\"></video>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div > div > div:nth-child(2) > div > div > div > div > video",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_2.1_2_5.G78,G173,G8",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this embedded object contains pre-recorded synchronised media, check that an audio description is provided for its video content.",
+   "context": "<video class=\"HeroSequence__video__zxC1BE\" src=\"https://github.githubassets.com/assets/hero-light-402fcc3b21efb4cd.mp4\" aria-labelledby=\"_R_95_\" aria-describedby=\"_R_595_\" muted=\"\" playsinline=\"\" preload=\"metadata\"></video>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div > div > div:nth-child(2) > div > div > div > div > video",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_2.F23",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this element contains audio that plays automatically for longer than 3 seconds, check that there is the ability to pause, stop or mute the audio.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 3:1.",
+   "context": "<h2 class=\"visually-hidden\">GitHub activity</h2>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/Butey/biometric-os/commit/4c60069a61fbf8eb82e318e034f1da8bdd0c87d0\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/bhedanikhilkumar-code/video-player/pull/1195\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/skuza-oss/vodka\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/NeoTech/Camcraft/pull/6628\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/gsuvathi/task-2-UI-UX/commit/955219272849868e6d8b66a59c31a782e72eace7\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/devtech5/Maria-suite/pull/120\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(8) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/leptos-rs/leptos\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(9) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/sincorchetes/sysdeck/pull/343\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(10) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/redblue0556-cmd/Appglass/commit/cb6e78413a9e9deb5c7627c738655f5f929a5fba\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(11) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/rhtap-perf-test/nodejs-devfile-sample1-prdrh01cm-konflux-perfscale-4-tenant/pull/2\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(13) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/Dawid205/kwin-old-wobblywindows\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(14) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"DataMarquee__event__kLHQ9M\" href=\"/solucioneselectromedicassj-ai/M-vida/pull/7\"><span class=\"Primer_Brand__Text...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(2) > ul > li:nth-child(15) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button data-telemetry-action=\"global.brand_video.toggle_play\" type=\"button\" class=\"PlayButton__8g3Kj4\" aria-label=\"Pause activity\"><svg aria-hidden=\"true\" width=\"...</button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(3) > div > div:nth-child(3) > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<div class=\"Showcase__actions__qqddJ6\"><a class=\"Primer_Brand__Button-...</div>",
+   "selector": "#FirstElement__WuwIpX-_R_3i5_ > div > div",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--primary___MSbnU Primer_Brand__Button-module__Button--size-medium___KFmzx Showcase__action__4Drxp3\" href=\"https://github.com/features/copilot?locale=en-US\" data...",
+   "selector": "#FirstElement__WuwIpX-_R_3i5_ > div > div > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-medium___KFmzx Showcase__action__4Drxp3\" href=\"https://docs.github.com/copilot/concepts/models/copi...",
+   "selector": "#FirstElement__WuwIpX-_R_3i5_ > div > div > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--200____P1wy Primer_Brand__Text-module__Text--antialiased___...",
+   "selector": "#FirstElement__WuwIpX-_R_3i5_ > div > div > a:nth-child(2) > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_2.1_2_1.G159,G166",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this embedded object contains pre-recorded video only, and is not provided as an alternative for text content, check that an alternative text version is available, or an audio track is provided that presents equivalent information.",
+   "context": "<video class=\"Showcase__media__YyDmxE Showcase__video__NrmV7-\" src=\"https://videos.ctfassets.net/8aevphvgewt8/2JnqcWo7XnsQEtzWTW5lGu/3c0f537b6d0be0a46609467369fc7b66/copilot-fusion-light-av1-crf60.mp4\" aria-label=\"GitHub Copilot desktop interface\" mu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(4) > div:nth-child(2) > div > div > div > section > div > div > div:nth-child(3) > div > div > div > div > video",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_2.1_2_2.G87,G93",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this embedded object contains pre-recorded synchronised media and is not provided as an alternative for text content, check that captions are provided for audio content.",
+   "context": "<video class=\"Showcase__media__YyDmxE Showcase__video__NrmV7-\" src=\"https://videos.ctfassets.net/8aevphvgewt8/2JnqcWo7XnsQEtzWTW5lGu/3c0f537b6d0be0a46609467369fc7b66/copilot-fusion-light-av1-crf60.mp4\" aria-label=\"GitHub Copilot desktop interface\" mu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(4) > div:nth-child(2) > div > div > div > section > div > div > div:nth-child(3) > div > div > div > div > video",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_2.1_2_4.G9,G87,G93",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this embedded object contains synchronised media, check that captions are provided for live audio content.",
+   "context": "<video class=\"Showcase__media__YyDmxE Showcase__video__NrmV7-\" src=\"https://videos.ctfassets.net/8aevphvgewt8/2JnqcWo7XnsQEtzWTW5lGu/3c0f537b6d0be0a46609467369fc7b66/copilot-fusion-light-av1-crf60.mp4\" aria-label=\"GitHub Copilot desktop interface\" mu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(4) > div:nth-child(2) > div > div > div > section > div > div > div:nth-child(3) > div > div > div > div > video",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_2.1_2_5.G78,G173,G8",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this embedded object contains pre-recorded synchronised media, check that an audio description is provided for its video content.",
+   "context": "<video class=\"Showcase__media__YyDmxE Showcase__video__NrmV7-\" src=\"https://videos.ctfassets.net/8aevphvgewt8/2JnqcWo7XnsQEtzWTW5lGu/3c0f537b6d0be0a46609467369fc7b66/copilot-fusion-light-av1-crf60.mp4\" aria-label=\"GitHub Copilot desktop interface\" mu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(4) > div:nth-child(2) > div > div > div > section > div > div > div:nth-child(3) > div > div > div > div > video",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_2.F23",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this element contains audio that plays automatically for longer than 3 seconds, check that there is the ability to pause, stop or mute the audio.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button data-telemetry-action=\"global.brand_video.toggle_play\" type=\"button\" class=\"PlayButton__8g3Kj4\" aria-label=\"Play video\"><svg aria-hidden=\"true\" width=\"...</button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(4) > div:nth-child(2) > div > div > div > section > div > div > div:nth-child(3) > div > div > div > div > div > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-platform-1-light-d1af443446caafe7.webp\" alt=\"A pull request with a merge stack\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-platform-1-light-d1af443446caafe7.webp\" alt=\"A pull request with a merge stack\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<div class=\"FeatureGrid__ctas__z74o0X\"><a class=\"Primer_Brand__Button-...</div>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(2) > div",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--primary___MSbnU Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/platform\" data-analytics-event=\"{&quot;action&quot;:&quot;learn_more&quot;,&quo...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(2) > div > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/pricing\" data-analytics-event=\"{&quot;action&quot;:&quot;see_plans_and_pricin...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(2) > div > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX Primer_Brand__Text-module__Text--weight-medium_...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(2) > div > a:nth-child(2) > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-platform-2-light-deba569ff3c98363.webp\" alt=\"GitHub Copilot working with repository context\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-platform-2-light-deba569ff3c98363.webp\" alt=\"GitHub Copilot working with repository context\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<div class=\"FeatureGrid__ctas__z74o0X\"><a class=\"Primer_Brand__Button-...</div>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(2) > div",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--primary___MSbnU Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/features/copilot\" data-analytics-event=\"{&quot;action&quot;:&quot;learn_more&qu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(2) > div > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/features/copilot/plans\" data-analytics-event=\"{&quot;action&quot;:&quot;see_p...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(2) > div > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX Primer_Brand__Text-module__Text--weight-medium_...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(1) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(2) > div > a:nth-child(2) > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-1-light-3a999d15192f9ed9.webp\" alt=\"A successful GitHub Actions workflow\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-1-light-3a999d15192f9ed9.webp\" alt=\"A successful GitHub Actions workflow\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/features/actions\" data-analytics-event=\"{&quot;action&quot;:&quot;explore_act...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(2) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX Primer_Brand__Text-module__Text--weight-medium_...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(1) > div > div:nth-child(2) > div > a > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-2-light-bb0bc31df1d658b8.webp\" alt=\"A code quality autofix suggestion\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-2-light-bb0bc31df1d658b8.webp\" alt=\"A code quality autofix suggestion\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/features/code-quality\" data-analytics-event=\"{&quot;action&quot;:&quot;explor...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(2) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX Primer_Brand__Text-module__Text--weight-medium_...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(2) > div > div:nth-child(2) > div > a > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-3-light-e2458d99331b9f87.webp\" alt=\"A code injection security alert\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(3) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-3-light-e2458d99331b9f87.webp\" alt=\"A code injection security alert\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(3) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/security/advanced-security/code-security\" data-analytics-event=\"{&quot;action...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(3) > div > div:nth-child(2) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX Primer_Brand__Text-module__Text--weight-medium_...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(3) > div > div:nth-child(2) > div > a > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-4-light-c6d08e31ba77efdd.webp\" alt=\"A leaked password security alert\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(4) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-4-light-c6d08e31ba77efdd.webp\" alt=\"A leaked password security alert\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(4) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/security/advanced-security/secret-protection\" data-analytics-event=\"{&quot;ac...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(4) > div > div:nth-child(2) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX Primer_Brand__Text-module__Text--weight-medium_...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(4) > div > div:nth-child(2) > div > a > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-5-light-51976df09d6ae707.webp\" alt=\"A GitHub Codespaces environment selector\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(5) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img class=\"FeatureGridVisual__image__oUVcut\" src=\"https://github.githubassets.com/assets/features-ways-5-light-51976df09d6ae707.webp\" alt=\"A GitHub Codespaces environment selector\" loading=\"lazy\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(5) > div > div:nth-child(1) > div > div > div:nth-child(2) > div > div > div > div > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw\" href=\"/features/codespaces\" data-analytics-event=\"{&quot;action&quot;:&quot;explore_...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(5) > div > div:nth-child(2) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX Primer_Brand__Text-module__Text--weight-medium_...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(5) > section:nth-child(2) > div:nth-child(2) > div > div > section:nth-child(5) > div > div:nth-child(2) > div > a > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-medium___KFmzx\" href=\"/get_started?with=enterprise\" data-analytics-event=\"{&quot;action&quot;:&quot...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(6) > section > div > div > div > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--200____P1wy Primer_Brand__Text-module__Text--antialiased___...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(6) > section > div > div > div > div > a > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 3:1.",
+   "context": "<h2 class=\"visually-hidden\">What our customers say</h2>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw Primer_Brand__IconButton-module__IconButton___68DKi Primer_Brand__IconButton-mod...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > div:nth-child(2) > div > div > div:nth-child(1) > div > button:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button aria-label=\"Go to testimonial 1\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv Primer_Brand__CarouselPagination-module__CarouselPagination__indicator--active___vC6GZ\" aria-current=\"true\" a...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > div:nth-child(2) > div > div > div:nth-child(1) > div > div:nth-child(4) > button:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button aria-label=\"Go to testimonial 2\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv\"></button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > div:nth-child(2) > div > div > div:nth-child(1) > div > div:nth-child(4) > button:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button aria-label=\"Go to testimonial 3\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv\"></button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > div:nth-child(2) > div > div > div:nth-child(1) > div > div:nth-child(4) > button:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button aria-label=\"Go to testimonial 4\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv\"></button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > div:nth-child(2) > div > div > div:nth-child(1) > div > div:nth-child(4) > button:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button aria-label=\"Go to testimonial 5\" type=\"button\" class=\"Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv\"></button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > div:nth-child(2) > div > div > div:nth-child(1) > div > div:nth-child(4) > button:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw Primer_Brand__IconButton-module__IconButton___68DKi Primer_Brand__IconButton-mod...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > div:nth-child(2) > div > div > div:nth-child(1) > div > button:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img class=\"Primer_Brand__Avatar-module__Avatar__image___ImYTc\" src=\"https://images.ctfassets.net/8aevphvgewt8/home2026-f899e02bc1ad1a5df31a307f/6acd0742069d2c9591b307f87e903a69/avatar-5.webp\" alt=\"\" data-testid=\"Avatar__image\" width=\"48\" height=\"48\"...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > div:nth-child(2) > div > div > div:nth-child(2) > div:nth-child(1) > figure > div:nth-child(2) > span > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img class=\"Primer_Brand__Avatar-module__Avatar__image___ImYTc\" src=\"https://images.ctfassets.net/8aevphvgewt8/home2026-f899e02bc1ad1a5df31a307f/6acd0742069d2c9591b307f87e903a69/avatar-5.webp\" alt=\"\" data-testid=\"Avatar__image\" width=\"48\" height=\"48\"...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(1) > div > div > div > div > div:nth-child(2) > div > div > div:nth-child(2) > div:nth-child(1) > figure > div:nth-child(2) > span > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<h2 class=\"Primer_Brand__Heading-module__Heading___fudyh Primer_Brand__Heading-module__Heading-font--mona-sans___0OM_a Primer_Brand__Heading-module__Heading--subhead-large___6D5Jt Primer_Brand__Heading-module__Heading--textWrap-balance___XJ9OD Primer...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(2) > div > div > div > div > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button class=\"Primer_Brand__LogoSuite-module__LogoSuite__logobar-playPauseButton___KDfie\" type=\"button\" aria-label=\"Pause animation\"><svg data-component=\"Octicon\" a...</button>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(7) > div:nth-child(2) > div > div > div > div > div > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 3:1.",
+   "context": "<h2 class=\"visually-hidden\">Customer stories</h2>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(8) > div:nth-child(1) > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"/customer-stories/figma\" class=\"Primer_Brand__Card-module__Card__link___LyRm6\">Figma streamlines development a...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(8) > div:nth-child(1) > div > div > div:nth-child(2) > div > div:nth-child(1) > div > div > h3 > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--200____P1wy Primer_Brand__Text-module__Text--antialiased___...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(8) > div:nth-child(1) > div > div > div:nth-child(2) > div > div:nth-child(1) > div > div > div:nth-child(3) > span:nth-child(1) > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"/customer-stories/mercedes-benz\" class=\"Primer_Brand__Card-module__Card__link___LyRm6\">Mercedes-Benz standardizes sour...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(8) > div:nth-child(1) > div > div > div:nth-child(2) > div > div:nth-child(2) > div > div > h3 > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--200____P1wy Primer_Brand__Text-module__Text--antialiased___...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(8) > div:nth-child(1) > div > div > div:nth-child(2) > div > div:nth-child(2) > div > div > div:nth-child(3) > span:nth-child(1) > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"/customer-stories/mercado-libre\" class=\"Primer_Brand__Card-module__Card__link___LyRm6\">Mercado Libre cuts coding time ...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(8) > div:nth-child(1) > div > div > div:nth-child(2) > div > div:nth-child(3) > div > div > h3 > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--mona-sans___a8XJD Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--200____P1wy Primer_Brand__Text-module__Text--antialiased___...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(8) > div:nth-child(1) > div > div > div:nth-child(2) > div > div:nth-child(3) > div > div > div:nth-child(3) > span:nth-child(1) > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 3:1.",
+   "context": "<h2 class=\"visually-hidden\">Featured repositories</h2>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"0\" style=\"--repository-background:var(--base-color-scale-purple-5);--repository-name-light:var(--base-color-scale-purple-5);--repository-name-dark:var(--base-color-scale-purple-2);--repository...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"1\" style=\"--repository-background:var(--base-color-scale-purple-5);--repository-name-light:var(--base-color-scale-purple-5);--repository-name-dark:var(--base-color-scale-purple-2);--repository...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"2\" style=\"--repository-background:var(--base-color-scale-green-4);--repository-name-light:var(--base-color-scale-green-6);--repository-name-dark:var(--base-color-scale-green-3);--repository-ba...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"3\" style=\"--repository-background:var(--base-color-scale-green-4);--repository-name-light:var(--base-color-scale-green-6);--repository-name-dark:var(--base-color-scale-green-3);--repository-ba...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"4\" style=\"--repository-background:var(--base-color-scale-pink-3);--repository-name-light:var(--base-color-scale-pink-6);--repository-name-dark:var(--base-color-scale-pink-2);--repository-backi...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"5\" style=\"--repository-background:var(--base-color-scale-pink-3);--repository-name-light:var(--base-color-scale-pink-6);--repository-name-dark:var(--base-color-scale-pink-2);--repository-backi...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"6\" style=\"--repository-background:var(--base-color-scale-purple-5);--repository-name-light:var(--base-color-scale-purple-5);--repository-name-dark:var(--base-color-scale-purple-2);--repository...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(7) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"7\" style=\"--repository-background:var(--base-color-scale-purple-5);--repository-name-light:var(--base-color-scale-purple-5);--repository-name-dark:var(--base-color-scale-purple-2);--repository...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(8) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"8\" style=\"--repository-background:var(--base-color-scale-purple-5);--repository-name-light:var(--base-color-scale-purple-5);--repository-name-dark:var(--base-color-scale-purple-2);--repository...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(9) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"9\" style=\"--repository-background:var(--base-color-scale-green-4);--repository-name-light:var(--base-color-scale-green-6);--repository-name-dark:var(--base-color-scale-green-3);--repository-ba...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(10) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"10\" style=\"--repository-background:var(--base-color-scale-green-4);--repository-name-light:var(--base-color-scale-green-6);--repository-name-dark:var(--base-color-scale-green-3);--repository-b...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(11) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"RepositoryPanel__aloCEP\" data-repository-index=\"11\" style=\"--repository-background:var(--base-color-scale-pink-3);--repository-name-light:var(--base-color-scale-pink-6);--repository-name-dark:var(--base-color-scale-pink-2);--repository-back...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > div > div > div:nth-child(1) > div > div:nth-child(12) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_1.G83,G84,G85",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If an input error is automatically detected in this form, check that the item(s) in error are identified and the error(s) are described to the user in text.",
+   "context": "<form accept-charset=\"UTF-8\" aria-label=\"Join the world's\nlargest developer community\" class=\"SignUpForm__VDbyAG CommunityFooter__signUpForm__1c3WTM\" action=\"/signup\" method=\"get\"><input type=\"hidden\" name=\"sour...</form>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > section > div > div:nth-child(2) > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_2.G131,G89,G184,H90",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that descriptive labels or instructions (including for required fields) are provided for user input in this form.",
+   "context": "<form accept-charset=\"UTF-8\" aria-label=\"Join the world's\nlargest developer community\" class=\"SignUpForm__VDbyAG CommunityFooter__signUpForm__1c3WTM\" action=\"/signup\" method=\"get\"><input type=\"hidden\" name=\"sour...</form>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > section > div > div:nth-child(2) > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_3.G177",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that this form provides suggested corrections to errors in user input, unless it would jeopardize the security or purpose of the content.",
+   "context": "<form accept-charset=\"UTF-8\" aria-label=\"Join the world's\nlargest developer community\" class=\"SignUpForm__VDbyAG CommunityFooter__signUpForm__1c3WTM\" action=\"/signup\" method=\"get\"><input type=\"hidden\" name=\"sour...</form>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > section > div > div:nth-child(2) > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_4.G98,G99,G155,G164,G168.LegalForms",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this form would bind a user to a financial or legal commitment, modify/delete user-controllable data, or submit test responses, ensure that submissions are either reversible, checked for input errors, and/or confirmed by the user.",
+   "context": "<form accept-charset=\"UTF-8\" aria-label=\"Join the world's\nlargest developer community\" class=\"SignUpForm__VDbyAG CommunityFooter__signUpForm__1c3WTM\" action=\"/signup\" method=\"get\"><input type=\"hidden\" name=\"sour...</form>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > section > div > div:nth-child(2) > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"hidden\" name=\"source\" value=\"form-home-signup\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > section > div > div:nth-child(2) > form > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"hidden\" name=\"source\" value=\"form-home-signup\">",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > section > div > div:nth-child(2) > form > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<label for=\"_R_1atcl_\" class=\"Primer_Brand__FormControl-module__FormControl-label____oJE0 Primer_Brand__FormControl-module__FormControl-label--medium___bj84g SignUpForm__label__YNowRe\">Enter your email</label>",
+   "selector": "#FormControl--_R_1atcl_ > label",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"email\" class=\"Primer_Brand__TextInput-module__TextInput___d6r3B TextInput Primer_Brand__TextInput-module__TextInput--medium___fpyd0 Primer_Brand__TextInput-module__TextInput--fullWidth___95umM SignUpForm__input__JlFC3S\" placeholder=\"you@...",
+   "selector": "#_R_1atcl_",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"email\" class=\"Primer_Brand__TextInput-module__TextInput___d6r3B TextInput Primer_Brand__TextInput-module__TextInput--medium___fpyd0 Primer_Brand__TextInput-module__TextInput--fullWidth___95umM SignUpForm__input__JlFC3S\" placeholder=\"you@...",
+   "selector": "#_R_1atcl_",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--primary___MSbnU Primer_Brand__Button-module__Button--size-medium___KFmzx SignUpForm__submit__SOEuG7\" type=\"submit\" data-analytics-event=\"{&quot;action&quo...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > section > div > div:nth-child(2) > form > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 3:1.",
+   "context": "<h2 class=\"visually-hidden\">Site-wide Links</h2>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"/\" class=\"logoLink__uQwv2B\" aria-label=\"Go to GitHub homepage\"><svg data-component=\"Octicon\" a...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > section > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--primary___MSbnU Primer_Brand__Button-module__Button--size-small___zQrEw cta__qyyhvD\" href=\"/newsletter\"><span class=\"Primer_Brand__Butt...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > section > a:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/platform\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;platform&quo...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/features/actions\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;acti...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/features/code-quality\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/features/copilot\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;copi...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/features/codespaces\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;c...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/security/advanced-security/code-security\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/security/advanced-security/secret-protection\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(7) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/pricing\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;pricing&quot;...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(8) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/team\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;team&quot;,&quot...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(9) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.com/resources\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(10) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/github/roadmap\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;roadma...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(11) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/resources/articles/devops-tools-comparison\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&qu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(12) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/features\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;features&quo...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(1) > ul > li:nth-child(13) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://docs.github.com/integrations/concepts/about-building-integrations\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(2) > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/education\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;edu&quot;,&...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(2) > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://cli.github.com\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(2) > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.com/apps/desktop\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&qu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(2) > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/mobile\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;mobile&quot;,&...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(2) > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/marketplace\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;marketpla...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(2) > ul > li:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/mcp\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;mcp_registry&quot...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(2) > ul > li:nth-child(7) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://skills.github.com\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&q...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(2) > ul > li:nth-child(8) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/features/ai\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;ai&quot;,...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(2) > ul > li:nth-child(9) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://docs.github.com\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quo...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(3) > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.community\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&qu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(3) > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.com/services\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(3) > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/enterprise/premium-support\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(3) > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://www.githubstatus.com\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(3) > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://support.github.com?tags=dotcom-footer\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(3) > ul > li:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/sitemap\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;sitemap&quot;...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(3) > ul > li:nth-child(7) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/about\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;about&quot;,&qu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/why-github\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;why_github...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/customer-stories?type=enterprise\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.blog\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;bl...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.careers\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/about/diversity\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;inclu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://github.com/partners\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(7) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://socialimpact.github.com\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&qu...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(8) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"https://thegithubshop.com\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&q...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(9) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"Primer_Brand__Link-module__Link___lF11y Primer_Brand__Link-module__Link--default___VRVW0\" href=\"/git-guides\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;what_is_gi...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(2) > div > div > nav:nth-child(4) > ul > li:nth-child(10) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://docs.github.com/site-policy/github-terms/github-terms-of-service\" class=\"legalLink__Qn3hUp\">Terms</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > nav > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" class=\"legalLink__Qn3hUp\">Privacy</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > nav > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button type=\"button\" class=\"legalLink__Qn3hUp\" data-action=\"click:cookie-consent-link#showConsentManagement\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;cookies&quot;,&quot...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > nav > ul > li:nth-child(4) > cookie-consent-link > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button type=\"button\" class=\"legalLink__Qn3hUp\" data-action=\"click:cookie-consent-link#showConsentManagement\" data-analytics-event=\"{&quot;location&quot;:&quot;footer&quot;,&quot;tag&quot;:&quot;link&quot;,&quot;action&quot;:&quot;dont_share_info&quo...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > nav > ul > li:nth-child(5) > cookie-consent-link > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://www.linkedin.com/company/github\" class=\"iconLink__TFAvFj\" data-analytics-event=\"{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to Linkedin&quot;,&quot;label&quot;:&quot;text:linkedin&quot;}\"><svg xmlns=\"http://w...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<span class=\"visually-hidden\">GitHub on LinkedIn</span>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(1) > a > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://www.instagram.com/github\" class=\"iconLink__TFAvFj\" data-analytics-event=\"{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to Instagram&quot;,&quot;label&quot;:&quot;text:instagram&quot;}\"><svg xmlns=\"http://www.w3...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<span class=\"visually-hidden\">GitHub on Instagram</span>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(2) > a > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://www.youtube.com/github\" class=\"iconLink__TFAvFj\" data-analytics-event=\"{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to YouTube&quot;,&quot;label&quot;:&quot;text:youtube&quot;}\"><svg xmlns=\"http://www.w3.org/2...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<span class=\"visually-hidden\">GitHub on YouTube</span>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(3) > a > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://x.com/github\" class=\"iconLink__TFAvFj\" data-analytics-event=\"{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to X&quot;,&quot;label&quot;:&quot;text:x&quot;}\"><svg xmlns=\"http://www.w3.org/2...</a>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<span class=\"visually-hidden\">GitHub on X</span>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(4) > a > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://www.tiktok.com/@github\" class=\"iconLink__TFAvFj\" data-analytics-event=\"{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to tiktok&quot;,&quot;label&quot;:&quot;text:tiktok&quot;}\"><svg xmlns=\"http://www.w3.org/2.....",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<span class=\"visually-hidden\">GitHub on TikTok</span>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(5) > a > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://www.twitch.tv/github\" class=\"iconLink__TFAvFj\" data-analytics-event=\"{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to Twitch&quot;,&quot;label&quot;:&quot;text:twitch&quot;}\"><svg xmlns=\"http://www.w3.org/2...<...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<span class=\"visually-hidden\">GitHub on Twitch</span>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(6) > a > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"https://github.com/github\" class=\"iconLink__TFAvFj\" data-analytics-event=\"{&quot;category&quot;:&quot;Footer&quot;,&quot;action&quot;:&quot;go to github's org&quot;,&quot;label&quot;:&quot;text:github&quot;}\"><svg xmlns=\"http://www.w3.org/2....",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(7) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<span class=\"visually-hidden\">GitHub’s organization on GitHub</span>",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(6) > react-partial > div > div > footer > div:nth-child(3) > div > div > nav > ul > li:nth-child(7) > a > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button class=\"Primer_Brand__Button-module__Button___scH9Z Primer_Brand__Button-module__Button--secondary___gHnw_ Primer_Brand__Button-module__Button--size-small___zQrEw Primer_Brand__ActionMenu-module__ActionMenu__button___vFLAF Primer_Brand__Action...",
+   "selector": "#_R_ad_-button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Alpha",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text or background contains transparency. Ensure the contrast ratio between the text and background are at least 4.5:1.",
+   "context": "<span class=\"triggerLabel__F6_qO9\">English</span>",
+   "selector": "#_R_ad_-button > span:nth-child(1) > span > span > span > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_10.C32,C31,C33,C38,SCR34,G206",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element has \"position: fixed\". This may require scrolling in two dimensions, which is considered a failure of this Success Criterion.",
+   "context": "<ghcc-consent id=\"ghcc\" class=\"position-fixed bottom-0 left-0\" style=\"z-index: 999999\" data-locale=\"en\" data-initial-cookie-consent-allowed=\"\" data-cookie-consent-required=\"false\" data-catalyst=\"\"></ghcc-consent>",
+   "selector": "#ghcc",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<button type=\"button\" class=\"flash-close js-ajax-error-dismiss\" aria-label=\"Dismiss error\">\n      <svg aria-hidden=\"true\" ...</button>",
+   "selector": "#ajax-error-message > button",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_2.G57",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the content is ordered in a meaningful sequence when linearised, such as when style sheets are disabled.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_3.G96",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Where instructions are provided for understanding the content, do not rely on sensory characteristics alone (such as shape, size or location) to describe objects.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_4.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that content does not restrict its view and operation to a single display orientation, such as portrait or landscape, unless a specific display orientation is essential.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_1.G14,G182",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that any information conveyed using colour alone is also available in text, or through other visual cues.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Abs",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element is absolutely positioned and the background color can not be determined. Ensure the contrast ratio between the text and all covered parts of the background are at least 4.5:1.",
+   "context": "<span class=\"Primer_Brand__Text-module__Text___XeGJJ Primer_Brand__Text-module__Text-font--monospace___QXHDQ Primer_Brand__Text-module__Text--muted___rE6mh Primer_Brand__Text-module__Text--100___B2ueX Primer_Brand__Text-module__Text--weight-medium___...",
+   "selector": "html > body > div:nth-child(1) > div:nth-child(5) > main > react-app > div > div > div > div > div > div:nth-child(9) > div:nth-child(1) > div > div > div > section > div > div:nth-child(1) > section > div > div > div > span > span > span > span:nth-child(2) > span:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_4.G142",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that text can be resized without assistive technology up to 200 percent without loss of content or functionality.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_5.G140,C22,C30.AALevel",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If the technologies being used can achieve the visual presentation, check that text is used to convey information rather than images of text, except when the image of text is essential to the information being conveyed, or can be visually customised to the user's requirements.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_10.C32,C31,C33,C38,SCR34,G206",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that content can be presented without loss of information or functionality, and without requiring scrolling in two dimensions for:     Vertical scrolling content at a width equivalent to 320 CSS pixels;     Horizontal scrolling content at a height equivalent to 256 CSS pixels;     Except for parts of the content which require two-dimensional layout for usage or meaning.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_11.G195,G207,G18,G145,G174,F78",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the visual presentation of the following have a contrast ratio of at least 3:1 against adjacent color(s):     User Interface Components: Visual information required to identify user interface components and states, except for inactive components or where the appearance of the component is determined by the user agent and not modified by the author;     Graphical Objects: Parts of graphics required to understand the content, except when a particular presentation of graphics is essential to the information being conveyed.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_12.C36,C35",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that no loss of content or functionality occurs by setting all of the following and by changing no other style property:              Line height (line spacing) to at least 1.5 times the font size;         Spacing following paragraphs to at least 2 times the font size;         Letter spacing (tracking) to at least 0.12 times the font size;         Word spacing to at least 0.16 times the font size.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_13.F95",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that where receiving and then removing pointer hover or keyboard focus triggers additional content to become visible and then hidden, the following are true:              Dismissable: A mechanism is available to dismiss the additional content without moving pointer hover or keyboard focus, unless the additional content communicates an input error or does not obscure or replace other content;         Hoverable: If pointer hover can trigger the additional content, then the pointer can be moved over the additional content without the additional content disappearing;         Persistent: The additional content remains visible until the hover or focus trigger is removed, the user dismisses it, or its information is no longer valid.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_4.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that if a keyboard shortcut is implemented in content using only letter (including upper- and lower-case letters), punctuation, number, or symbol characters, then at least one of the following is true:              Turn off: A mechanism is available to turn the shortcut off;         Remap: A mechanism is available to remap the shortcut to use one or more non-printable keyboard characters (e.g. Ctrl, Alt, etc);         Active only on focus: The keyboard shortcut for a user interface component is only active when that component has focus.     ",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_2.2_2_2.SCR33,SCR22,G187,G152,G186,G191",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If any part of the content moves, scrolls or blinks for more than 5 seconds, or auto-updates, check that there is a mechanism available to pause, stop, or hide the content.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_3.2_3_1.G19,G176",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that no component of the content flashes more than three times in any 1-second period, or that the size of any flashing area is sufficiently small.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.G1,G123,G124,H69",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that any common navigation elements can be bypassed; for instance, by use of skip links, header elements, or ARIA landmark roles.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_5.G125,G64,G63,G161,G126,G185",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this Web page is not part of a linear process, check that there is more than one way of locating this Web page within a set of Web pages.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_6.G130,G131",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that headings and labels describe topic or purpose.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_7.G149,G165,G195,C15,SCR31",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that there is at least one mode of operation where the keyboard focus indicator can be visually located on user interface controls.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_1.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that all functionality that uses multipoint or path-based gestures for operation can be operated with a single pointer without a path-based gesture, unless a multipoint or path-based gesture is essential.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_2.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that for functionality that can be operated using a single pointer, at least one of the following is true:         No Down-Event: The down-event of the pointer is not used to execute any part of the function;         Abort or Undo: Completion of the function is on the up-event, and a mechanism is available to abort the function before completion or to undo the function after completion;         Up Reversal: The up-event reverses any outcome of the preceding down-event;         Essential: Completing the function on the down-event is essential.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_3.F96",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that for user interface components with labels that include text or images of text, the name contains the text that is presented visually.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_4.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that functionality that can be operated by device motion or user motion can also be operated by user interface components and responding to the motion can be disabled to prevent accidental actuation, except when:              Supported Interface: The motion is used to operate functionality through an accessibility supported interface;         Essential: The motion is essential for the function and doing so would invalidate the activity.     ",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_1.3_1_2.H58",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that any change in language is marked using the lang and/or xml:lang attribute on an element, as appropriate.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_3.G61",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that navigational mechanisms that are repeated on multiple Web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_4.G197",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that components that have the same functionality within this Web page are identified consistently in the set of Web pages to which it belongs.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_3.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that status messages can be programmatically determined through role or properties such that they can be presented to the user by assistive technologies without receiving focus.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  }
+ ]
+}

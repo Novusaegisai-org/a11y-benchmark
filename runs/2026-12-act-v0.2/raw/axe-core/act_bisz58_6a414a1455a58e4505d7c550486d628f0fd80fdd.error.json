@@ -1,0 +1,20 @@
+{
+ "case": {
+  "id": "act:bisz58:6a414a1455a58e4505d7c550486d628f0fd80fdd",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/bisz58/6a414a1455a58e4505d7c550486d628f0fd80fdd.html",
+  "criteria": [
+   "2.2.4",
+   "3.2.5"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "bisz58",
+   "title": "Meta element has no refresh delay (no exception): Passed Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bisz58/6a414a1455a58e4505d7c550486d628f0fd80fdd.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+}

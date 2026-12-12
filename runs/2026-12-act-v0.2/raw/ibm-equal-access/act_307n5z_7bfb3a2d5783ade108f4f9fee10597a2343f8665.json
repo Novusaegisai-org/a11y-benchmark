@@ -1,0 +1,185 @@
+{
+ "case": {
+  "id": "act:307n5z:7bfb3a2d5783ade108f4f9fee10597a2343f8665",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/307n5z/7bfb3a2d5783ade108f4f9fee10597a2343f8665.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "307n5z",
+   "title": "Element with presentational children has no focusable content: Failed Example 4",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/307n5z/7bfb3a2d5783ade108f4f9fee10597a2343f8665.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 50,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/ul[1]",
+    "aria": "/document[1]/tablist[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<ul role=\"tablist\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_keyboard_handler_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/ul[1]",
+    "aria": "/document[1]/tablist[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_keyboard_access",
+   "message": "Verify the <ul> element with \"tablist\" role has keyboard access",
+   "messageArgs": [
+    "ul",
+    "tablist"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<ul role=\"tablist\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_child_tabbable",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/ul[1]",
+    "aria": "/document[1]/tablist[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "fail_missing_child",
+   "message": "None of the descendent elements with \"tab\" role is tabbable",
+   "messageArgs": [
+    "li",
+    "tab"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 16,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<ul role=\"tablist\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_descendant_valid",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/ul[1]/li[1]",
+    "aria": "/document[1]/tablist[1]/tab[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_child_implicit_role",
+   "message": "The element with role \"tab\" contains descendants with implicit roles \"link\" which are ignored by browsers",
+   "messageArgs": [
+    "tab",
+    "link"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 48,
+    "top": 16,
+    "height": 18,
+    "width": 1224
+   },
+   "snippet": "<li role=\"tab\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

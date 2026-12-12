@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.3.2-whitespace-columns-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.3.2-whitespace-columns-pass.html",
+  "criteria": [
+   "1.3.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Opening hours",
+   "origin": "seeded/cases.json v0.2: Correct twin: two real lists laid out side by side with CSS."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

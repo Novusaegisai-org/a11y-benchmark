@@ -1,0 +1,43 @@
+{
+ "case": {
+  "id": "act:c4a8a4:85469fd266d3e8706f551dcd65261709311123d0",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/c4a8a4/85469fd266d3e8706f551dcd65261709311123d0.svg",
+  "criteria": [
+   "2.4.2"
+  ],
+  "expected": "inapplicable",
+  "source": {
+   "ruleId": "c4a8a4",
+   "title": "HTML page title is descriptive: Inapplicable Example 1",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/c4a8a4/85469fd266d3e8706f551dcd65261709311123d0.svg"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      "title"
+     ]
+    ]
+   }
+  ]
+ }
+}

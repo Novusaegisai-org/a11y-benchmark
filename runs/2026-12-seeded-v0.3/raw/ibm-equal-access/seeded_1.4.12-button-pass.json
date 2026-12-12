@@ -1,0 +1,123 @@
+{
+ "case": {
+  "id": "seeded_1.4.12-button-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.12-button-pass.html",
+  "criteria": [
+   "1.4.12"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Subscribe",
+   "origin": "seeded/cases.json v0.2: Correct twin: the button sizes to its label."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[1]/input[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[1]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 66,
+    "top": 104,
+    "height": 25,
+    "width": 187
+   },
+   "snippet": "<input autocomplete=\"off\" type=\"email\" id=\"e\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/form[1]/p[2]/button[1]",
+    "aria": "/document[1]/main[1]/form[1]/paragraph[2]/button[1]"
+   },
+   "ruleTime": 2,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 145,
+    "height": 35,
+    "width": 125
+   },
+   "snippet": "<button data-bench-textbox=\"\" class=\"go\" type=\"submit\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

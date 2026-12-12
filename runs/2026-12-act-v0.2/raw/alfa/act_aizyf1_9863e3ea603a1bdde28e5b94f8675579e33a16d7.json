@@ -1,0 +1,32 @@
+{
+ "case": {
+  "id": "act:aizyf1:9863e3ea603a1bdde28e5b94f8675579e33a16d7",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/aizyf1/9863e3ea603a1bdde28e5b94f8675579e33a16d7.html",
+  "criteria": [
+   "2.4.9"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "aizyf1",
+   "title": "Link is descriptive: Passed Example 2",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/aizyf1/9863e3ea603a1bdde28e5b94f8675579e33a16d7.html"
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r59",
+   "criteria": []
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  }
+ ]
+}

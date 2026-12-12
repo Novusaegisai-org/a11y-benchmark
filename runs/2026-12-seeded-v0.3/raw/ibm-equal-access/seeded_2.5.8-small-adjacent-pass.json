@@ -1,0 +1,227 @@
+{
+ "case": {
+  "id": "seeded_2.5.8-small-adjacent-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.5.8-small-adjacent-pass.html",
+  "criteria": [
+   "2.5.8"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Text formatting",
+   "origin": "seeded/cases.json v0.2: Correct twin: the buttons are 24 by 24."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[1]",
+    "aria": "/document[1]/main[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 143,
+    "height": 24,
+    "width": 24
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Bold\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[1]",
+    "aria": "/document[1]/main[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 16,
+    "top": 143,
+    "height": 24,
+    "width": 24
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Bold\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[2]",
+    "aria": "/document[1]/main[1]/button[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 40,
+    "top": 143,
+    "height": 24,
+    "width": 24
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Italic\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[2]",
+    "aria": "/document[1]/main[1]/button[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 40,
+    "top": 143,
+    "height": 24,
+    "width": 24
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Italic\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[3]",
+    "aria": "/document[1]/main[1]/button[3]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 64,
+    "top": 143,
+    "height": 24,
+    "width": 24
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Underline\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/main[1]/div[1]/button[3]",
+    "aria": "/document[1]/main[1]/button[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 64,
+    "top": 143,
+    "height": 24,
+    "width": 24
+   },
+   "snippet": "<button data-bench-target=\"\" class=\"t\" aria-label=\"Underline\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

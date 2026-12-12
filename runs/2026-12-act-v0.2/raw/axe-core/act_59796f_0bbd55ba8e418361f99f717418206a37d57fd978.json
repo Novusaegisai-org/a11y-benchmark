@@ -1,0 +1,90 @@
+{
+ "case": {
+  "id": "act:59796f:0bbd55ba8e418361f99f717418206a37d57fd978",
+  "layer": "act",
+  "url": "http://127.0.0.1:41551/WAI/content-assets/wcag-act-rules/testcases/59796f/0bbd55ba8e418361f99f717418206a37d57fd978.html",
+  "criteria": [
+   "1.1.1",
+   "4.1.2"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "59796f",
+   "title": "Image button has non-empty accessible name: Failed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/59796f/0bbd55ba8e418361f99f717418206a37d57fd978.html"
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "input-image-alt",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag111",
+     "wcag412",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT7.a",
+     "EN-301-549",
+     "EN-9.1.1.1",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-1.1.3"
+    ],
+    "targets": [
+     [
+      "input"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "aria-valid-attr-value",
+    "tags": [
+     "cat.aria",
+     "wcag2a",
+     "wcag412",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-7.1.1"
+    ],
+    "targets": [
+     [
+      "input"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "case": {
+  "id": "act:4b1c6c:21d4d4b931e9f06b5c4a008cb1989aa195c107b6",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/21d4d4b931e9f06b5c4a008cb1989aa195c107b6.html",
+  "criteria": [
+   "4.1.2"
+  ],
+  "expected": "passed",
+  "source": {
+   "ruleId": "4b1c6c",
+   "title": "Iframe elements with identical accessible names have equivalent purpose: Passed Example 10",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/4b1c6c/21d4d4b931e9f06b5c4a008cb1989aa195c107b6.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 174,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_lang_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": {
+    "ownerElement": "ref: <Node>"
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[1]/html[1]",
+    "aria": "/document[1]/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Fail_3",
+   "message": "Page detected as HTML, but does not have a 'lang' attribute",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 94,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": {
+    "ownerElement": "ref: <Node>"
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[1]/html[1]",
+    "aria": "/document[1]/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 94,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "frame_src_valid",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[2]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify <frame> content is accessible",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 316,
+    "top": 8,
+    "height": 154,
+    "width": 304
+   },
+   "snippet": "<iframe srcdoc=\"<iframe id='nested' title='List of Contributors' src='/WAI/content-assets/wcag-act-rules/test-assets/iframe-unique-name-4b1c6c/page-one.html'> </iframe>\" id=\"container\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "frame_title_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[2]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Inline frame does not have a 'title' attribute",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 316,
+    "top": 8,
+    "height": 154,
+    "width": 304
+   },
+   "snippet": "<iframe srcdoc=\"<iframe id='nested' title='List of Contributors' src='/WAI/content-assets/wcag-act-rules/test-assets/iframe-unique-name-4b1c6c/page-one.html'> </iframe>\" id=\"container\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_lang_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": {
+    "ownerElement": "ref: <Node>"
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[2]/html[1]",
+    "aria": "/document[1]/document[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_3",
+   "message": "Page detected as HTML, but does not have a 'lang' attribute",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 174,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": {
+    "ownerElement": "ref: <Node>"
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[2]/html[1]",
+    "aria": "/document[1]/document[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 174,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_lang_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": {
+    "ownerElement": {}
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[2]/html[1]/body[1]/iframe[1]/html[1]",
+    "aria": "/document[1]/document[2]/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_3",
+   "message": "Page detected as HTML, but does not have a 'lang' attribute",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 94,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": {
+    "ownerElement": {}
+   },
+   "path": {
+    "dom": "/html[1]/body[1]/iframe[2]/html[1]/body[1]/iframe[1]/html[1]",
+    "aria": "/document[1]/document[2]/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 94,
+    "width": 300
+   },
+   "snippet": "<html>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

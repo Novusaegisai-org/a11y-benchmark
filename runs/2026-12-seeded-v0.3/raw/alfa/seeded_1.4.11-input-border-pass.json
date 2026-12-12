@@ -1,0 +1,52 @@
+{
+ "case": {
+  "id": "seeded_1.4.11-input-border-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.11-input-border-pass.html",
+  "criteria": [
+   "1.4.11"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Newsletter",
+   "origin": "seeded/cases.json v0.2: Correct twin: the same unlabelled input with a #767676 border, 4.5:1, the W3C's passing example."
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": [
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+   "criteria": [
+    "2.5.5"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+   "criteria": [
+    "1.4.8"
+   ]
+  },
+  {
+   "outcome": "failed",
+   "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+   "criteria": []
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.11-checkbox-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.11-checkbox-pass.html",
+  "criteria": [
+   "1.4.11"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Terms",
+   "origin": "seeded/cases.json v0.2: Correct twin: the border is #6b6b6b, 5.3:1."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

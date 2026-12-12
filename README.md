@@ -181,6 +181,34 @@ button or the truncated text; it does not examine 1.3.2; and on focus order it a
 confirm both positive-tabindex pages and misses the grid-placement page. The next release will show
 whether these are fixed.
 
+### Aequivia 0.6.0: 2026-12-act-v0.2 and 2026-12-seeded-v0.3
+
+**[Layer 1 table](runs/2026-12-act-v0.2/table.md)** · **[Layer 2 table](runs/2026-12-seeded-v0.3/table.md)**
+
+Aequivia 0.6.0 (13 December 2026) changes the checks layer 2 found missing in 0.5.0 (above), and
+these two releases measure it on the same cases. Only Aequivia was run again: the other four tools
+are at the same versions, so their raw outputs are carried over unchanged from the previous
+release, and `meta.json` says so (`carried`). Every number is rescored from the raw outputs.
+
+- **Layer 1 (W3C ACT):** every Aequivia number is the same as 0.5.0. None of the changes touches a
+  criterion the ACT cases score.
+- **Layer 2 (seeded pages):**
+
+| Criterion | 0.5.0 | 0.6.0 |
+|---|---|---|
+| 1.3.2 Meaningful Sequence | not examined | all 4 failing pages flagged for a person to review; no passing page flagged |
+| 1.4.10 Reflow | 1 of 3 failing pages found | all 3 flagged for review; no passing page flagged |
+| 1.4.11 Non-text Contrast | 2 of 3 found | 3 of 3 found; no false positive |
+| 1.4.12 Text Spacing | 1 of 3 found | all 3 flagged for review; no passing page flagged |
+| 2.4.3 Focus Order | none found | all 3 flagged for review; no passing page flagged |
+
+Read the table with this in mind: a case where a tool asks a person to review is counted as
+**review**, never as a true positive, so Aequivia 0.6.0's reflow row reads "TPR n/a (review 3)"
+although it flags every failing page and no passing one. That is deliberate. In 0.5.0, Aequivia
+reported some of these checks as determined failures when its own definitions say a person must
+confirm them; 0.6.0 reports them as what they are, and this benchmark does not give a request for
+review the credit of an answer. Every tool is held to the same rule.
+
 ## Status
 
 Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) v0.2 is published; consistent navigation (3.2.3, 3.2.4) and journeys come next. Layer 3 (expert labels) waits

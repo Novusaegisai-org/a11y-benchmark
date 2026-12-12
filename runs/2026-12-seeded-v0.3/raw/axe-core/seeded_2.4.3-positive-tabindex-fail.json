@@ -1,0 +1,46 @@
+{
+ "case": {
+  "id": "seeded_2.4.3-positive-tabindex-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/2.4.3-positive-tabindex-fail.html",
+  "criteria": [
+   "2.4.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Delivery address",
+   "origin": "seeded/cases.json v0.2: Positive tabindex values send focus to Street, Postcode, Town, then Full name: an order that does not follow the form (failure technique F44)."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "tabindex",
+    "tags": [
+     "cat.keyboard",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "#name"
+     ],
+     [
+      "#street"
+     ],
+     [
+      "#city"
+     ],
+     [
+      "#postcode"
+     ],
+     [
+      "button"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

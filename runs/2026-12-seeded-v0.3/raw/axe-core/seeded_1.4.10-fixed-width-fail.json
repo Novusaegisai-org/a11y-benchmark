@@ -1,0 +1,21 @@
+{
+ "case": {
+  "id": "seeded_1.4.10-fixed-width-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:33095/1.4.10-fixed-width-fail.html",
+  "criteria": [
+   "1.4.10"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Library opening",
+   "origin": "seeded/cases.json v0.2: The article has a fixed width of 900px, so at 320 CSS pixels wide (400% zoom) the text needs scrolling in two directions."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [],
+  "incomplete": []
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "case": {
+  "id": "act:aizyf1:e6a7c924092d2351c3a5b4361ccde7917ad23c66",
+  "layer": "act",
+  "url": "http://127.0.0.1:34507/WAI/content-assets/wcag-act-rules/testcases/aizyf1/e6a7c924092d2351c3a5b4361ccde7917ad23c66.html",
+  "criteria": [
+   "2.4.9"
+  ],
+  "expected": "failed",
+  "source": {
+   "ruleId": "aizyf1",
+   "title": "Link is descriptive: Failed Example 3",
+   "origin": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/aizyf1/e6a7c924092d2351c3a5b4361ccde7917ad23c66.html"
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/svg[1]/a[1]",
+    "aria": "/document[1]/graphics-document[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 28,
+    "top": 14,
+    "height": 17,
+    "width": 20
+   },
+   "snippet": "<a href=\"#main\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}
