@@ -1,0 +1,1917 @@
+{
+ "page": "after/tickets.html",
+ "tool": "pa11y",
+ "version": "10.0.0",
+ "output": [
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_2.H25.2",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the title element describes the document.",
+   "context": "<title>Citylights Tickets [Accessible ...</title>",
+   "selector": "html > head > title",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"#page\">Skip to accessible demo page</a>",
+   "selector": "#skipnav > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<p id=\"logos\"><a href=\"http://www.w3.org/\" ti...</p>",
+   "selector": "#logos",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81,H33",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context, or its title attribute, identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/\" title=\"W3C Home\"><img alt=\"W3C logo\" src=\"../img...</a>",
+   "selector": "#logos > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\">",
+   "selector": "#logos > a:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\">",
+   "selector": "#logos > a:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81,H33",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context, or its title attribute, identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/\" title=\"WAI Home\"><img alt=\"Web Accessibility Ini...</a>",
+   "selector": "#logos > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\">",
+   "selector": "#logos > a:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\">",
+   "selector": "#logos > a:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../Overview.html\">Overview</a>",
+   "selector": "#mnav > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"home.html\">Home</a>",
+   "selector": "#mnav > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"news.html\">News</a>",
+   "selector": "#mnav > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../before/tickets.html\" class=\"page\"><span class=\"hidden\">Inaccessib...</a>",
+   "selector": "#mnav > ul > li:nth-child(4) > div > ul > li:nth-child(1) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../before/reports/tickets.html\" class=\"report\"><span class=\"hidden\">Inaccessib...</a>",
+   "selector": "#mnav > ul > li:nth-child(4) > div > ul > li:nth-child(1) > a:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<a class=\"page current\"><span class=\"hidden\">Accessible...</a>",
+   "selector": "#mnav > ul > li:nth-child(4) > div > ul > li:nth-child(2) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.Placeholder",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Anchor element found with link content, but no href, ID or name attribute has been supplied.",
+   "context": "<a class=\"page current\"><span class=\"hidden\">Accessible...</a>",
+   "selector": "#mnav > ul > li:nth-child(4) > div > ul > li:nth-child(2) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"page current\"><span class=\"hidden\">Accessible...</a>",
+   "selector": "#mnav > ul > li:nth-child(4) > div > ul > li:nth-child(2) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"./reports/tickets.html\" class=\"report\"><span class=\"hidden\">Accessible...</a>",
+   "selector": "#mnav > ul > li:nth-child(4) > div > ul > li:nth-child(2) > a:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<a href=\"./annotated/tickets.html\" class=\"annotoggle\">Show <br>Annotations</a>",
+   "selector": "#mnav > ul > li:nth-child(4) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"./annotated/tickets.html\" class=\"annotoggle\">Show <br>Annotations</a>",
+   "selector": "#mnav > ul > li:nth-child(4) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"survey.html\">Survey</a>",
+   "selector": "#mnav > ul > li:nth-child(5) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"template.html\">Template</a>",
+   "selector": "#mnav > ul > li:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"#content\">Skip to content (within demo pa...</a>",
+   "selector": "#border_r > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"#navtarget\">Skip to navigation (within demo...</a>",
+   "selector": "#border_r > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"home.html\"><img src=\"./img/toplogo.png\" al...</a>",
+   "selector": "#header > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img src=\"./img/toplogo.png\" alt=\"Citylights: your access to the city.\">",
+   "selector": "#header > a > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/toplogo.png\" alt=\"Citylights: your access to the city.\">",
+   "selector": "#header > a > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img src=\"./img/weather.png\" alt=\"Sunny Spells\">",
+   "selector": "#header > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/weather.png\" alt=\"Sunny Spells\">",
+   "selector": "#header > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_1.G83,G84,G85",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If an input error is automatically detected in this form, check that the item(s) in error are identified and the error(s) are described to the user in text.",
+   "context": "<form action=\"../offsite.html\" method=\"post\" onsubmit=\"if(qkmenu.value=='0'){return false;}\">\n              <div>\n          ...</form>",
+   "selector": "#header > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_2.G131,G89,G184,H90",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that descriptive labels or instructions (including for required fields) are provided for user input in this form.",
+   "context": "<form action=\"../offsite.html\" method=\"post\" onsubmit=\"if(qkmenu.value=='0'){return false;}\">\n              <div>\n          ...</form>",
+   "selector": "#header > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_3.G177",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that this form provides suggested corrections to errors in user input, unless it would jeopardize the security or purpose of the content.",
+   "context": "<form action=\"../offsite.html\" method=\"post\" onsubmit=\"if(qkmenu.value=='0'){return false;}\">\n              <div>\n          ...</form>",
+   "selector": "#header > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_4.G98,G99,G155,G164,G168.LegalForms",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this form would bind a user to a financial or legal commitment, modify/delete user-controllable data, or submit test responses, ensure that submissions are either reversible, checked for input errors, and/or confirmed by the user.",
+   "context": "<form action=\"../offsite.html\" method=\"post\" onsubmit=\"if(qkmenu.value=='0'){return false;}\">\n              <div>\n          ...</form>",
+   "selector": "#header > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Value",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This select element does not have a value available to an accessibility API.",
+   "context": "<select name=\"qkemnu\" id=\"qkmenu\">\n                  <option valu...</select>",
+   "selector": "#qkmenu",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H85.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this selection list contains groups of related options, they should be grouped with optgroup.",
+   "context": "<select name=\"qkemnu\" id=\"qkmenu\">\n                  <option valu...</select>",
+   "selector": "#qkmenu",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<select name=\"qkemnu\" id=\"qkmenu\">\n                  <option valu...</select>",
+   "selector": "#qkmenu",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This element does not have an autocomplete attribute. If this field collects information about the user, consider adding one to comply with this Success Criterion.",
+   "context": "<select name=\"qkemnu\" id=\"qkmenu\">\n                  <option valu...</select>",
+   "selector": "#qkmenu",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<select name=\"qkemnu\" id=\"qkmenu\">\n                  <option valu...</select>",
+   "selector": "#qkmenu",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"submit\" value=\"Go\">",
+   "selector": "#header > form > div > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"submit\" value=\"Go\">",
+   "selector": "#header > form > div > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<a href=\"home.html\">Home</a>",
+   "selector": "#nav > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"home.html\">Home</a>",
+   "selector": "#nav > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<a href=\"news.html\">News</a>",
+   "selector": "#nav > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"news.html\">News</a>",
+   "selector": "#nav > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<a>Tickets</a>",
+   "selector": "#nav > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.Placeholder",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Anchor element found with link content, but no href, ID or name attribute has been supplied.",
+   "context": "<a>Tickets</a>",
+   "selector": "#nav > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a>Tickets</a>",
+   "selector": "#nav > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<a href=\"survey.html\">Survey</a>",
+   "selector": "#nav > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"survey.html\">Survey</a>",
+   "selector": "#nav > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 3:1.",
+   "context": "<h1>Citylights Ticket Offers</h1>",
+   "selector": "#content > h1",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<p>Citylights in partnership with ...</p>",
+   "selector": "#sffloat1 > p:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<strong><span lang=\"fr\">Les Garçons</sp...</strong>",
+   "selector": "#sffloat1 > p:nth-child(1) > em > strong",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<span lang=\"fr\">Les Garçons</span>",
+   "selector": "#sffloat1 > p:nth-child(1) > em > strong > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<p>These <strong>special deals</st...</p>",
+   "selector": "#sffloat1 > p:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<strong>special deals</strong>",
+   "selector": "#sffloat1 > p:nth-child(2) > strong",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table id=\"sfdatetable\">\n                     <caption>...</table>",
+   "selector": "#sfdatetable",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H73.3.NoSummary",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using the summary attribute of the table element to give an overview of this table.",
+   "context": "<table id=\"sfdatetable\">\n                     <caption>...</table>",
+   "selector": "#sfdatetable",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.Check",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this table is a data table, check that the caption element accurately describes this table.",
+   "context": "<table id=\"sfdatetable\">\n                     <caption>...</table>",
+   "selector": "#sfdatetable",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<caption>Concert Dates</caption>",
+   "selector": "#sfdatetable > caption",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td>12 Feb 09</td>",
+   "selector": "#sfdatetable > tbody > tr:nth-child(2) > td:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td lang=\"fr\">Les Garçons</td>",
+   "selector": "#sfdatetable > tbody > tr:nth-child(2) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td>24 Mar 09</td>",
+   "selector": "#sfdatetable > tbody > tr:nth-child(3) > td:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td>The Obelisks</td>",
+   "selector": "#sfdatetable > tbody > tr:nth-child(3) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table width=\"100%\" class=\"sfdtable\" summary=\"Ticket prices for each concert are indicated by seat allocation; there are separate sets of ticket prices for concessions and groups of 5 or more people\">\n                <caption class...</table>",
+   "selector": "#content > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c2 c6\" but found \"c1 c2 c6\"",
+   "context": "<td headers=\"c1 c2 c6\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(2) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c3 c6\" but found \"c1 c3 c6\"",
+   "context": "<td headers=\"c1 c3 c6\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(2) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c4 c6\" but found \"c1 c4 c6\"",
+   "context": "<td headers=\"c1 c4 c6\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(2) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c5 c6\" but found \"c1 c5 c6\"",
+   "context": "<td headers=\"c1 c5 c6\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(2) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c2 c7\" but found \"c1 c2 c7\"",
+   "context": "<td headers=\"c1 c2 c7\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(3) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c3 c7\" but found \"c1 c3 c7\"",
+   "context": "<td headers=\"c1 c3 c7\">$27.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(3) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c4 c7\" but found \"c1 c4 c7\"",
+   "context": "<td headers=\"c1 c4 c7\">$30.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(3) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c5 c7\" but found \"c1 c5 c7\"",
+   "context": "<td headers=\"c1 c5 c7\">$33.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(3) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c2 c8\" but found \"c2\"",
+   "context": "<td headers=\"c2\"></td>",
+   "selector": "#content > table > tbody > tr:nth-child(4) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c3 c8\" but found \"c3\"",
+   "context": "<td headers=\"c3\"></td>",
+   "selector": "#content > table > tbody > tr:nth-child(4) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c4 c8\" but found \"c4\"",
+   "context": "<td headers=\"c4\"></td>",
+   "selector": "#content > table > tbody > tr:nth-child(4) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c5 c8\" but found \"c5\"",
+   "context": "<td headers=\"c5\"></td>",
+   "selector": "#content > table > tbody > tr:nth-child(4) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c2 c9\" but found \"c8 c2 c9\"",
+   "context": "<td headers=\"c8 c2 c9\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(5) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c3 c9\" but found \"c8 c3 c9\"",
+   "context": "<td headers=\"c8 c3 c9\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(5) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c4 c9\" but found \"c8 c4 c9\"",
+   "context": "<td headers=\"c8 c4 c9\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(5) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c5 c9\" but found \"c8 c5 c9\"",
+   "context": "<td headers=\"c8 c5 c9\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(5) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c10 c2\" but found \"c8 c2 c10\"",
+   "context": "<td headers=\"c8 c2 c10\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(6) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c10 c3\" but found \"c8 c3 c10\"",
+   "context": "<td headers=\"c8 c3 c10\">$27.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(6) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c10 c4\" but found \"c8 c4 c10\"",
+   "context": "<td headers=\"c8 c4 c10\">$30.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(6) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c10 c5\" but found \"c8 c5 c10\"",
+   "context": "<td headers=\"c8 c5 c10\">$33.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(6) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c11 c2\" but found \"c2\"",
+   "context": "<td headers=\"c2\"></td>",
+   "selector": "#content > table > tbody > tr:nth-child(7) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c11 c3\" but found \"c3\"",
+   "context": "<td headers=\"c3\"></td>",
+   "selector": "#content > table > tbody > tr:nth-child(7) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c11 c4\" but found \"c4\"",
+   "context": "<td headers=\"c4\"></td>",
+   "selector": "#content > table > tbody > tr:nth-child(7) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c11 c5\" but found \"c5\"",
+   "context": "<td headers=\"c5\"></td>",
+   "selector": "#content > table > tbody > tr:nth-child(7) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c12 c2\" but found \"c11 c2 c12\"",
+   "context": "<td headers=\"c11 c2 c12\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(8) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c12 c3\" but found \"c11 c3 c12\"",
+   "context": "<td headers=\"c11 c3 c12\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(8) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c12 c4\" but found \"c11 c4 c12\"",
+   "context": "<td headers=\"c11 c4 c12\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(8) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c12 c5\" but found \"c11 c5 c12\"",
+   "context": "<td headers=\"c11 c5 c12\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(8) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c13 c2\" but found \"c11 c2 c13\"",
+   "context": "<td headers=\"c11 c2 c13\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(9) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c13 c3\" but found \"c11 c3 c13\"",
+   "context": "<td headers=\"c11 c3 c13\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(9) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c13 c4\" but found \"c11 c4 c13\"",
+   "context": "<td headers=\"c11 c4 c13\">$22.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(9) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H43.IncorrectAttr",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Incorrect headers attribute on this td element. Expected \"c13 c5\" but found \"c11 c5 c13\"",
+   "context": "<td headers=\"c11 c5 c13\">$23.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(9) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H73.3.Check",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this table is a data table, check that the summary attribute describes the table's organization or explains how to use the table.",
+   "context": "<table width=\"100%\" class=\"sfdtable\" summary=\"Ticket prices for each concert are indicated by seat allocation; there are separate sets of ticket prices for concessions and groups of 5 or more people\">\n                <caption class...</table>",
+   "selector": "#content > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.Check",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this table is a data table, check that the caption element accurately describes this table.",
+   "context": "<table width=\"100%\" class=\"sfdtable\" summary=\"Ticket prices for each concert are indicated by seat allocation; there are separate sets of ticket prices for concessions and groups of 5 or more people\">\n                <caption class...</table>",
+   "selector": "#content > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<caption class=\"head\">Ticket prices for the <span lan...</caption>",
+   "selector": "#content > table > caption",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<span lang=\"fr\">Les Garçons</span>",
+   "selector": "#content > table > caption > span",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<th id=\"c6\" headers=\"c1\" abbr=\"Obelisks\">Obelisks - Monkey, Monkey</th>",
+   "selector": "#c6",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c1 c2 c6\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(2) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c1 c3 c6\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(2) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c1 c4 c6\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(2) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c1 c5 c6\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(2) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<th id=\"c7\" headers=\"c1\" abbr=\"Garçons\" lang=\"fr\">Les Garçons de la Plage</th>",
+   "selector": "#c7",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c1 c2 c7\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(3) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c1 c3 c7\">$27.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(3) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c1 c4 c7\">$30.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(3) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c1 c5 c7\">$33.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(3) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<th id=\"c9\" headers=\"c8\" abbr=\"Obelisks\">Obelisks - Monkey, Monkey</th>",
+   "selector": "#c9",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c8 c2 c9\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(5) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c8 c3 c9\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(5) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c8 c4 c9\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(5) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c8 c5 c9\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(5) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<th id=\"c10\" headers=\"c8\" abbr=\"Garçons\" lang=\"fr\">Les Garçons de la Plage</th>",
+   "selector": "#c10",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c8 c2 c10\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(6) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c8 c3 c10\">$27.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(6) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c8 c4 c10\">$30.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(6) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c8 c5 c10\">$33.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(6) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<th id=\"c12\" headers=\"c11\" abbr=\"Obelisks\">Obelisks - Monkey, Monkey</th>",
+   "selector": "#c12",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c11 c2 c12\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(8) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c11 c3 c12\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(8) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c11 c4 c12\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(8) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c11 c5 c12\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(8) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<th id=\"c13\" headers=\"c11\" abbr=\"Garçons\" lang=\"fr\">Les Garçons de la Plage</th>",
+   "selector": "#c13",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c11 c2 c13\">$14.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(9) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c11 c3 c13\">$20.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(9) > td:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c11 c4 c13\">$22.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(9) > td:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<td headers=\"c11 c5 c13\">$23.90</td>",
+   "selector": "#content > table > tbody > tr:nth-child(9) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<h2>Citylights Terms and Conditions</h2>",
+   "selector": "#content > div:nth-child(4) > div > h2",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<li>You agree through the act of ca...</li>",
+   "selector": "#content > div:nth-child(4) > div > ol > li:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<li>Citylights shall not be liable ...</li>",
+   "selector": "#content > div:nth-child(4) > div > ol > li:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<li>Remedies: Since Citylights woul...</li>",
+   "selector": "#content > div:nth-child(4) > div > ol > li:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<p><a rel=\"Copyright\" href=\"http:/...</p>",
+   "selector": "#footer > p",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a rel=\"Copyright\" href=\"http://www.w3.org/Consortium/Legal/ipr-notice#Copyright\">Copyright</a>",
+   "selector": "#footer > p > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/\"><acronym title=\"World Wide Web ...</a>",
+   "selector": "#footer > p > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.csail.mit.edu/\"><acronym title=\"Massachusetts I...</a>",
+   "selector": "#footer > p > a:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.ercim.org/\"><acronym title=\"European Resear...</a>",
+   "selector": "#footer > p > a:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.keio.ac.jp/\">Keio</a>",
+   "selector": "#footer > p > a:nth-child(6)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<p><strong>Status:</strong> 20 Feb...</p>",
+   "selector": "#meta-footer > p:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../changelog.html\">changelog</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/People/shadi/\">Shadi Abou-Zahra</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/EO/\">Education and Outreach Working ...</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/TIES/\"><acronym title=\"Web Accessibili...</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(7)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/WAI-AGE/\"><acronym title=\"Web Accessibili...</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(8)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../acks.html\">Acknowledgements</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(10)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<p>[<a href=\"http://www.w3.org/WAI...</p>",
+   "selector": "#meta-footer > p:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/sitemap.html\" shape=\"rect\">WAI Site Map</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/sitehelp.html\" shape=\"rect\">Help with WAI Website</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/search.php\" shape=\"rect\">Search</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/contacts\" shape=\"rect\">Contacting WAI</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"mailto:wai-eo-editors@w3.org\" shape=\"rect\">wai-eo-editors@w3.org</a>",
+   "selector": "#meta-footer > p:nth-child(3) > strong > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"mailto:wai@w3.org\" shape=\"rect\">wai@w3.org</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(7)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<p><a rel=\"Copyright\" href=\"http:/...</p>",
+   "selector": "#meta-footer > div > p",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a rel=\"Copyright\" href=\"http://www.w3.org/Consortium/Legal/ipr-notice#Copyright\">Copyright</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/\"><acronym title=\"World Wide Web ...</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.csail.mit.edu/\"><acronym title=\"Massachusetts I...</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.ercim.org/\"><acronym title=\"European Resear...</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.keio.ac.jp/\">Keio</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(6)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/Consortium/Legal/ipr-notice#Legal_Disclaimer\">liability</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(7)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/Consortium/Legal/ipr-notice#W3C_Trademarks\">trademark</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(8)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a rel=\"Copyright\" href=\"http://www.w3.org/Consortium/Legal/copyright-documents\">document use</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(9)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a rel=\"Copyright\" href=\"http://www.w3.org/Consortium/Legal/copyright-software\">software licensing</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(10)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/Consortium/Legal/privacy-statement#Public\">public</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(11)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/Consortium/Legal/privacy-statement#Members\">Member</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(12)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_2.G57",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the content is ordered in a meaningful sequence when linearised, such as when style sheets are disabled.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_3.G96",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Where instructions are provided for understanding the content, do not rely on sensory characteristics alone (such as shape, size or location) to describe objects.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_4.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that content does not restrict its view and operation to a single display orientation, such as portrait or landscape, unless a specific display orientation is essential.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_1.G14,G182",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that any information conveyed using colour alone is also available in text, or through other visual cues.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_4.G142",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that text can be resized without assistive technology up to 200 percent without loss of content or functionality.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_5.G140,C22,C30.AALevel",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If the technologies being used can achieve the visual presentation, check that text is used to convey information rather than images of text, except when the image of text is essential to the information being conveyed, or can be visually customised to the user's requirements.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_10.C32,C31,C33,C38,SCR34,G206",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that content can be presented without loss of information or functionality, and without requiring scrolling in two dimensions for:     Vertical scrolling content at a width equivalent to 320 CSS pixels;     Horizontal scrolling content at a height equivalent to 256 CSS pixels;     Except for parts of the content which require two-dimensional layout for usage or meaning.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_11.G195,G207,G18,G145,G174,F78",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the visual presentation of the following have a contrast ratio of at least 3:1 against adjacent color(s):     User Interface Components: Visual information required to identify user interface components and states, except for inactive components or where the appearance of the component is determined by the user agent and not modified by the author;     Graphical Objects: Parts of graphics required to understand the content, except when a particular presentation of graphics is essential to the information being conveyed.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_12.C36,C35",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that no loss of content or functionality occurs by setting all of the following and by changing no other style property:              Line height (line spacing) to at least 1.5 times the font size;         Spacing following paragraphs to at least 2 times the font size;         Letter spacing (tracking) to at least 0.12 times the font size;         Word spacing to at least 0.16 times the font size.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_13.F95",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that where receiving and then removing pointer hover or keyboard focus triggers additional content to become visible and then hidden, the following are true:              Dismissable: A mechanism is available to dismiss the additional content without moving pointer hover or keyboard focus, unless the additional content communicates an input error or does not obscure or replace other content;         Hoverable: If pointer hover can trigger the additional content, then the pointer can be moved over the additional content without the additional content disappearing;         Persistent: The additional content remains visible until the hover or focus trigger is removed, the user dismisses it, or its information is no longer valid.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_4.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that if a keyboard shortcut is implemented in content using only letter (including upper- and lower-case letters), punctuation, number, or symbol characters, then at least one of the following is true:              Turn off: A mechanism is available to turn the shortcut off;         Remap: A mechanism is available to remap the shortcut to use one or more non-printable keyboard characters (e.g. Ctrl, Alt, etc);         Active only on focus: The keyboard shortcut for a user interface component is only active when that component has focus.     ",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_2.2_2_2.SCR33,SCR22,G187,G152,G186,G191",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If any part of the content moves, scrolls or blinks for more than 5 seconds, or auto-updates, check that there is a mechanism available to pause, stop, or hide the content.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_3.2_3_1.G19,G176",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that no component of the content flashes more than three times in any 1-second period, or that the size of any flashing area is sufficiently small.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.G1,G123,G124,H69",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that any common navigation elements can be bypassed; for instance, by use of skip links, header elements, or ARIA landmark roles.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_5.G125,G64,G63,G161,G126,G185",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this Web page is not part of a linear process, check that there is more than one way of locating this Web page within a set of Web pages.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_6.G130,G131",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that headings and labels describe topic or purpose.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_7.G149,G165,G195,C15,SCR31",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that there is at least one mode of operation where the keyboard focus indicator can be visually located on user interface controls.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_1.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that all functionality that uses multipoint or path-based gestures for operation can be operated with a single pointer without a path-based gesture, unless a multipoint or path-based gesture is essential.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_2.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that for functionality that can be operated using a single pointer, at least one of the following is true:         No Down-Event: The down-event of the pointer is not used to execute any part of the function;         Abort or Undo: Completion of the function is on the up-event, and a mechanism is available to abort the function before completion or to undo the function after completion;         Up Reversal: The up-event reverses any outcome of the preceding down-event;         Essential: Completing the function on the down-event is essential.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_3.F96",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that for user interface components with labels that include text or images of text, the name contains the text that is presented visually.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_4.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that functionality that can be operated by device motion or user motion can also be operated by user interface components and responding to the motion can be disabled to prevent accidental actuation, except when:              Supported Interface: The motion is used to operate functionality through an accessibility supported interface;         Essential: The motion is essential for the function and doing so would invalidate the activity.     ",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_1.3_1_2.H58",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that any change in language is marked using the lang and/or xml:lang attribute on an element, as appropriate.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_3.G61",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that navigational mechanisms that are repeated on multiple Web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_4.G197",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that components that have the same functionality within this Web page are identified consistently in the set of Web pages to which it belongs.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_3.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that status messages can be programmatically determined through role or properties such that they can be presented to the user by assistive technologies without receiving focus.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  }
+ ]
+}

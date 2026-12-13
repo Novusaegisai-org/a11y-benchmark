@@ -1,0 +1,277 @@
+{
+ "page": "before/template.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      "tr[height=\"25px\"]:nth-child(2) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"] > font[color=\"#41545D\"][size=\"2\"] > b"
+     ],
+     [
+      "tr[height=\"25px\"]:nth-child(7) > td[bgcolor=\"#A9B8BF\"][width=\"150px\"] > font[color=\"#41545D\"][size=\"2\"] > b"
+     ]
+    ]
+   },
+   {
+    "id": "html-has-lang",
+    "tags": [
+     "cat.language",
+     "wcag2a",
+     "wcag311",
+     "TTv5",
+     "TT11.a",
+     "EN-301-549",
+     "EN-9.3.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.3.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "image-alt",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag111",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT7.a",
+     "TT7.b",
+     "EN-301-549",
+     "EN-9.1.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-1.1.1"
+    ],
+    "targets": [
+     [
+      "img[src$=\"border_left_top.gif\"]"
+     ],
+     [
+      "img[src$=\"border_top.gif\"]"
+     ],
+     [
+      "img[src$=\"border_right_top.gif\"]"
+     ],
+     [
+      "img[src$=\"border_left.gif\"]"
+     ],
+     [
+      "img[src$=\"top_logo_next_end.gif\"]"
+     ],
+     [
+      "img[src$=\"top_weather.gif\"]"
+     ],
+     [
+      "img[src$=\"top_logo_next_start.gif\"]"
+     ],
+     [
+      "img[src$=\"mark.gif\"]"
+     ],
+     [
+      "td[colspan=\"5\"][background=\"./img/marker2_w.gif\"][width=\"780px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "td[width=\"155px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[width=\"1\"]"
+     ],
+     [
+      "img[name=\"nav_home\"]"
+     ],
+     [
+      "tr[height=\"1px\"]:nth-child(3) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[src$=\"nav_news.gif\"]"
+     ],
+     [
+      "tr[height=\"1px\"]:nth-child(5) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[name=\"nav_facts\"]"
+     ],
+     [
+      "tr[height=\"1px\"]:nth-child(7) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[src$=\"nav_survey.gif\"]"
+     ],
+     [
+      "tr[height=\"1px\"]:nth-child(9) > td[width=\"154px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "td[width=\"20px\"]:nth-child(2) > img[src$=\"blank_5x5.gif\"][height=\"5px\"][width=\"20px\"]"
+     ],
+     [
+      "td[width=\"20px\"]:nth-child(4) > img[src$=\"blank_5x5.gif\"][height=\"5px\"][width=\"20px\"]"
+     ],
+     [
+      "img[src$=\"marker2_t.gif\"][height=\"30px\"][width=\"1px\"]"
+     ],
+     [
+      "td[width=\"151px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "td[background=\"./img/marker2_w.gif\"][width=\"150px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[src$=\"border_right.gif\"]"
+     ],
+     [
+      "img[src$=\"border_bottom_left.gif\"]"
+     ],
+     [
+      "img[src$=\"border_bottom.gif\"]"
+     ],
+     [
+      "img[src$=\"border_bottom_right.gif\"]"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "link-name",
+    "tags": [
+     "cat.name-role-value",
+     "wcag2a",
+     "wcag244",
+     "wcag412",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT6.a",
+     "EN-301-549",
+     "EN-9.2.4.4",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-6.2.1"
+    ],
+    "targets": [
+     [
+      "#home > a[onfocus=\"blur();\"]"
+     ],
+     [
+      "#news > a[onfocus=\"blur();\"]"
+     ],
+     [
+      "#tickets > a[onfocus=\"blur();\"]"
+     ],
+     [
+      "#survey > a[onfocus=\"blur();\"]"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#logos"
+     ],
+     [
+      "h1"
+     ],
+     [
+      ".subline"
+     ],
+     [
+      "#mnav"
+     ],
+     [
+      "#page"
+     ],
+     [
+      "#meta-footer"
+     ]
+    ]
+   },
+   {
+    "id": "select-name",
+    "tags": [
+     "cat.forms",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.n",
+     "TTv5",
+     "TT5.c",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-11.1.1"
+    ],
+    "targets": [
+     [
+      "select"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      ".page.current"
+     ],
+     [
+      ".annotoggle"
+     ]
+    ]
+   }
+  ]
+ }
+}

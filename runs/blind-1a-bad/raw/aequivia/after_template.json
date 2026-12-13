@@ -1,0 +1,702 @@
+{
+ "page": "after/template.html",
+ "tool": "aequivia",
+ "version": "0.6.2",
+ "output": {
+  "barriers": [
+   {
+    "id": "00c87a9318eeb423",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "does a skip link exist and does it land somewhere useful?",
+    "ruleId": "landmark-one-main",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "selector": "html",
+    "html": "<html lang=\"en\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "449a46e2c6d440ce",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+    "ruleId": "region",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "selector": "#logos",
+    "html": "<p id=\"logos\"><a href=\"http://www.w3.org/\" title=\"W3C Home\"><img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\"></a><a href=\"http://www.w3.org/WAI/\" title=\"WAI Home\"><img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\"></a></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "8edd971f94d20ffe",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "selector": ".inaccessible > .report",
+    "html": "<a href=\"../before/reports/template.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "e25d3edecbd501f5",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "selector": ".accessible > .report[href$=\"template.html\"]",
+    "html": "<a href=\"./reports/template.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "f514d7f4bde88248",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 436px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "selector": "#page",
+    "html": "<div id=\"page\"> <div id=\"border_t\"></div> <div id=\"border_l\"> <div id=\"border_r\"> <p class=\"skip\" id=\"startcontent\">…</p> <ul class=\"skip\"> <li><a href=\"#content\" data-aeq-probe=\"12\">…</a></li> <li><a href=\"#navtarget\" data-aeq-probe=\"13\">…</a></li>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "9287a927c2057b05",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 280px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "selector": "#mnav > ul > li:nth-of-type(6) > div",
+    "html": "<div class=\"subnav\"><ul> <li class=\"inaccessible\"><strong>…</strong><a href=\"../before/template.html\" class=\"page\" data-aeq-probe=\"8\"><span class=\"hidden\">…</span>…</a><a href=\"../before/reports/template.html\" class=\"report\" data-aeq-probe=\"9\"><span class=\"hidden\">…</span>…</a></li> <li class=\"acces…",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "11c5d4d13da2c1bc",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   }
+  ],
+  "unresolved": [
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".page.current",
+    "html": "<a class=\"page current\"><span class=\"hidden\">…</span>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".annotoggle",
+    "html": "<a href=\"./annotated/template.html\" class=\"annotoggle\">…<br>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".home_set > a",
+    "html": "<a>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".news > a[href$=\"news.html\"]",
+    "html": "<a href=\"news.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".facts > a[href$=\"tickets.html\"]",
+    "html": "<a href=\"tickets.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".survey > a[href$=\"survey.html\"]",
+    "html": "<a href=\"survey.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#contentmain > h1",
+    "html": "<h1>…</h1>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#contentmain > p",
+    "html": "<p>…</p>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".spacebelow:nth-child(3)",
+    "html": "<p class=\"spacebelow\">…<a href=\"#\" class=\"more\">…</a></p>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".spacebelow:nth-child(3) > .more[href=\"#\"]",
+    "html": "<a href=\"#\" class=\"more\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".spacebelow:nth-child(6)",
+    "html": "<p class=\"spacebelow\">…<a href=\"#\" class=\"more\">…</a></p>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".spacebelow:nth-child(6) > .more[href=\"#\"]",
+    "html": "<a href=\"#\" class=\"more\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/template.html",
+    "journey": "page:/after/template.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   }
+  ],
+  "journeyRun": {
+   "journey": "page:/after/template.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/after/template.html",
+     "url": "http://127.0.0.1:40935/after/template.html",
+     "scanned": true,
+     "at": "2026-12-13T11:31:24.527Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.2",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/after/template.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/after/template.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/after/template.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/template.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/template.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/template.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 93.783071
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/after/template.html",
+     "ms": 16.149599000000023
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/after/template.html",
+     "ms": 2067.108623
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/after/template.html",
+     "ms": 9.090814000000137
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/after/template.html",
+     "ms": 614.670188
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/after/template.html",
+     "ms": 3527.1068410000003
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/after/template.html",
+     "ms": 5.00831400000061
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/after/template.html",
+     "ms": 4.205082000000402
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/after/template.html",
+     "ms": 3.358296999999766
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/after/template.html",
+     "ms": 118.25379500000054
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/after/template.html",
+     "ms": 118.66621599999962
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/after/template.html",
+     "ms": 8.221292000000176
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/after/template.html",
+     "ms": 5.313701000000037
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/after/template.html",
+     "ms": 18.040125000000444
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/after/template.html",
+     "ms": 2.317790999999488
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/after/template.html",
+     "ms": 3.039991999999984
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/after/template.html",
+     "ms": 1.7791239999996833
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/after/template.html",
+     "ms": 2.12792300000001
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/after/template.html",
+     "ms": 1.5182279999999082
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page:/after/template.html",
+     "ms": 1.9998210000003382
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/after/template.html",
+     "ms": 1.509450999999899
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/after/template.html",
+     "ms": 4.384263999999348
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/after/template.html",
+     "ms": 1.0562909999998737
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/after/template.html",
+     "ms": 1.5926989999998113
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/after/template.html",
+     "ms": 115.56276600000001
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/after/template.html",
+     "ms": 276.51370300000053
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/after/template.html",
+     "ms": 4.09760499999993
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/after/template.html",
+     "ms": 60.98811800000021
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/after/template.html",
+     "ms": 4.066920000000209
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/after/template.html",
+     "ms": 1.5400790000003326
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 1.2034380000004603
+    }
+   ],
+   "totalMs": 7094.274171000002,
+   "measuredSteps": 1
+  }
+ }
+}

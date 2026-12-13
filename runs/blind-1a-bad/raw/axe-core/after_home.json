@@ -1,0 +1,165 @@
+{
+ "page": "after/home.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#logos"
+     ],
+     [
+      "#meta-header > h1"
+     ],
+     [
+      ".subline"
+     ],
+     [
+      "#mnav"
+     ],
+     [
+      "#startcontent"
+     ],
+     [
+      ".skip:nth-child(2)"
+     ],
+     [
+      "#header > a"
+     ],
+     [
+      "img[src$=\"weather.png\"]"
+     ],
+     [
+      "#qklabel"
+     ],
+     [
+      "#qkmenu"
+     ],
+     [
+      "#info"
+     ],
+     [
+      "#main"
+     ],
+     [
+      "#footer"
+     ],
+     [
+      "#meta-footer"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      ".page.current"
+     ],
+     [
+      ".annotoggle"
+     ],
+     [
+      ".home_set > a"
+     ],
+     [
+      ".news > a[href$=\"news.html\"]"
+     ],
+     [
+      ".facts > a[href$=\"tickets.html\"]"
+     ],
+     [
+      ".survey > a[href$=\"survey.html\"]"
+     ],
+     [
+      "#contentmain > h1"
+     ],
+     [
+      "#contentmain > p:nth-child(2)"
+     ],
+     [
+      "h2 > a[href$=\"news.html#story1\"]"
+     ],
+     [
+      ".more[href$=\"news.html#story1\"]"
+     ],
+     [
+      "h2 > a[href$=\"news.html#story2\"]"
+     ],
+     [
+      ".more[href$=\"news.html#story2\"]"
+     ],
+     [
+      "h2 > a[href$=\"news.html#story3\"]"
+     ],
+     [
+      ".more[href$=\"news.html#story3\"]"
+     ],
+     [
+      ".header"
+     ],
+     [
+      "p:nth-child(7)"
+     ],
+     [
+      "li:nth-child(1) > a[href$=\"offsite.html\"]"
+     ],
+     [
+      "li:nth-child(2) > a[href$=\"offsite.html\"]"
+     ],
+     [
+      "p:nth-child(9) > strong"
+     ],
+     [
+      ".spacebelow:nth-child(3)"
+     ],
+     [
+      "q"
+     ],
+     [
+      ".more[href$=\"tickets.html\"]"
+     ],
+     [
+      ".spacebelow:nth-child(6)"
+     ],
+     [
+      ".more[href$=\"survey.html\"]"
+     ]
+    ]
+   }
+  ]
+ }
+}

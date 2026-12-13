@@ -1,0 +1,195 @@
+{
+ "page": "after/news.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#logos"
+     ],
+     [
+      "#meta-header > h1"
+     ],
+     [
+      ".subline"
+     ],
+     [
+      "#mnav"
+     ],
+     [
+      "#startcontent"
+     ],
+     [
+      ".skip:nth-child(2)"
+     ],
+     [
+      "#header > a[href$=\"home.html\"]"
+     ],
+     [
+      "img[src$=\"weather.png\"]"
+     ],
+     [
+      "#qklabel"
+     ],
+     [
+      "#qkmenu"
+     ],
+     [
+      "#info"
+     ],
+     [
+      "#main"
+     ],
+     [
+      "#footer"
+     ],
+     [
+      "#meta-footer"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      ".page.current"
+     ],
+     [
+      ".annotoggle"
+     ],
+     [
+      ".home > a[href$=\"home.html\"]"
+     ],
+     [
+      ".news_set > a"
+     ],
+     [
+      ".facts > a[href$=\"tickets.html\"]"
+     ],
+     [
+      ".survey > a[href$=\"survey.html\"]"
+     ],
+     [
+      "#contentmain > h1"
+     ],
+     [
+      "#story1"
+     ],
+     [
+      ".col-left > div:nth-child(1) > p"
+     ],
+     [
+      "div:nth-child(1) > p > q:nth-child(1)"
+     ],
+     [
+      "div:nth-child(1) > p > q:nth-child(2)"
+     ],
+     [
+      "div:nth-child(2) > h3"
+     ],
+     [
+      ".col-left > div:nth-child(2) > p"
+     ],
+     [
+      ".col-left > div:nth-child(2) > p > q:nth-child(1)"
+     ],
+     [
+      ".col-left > div:nth-child(2) > p > q:nth-child(2)"
+     ],
+     [
+      "q:nth-child(2) > a[href$=\"offsite.html\"]"
+     ],
+     [
+      "em"
+     ],
+     [
+      "div:nth-child(3) > h3"
+     ],
+     [
+      ".col-left > div:nth-child(3) > p"
+     ],
+     [
+      "div:nth-child(3) > p > q"
+     ],
+     [
+      ".col-left > .fullimage.box > h3"
+     ],
+     [
+      ".fullimage.box > p"
+     ],
+     [
+      "#story2"
+     ],
+     [
+      ".col-right > div:nth-child(1) > p"
+     ],
+     [
+      "div:nth-child(1) > p > a[href$=\"offsite.html\"]"
+     ],
+     [
+      "#yourshout > h2"
+     ],
+     [
+      "#yourshout > p:nth-child(2) > q"
+     ],
+     [
+      "#yourshout > p:nth-child(3) > strong"
+     ],
+     [
+      "strong > a[href$=\"offsite.html\"]"
+     ],
+     [
+      "#story3"
+     ],
+     [
+      "div:nth-child(3) > div > .fullimage.box > h3"
+     ],
+     [
+      ".col-right > div:nth-child(3) > div > p"
+     ],
+     [
+      "div:nth-child(3) > div > p > q:nth-child(1)"
+     ],
+     [
+      ".col-right > div:nth-child(3) > div > p > q:nth-child(2)"
+     ]
+    ]
+   }
+  ]
+ }
+}

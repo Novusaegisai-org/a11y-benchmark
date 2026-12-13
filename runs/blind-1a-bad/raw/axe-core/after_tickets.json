@@ -1,0 +1,252 @@
+{
+ "page": "after/tickets.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#logos"
+     ],
+     [
+      "#meta-header > h1"
+     ],
+     [
+      ".subline"
+     ],
+     [
+      "#mnav"
+     ],
+     [
+      "#startcontent"
+     ],
+     [
+      ".skip:nth-child(2)"
+     ],
+     [
+      "#header > a[href$=\"home.html\"]"
+     ],
+     [
+      "img[src$=\"weather.png\"]"
+     ],
+     [
+      "#qklabel"
+     ],
+     [
+      "#qkmenu"
+     ],
+     [
+      "#info"
+     ],
+     [
+      "#main"
+     ],
+     [
+      "#footer"
+     ],
+     [
+      "#meta-footer"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      ".page.current"
+     ],
+     [
+      ".annotoggle"
+     ],
+     [
+      ".home > a[href$=\"home.html\"]"
+     ],
+     [
+      ".news > a[href$=\"news.html\"]"
+     ],
+     [
+      ".facts_set > a"
+     ],
+     [
+      ".survey > a[href$=\"survey.html\"]"
+     ],
+     [
+      "#content > h1"
+     ],
+     [
+      "#sffloat1 > p:nth-child(1)"
+     ],
+     [
+      "em > strong"
+     ],
+     [
+      "strong > span[lang=\"fr\"]"
+     ],
+     [
+      "#sffloat1 > p:nth-child(2)"
+     ],
+     [
+      "#sffloat1 > p:nth-child(2) > strong"
+     ],
+     [
+      "#sfdatetable > caption"
+     ],
+     [
+      "tr:nth-child(2) > td:nth-child(1)"
+     ],
+     [
+      "td[lang=\"fr\"]"
+     ],
+     [
+      "tr:nth-child(3) > td:nth-child(1)"
+     ],
+     [
+      "#sfdatetable > tbody > tr:nth-child(3) > td:nth-child(2)"
+     ],
+     [
+      ".head"
+     ],
+     [
+      ".head > span[lang=\"fr\"]"
+     ],
+     [
+      "#c6"
+     ],
+     [
+      "td[headers=\"c1 c2 c6\"]"
+     ],
+     [
+      "td[headers=\"c1 c3 c6\"]"
+     ],
+     [
+      "td[headers=\"c1 c4 c6\"]"
+     ],
+     [
+      "td[headers=\"c1 c5 c6\"]"
+     ],
+     [
+      "#c7"
+     ],
+     [
+      "td[headers=\"c1 c2 c7\"]"
+     ],
+     [
+      "td[headers=\"c1 c3 c7\"]"
+     ],
+     [
+      "td[headers=\"c1 c4 c7\"]"
+     ],
+     [
+      "td[headers=\"c1 c5 c7\"]"
+     ],
+     [
+      "#c9"
+     ],
+     [
+      "td[headers=\"c8 c2 c9\"]"
+     ],
+     [
+      "td[headers=\"c8 c3 c9\"]"
+     ],
+     [
+      "td[headers=\"c8 c4 c9\"]"
+     ],
+     [
+      "td[headers=\"c8 c5 c9\"]"
+     ],
+     [
+      "#c10"
+     ],
+     [
+      "td[headers=\"c8 c2 c10\"]"
+     ],
+     [
+      "td[headers=\"c8 c3 c10\"]"
+     ],
+     [
+      "td[headers=\"c8 c4 c10\"]"
+     ],
+     [
+      "td[headers=\"c8 c5 c10\"]"
+     ],
+     [
+      "#c12"
+     ],
+     [
+      "td[headers=\"c11 c2 c12\"]"
+     ],
+     [
+      "td[headers=\"c11 c3 c12\"]"
+     ],
+     [
+      "td[headers=\"c11 c4 c12\"]"
+     ],
+     [
+      "td[headers=\"c11 c5 c12\"]"
+     ],
+     [
+      "#c13"
+     ],
+     [
+      "td[headers=\"c11 c2 c13\"]"
+     ],
+     [
+      "td[headers=\"c11 c3 c13\"]"
+     ],
+     [
+      "td[headers=\"c11 c4 c13\"]"
+     ],
+     [
+      "td[headers=\"c11 c5 c13\"]"
+     ],
+     [
+      ".boxcontent > h2"
+     ],
+     [
+      "ol > li:nth-child(1)"
+     ],
+     [
+      "ol > li:nth-child(2)"
+     ],
+     [
+      "ol > li:nth-child(3)"
+     ]
+    ]
+   }
+  ]
+ }
+}

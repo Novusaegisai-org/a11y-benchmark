@@ -1,0 +1,3407 @@
+{
+ "page": "before/survey.html",
+ "tool": "pa11y",
+ "version": "10.0.0",
+ "output": [
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_2.H25.2",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the title element describes the document.",
+   "context": "<title>Welcome to CityLights! [Inacces...</title>",
+   "selector": "html > head > title",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_1.3_1_1.H57.2",
+   "type": "error",
+   "typeCode": 1,
+   "message": "The html element should have a lang or xml:lang attribute which describes the language of the document.",
+   "context": "<html><head>\n<title>Welcome to CityLi...</html>",
+   "selector": "html",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"#page\">Skip to inaccessible demo page</a>",
+   "selector": "#skipnav > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<p id=\"logos\"><a href=\"http://www.w3.org/\" ti...</p>",
+   "selector": "#logos",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81,H33",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context, or its title attribute, identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/\" title=\"W3C Home\"><img alt=\"W3C logo\" src=\"../img...</a>",
+   "selector": "#logos > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\">",
+   "selector": "#logos > a:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\">",
+   "selector": "#logos > a:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81,H33",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context, or its title attribute, identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/\" title=\"WAI Home\"><img alt=\"Web Accessibility Ini...</a>",
+   "selector": "#logos > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\">",
+   "selector": "#logos > a:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\">",
+   "selector": "#logos > a:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../Overview.html\">Overview</a>",
+   "selector": "#mnav > ul > li:nth-child(1) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"home.html\">Home</a>",
+   "selector": "#mnav > ul > li:nth-child(2) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"news.html\">News</a>",
+   "selector": "#mnav > ul > li:nth-child(3) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"tickets.html\">Tickets</a>",
+   "selector": "#mnav > ul > li:nth-child(4) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<a class=\"page current\"><span class=\"hidden\">Inaccessib...</a>",
+   "selector": "#mnav > ul > li:nth-child(5) > div > ul > li:nth-child(1) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.A.Placeholder",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Anchor element found with link content, but no href, ID or name attribute has been supplied.",
+   "context": "<a class=\"page current\"><span class=\"hidden\">Inaccessib...</a>",
+   "selector": "#mnav > ul > li:nth-child(5) > div > ul > li:nth-child(1) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a class=\"page current\"><span class=\"hidden\">Inaccessib...</a>",
+   "selector": "#mnav > ul > li:nth-child(5) > div > ul > li:nth-child(1) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"./reports/survey.html\" class=\"report\"><span class=\"hidden\">Inaccessib...</a>",
+   "selector": "#mnav > ul > li:nth-child(5) > div > ul > li:nth-child(1) > a:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../after/survey.html\" class=\"page\"><span class=\"hidden\">Accessible...</a>",
+   "selector": "#mnav > ul > li:nth-child(5) > div > ul > li:nth-child(2) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../after/reports/survey.html\" class=\"report\"><span class=\"hidden\">Accessible...</a>",
+   "selector": "#mnav > ul > li:nth-child(5) > div > ul > li:nth-child(2) > a:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.BgImage",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This element's text is placed on a background image. Ensure the contrast ratio between the text and all covered parts of the image are at least 4.5:1.",
+   "context": "<a href=\"./annotated/survey.html\" class=\"annotoggle\">Show <br>Annotations</a>",
+   "selector": "#mnav > ul > li:nth-child(5) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"./annotated/survey.html\" class=\"annotoggle\">Show <br>Annotations</a>",
+   "selector": "#mnav > ul > li:nth-child(5) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"template.html\">Template</a>",
+   "selector": "#mnav > ul > li:nth-child(6) > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<table width=\"100%\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"#D7D7CD\"><tbody><tr valign=\"MIDDLE\"><td ...</table>",
+   "selector": "#page > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table width=\"100%\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"#D7D7CD\"><tbody><tr valign=\"MIDDLE\"><td ...</table>",
+   "selector": "#page > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table width=\"100%\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"#D7D7CD\"><tbody><tr valign=\"MIDDLE\"><td ...</table>",
+   "selector": "#page > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<td width=\"100%\" align=\"CENTER\">\n    <table width=\"800px\" borde...</td>",
+   "selector": "#page > table > tbody > tr > td",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<table width=\"800px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"WHITE\">\n      <tbody><tr height=\"10px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table width=\"800px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"WHITE\">\n      <tbody><tr height=\"10px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table width=\"800px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"WHITE\">\n      <tbody><tr height=\"10px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/border_left_top.gif\" width=\"10px\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/border_left_top.gif\" width=\"10px\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/border_top.gif\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/border_top.gif\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/border_right_top.gif\" width=\"10px\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(1) > td:nth-child(3) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/border_right_top.gif\" width=\"10px\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(1) > td:nth-child(3) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/border_left.gif\" width=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/border_left.gif\" width=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<td width=\"780px\" align=\"CENTER\">\n    <table width=\"780px\" heigh...</td>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<table width=\"780px\" height=\"144px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"WHITE\">\n      <tbody><tr height=\"86px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"780px\" height=\"144px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"WHITE\">\n      <tbody><tr height=\"86px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"home.html\"><img src=\"./img/top_logo.gif\" w...</a>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(1) > div > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G94.Image",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that the img element's alt text serves the same purpose and presents the same information as the image.",
+   "context": "<img src=\"./img/top_logo.gif\" width=\"443px\" height=\"86px\" alt=\"Red dot with a white letter 'C' that symbolizes a moon crescent as well as the sun. This logo is followed by a black banner that says 'CITYLIGHTS' which is the name of this online portal....",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(1) > div > a > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/top_logo.gif\" width=\"443px\" height=\"86px\" alt=\"Red dot with a white letter 'C' that symbolizes a moon crescent as well as the sun. This logo is followed by a black banner that says 'CITYLIGHTS' which is the name of this online portal....",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(1) > div > a > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/top_logo_next_end.gif\" width=\"24px\" height=\"86px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/top_logo_next_end.gif\" width=\"24px\" height=\"86px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/top_weather.gif\" width=\"128px\" height=\"86px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(3) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/top_weather.gif\" width=\"128px\" height=\"86px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(3) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/top_logo_next_start.gif\" width=\"22px\" height=\"86px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(4) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/top_logo_next_start.gif\" width=\"22px\" height=\"86px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(4) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<td width=\"163px\" background=\"./img/top_logo_next.gif\" align=\"CENTER\" valign=\"MIDDLE\">\n          <select onchange=\"lo...</td>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<select onchange=\"location.href = this.value;\">\n            <option selected=\"...</select>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(5) > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<select onchange=\"location.href = this.value;\">\n            <option selected=\"...</select>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(5) > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H85.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this selection list contains groups of related options, they should be grouped with optgroup.",
+   "context": "<select onchange=\"location.href = this.value;\">\n            <option selected=\"...</select>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(5) > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<select onchange=\"location.href = this.value;\">\n            <option selected=\"...</select>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(5) > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This element does not have an autocomplete attribute. If this field collects information about the user, consider adding one to comply with this Success Criterion.",
+   "context": "<select onchange=\"location.href = this.value;\">\n            <option selected=\"...</select>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(5) > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<select onchange=\"location.href = this.value;\">\n            <option selected=\"...</select>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(1) > td:nth-child(5) > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/mark.gif\" width=\"158px\" height=\"7px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(2) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/mark.gif\" width=\"158px\" height=\"7px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(2) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"780px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\">\n            <tbody><tr height=...</table>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(3) > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<td bgcolor=\"#EDEDED\" width=\"380px\"><font color=\"BLACK\" face=\"Verda...</td>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(3) > td > table > tbody > tr > td:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.Font",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<font color=\"BLACK\" face=\"Verdana\" size=\"2\">&nbsp;&nbsp;<b>Traffic:</b> Con...</font>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(3) > td > table > tbody > tr > td:nth-child(1) > font",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.FGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited background colour or image to complement the corresponding inline foreground colour.",
+   "context": "<font color=\"BLACK\" face=\"Verdana\" size=\"2\">&nbsp;&nbsp;<b>Traffic:</b> Con...</font>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(3) > td > table > tbody > tr > td:nth-child(1) > font",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.B",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<b>Traffic:</b>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(3) > td > table > tbody > tr > td:nth-child(1) > font > b",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<td bgcolor=\"#EDEDED\" align=\"RIGHT\" id=\"WEATHER\"><font color=\"BLACK\" face=\"Verda...</td>",
+   "selector": "#WEATHER",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<td bgcolor=\"#EDEDED\" align=\"RIGHT\" id=\"WEATHER\"><font color=\"BLACK\" face=\"Verda...</td>",
+   "selector": "#WEATHER",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.Font",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<font color=\"BLACK\" face=\"Verdana\" size=\"2\"><b>Today:</b> \n                ...</font>",
+   "selector": "#WEATHER > font",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.FGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited background colour or image to complement the corresponding inline foreground colour.",
+   "context": "<font color=\"BLACK\" face=\"Verdana\" size=\"2\"><b>Today:</b> \n                ...</font>",
+   "selector": "#WEATHER > font",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.B",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<b>Today:</b>",
+   "selector": "#WEATHER > font > b",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\".img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(4) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\".img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(1) > tbody > tr:nth-child(4) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<table width=\"780px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"WHITE\">\n      <tbody><tr width=\"780px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table width=\"780px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"WHITE\">\n      <tbody><tr width=\"780px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table width=\"780px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"WHITE\">\n      <tbody><tr width=\"780px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<td width=\"155px\" bgcolor=\"#E4E4E4\" valign=\"TOP\">\n          <table width=\"155px\"...</td>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"155px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\">\n            <tbody><tr height=...</table>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/marker2_t.gif\" width=\"1\" height=\"30px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/marker2_t.gif\" width=\"1\" height=\"30px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"home\" onmouseover=\"switchImage('nav_home', './img/nav_home2.gif'); ChangeColor('home','#FFF')\" onmouseout=\"switchImage('nav_home', './img/nav_home.gif'); ChangeColor('home','#EDEDED')\"><a href=\"javascript:locat...",
+   "selector": "#home",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_1.SCR20.MouseOver",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Ensure the functionality provided by mousing over this element is available through the keyboard; for instance, using the focus event.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"home\" onmouseover=\"switchImage('nav_home', './img/nav_home2.gif'); ChangeColor('home','#FFF')\" onmouseout=\"switchImage('nav_home', './img/nav_home.gif'); ChangeColor('home','#EDEDED')\"><a href=\"javascript:locat...",
+   "selector": "#home",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_1.SCR20.MouseOut",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Ensure the functionality provided by mousing out of this element is available through the keyboard; for instance, using the blur event.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"home\" onmouseover=\"switchImage('nav_home', './img/nav_home2.gif'); ChangeColor('home','#FFF')\" onmouseout=\"switchImage('nav_home', './img/nav_home.gif'); ChangeColor('home','#EDEDED')\"><a href=\"javascript:locat...",
+   "selector": "#home",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+   "context": "<a href=\"javascript:location.href='home.html';\" onfocus=\"blur();\"><img name=\"nav_home\" src=\"./img...</a>",
+   "selector": "#home > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"javascript:location.href='home.html';\" onfocus=\"blur();\"><img name=\"nav_home\" src=\"./img...</a>",
+   "selector": "#home > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img name=\"nav_home\" src=\"./img/nav_home.gif\" width=\"88\" height=\"27\" hspace=\"15\" border=\"0px\">",
+   "selector": "#home > a > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(3) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(3) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"news\" onmouseover=\"switchImage('nav_news', './img/nav_news2.gif'); ChangeColor('news','#FFF')\" onmouseout=\"switchImage('nav_news', './img/nav_news.gif'); ChangeColor('news','#EDEDED')\"><a href=\"javascript:locat...",
+   "selector": "#news",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_1.SCR20.MouseOver",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Ensure the functionality provided by mousing over this element is available through the keyboard; for instance, using the focus event.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"news\" onmouseover=\"switchImage('nav_news', './img/nav_news2.gif'); ChangeColor('news','#FFF')\" onmouseout=\"switchImage('nav_news', './img/nav_news.gif'); ChangeColor('news','#EDEDED')\"><a href=\"javascript:locat...",
+   "selector": "#news",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_1.SCR20.MouseOut",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Ensure the functionality provided by mousing out of this element is available through the keyboard; for instance, using the blur event.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"news\" onmouseover=\"switchImage('nav_news', './img/nav_news2.gif'); ChangeColor('news','#FFF')\" onmouseout=\"switchImage('nav_news', './img/nav_news.gif'); ChangeColor('news','#EDEDED')\"><a href=\"javascript:locat...",
+   "selector": "#news",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+   "context": "<a href=\"javascript:location.href='news.html';\" onfocus=\"blur();\"><img src=\"./img/nav_news.gif\" n...</a>",
+   "selector": "#news > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"javascript:location.href='news.html';\" onfocus=\"blur();\"><img src=\"./img/nav_news.gif\" n...</a>",
+   "selector": "#news > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/nav_news.gif\" name=\"nav_news\" width=\"90\" height=\"21\" hspace=\"12\" border=\"0px\">",
+   "selector": "#news > a > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(5) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(5) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"tickets\" onmouseover=\"switchImage('nav_facts', './img/nav_facts2.gif'); ChangeColor('tickets','#FFF')\" onmouseout=\"switchImage('nav_facts', './img/nav_facts.gif'); ChangeColor('tickets','#EDEDED')\"><a href=\"jav...",
+   "selector": "#tickets",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_1.SCR20.MouseOver",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Ensure the functionality provided by mousing over this element is available through the keyboard; for instance, using the focus event.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"tickets\" onmouseover=\"switchImage('nav_facts', './img/nav_facts2.gif'); ChangeColor('tickets','#FFF')\" onmouseout=\"switchImage('nav_facts', './img/nav_facts.gif'); ChangeColor('tickets','#EDEDED')\"><a href=\"jav...",
+   "selector": "#tickets",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_1.SCR20.MouseOut",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Ensure the functionality provided by mousing out of this element is available through the keyboard; for instance, using the blur event.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"tickets\" onmouseover=\"switchImage('nav_facts', './img/nav_facts2.gif'); ChangeColor('tickets','#FFF')\" onmouseout=\"switchImage('nav_facts', './img/nav_facts.gif'); ChangeColor('tickets','#EDEDED')\"><a href=\"jav...",
+   "selector": "#tickets",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+   "context": "<a href=\"javascript:location.href='tickets.html';\" onfocus=\"blur();\"><img name=\"nav_facts\" src=\"./im...</a>",
+   "selector": "#tickets > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"javascript:location.href='tickets.html';\" onfocus=\"blur();\"><img name=\"nav_facts\" src=\"./im...</a>",
+   "selector": "#tickets > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img name=\"nav_facts\" src=\"./img/nav_facts.gif\" width=\"105\" height=\"23\" hspace=\"9\" border=\"0px\">",
+   "selector": "#tickets > a > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(7) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(7) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"survey\" onmouseover=\"switchImage('nav_survey', './img/nav_survey2.gif'); ChangeColor('survey','#FFF')\" onmouseout=\"switchImage('nav_survey', './img/nav_survey.gif'); ChangeColor('survey','#EDEDED')\"><a href=\"ja...",
+   "selector": "#survey",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_1.SCR20.MouseOver",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Ensure the functionality provided by mousing over this element is available through the keyboard; for instance, using the focus event.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"survey\" onmouseover=\"switchImage('nav_survey', './img/nav_survey2.gif'); ChangeColor('survey','#FFF')\" onmouseout=\"switchImage('nav_survey', './img/nav_survey.gif'); ChangeColor('survey','#EDEDED')\"><a href=\"ja...",
+   "selector": "#survey",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_1.SCR20.MouseOut",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Ensure the functionality provided by mousing out of this element is available through the keyboard; for instance, using the blur event.",
+   "context": "<td width=\"154px\" bgcolor=\"#EDEDED\" id=\"survey\" onmouseover=\"switchImage('nav_survey', './img/nav_survey2.gif'); ChangeColor('survey','#FFF')\" onmouseout=\"switchImage('nav_survey', './img/nav_survey.gif'); ChangeColor('survey','#EDEDED')\"><a href=\"ja...",
+   "selector": "#survey",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H30.2",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element is the only content of the link, but is missing alt text. The alt text should describe the purpose of the link.",
+   "context": "<a href=\"javascript:location.href='survey.html';\" onfocus=\"blur();\"><img src=\"./img/nav_survey.gif\"...</a>",
+   "selector": "#survey > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"javascript:location.href='survey.html';\" onfocus=\"blur();\"><img src=\"./img/nav_survey.gif\"...</a>",
+   "selector": "#survey > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/nav_survey.gif\" name=\"nav_survey\" width=\"107\" height=\"32\" hspace=\"8\" border=\"0px\">",
+   "selector": "#survey > a > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(9) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(1) > table > tbody > tr:nth-child(9) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/blank_5x5.gif\" width=\"20px\" height=\"5px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/blank_5x5.gif\" width=\"20px\" height=\"5px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(2) > tbody > tr > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.Font",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<font size=\"4\">This Week's Survey: More city p...</font>",
+   "selector": "#main > div > p:nth-child(2) > font",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H71.SameName",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If these radio buttons or check boxes require a further group-level description, they should be contained within a fieldset element.",
+   "context": "<form action=\"survey.php\" method=\"post\">\n            <table class=\"bord...</form>",
+   "selector": "#main > div > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_1.G83,G84,G85",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If an input error is automatically detected in this form, check that the item(s) in error are identified and the error(s) are described to the user in text.",
+   "context": "<form action=\"survey.php\" method=\"post\">\n            <table class=\"bord...</form>",
+   "selector": "#main > div > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_2.G131,G89,G184,H90",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that descriptive labels or instructions (including for required fields) are provided for user input in this form.",
+   "context": "<form action=\"survey.php\" method=\"post\">\n            <table class=\"bord...</form>",
+   "selector": "#main > div > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_3.G177",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that this form provides suggested corrections to errors in user input, unless it would jeopardize the security or purpose of the content.",
+   "context": "<form action=\"survey.php\" method=\"post\">\n            <table class=\"bord...</form>",
+   "selector": "#main > div > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_3.3_3_4.G98,G99,G155,G164,G168.LegalForms",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this form would bind a user to a financial or legal commitment, modify/delete user-controllable data, or submit test responses, ensure that submissions are either reversible, checked for input errors, and/or confirmed by the user.",
+   "context": "<form action=\"survey.php\" method=\"post\">\n            <table class=\"bord...</form>",
+   "selector": "#main > div > form",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table class=\"bordotabella\" width=\"90%\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n              <tbody><tr>\n    ...</table>",
+   "selector": "#main > div > form > table:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table class=\"bordotabella\" width=\"90%\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n              <tbody><tr>\n    ...</table>",
+   "selector": "#main > div > form > table:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table width=\"122\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                    <tbody><tr...</table>",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table width=\"122\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                    <tbody><tr...</table>",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"11\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"11\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table width=\"500\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                          <tbo...</table>",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table width=\"500\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                          <tbo...</table>",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"10\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(1) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"10\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(1) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<th align=\"left\" colspan=\"3\"><span>Which is your favorite ci...</th>",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(2) > th",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(2) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(2) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"34\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                              ...</table>",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputRadio.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This radioinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"1\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"1\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"1\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"1\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputRadio.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This radioinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"2\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(2) > td:nth-child(1) > span > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"2\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(2) > td:nth-child(1) > span > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"2\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(2) > td:nth-child(1) > span > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"2\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(2) > td:nth-child(1) > span > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputRadio.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This radioinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"3\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(3) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"3\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(3) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"3\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(3) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"3\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(3) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(1) > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"200\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                              ...</table>",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(2) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(2) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(2) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"17\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(2) > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"17\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(2) > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"17\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"17\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"34\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                              ...</table>",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputRadio.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This radioinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"4\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(1) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"4\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(1) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"4\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(1) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"4\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(1) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputRadio.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This radioinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"5\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(2) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"5\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(2) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"5\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(2) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"5\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(2) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputRadio.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This radioinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"6\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(3) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"6\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(3) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"6\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(3) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input class=\"align\" type=\"radio\" name=\"res\" value=\"6\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(3) > td:nth-child(1) > input",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(3) > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"200\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                              ...</table>",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(4) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(4) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(4) > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"17\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(4) > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"17\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(4) > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"17\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(4) > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"17\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(1) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td:nth-child(4) > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table class=\"bordotabella\" width=\"90%\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n              <tbody><tr>\n    ...</table>",
+   "selector": "#main > div > form > table:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table class=\"bordotabella\" width=\"90%\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n              <tbody><tr>\n    ...</table>",
+   "selector": "#main > div > form > table:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                    <tbody><tr...</table>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                    <tbody><tr...</table>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"11\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"11\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                          <tbo...</table>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                          <tbo...</table>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"10\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(1) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"10\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(1) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<th align=\"left\" colspan=\"2\">Which city do you find is the g...</th>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(2) > th",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(2) > th > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(2) > th > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This select element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<select name=\"cc\">\n                              ...</select>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > span > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.Select.Value",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "This select element does not have a value available to an accessibility API.",
+   "context": "<select name=\"cc\">\n                              ...</select>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > span > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<select name=\"cc\">\n                              ...</select>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > span > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H85.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this selection list contains groups of related options, they should be grouped with optgroup.",
+   "context": "<select name=\"cc\">\n                              ...</select>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > span > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<select name=\"cc\">\n                              ...</select>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > span > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This element does not have an autocomplete attribute. If this field collects information about the user, consider adding one to comply with this Success Criterion.",
+   "context": "<select name=\"cc\">\n                              ...</select>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > span > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<select name=\"cc\">\n                              ...</select>",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > span > select",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(3) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table class=\"bordotabella\" width=\"90%\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n              <tbody><tr>\n    ...</table>",
+   "selector": "#main > div > form > table:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table class=\"bordotabella\" width=\"90%\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n              <tbody><tr>\n    ...</table>",
+   "selector": "#main > div > form > table:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                    <tbody><tr...</table>",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                    <tbody><tr...</table>",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"11\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"11\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.DataTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a data table. If it is meant to instead be a layout table, ensure there are no th elements, and no summary or caption.",
+   "context": "<table border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                          <tbo...</table>",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H39.3.NoCaption",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this table is a data table, consider using a caption element to the table element to identify this table.",
+   "context": "<table border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                          <tbo...</table>",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"10\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(1) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"10\" width=\"10\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(1) > td > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<th align=\"left\" colspan=\"2\"><span>Do you want to receive a ...</th>",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(2) > th",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(2) > th > span > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(2) > th > span > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n                              ...</table>",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputRadio.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This radioinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input type=\"radio\" name=\"t\" value=\"mr\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > nobr > input:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input type=\"radio\" name=\"t\" value=\"mr\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > nobr > input:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"radio\" name=\"t\" value=\"mr\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > nobr > input:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"radio\" name=\"t\" value=\"mr\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > nobr > input:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputRadio.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This radioinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input type=\"radio\" name=\"t\" value=\"mrs\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > nobr > input:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input type=\"radio\" name=\"t\" value=\"mrs\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > nobr > input:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"radio\" name=\"t\" value=\"mrs\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > nobr > input:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"radio\" name=\"t\" value=\"mrs\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(1) > nobr > input:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input type=\"text\" name=\"em\" id=\"em\" size=\"20\">",
+   "selector": "#em",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input type=\"text\" name=\"em\" id=\"em\" size=\"20\">",
+   "selector": "#em",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"text\" name=\"em\" id=\"em\" size=\"20\">",
+   "selector": "#em",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This element does not have an autocomplete attribute. If this field collects information about the user, consider adding one to comply with this Success Criterion.",
+   "context": "<input type=\"text\" name=\"em\" id=\"em\" size=\"20\">",
+   "selector": "#em",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"text\" name=\"em\" id=\"em\" size=\"20\">",
+   "selector": "#em",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(1) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input type=\"text\" name=\"n\" id=\"n\" size=\"30\">",
+   "selector": "#n",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input type=\"text\" name=\"n\" id=\"n\" size=\"30\">",
+   "selector": "#n",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"text\" name=\"n\" id=\"n\" size=\"30\">",
+   "selector": "#n",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This element does not have an autocomplete attribute. If this field collects information about the user, consider adding one to comply with this Success Criterion.",
+   "context": "<input type=\"text\" name=\"n\" id=\"n\" size=\"30\">",
+   "selector": "#n",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"text\" name=\"n\" id=\"n\" size=\"30\">",
+   "selector": "#n",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_2.H91.InputText.Name",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This textinput element does not have a name available to an accessibility API. Valid names are: label element, title , aria-label , aria-labelledby .",
+   "context": "<input type=\"text\" name=\"ev\" id=\"ev\" size=\"20\">",
+   "selector": "#ev",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.F68",
+   "type": "error",
+   "typeCode": 1,
+   "message": "This form field should be labelled in some way. Use the label element (either with a \"for\" attribute or wrapped around the form field), or \"title\", \"aria-label\" or \"aria-labelledby\" attributes as appropriate.",
+   "context": "<input type=\"text\" name=\"ev\" id=\"ev\" size=\"20\">",
+   "selector": "#ev",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"text\" name=\"ev\" id=\"ev\" size=\"20\">",
+   "selector": "#ev",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This element does not have an autocomplete attribute. If this field collects information about the user, consider adding one to comply with this Success Criterion.",
+   "context": "<input type=\"text\" name=\"ev\" id=\"ev\" size=\"20\">",
+   "selector": "#ev",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"text\" name=\"ev\" id=\"ev\" size=\"20\">",
+   "selector": "#ev",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H67.2",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Img element is marked so that it is ignored by Assistive Technology.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\" border=\"0\">",
+   "selector": "#main > div > form > table:nth-child(5) > tbody > tr > td > table > tbody > tr > td:nth-child(2) > table > tbody > tr:nth-child(3) > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"90%\" border=\"0\" cellspacing=\"2\" cellpadding=\"0\">\n              <tbody><tr>\n    ...</table>",
+   "selector": "#main > div > form > table:nth-child(7)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_5.H98",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the input field serves a purpose identified in the Input Purposes for User Interface Components section; and that the content is implemented using technologies with support for identifying the expected meaning for form input data.",
+   "context": "<input type=\"submit\" id=\"submit\" value=\"submit\" alt=\"submit\" name=\"submit\">",
+   "selector": "#submit",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_1.G107",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that a change of context does not occur when this input field receives focus.",
+   "context": "<input type=\"submit\" id=\"submit\" value=\"submit\" alt=\"submit\" name=\"submit\">",
+   "selector": "#submit",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.Font",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<font size=\"3\">Last Weeks's Survey Results</font>",
+   "selector": "#data > p > font",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.B",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<b>What is your favorite and least...</b>",
+   "selector": "#data > b",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"560px\" border=\"1\" style=\"float:left; border: 1px dashed silver;\">\n                <tbody><tr bgc...</table>",
+   "selector": "#data > table",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<tr bgcolor=\"#DBDBDB\">\n                  <td rowspan=...</tr>",
+   "selector": "#data > table > tbody > tr:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<td rowspan=\"4\" bgcolor=\"#ffffff\" style=\"border-right: 1px dashed silver;\"><p style=\"background:#DBDBDB;pa...</td>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<p style=\"background:#DBDBDB;padding-top:3px;padding-bottom:2px;\"><br></p>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(1) > p:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<p style=\"margin-bottom:0px;padding-top:3px; padding-bottom:5px\" align=\"right\"><strong>love it</strong></p>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(1) > p:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Heading markup should be used if this content is intended as a heading.",
+   "context": "<p style=\"margin-bottom:0px;padding-top:3px; padding-bottom:5px\" align=\"right\"><strong>love it</strong></p>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(1) > p:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<p style=\"margin-top:5px;background:#DBDBDB;padding-top:3px; padding-bottom:4px\" align=\"right\"><strong>hate it</strong></p>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(1) > p:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<p style=\"margin-top:5px;background:#DBDBDB;padding-top:3px; padding-bottom:4px\" align=\"right\"><strong>hate it</strong></p>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(1) > p:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H42",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Heading markup should be used if this content is intended as a heading.",
+   "context": "<p style=\"margin-top:5px;background:#DBDBDB;padding-top:3px; padding-bottom:4px\" align=\"right\"><strong>hate it</strong></p>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(1) > p:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.B",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<b>Lung</b>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(2) > b",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.B",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<b>Pancreas</b>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(3) > b",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.B",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<b>Spleen</b>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(4) > b",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.B",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<b>Liver</b>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(5) > b",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.B",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<b>Skin</b>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(6) > b",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.B",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<b>Brain</b>",
+   "selector": "#data > table > tbody > tr:nth-child(1) > td:nth-child(7) > b",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<tr bgcolor=\"#DBDBDB\">\n                  <td>5</td>\n ...</tr>",
+   "selector": "#data > table > tbody > tr:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.BGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited foreground colour to complement the corresponding inline background colour or image.",
+   "context": "<table width=\"780px\" height=\"17px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"#EDEDED\">\n      <tbody><tr height=\"17px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.LayoutTable",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "This table appears to be a layout table. If it is meant to instead be a data table, ensure header cells are identified using th elements.",
+   "context": "<table width=\"780px\" height=\"17px\" border=\"0px\" cellspacing=\"0px\" cellpadding=\"0px\" bgcolor=\"#EDEDED\">\n      <tbody><tr height=\"17px\"...</table>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.AlignAttr",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<td align=\"RIGHT\"><font color=\"BLACK\" face=\"Verda...</td>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3) > tbody > tr > td",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H49.Font",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Semantic markup should be used to mark emphasised or special text so that it can be programmatically determined.",
+   "context": "<font color=\"BLACK\" face=\"Verdana\" size=\"1\"><a rel=\"Copyright\" href=\"http:/...</font>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3) > tbody > tr > td > font",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3_F24.F24.FGColour",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "Check that this element has an inherited background colour or image to complement the corresponding inline foreground colour.",
+   "context": "<font color=\"BLACK\" face=\"Verdana\" size=\"1\"><a rel=\"Copyright\" href=\"http:/...</font>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3) > tbody > tr > td > font",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a rel=\"Copyright\" href=\"http://www.w3.org/Consortium/Legal/ipr-notice#Copyright\">Copyright</a>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3) > tbody > tr > td > font > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/\"><acronym title=\"World Wide Web ...</a>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3) > tbody > tr > td > font > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.csail.mit.edu/\"><acronym title=\"Massachusetts I...</a>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3) > tbody > tr > td > font > a:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.ercim.org/\"><acronym title=\"European Resear...</a>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3) > tbody > tr > td > font > a:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.keio.ac.jp/\">Keio</a>",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(2) > table:nth-child(3) > tbody > tr > td > font > a:nth-child(6)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/border_right.gif\" width=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(3) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/border_right.gif\" width=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(2) > td:nth-child(3) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/border_bottom_left.gif\" width=\"10px\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(3) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/border_bottom_left.gif\" width=\"10px\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(3) > td:nth-child(1) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/border_bottom.gif\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/border_bottom.gif\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(3) > td:nth-child(2) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.H37",
+   "type": "error",
+   "typeCode": 1,
+   "message": "Img element missing an alt attribute. Use the alt attribute to specify a short text alternative.",
+   "context": "<img src=\"./img/border_bottom_right.gif\" width=\"10px\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(3) > td:nth-child(3) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_1.1_1_1.G73,G74",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this image cannot be fully described in a short text alternative, ensure a long text alternative is also available, such as in the body text or through a link.",
+   "context": "<img src=\"./img/border_bottom_right.gif\" width=\"10px\" height=\"10px\">",
+   "selector": "#page > table > tbody > tr > td > table > tbody > tr:nth-child(3) > td:nth-child(3) > img",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<p><strong>Status:</strong> 20 Feb...</p>",
+   "selector": "#meta-footer > p:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../changelog.html\">changelog</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/People/shadi/\">Shadi Abou-Zahra</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/EO/\">Education and Outreach Working ...</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/TIES/\"><acronym title=\"Web Accessibili...</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(7)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/WAI-AGE/\"><acronym title=\"Web Accessibili...</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(8)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"../acks.html\">Acknowledgements</a>",
+   "selector": "#meta-footer > p:nth-child(2) > a:nth-child(10)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<p>[<a href=\"http://www.w3.org/WAI...</p>",
+   "selector": "#meta-footer > p:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/sitemap.html\" shape=\"rect\">WAI Site Map</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/sitehelp.html\" shape=\"rect\">Help with WAI Website</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/search.php\" shape=\"rect\">Search</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(3)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/WAI/contacts\" shape=\"rect\">Contacting WAI</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"mailto:wai-eo-editors@w3.org\" shape=\"rect\">wai-eo-editors@w3.org</a>",
+   "selector": "#meta-footer > p:nth-child(3) > strong > a",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"mailto:wai@w3.org\" shape=\"rect\">wai@w3.org</a>",
+   "selector": "#meta-footer > p:nth-child(3) > a:nth-child(7)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_1.H48",
+   "type": "warning",
+   "typeCode": 2,
+   "message": "If this element contains a navigation section, it is recommended that it be marked up as a list.",
+   "context": "<p><a rel=\"Copyright\" href=\"http:/...</p>",
+   "selector": "#meta-footer > div > p",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a rel=\"Copyright\" href=\"http://www.w3.org/Consortium/Legal/ipr-notice#Copyright\">Copyright</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(1)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/\"><acronym title=\"World Wide Web ...</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(2)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.csail.mit.edu/\"><acronym title=\"Massachusetts I...</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(4)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.ercim.org/\"><acronym title=\"European Resear...</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(5)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.keio.ac.jp/\">Keio</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(6)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/Consortium/Legal/ipr-notice#Legal_Disclaimer\">liability</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(7)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/Consortium/Legal/ipr-notice#W3C_Trademarks\">trademark</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(8)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a rel=\"Copyright\" href=\"http://www.w3.org/Consortium/Legal/copyright-documents\">document use</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(9)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a rel=\"Copyright\" href=\"http://www.w3.org/Consortium/Legal/copyright-software\">software licensing</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(10)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/Consortium/Legal/privacy-statement#Public\">public</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(11)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_4.H77,H78,H79,H80,H81",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the link text combined with programmatically determined link context identifies the purpose of the link.",
+   "context": "<a href=\"http://www.w3.org/Consortium/Legal/privacy-statement#Members\">Member</a>",
+   "selector": "#meta-footer > div > p > a:nth-child(12)",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_2.G57",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the content is ordered in a meaningful sequence when linearised, such as when style sheets are disabled.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_3.G96",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Where instructions are provided for understanding the content, do not rely on sensory characteristics alone (such as shape, size or location) to describe objects.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_3.1_3_4.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that content does not restrict its view and operation to a single display orientation, such as portrait or landscape, unless a specific display orientation is essential.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_1.G14,G182",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that any information conveyed using colour alone is also available in text, or through other visual cues.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_4.G142",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that text can be resized without assistive technology up to 200 percent without loss of content or functionality.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_5.G140,C22,C30.AALevel",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If the technologies being used can achieve the visual presentation, check that text is used to convey information rather than images of text, except when the image of text is essential to the information being conveyed, or can be visually customised to the user's requirements.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_10.C32,C31,C33,C38,SCR34,G206",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that content can be presented without loss of information or functionality, and without requiring scrolling in two dimensions for:     Vertical scrolling content at a width equivalent to 320 CSS pixels;     Horizontal scrolling content at a height equivalent to 256 CSS pixels;     Except for parts of the content which require two-dimensional layout for usage or meaning.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_11.G195,G207,G18,G145,G174,F78",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that the visual presentation of the following have a contrast ratio of at least 3:1 against adjacent color(s):     User Interface Components: Visual information required to identify user interface components and states, except for inactive components or where the appearance of the component is determined by the user agent and not modified by the author;     Graphical Objects: Parts of graphics required to understand the content, except when a particular presentation of graphics is essential to the information being conveyed.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_12.C36,C35",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that no loss of content or functionality occurs by setting all of the following and by changing no other style property:              Line height (line spacing) to at least 1.5 times the font size;         Spacing following paragraphs to at least 2 times the font size;         Letter spacing (tracking) to at least 0.12 times the font size;         Word spacing to at least 0.16 times the font size.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle1.Guideline1_4.1_4_13.F95",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that where receiving and then removing pointer hover or keyboard focus triggers additional content to become visible and then hidden, the following are true:              Dismissable: A mechanism is available to dismiss the additional content without moving pointer hover or keyboard focus, unless the additional content communicates an input error or does not obscure or replace other content;         Hoverable: If pointer hover can trigger the additional content, then the pointer can be moved over the additional content without the additional content disappearing;         Persistent: The additional content remains visible until the hover or focus trigger is removed, the user dismisses it, or its information is no longer valid.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_1.2_1_4.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that if a keyboard shortcut is implemented in content using only letter (including upper- and lower-case letters), punctuation, number, or symbol characters, then at least one of the following is true:              Turn off: A mechanism is available to turn the shortcut off;         Remap: A mechanism is available to remap the shortcut to use one or more non-printable keyboard characters (e.g. Ctrl, Alt, etc);         Active only on focus: The keyboard shortcut for a user interface component is only active when that component has focus.     ",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_2.2_2_2.SCR33,SCR22,G187,G152,G186,G191",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If any part of the content moves, scrolls or blinks for more than 5 seconds, or auto-updates, check that there is a mechanism available to pause, stop, or hide the content.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_3.2_3_1.G19,G176",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that no component of the content flashes more than three times in any 1-second period, or that the size of any flashing area is sufficiently small.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_1.G1,G123,G124,H69",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that any common navigation elements can be bypassed; for instance, by use of skip links, header elements, or ARIA landmark roles.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_5.G125,G64,G63,G161,G126,G185",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "If this Web page is not part of a linear process, check that there is more than one way of locating this Web page within a set of Web pages.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_6.G130,G131",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that headings and labels describe topic or purpose.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_4.2_4_7.G149,G165,G195,C15,SCR31",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that there is at least one mode of operation where the keyboard focus indicator can be visually located on user interface controls.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_1.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that all functionality that uses multipoint or path-based gestures for operation can be operated with a single pointer without a path-based gesture, unless a multipoint or path-based gesture is essential.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_2.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that for functionality that can be operated using a single pointer, at least one of the following is true:         No Down-Event: The down-event of the pointer is not used to execute any part of the function;         Abort or Undo: Completion of the function is on the up-event, and a mechanism is available to abort the function before completion or to undo the function after completion;         Up Reversal: The up-event reverses any outcome of the preceding down-event;         Essential: Completing the function on the down-event is essential.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_3.F96",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that for user interface components with labels that include text or images of text, the name contains the text that is presented visually.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle2.Guideline2_5.2_5_4.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that functionality that can be operated by device motion or user motion can also be operated by user interface components and responding to the motion can be disabled to prevent accidental actuation, except when:              Supported Interface: The motion is used to operate functionality through an accessibility supported interface;         Essential: The motion is essential for the function and doing so would invalidate the activity.     ",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_1.3_1_2.H58",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Ensure that any change in language is marked using the lang and/or xml:lang attribute on an element, as appropriate.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_3.G61",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that navigational mechanisms that are repeated on multiple Web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle3.Guideline3_2.3_2_4.G197",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that components that have the same functionality within this Web page are identified consistently in the set of Web pages to which it belongs.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  },
+  {
+   "code": "WCAG2AA.Principle4.Guideline4_1.4_1_3.",
+   "type": "notice",
+   "typeCode": 3,
+   "message": "Check that status messages can be programmatically determined through role or properties such that they can be presented to the user by assistive technologies without receiving focus.",
+   "context": null,
+   "selector": "",
+   "runner": "htmlcs",
+   "runnerExtras": {}
+  }
+ ]
+}

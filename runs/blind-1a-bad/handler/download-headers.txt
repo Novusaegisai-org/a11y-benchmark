@@ -1,0 +1,20 @@
+HTTP/2 200 
+date: Sun, 13 Dec 2026 11:18:37 GMT
+content-type: application/zip
+content-length: 590387
+last-modified: Mon, 20 Feb 2012 20:41:54 GMT
+etag: "90233-4b96b531ea880"
+accept-ranges: bytes
+cache-control: public, s-maxage=2592001
+x-backend: www-mirrors
+x-request-id: a668d643eeed14bb
+strict-transport-security: max-age=15552000; includeSubdomains; preload
+content-security-policy: frame-ancestors 'self' https://cms.w3.org/ https://cms-dev.w3.org/; upgrade-insecure-requests
+x-content-type-options: nosniff
+set-cookie: __cf_bm=ln0m7DbEicfKIm6WB9U0BTLKY8sxm9WqdXVS4cbvCRg-1797160717.538299-1.0.1.1-EOFkAOWsYHzFRfNqYvfI5ek8QEmuG7rChzB77eKLis9Ju1YZCHUFmm6mVPFB1.dpx7sD6XY5t1mRpuGPtByRe48TbNabc879uU9Qwh7QKZs1wO_K0qA_Z7zHPqG1pOCF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=w3.org; Expires=Sun, 13 Dec 2026 11:48:37 GMT
+cf-cache-status: HIT
+vary: accept-encoding
+server: cloudflare
+cf-ray: a69491b49d30ffa7-BOM
+alt-svc: h3=":443"; ma=86400
+

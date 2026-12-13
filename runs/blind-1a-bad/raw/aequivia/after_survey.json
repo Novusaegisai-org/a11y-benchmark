@@ -1,0 +1,811 @@
+{
+ "page": "after/survey.html",
+ "tool": "aequivia",
+ "version": "0.6.2",
+ "output": {
+  "barriers": [
+   {
+    "id": "5ba5537cfa72bb41",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "does a skip link exist and does it land somewhere useful?",
+    "ruleId": "landmark-one-main",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": "html",
+    "html": "<html lang=\"en\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "b6bf948d20896d5c",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+    "ruleId": "region",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": "#logos",
+    "html": "<p id=\"logos\"><a href=\"http://www.w3.org/\" title=\"W3C Home\"><img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\"></a><a href=\"http://www.w3.org/WAI/\" title=\"WAI Home\"><img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\"></a></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "f0476c338d11927e",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": ".inaccessible > .report[href$=\"survey.html\"]",
+    "html": "<a href=\"../before/reports/survey.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "52d0f593fca58eda",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": ".accessible > .report[href$=\"survey.html\"]",
+    "html": "<a href=\"./reports/survey.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "502bfabb7ae0aadf",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+    "detail": "pressing Tab moved focus to this <a>, positioned about 59px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #mnav > ul, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": "#mnav > ul > li:nth-of-type(6) > a",
+    "html": "<a href=\"template.html\" data-aeq-probe=\"11\">…</a>",
+    "focusOrderRegion": "#mnav > ul",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <ul> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "6073abad703fec2b",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 436px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": "#page",
+    "html": "<div id=\"page\"> <div id=\"border_t\"></div> <div id=\"border_l\"> <div id=\"border_r\"> <p class=\"skip\" id=\"startcontent\">…</p> <ul class=\"skip\"> <li><a href=\"#content\" data-aeq-probe=\"12\">…</a></li> <li><a href=\"#navtarget\" data-aeq-probe=\"13\">…</a></li>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "f263a4b9864a7f34",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 199px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": "#mnav > ul > li:nth-of-type(5) > div",
+    "html": "<div class=\"subnav\"><ul> <li class=\"inaccessible\"><strong>…</strong><a href=\"../before/survey.html\" class=\"page\" data-aeq-probe=\"7\"><span class=\"hidden\">…</span>…</a><a href=\"../before/reports/survey.html\" class=\"report\" data-aeq-probe=\"8\"><span class=\"hidden\">…</span>…</a></li> <li class=\"accessibl…",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "cb9331bb287df24d",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "9bc955f6e102ef9f",
+    "criterion": "1.3.5",
+    "basis": "aequivia-mapping",
+    "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+    "detail": "this field appears to collect the user's own name but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+    "ruleId": "input-purpose-unidentified",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": "#n",
+    "html": "<input type=\"text\" name=\"n\" id=\"n\" style=\"margin-left: 0.5em;\" data-aeq-probe=\"29\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "fcbe676ac4f5c2c4",
+    "criterion": "1.3.5",
+    "basis": "aequivia-mapping",
+    "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+    "detail": "this field appears to collect the user's own email but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+    "ruleId": "input-purpose-unidentified",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "selector": "#em",
+    "html": "<input type=\"text\" name=\"em\" id=\"em\" data-aeq-probe=\"30\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   }
+  ],
+  "unresolved": [
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".page.current",
+    "html": "<a class=\"page current\"><span class=\"hidden\">…</span>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".annotoggle",
+    "html": "<a href=\"./annotated/survey.html\" class=\"annotoggle\">…<br>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".home > a[href$=\"home.html\"]",
+    "html": "<a href=\"home.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".news > a[href$=\"news.html\"]",
+    "html": "<a href=\"news.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".facts > a[href$=\"tickets.html\"]",
+    "html": "<a href=\"tickets.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".survey_set > a",
+    "html": "<a>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#contentmain > h1",
+    "html": "<h1>…</h1>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".header",
+    "html": "<h2 class=\"header\">…</h2>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "form[action=\"survey.php\"] > p:nth-child(1)",
+    "html": "<p>…</p>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#surveyresults",
+    "html": "<h2 id=\"surveyresults\">…</h2>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "caption",
+    "html": "<caption>…</caption>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "tr:nth-child(1) > th[scope=\"row\"]",
+    "html": "<th scope=\"row\">…</th>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "tr:nth-child(1) > td:nth-child(2)",
+    "html": "<td>…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element content is too short to determine if it is actual text content"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "tr:nth-child(1) > td:nth-child(3)",
+    "html": "<td>…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "tr:nth-child(1) > td:nth-child(4)",
+    "html": "<td>…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element content is too short to determine if it is actual text content"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "tr:nth-child(1) > td:nth-child(5)",
+    "html": "<td>…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element content is too short to determine if it is actual text content"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "tr:nth-child(1) > td:nth-child(6)",
+    "html": "<td>…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element content is too short to determine if it is actual text content"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "tr:nth-child(1) > td:nth-child(7)",
+    "html": "<td>…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/survey.html",
+    "journey": "page:/after/survey.html",
+    "reason": "Element content is too short to determine if it is actual text content"
+   }
+  ],
+  "journeyRun": {
+   "journey": "page:/after/survey.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/after/survey.html",
+     "url": "http://127.0.0.1:40935/after/survey.html",
+     "scanned": true,
+     "at": "2026-12-13T11:31:16.970Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.2",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/after/survey.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/after/survey.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/after/survey.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/survey.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/survey.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/survey.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 103.84482199999997
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/after/survey.html",
+     "ms": 15.718529999999987
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/after/survey.html",
+     "ms": 2050.310418
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/after/survey.html",
+     "ms": 10.656930999999986
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/after/survey.html",
+     "ms": 1026.7156089999999
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/after/survey.html",
+     "ms": 3843.0088769999998
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/after/survey.html",
+     "ms": 4.872307999999975
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/after/survey.html",
+     "ms": 3.884911000000102
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/after/survey.html",
+     "ms": 3.3045570000003863
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/after/survey.html",
+     "ms": 137.2897520000006
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/after/survey.html",
+     "ms": 123.69976900000074
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/after/survey.html",
+     "ms": 15.411254999999983
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/after/survey.html",
+     "ms": 3.2812560000002122
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/after/survey.html",
+     "ms": 25.261311000000205
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/after/survey.html",
+     "ms": 1.95540500000061
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/after/survey.html",
+     "ms": 1.9617220000000088
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/after/survey.html",
+     "ms": 1.1335289999997258
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/after/survey.html",
+     "ms": 1.2247830000005706
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/after/survey.html",
+     "ms": 1.0753679999997985
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page:/after/survey.html",
+     "ms": 1.7291720000002897
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/after/survey.html",
+     "ms": 1.248941000000741
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/after/survey.html",
+     "ms": 4.3160250000000815
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/after/survey.html",
+     "ms": 1.11702299999979
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/after/survey.html",
+     "ms": 1.974380999999994
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/after/survey.html",
+     "ms": 119.72915899999953
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/after/survey.html",
+     "ms": 285.60288500000024
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/after/survey.html",
+     "ms": 3.9835549999997966
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/after/survey.html",
+     "ms": 64.73564299999998
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/after/survey.html",
+     "ms": 4.528981999999814
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/after/survey.html",
+     "ms": 1.56995999999981
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 1.094543999999587
+    }
+   ],
+   "totalMs": 7866.241383000002,
+   "measuredSteps": 1
+  }
+ }
+}
