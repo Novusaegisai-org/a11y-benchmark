@@ -10,8 +10,9 @@
   },
   "scripts": {
     "benchmark": "node --import tsx src/run.ts",
-    "test": "node --import tsx --test test/*.test.ts",
-    "rescore": "node --import tsx src/rescore.ts"
+    "test": "node --import tsx --test test/*.test.ts test/blind/*.test.ts",
+    "rescore": "node --import tsx src/rescore.ts",
+    "blind-bad": "node --import tsx src/blind/run-bad.ts"
   },
   "dependencies": {
     "@axe-core/playwright": "4.14.1",
