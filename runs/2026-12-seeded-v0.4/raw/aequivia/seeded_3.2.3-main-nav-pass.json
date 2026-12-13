@@ -1,0 +1,898 @@
+{
+ "case": {
+  "id": "seeded_3.2.3-main-nav-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.2.3-main-nav-pass/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.2.3-main-nav-pass/page-1.html",
+   "http://127.0.0.1:38877/sets/3.2.3-main-nav-pass/page-2.html"
+  ],
+  "criteria": [
+   "3.2.3"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Welcome",
+   "origin": "seeded/cases.json v0.3: Correct twin: the main navigation in the same order on both pages."
+  }
+ },
+ "tool": "aequivia",
+ "version": "0.6.1",
+ "output": {
+  "barriers": [
+   {
+    "id": "a1b676c3bf1b4384",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:38877/sets/3.2.3-main-nav-pass/page-1.html",
+    "journey": "page-1",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "00dc9f4a0d342490",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:38877/sets/3.2.3-main-nav-pass/page-2.html",
+    "journey": "page-2",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "c8508adc55002ab3",
+    "criterion": "3.2.4",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm these two links are the same functional component rather than two components that happen to share a destination, and that the different name is not a deliberate, step-specific relabel.",
+    "detail": "this link (http://127.0.0.1:38877/sets/3.2.3-main-nav-pass/home.html) is named \"Home\" here, but was named \"Northfield Library\" on the \"page-1\" step — the same destination identified two different ways (WCAG 3.2.4). A candidate for review, not a determined failure.",
+    "ruleId": "consistent-identification",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:38877/sets/3.2.3-main-nav-pass/page-2.html",
+    "journey": "page-2",
+    "selector": "header > nav > ul > li:nth-of-type(1) > a",
+    "html": "<a href=\"home.html\" data-aeq-probe=\"1\">…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   }
+  ],
+  "unresolved": [],
+  "journeyRun": {
+   "journey": "seeded-3-2-3-main-nav-pass",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page-1",
+     "url": "http://127.0.0.1:38877/sets/3.2.3-main-nav-pass/page-1.html",
+     "scanned": true,
+     "at": "2026-12-13T09:04:07.002Z"
+    },
+    {
+     "kind": "reached",
+     "step": "page-2",
+     "url": "http://127.0.0.1:38877/sets/3.2.3-main-nav-pass/page-2.html",
+     "scanned": true,
+     "at": "2026-12-13T09:04:10.328Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.2",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.7",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page-1": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ],
+   "page-2": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.2.3",
+    "3.2.4",
+    "3.2.6",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.7",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page-1": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ],
+   "page-2": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "consistent-help-order",
+    "consistent-identification",
+    "consistent-navigation-order",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "redundant-entry",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page-1",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page-1",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page-1",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page-1",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 108.74656099999993
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page-1",
+     "ms": 11.761617999999999
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page-1",
+     "ms": 2032.259674
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page-1",
+     "ms": 4.123450999999932
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page-1",
+     "ms": 450.03258600000026
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page-1",
+     "ms": 525.3094929999997
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page-1",
+     "ms": 2.0246000000001914
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page-1",
+     "ms": 1.1794410000002244
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page-1",
+     "ms": 1.0011580000000322
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page-1",
+     "ms": 107.67855400000008
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page-1",
+     "ms": 2.65605400000004
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page-1",
+     "ms": 1.6617989999999736
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page-1",
+     "ms": 2.6313749999999345
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page-1",
+     "ms": 2.481510000000071
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page-1",
+     "ms": 1.4602340000001277
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page-1",
+     "ms": 3.460374999999658
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page-1",
+     "ms": 2.5568239999997786
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page-1",
+     "ms": 2.4981259999999565
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page-1",
+     "ms": 1.7695880000001125
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page-1",
+     "ms": 2.87324499999977
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page-1",
+     "ms": 2.0700409999999465
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page-1",
+     "ms": 5.4903119999999035
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page-1",
+     "ms": 1.553574000000026
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page-1",
+     "ms": 1.9603849999998602
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page-1",
+     "ms": 2.1221220000002177
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page-1",
+     "ms": 255.32018100000005
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page-1",
+     "ms": 2.2147720000002664
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page-1",
+     "ms": 11.854503999999906
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page-1",
+     "ms": 7.42938200000026
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page-1",
+     "ms": 1.595831999999973
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page-2",
+     "ms": 10.116394000000582
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page-2",
+     "ms": 2038.1784590000007
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page-2",
+     "ms": 2.201003000000128
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page-2",
+     "ms": 355.42640200000005
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page-2",
+     "ms": 519.9603609999995
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page-2",
+     "ms": 1.5519759999997405
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page-2",
+     "ms": 1.1733479999993506
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page-2",
+     "ms": 0.8590919999996913
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page-2",
+     "ms": 105.14057000000048
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page-2",
+     "ms": 1.369550999999774
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page-2",
+     "ms": 0.967344000000594
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page-2",
+     "ms": 1.095777999999882
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page-2",
+     "ms": 1.3090640000000349
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page-2",
+     "ms": 0.7857709999998406
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page-2",
+     "ms": 1.2705109999997148
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page-2",
+     "ms": 1.3773080000000846
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page-2",
+     "ms": 1.1003540000001522
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page-2",
+     "ms": 0.9390409999996336
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page-2",
+     "ms": 1.133045999999922
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page-2",
+     "ms": 0.9611340000001292
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page-2",
+     "ms": 2.6799870000004375
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page-2",
+     "ms": 0.7980699999998251
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page-2",
+     "ms": 0.926792000000205
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page-2",
+     "ms": 0.7046129999998811
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page-2",
+     "ms": 248.46193499999936
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page-2",
+     "ms": 1.5512389999994411
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page-2",
+     "ms": 10.922117000000071
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page-2",
+     "ms": 4.603016000000025
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page-2",
+     "ms": 0.9969080000000758
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 1.5214210000003732
+    }
+   ],
+   "totalMs": 6879.859976,
+   "measuredSteps": 2
+  }
+ }
+}

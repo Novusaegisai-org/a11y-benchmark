@@ -227,7 +227,30 @@ reported some of these checks as determined failures when its own definitions sa
 confirm them; 0.6.0 reports them as what they are, and this benchmark does not give a request for
 review the credit of an answer. Every tool is held to the same rule.
 
+### 2026-12-seeded-v0.4: layer 2 with sets of pages
+
+**[The full table](runs/2026-12-seeded-v0.4/table.md)** · [every count](runs/2026-12-seeded-v0.4/metrics.json) ·
+[meta](runs/2026-12-seeded-v0.4/meta.json) · [raw outputs](runs/2026-12-seeded-v0.4/raw/)
+
+All five tools, run afresh on the 54 cases of seeded/cases.json v0.3 (commit 74410ed): the 38 single
+pages and the 16 new sets of pages, with Aequivia at 0.6.1. On the 38 single pages every number is the
+same as 2026-12-seeded-v0.3, every tool run again independently.
+
+On the sets:
+
+| Criterion | axe-core, Alfa, IBM | Pa11y | Aequivia 0.6.1 |
+|---|---|---|---|
+| 3.2.3 Consistent Navigation | not tested | asks for review on all 5 | both failures flagged for review; no passing set flagged |
+| 3.2.4 Consistent Identification | not tested | asks for review on all 5 | "Sign in" / "Log on" flagged for review; "Search" / "Find" missed |
+| 3.2.6 Consistent Help | not tested | none found | the moved help link missed |
+| 3.3.7 Redundant Entry | not tested | none found | the email asked again missed |
+
+None of the tools raises a false positive on any passing set. Aequivia's three misses are its own:
+its identification check compares links, not buttons (F31's own example is a button), and its help
+and redundant-entry checks did not match what these pages plant. The next release will show whether
+they are fixed.
+
 ## Status
 
-Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) v0.3 adds 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7; its first result follows. Layer 3 (expert labels) waits
+Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) v0.3, with 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7, is published. Layer 3 (expert labels) waits
 for an independent academic co-owner.

@@ -1,0 +1,139 @@
+{
+ "case": {
+  "id": "seeded_3.3.7-reenter-email-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-1.html",
+   "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-2.html"
+  ],
+  "steps": [
+   {
+    "page": 0,
+    "fill": {
+     "#name": "Ada Lovelace",
+     "#email": "ada@example.com"
+    },
+    "next": "#continue"
+   }
+  ],
+  "criteria": [
+   "3.3.7"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Book a room: your details",
+   "origin": "seeded/cases.json v0.3: Step 1 asks for an email address; step 2 of the same booking asks for it again, empty, with no way to reuse the first answer (Understanding 3.3.7)."
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": {
+  "perPage": [
+   {
+    "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-1.html",
+    "output": [
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "cantTell",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+      "criteria": []
+     }
+    ]
+   },
+   {
+    "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-2.html",
+    "output": [
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "cantTell",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+      "criteria": []
+     }
+    ]
+   }
+  ]
+ }
+}

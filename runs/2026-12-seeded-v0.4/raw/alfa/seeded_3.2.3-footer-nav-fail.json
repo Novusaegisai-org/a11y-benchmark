@@ -1,0 +1,171 @@
+{
+ "case": {
+  "id": "seeded_3.2.3-footer-nav-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.2.3-footer-nav-fail/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.2.3-footer-nav-fail/page-1.html",
+   "http://127.0.0.1:38877/sets/3.2.3-footer-nav-fail/page-2.html"
+  ],
+  "criteria": [
+   "3.2.3"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Welcome",
+   "origin": "seeded/cases.json v0.3: The footer navigation is repeated on both pages, with Accessibility moved first on page 2 (F66)."
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": {
+  "perPage": [
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.3-footer-nav-fail/page-1.html",
+    "output": [
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "cantTell",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+      "criteria": []
+     }
+    ]
+   },
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.3-footer-nav-fail/page-2.html",
+    "output": [
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "cantTell",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+      "criteria": []
+     }
+    ]
+   }
+  ]
+ }
+}
