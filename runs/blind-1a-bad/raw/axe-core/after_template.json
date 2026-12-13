@@ -1,0 +1,129 @@
+{
+ "page": "after/template.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#logos"
+     ],
+     [
+      "#meta-header > h1"
+     ],
+     [
+      ".subline"
+     ],
+     [
+      "#mnav"
+     ],
+     [
+      "#startcontent"
+     ],
+     [
+      ".skip:nth-child(2)"
+     ],
+     [
+      "#header > a[href$=\"home.html\"]"
+     ],
+     [
+      "img[src$=\"weather.png\"]"
+     ],
+     [
+      "#qklabel"
+     ],
+     [
+      "#qkmenu"
+     ],
+     [
+      "#info"
+     ],
+     [
+      "#main"
+     ],
+     [
+      "#footer"
+     ],
+     [
+      "#meta-footer"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      ".page.current"
+     ],
+     [
+      ".annotoggle"
+     ],
+     [
+      ".home_set > a"
+     ],
+     [
+      ".news > a[href$=\"news.html\"]"
+     ],
+     [
+      ".facts > a[href$=\"tickets.html\"]"
+     ],
+     [
+      ".survey > a[href$=\"survey.html\"]"
+     ],
+     [
+      "#contentmain > h1"
+     ],
+     [
+      "#contentmain > p"
+     ],
+     [
+      ".spacebelow:nth-child(3)"
+     ],
+     [
+      ".spacebelow:nth-child(3) > .more[href=\"#\"]"
+     ],
+     [
+      ".spacebelow:nth-child(6)"
+     ],
+     [
+      ".spacebelow:nth-child(6) > .more[href=\"#\"]"
+     ]
+    ]
+   }
+  ]
+ }
+}

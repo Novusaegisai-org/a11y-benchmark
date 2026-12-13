@@ -1,0 +1,198 @@
+{
+ "page": "after/survey.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "empty-table-header",
+    "tags": [
+     "cat.name-role-value",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "thead > tr > th:nth-child(1)"
+     ]
+    ]
+   },
+   {
+    "id": "label-title-only",
+    "tags": [
+     "cat.forms",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "#cc"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#logos"
+     ],
+     [
+      "#meta-header > h1"
+     ],
+     [
+      ".subline"
+     ],
+     [
+      "#mnav"
+     ],
+     [
+      "#startcontent"
+     ],
+     [
+      ".skip:nth-child(2)"
+     ],
+     [
+      "#header > a[href$=\"home.html\"]"
+     ],
+     [
+      "img[src$=\"weather.png\"]"
+     ],
+     [
+      "#qklabel"
+     ],
+     [
+      "#qkmenu"
+     ],
+     [
+      "#info"
+     ],
+     [
+      "#navtarget"
+     ],
+     [
+      "#nav"
+     ],
+     [
+      "#contentmain > h1"
+     ],
+     [
+      ".header"
+     ],
+     [
+      "form[action=\"survey.php\"] > p:nth-child(1)"
+     ],
+     [
+      "#park"
+     ],
+     [
+      "#city"
+     ],
+     [
+      "fieldset:nth-child(4)"
+     ],
+     [
+      "#surveyresults"
+     ],
+     [
+      "table"
+     ],
+     [
+      "#footer"
+     ],
+     [
+      "#meta-footer"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      ".page.current"
+     ],
+     [
+      ".annotoggle"
+     ],
+     [
+      ".home > a[href$=\"home.html\"]"
+     ],
+     [
+      ".news > a[href$=\"news.html\"]"
+     ],
+     [
+      ".facts > a[href$=\"tickets.html\"]"
+     ],
+     [
+      ".survey_set > a"
+     ],
+     [
+      "#contentmain > h1"
+     ],
+     [
+      ".header"
+     ],
+     [
+      "form[action=\"survey.php\"] > p:nth-child(1)"
+     ],
+     [
+      "#surveyresults"
+     ],
+     [
+      "caption"
+     ],
+     [
+      "tr:nth-child(1) > th[scope=\"row\"]"
+     ],
+     [
+      "tr:nth-child(1) > td:nth-child(2)"
+     ],
+     [
+      "tr:nth-child(1) > td:nth-child(3)"
+     ],
+     [
+      "tr:nth-child(1) > td:nth-child(4)"
+     ],
+     [
+      "tr:nth-child(1) > td:nth-child(5)"
+     ],
+     [
+      "tr:nth-child(1) > td:nth-child(6)"
+     ],
+     [
+      "tr:nth-child(1) > td:nth-child(7)"
+     ]
+    ]
+   }
+  ]
+ }
+}

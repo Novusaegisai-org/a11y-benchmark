@@ -1,0 +1,938 @@
+{
+ "page": "after/news.html",
+ "tool": "aequivia",
+ "version": "0.6.2",
+ "output": {
+  "barriers": [
+   {
+    "id": "87be1c2689ca8e85",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "does a skip link exist and does it land somewhere useful?",
+    "ruleId": "landmark-one-main",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "selector": "html",
+    "html": "<html lang=\"en\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "a95b3d2b6bd9543e",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+    "ruleId": "region",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "selector": "#logos",
+    "html": "<p id=\"logos\"><a href=\"http://www.w3.org/\" title=\"W3C Home\"><img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\"></a><a href=\"http://www.w3.org/WAI/\" title=\"WAI Home\"><img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\"></a></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "33609f96ac5314b2",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "selector": ".inaccessible > .report[href$=\"news.html\"]",
+    "html": "<a href=\"../before/reports/news.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "68de53be35308a5c",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "selector": ".accessible > .report[href$=\"news.html\"]",
+    "html": "<a href=\"./reports/news.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "5ec2471dd2611f94",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+    "detail": "pressing Tab moved focus to this <a>, positioned about 59px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #mnav > ul, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "selector": "#mnav > ul > li:nth-of-type(5) > a",
+    "html": "<a href=\"survey.html\" data-aeq-probe=\"10\">…</a>",
+    "focusOrderRegion": "#mnav > ul",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <ul> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "6d79563185381320",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+    "detail": "pressing Tab moved focus to this <a>, positioned about 59px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #mnav > ul, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "selector": "#mnav > ul > li:nth-of-type(6) > a",
+    "html": "<a href=\"template.html\" data-aeq-probe=\"11\">…</a>",
+    "focusOrderRegion": "#mnav > ul",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <ul> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "9d2153a5b4473f78",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 436px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "selector": "#page",
+    "html": "<div id=\"page\"> <div id=\"border_t\"></div> <div id=\"border_l\"> <div id=\"border_r\"> <p class=\"skip\" id=\"startcontent\">…</p> <ul class=\"skip\"> <li><a href=\"#content\" data-aeq-probe=\"12\">…</a></li> <li><a href=\"#navtarget\" data-aeq-probe=\"13\">…</a></li>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "a2e8d39b755beff0",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 304px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "selector": "#mnav > ul > li:nth-of-type(3) > div",
+    "html": "<div class=\"subnav\"><ul> <li class=\"inaccessible\"><strong>…</strong><a href=\"../before/news.html\" class=\"page\" data-aeq-probe=\"5\"><span class=\"hidden\">…</span>…</a><a href=\"../before/reports/news.html\" class=\"report\" data-aeq-probe=\"6\"><span class=\"hidden\">…</span>…</a></li> <li class=\"accessible\"><…",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "190984d50fdf1b98",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   }
+  ],
+  "unresolved": [
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".page.current",
+    "html": "<a class=\"page current\"><span class=\"hidden\">…</span>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".annotoggle",
+    "html": "<a href=\"./annotated/news.html\" class=\"annotoggle\">…<br>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".home > a[href$=\"home.html\"]",
+    "html": "<a href=\"home.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".news_set > a",
+    "html": "<a>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".facts > a[href$=\"tickets.html\"]",
+    "html": "<a href=\"tickets.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".survey > a[href$=\"survey.html\"]",
+    "html": "<a href=\"survey.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#contentmain > h1",
+    "html": "<h1>…</h1>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#story1",
+    "html": "<h2 id=\"story1\">…</h2>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".col-left > div:nth-child(1) > p",
+    "html": "<p>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "div:nth-child(1) > p > q:nth-child(1)",
+    "html": "<q>…</q>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "div:nth-child(1) > p > q:nth-child(2)",
+    "html": "<q>…</q>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "div:nth-child(2) > h3",
+    "html": "<h3>…</h3>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".col-left > div:nth-child(2) > p",
+    "html": "<p>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".col-left > div:nth-child(2) > p > q:nth-child(1)",
+    "html": "<q>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".col-left > div:nth-child(2) > p > q:nth-child(2)",
+    "html": "<q>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "q:nth-child(2) > a[href$=\"offsite.html\"]",
+    "html": "<a href=\"../offsite.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "em",
+    "html": "<em>…</em>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "div:nth-child(3) > h3",
+    "html": "<h3>…</h3>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".col-left > div:nth-child(3) > p",
+    "html": "<p>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "div:nth-child(3) > p > q",
+    "html": "<q>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".col-left > .fullimage.box > h3",
+    "html": "<h3>…</h3>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".fullimage.box > p",
+    "html": "<p><img src=\"./img/blanca.jpg\" alt=\"Mrs B. Wahoonie in front of a canyon\" width=\"240\" height=\"180\"><br>…</p>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#story2",
+    "html": "<h2 id=\"story2\">…</h2>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".col-right > div:nth-child(1) > p",
+    "html": "<p>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "div:nth-child(1) > p > a[href$=\"offsite.html\"]",
+    "html": "<a href=\"../offsite.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#yourshout > h2",
+    "html": "<h2>…</h2>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#yourshout > p:nth-child(2) > q",
+    "html": "<q>…</q>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#yourshout > p:nth-child(3) > strong",
+    "html": "<strong><a href=\"../offsite.html\">…</a>…</strong>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "strong > a[href$=\"offsite.html\"]",
+    "html": "<a href=\"../offsite.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#story3",
+    "html": "<h2 id=\"story3\">…</h2>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "div:nth-child(3) > div > .fullimage.box > h3",
+    "html": "<h3>…</h3>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".col-right > div:nth-child(3) > div > p",
+    "html": "<p>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "div:nth-child(3) > div > p > q:nth-child(1)",
+    "html": "<q>…</q>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".col-right > div:nth-child(3) > div > p > q:nth-child(2)",
+    "html": "<q>…</q>",
+    "pageUrl": "http://127.0.0.1:40935/after/news.html",
+    "journey": "page:/after/news.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   }
+  ],
+  "journeyRun": {
+   "journey": "page:/after/news.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/after/news.html",
+     "url": "http://127.0.0.1:40935/after/news.html",
+     "scanned": true,
+     "at": "2026-12-13T11:31:08.728Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.2",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/after/news.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/after/news.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/after/news.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/news.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/news.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/news.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 91.06827499999997
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/after/news.html",
+     "ms": 16.243030000000033
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/after/news.html",
+     "ms": 2049.883993
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/after/news.html",
+     "ms": 10.163536999999906
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/after/news.html",
+     "ms": 673.220577
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/after/news.html",
+     "ms": 3668.9243109999998
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/after/news.html",
+     "ms": 5.024447000000691
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/after/news.html",
+     "ms": 4.256470000000263
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/after/news.html",
+     "ms": 3.68586200000027
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/after/news.html",
+     "ms": 128.22662800000035
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/after/news.html",
+     "ms": 128.05088699999942
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/after/news.html",
+     "ms": 11.153313000000708
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/after/news.html",
+     "ms": 4.180518999999549
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/after/news.html",
+     "ms": 27.36366799999996
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/after/news.html",
+     "ms": 1.867272999999841
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/after/news.html",
+     "ms": 2.11964799999987
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/after/news.html",
+     "ms": 1.3221990000001824
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/after/news.html",
+     "ms": 1.341113999999834
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/after/news.html",
+     "ms": 1.3117609999999331
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page:/after/news.html",
+     "ms": 1.9276869999994233
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/after/news.html",
+     "ms": 1.392135000000053
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/after/news.html",
+     "ms": 4.175818000000618
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/after/news.html",
+     "ms": 1.1564400000006572
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/after/news.html",
+     "ms": 1.5127449999999953
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/after/news.html",
+     "ms": 116.41788499999984
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/after/news.html",
+     "ms": 279.9657069999994
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/after/news.html",
+     "ms": 4.622427000000243
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/after/news.html",
+     "ms": 58.78787699999975
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/after/news.html",
+     "ms": 3.855313999999453
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/after/news.html",
+     "ms": 1.1919360000001689
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 0.8469720000002781
+    }
+   ],
+   "totalMs": 7305.260455000001,
+   "measuredSteps": 1
+  }
+ }
+}

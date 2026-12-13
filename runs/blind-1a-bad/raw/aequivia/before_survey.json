@@ -1,0 +1,1616 @@
+{
+ "page": "before/survey.html",
+ "tool": "aequivia",
+ "version": "0.6.2",
+ "output": {
+  "barriers": [
+   {
+    "id": "febfa37ebce27f72",
+    "criterion": "3.1.1",
+    "basis": "engine-tag",
+    "ruleId": "html-has-lang",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "html",
+    "html": "<html>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "2f1b09e3ad2b8c77",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"border_left_top.gif\"]",
+    "html": "<img src=\"./img/border_left_top.gif\" width=\"10px\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "f535eafb98c01720",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"border_top.gif\"]",
+    "html": "<img src=\"./img/border_top.gif\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "d49a8bd84aa06576",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"border_right_top.gif\"]",
+    "html": "<img src=\"./img/border_right_top.gif\" width=\"10px\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "c1a69f439e7c65ec",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"border_left.gif\"]",
+    "html": "<img src=\"./img/border_left.gif\" width=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "73ef4337b9acb471",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"top_logo_next_end.gif\"]",
+    "html": "<img src=\"./img/top_logo_next_end.gif\" width=\"24px\" height=\"86px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "d60acb2d605f6fff",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"top_weather.gif\"]",
+    "html": "<img src=\"./img/top_weather.gif\" width=\"128px\" height=\"86px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "fde5e6556d7360d1",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"top_logo_next_start.gif\"]",
+    "html": "<img src=\"./img/top_logo_next_start.gif\" width=\"22px\" height=\"86px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "cf65a34a81657199",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"mark.gif\"]",
+    "html": "<img src=\"./img/mark.gif\" width=\"158px\" height=\"7px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "258d67c9fd9ff991",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "td[colspan=\"5\"][background=\"./img/marker2_w.gif\"][width=\"780px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\".img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "244a25a81b556ab4",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "td[width=\"155px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "15934d82b81c6d74",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"marker2_t.gif\"]",
+    "html": "<img src=\"./img/marker2_t.gif\" width=\"1\" height=\"30px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "6a4ff4239ddaedef",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[name=\"nav_home\"]",
+    "html": "<img name=\"nav_home\" src=\"./img/nav_home.gif\" width=\"88\" height=\"27\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "244a25a81b556ab4",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "tr[height=\"1px\"]:nth-child(3) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "81bf76bee79a4382",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"nav_news.gif\"]",
+    "html": "<img src=\"./img/nav_news.gif\" name=\"nav_news\" width=\"90\" height=\"21\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "244a25a81b556ab4",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "tr[height=\"1px\"]:nth-child(5) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "b9ffb48241390bc4",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[name=\"nav_facts\"]",
+    "html": "<img name=\"nav_facts\" src=\"./img/nav_facts.gif\" width=\"105\" height=\"23\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "244a25a81b556ab4",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "tr[height=\"1px\"]:nth-child(7) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "c362275fcec761ba",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"nav_survey.gif\"]",
+    "html": "<img src=\"./img/nav_survey.gif\" name=\"nav_survey\" width=\"107\" height=\"32\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "244a25a81b556ab4",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "tr[height=\"1px\"]:nth-child(9) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "784b6ae0bee5b4f9",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"blank_5x5.gif\"]",
+    "html": "<img src=\"./img/blank_5x5.gif\" width=\"20px\" height=\"5px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "b42999b9c83b2e42",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"border_right.gif\"]",
+    "html": "<img src=\"./img/border_right.gif\" width=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "0143953b3e47fbae",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"border_bottom_left.gif\"]",
+    "html": "<img src=\"./img/border_bottom_left.gif\" width=\"10px\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "44d2b933d2c0e2dd",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"border_bottom.gif\"]",
+    "html": "<img src=\"./img/border_bottom.gif\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "cf3155cdf7ac61c6",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "img[src$=\"border_bottom_right.gif\"]",
+    "html": "<img src=\"./img/border_bottom_right.gif\" width=\"10px\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "04a91cba49d21da6",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "input[value=\"1\"]",
+    "html": "<input class=\"align\" type=\"radio\" name=\"res\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "04a91cba49d21da6",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "input[value=\"2\"]",
+    "html": "<input class=\"align\" type=\"radio\" name=\"res\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "04a91cba49d21da6",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "input[value=\"3\"]",
+    "html": "<input class=\"align\" type=\"radio\" name=\"res\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "04a91cba49d21da6",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "input[value=\"4\"]",
+    "html": "<input class=\"align\" type=\"radio\" name=\"res\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "04a91cba49d21da6",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "input[value=\"5\"]",
+    "html": "<input class=\"align\" type=\"radio\" name=\"res\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "04a91cba49d21da6",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "input[value=\"6\"]",
+    "html": "<input class=\"align\" type=\"radio\" name=\"res\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "9b3bee586d4161da",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "input[value=\"mr\"]",
+    "html": "<input type=\"radio\" name=\"t\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "9b3bee586d4161da",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "input[value=\"mrs\"]",
+    "html": "<input type=\"radio\" name=\"t\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "33d49bed42d6fc41",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#em",
+    "html": "<input type=\"text\" name=\"em\" id=\"em\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "7f2044e3b8f299ea",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#n",
+    "html": "<input type=\"text\" name=\"n\" id=\"n\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "8f21e7e6a8369d1a",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "3.3.2"
+    ],
+    "ruleId": "label",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#ev",
+    "html": "<input type=\"text\" name=\"ev\" id=\"ev\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "6c84b7a4cd71616a",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "does a skip link exist and does it land somewhere useful?",
+    "ruleId": "landmark-one-main",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "html",
+    "html": "<html>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "4c53e3931e74f360",
+    "criterion": "2.4.4",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "4.1.2"
+    ],
+    "ruleId": "link-name",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#home > a[onfocus=\"blur();\"]",
+    "html": "<a href=\"javascript://location.href='home.html';\"><img name=\"nav_home\" src=\"./img/nav_home.gif\" width=\"88\" height=\"27\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "978287865ba7d756",
+    "criterion": "2.4.4",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "4.1.2"
+    ],
+    "ruleId": "link-name",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#news > a[onfocus=\"blur();\"]",
+    "html": "<a href=\"javascript://location.href='news.html';\"><img src=\"./img/nav_news.gif\" name=\"nav_news\" width=\"90\" height=\"21\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "3f09317fed6afcad",
+    "criterion": "2.4.4",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "4.1.2"
+    ],
+    "ruleId": "link-name",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#tickets > a[onfocus=\"blur();\"]",
+    "html": "<a href=\"javascript://location.href='tickets.html';\"><img name=\"nav_facts\" src=\"./img/nav_facts.gif\" width=\"105\" height=\"23\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "75050390a53eab08",
+    "criterion": "2.4.4",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "4.1.2"
+    ],
+    "ruleId": "link-name",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#survey > a[onfocus=\"blur();\"]",
+    "html": "<a href=\"javascript://location.href='survey.html';\"><img src=\"./img/nav_survey.gif\" name=\"nav_survey\" width=\"107\" height=\"32\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "5ca1517fc335ed7c",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+    "ruleId": "region",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#logos",
+    "html": "<p id=\"logos\"><a href=\"http://www.w3.org/\" title=\"W3C Home\"><img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\"></a><a href=\"http://www.w3.org/WAI/\" title=\"WAI Home\"><img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\"></a></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "5eb039eec578b9ac",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "ruleId": "select-name",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "select[onchange=\"location.href = this.value;\"]",
+    "html": "<select>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <select> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "5db5f7ffe596b50f",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "ruleId": "select-name",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "select[name=\"cc\"]",
+    "html": "<select name=\"cc\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <select> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "76ffee6bb6f21e55",
+    "criterion": "1.3.1",
+    "basis": "engine-tag",
+    "ruleId": "table-fake-caption",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "table[width=\"500\"]",
+    "html": "<table width=\"500\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "1636a981318f8c68",
+    "criterion": "1.3.1",
+    "basis": "engine-tag",
+    "ruleId": "table-fake-caption",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": ".bordotabella[width=\"90%\"][cellspacing=\"2\"]:nth-child(3) > tbody > tr > td > table[cellspacing=\"2\"][cellpadding=\"0\"] > tbody > tr > td:nth-child(2) > table[cellspacing=\"2\"][cellpadding=\"0\"]",
+    "html": "<table>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "1636a981318f8c68",
+    "criterion": "1.3.1",
+    "basis": "engine-tag",
+    "ruleId": "table-fake-caption",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": ".bordotabella[width=\"90%\"][cellspacing=\"2\"]:nth-child(5) > tbody > tr > td > table[cellspacing=\"2\"][cellpadding=\"0\"] > tbody > tr > td:nth-child(2) > table[cellspacing=\"2\"][cellpadding=\"0\"]",
+    "html": "<table>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "7755c98b6b7ae733",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": ".inaccessible > .report[href$=\"survey.html\"]",
+    "html": "<a href=\"./reports/survey.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "caef24797bb3d9f9",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": ".accessible > .report[href$=\"survey.html\"]",
+    "html": "<a href=\"../after/reports/survey.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "448352f10ed037dc",
+    "criterion": "1.3.1",
+    "basis": "engine-tag",
+    "ruleId": "td-has-header",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "table[width=\"500\"]",
+    "html": "<table width=\"500\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "dc9592076d33d342",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+    "detail": "pressing Tab moved focus to this <a>, positioned about 59px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #mnav > ul, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#mnav > ul > li:nth-of-type(6) > a",
+    "html": "<a href=\"template.html\" data-aeq-probe=\"11\">…</a>",
+    "focusOrderRegion": "#mnav > ul",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <ul> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "5097ac4f369648c3",
+    "criterion": "2.1.1",
+    "basis": "aequivia-probe",
+    "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+    "ruleId": "keyboard-reachable",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#home > a",
+    "html": "<a href=\"javascript://location.href='home.html';\" data-aeq-probe=\"14\"><img name=\"nav_home\" src=\"./img/nav_home.gif\" width=\"88\" height=\"27\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "d0de739851cd2973",
+    "criterion": "2.1.1",
+    "basis": "aequivia-probe",
+    "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+    "ruleId": "keyboard-reachable",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#news > a",
+    "html": "<a href=\"javascript://location.href='news.html';\" data-aeq-probe=\"15\"><img src=\"./img/nav_news.gif\" name=\"nav_news\" width=\"90\" height=\"21\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "4bba18ab8b5edb88",
+    "criterion": "2.1.1",
+    "basis": "aequivia-probe",
+    "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+    "ruleId": "keyboard-reachable",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#tickets > a",
+    "html": "<a href=\"javascript://location.href='tickets.html';\" data-aeq-probe=\"16\"><img name=\"nav_facts\" src=\"./img/nav_facts.gif\" width=\"105\" height=\"23\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "57b8de4d78a0283a",
+    "criterion": "2.1.1",
+    "basis": "aequivia-probe",
+    "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+    "ruleId": "keyboard-reachable",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#survey > a",
+    "html": "<a href=\"javascript://location.href='survey.html';\" data-aeq-probe=\"17\"><img src=\"./img/nav_survey.gif\" name=\"nav_survey\" width=\"107\" height=\"32\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "3878ab35a141b338",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 199px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#mnav > ul > li:nth-of-type(5) > div",
+    "html": "<div class=\"subnav\"><ul> <li class=\"inaccessible\"><strong>…</strong><a class=\"page current\"><span class=\"hidden\">…</span>…</a><a href=\"./reports/survey.html\" class=\"report\" data-aeq-probe=\"7\"><span class=\"hidden\">…</span>…</a></li> <li class=\"accessible\"><strong>…</strong><a href=\"\"../after/survey.\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "28b6e6eac529d391",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "56988ee98e89c022",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "td > table > tbody > tr:nth-of-type(2) > td:nth-of-type(2) > table:nth-of-type(1)",
+    "html": "<table width=\"780px\" height=\"144px\"> <tbody><tr height=\"86px\"> <td width=\"443px\"><div><a href=\"home.html\" data-aeq-probe=\"12\"><img src=\"./img/top_logo.gif\" width=\"443px\" height=\"86px\" alt=\"\"Red\" 'C'",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "6c8a1708f476102f",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "td:nth-of-type(2) > table:nth-of-type(2) > tbody > tr > td:nth-of-type(1) > table",
+    "html": "<table width=\"155px\"> <tbody><tr height=\"1px\"> <td width=\"155px\"><img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\"></td> <td width=\"1px\" rowspan=\"9\"><img src=\"./img/marker2_t.gif\" width=\"1\" height=\"30px\"></td> </t",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "0a505b4b90f1acef",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "td:nth-of-type(2) > table > tbody > tr:nth-of-type(3) > td:nth-of-type(1) > table",
+    "html": "<table width=\"34\"> <tbody><tr height=\"31%\"> <td width=\"24\"><input class=\"align\" type=\"radio\" name=\"res\" data-aeq-probe=\"18\"></td> <td height=\"31%\"><img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\"></td>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "de02df494ac073be",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "td:nth-of-type(2) > table > tbody > tr:nth-of-type(3) > td:nth-of-type(2) > table",
+    "html": "<table width=\"200\"> <tbody><tr height=\"35%\"> <td width=\"135\" height=\"35%\">…</td> <td width=\"191\" height=\"35%\"><img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"10\"></td> </tr> <t",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "caf504d225a19bdc",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "td:nth-of-type(2) > table > tbody > tr:nth-of-type(3) > td:nth-of-type(3) > table",
+    "html": "<table width=\"34\"> <tbody><tr height=\"31%\"> <td width=\"24\"><input class=\"align\" type=\"radio\" name=\"res\" data-aeq-probe=\"21\"></td> <td height=\"31%\"><img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\"></td>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "9fa4adb124e6c19f",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "td:nth-of-type(2) > table > tbody > tr:nth-of-type(3) > td:nth-of-type(4) > table",
+    "html": "<table width=\"200\"> <tbody><tr height=\"35%\"> <td width=\"135\" height=\"35%\">…</td> <td width=\"191\" height=\"35%\"><img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"10\"></td> </tr>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "514b180ff9f00079",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "td:nth-of-type(2) > table > tbody > tr:nth-of-type(3) > td > table",
+    "html": "<table> <tbody><tr> <td><img src=\"./img/gif.gif\" alt=\"\" height=\"25\" width=\"5\"><nobr>…<input type=\"radio\" name=\"t\" data-aeq-probe=\"25\">…<input type=\"radio\" name=\"t\" data-aeq-probe=\"26\">…</nobr><br><br><input type=\"text\" name=\"em\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "34c9a25ec11dfd09",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#data > table",
+    "html": "<table width=\"560px\" style=\"float:left; border: 1px dashed silver;\"> <tbody><tr> <td rowspan=\"4\" style=\"border-right: 1px dashed silver;\"><p style=\"background:#DBDBDB;padding-top:3px;padding-bottom:2px;\"><br></p><p style=\"margin-bottom:0px;padding-top:3px; padding-bottom:5px\"><strong>…</strong></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "9fb2b262981ff3bd",
+    "criterion": "1.4.4",
+    "basis": "aequivia-mapping",
+    "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+    "detail": "this element fit its text correctly at normal size, but clips about 34px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+    "ruleId": "resize-text-clip",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "selector": "#data > p",
+    "html": "<p style=\"padding-bottom: 0px; margin-bottom: 0px; width: 300px; height: 40px; overflow: hidden; font-size: 48px !important;\" class=\"headline\"><font style=\"font-size: 32px !important;\">…</font></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   }
+  ],
+  "unresolved": [
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".page.current",
+    "html": "<a class=\"page current\"><span class=\"hidden\">…</span>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".annotoggle",
+    "html": "<a href=\"./annotated/survey.html\" class=\"annotoggle\">…<br>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/before/survey.html",
+    "journey": "page:/before/survey.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   }
+  ],
+  "journeyRun": {
+   "journey": "page:/before/survey.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/before/survey.html",
+     "url": "http://127.0.0.1:40935/before/survey.html",
+     "scanned": true,
+     "at": "2026-12-13T11:31:56.250Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.2",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/before/survey.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/before/survey.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/before/survey.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/before/survey.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/before/survey.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/before/survey.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 90.25343499999997
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/before/survey.html",
+     "ms": 14.979090999999983
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/before/survey.html",
+     "ms": 2052.697533
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/before/survey.html",
+     "ms": 9.997197000000142
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/before/survey.html",
+     "ms": 1432.765547
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/before/survey.html",
+     "ms": 3753.974752
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/before/survey.html",
+     "ms": 4.951469999999972
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/before/survey.html",
+     "ms": 3.686620999999832
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/before/survey.html",
+     "ms": 3.5037609999999404
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/before/survey.html",
+     "ms": 129.9394710000006
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/before/survey.html",
+     "ms": 132.33027599999969
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/before/survey.html",
+     "ms": 14.364282999999887
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/before/survey.html",
+     "ms": 2.7584130000004734
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/before/survey.html",
+     "ms": 1.6420619999998962
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/before/survey.html",
+     "ms": 2.4316719999997076
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/before/survey.html",
+     "ms": 3.0530939999998736
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/before/survey.html",
+     "ms": 1.771414000000732
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/before/survey.html",
+     "ms": 1.6839639999998326
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/before/survey.html",
+     "ms": 2.404827000000296
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page:/before/survey.html",
+     "ms": 1.9356099999995422
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/before/survey.html",
+     "ms": 1.2435539999996763
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/before/survey.html",
+     "ms": 4.018144000000575
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/before/survey.html",
+     "ms": 1.089242000000013
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/before/survey.html",
+     "ms": 1.921664999999848
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/before/survey.html",
+     "ms": 123.68723800000043
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/before/survey.html",
+     "ms": 298.2309030000006
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/before/survey.html",
+     "ms": 3.3305490000002465
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/before/survey.html",
+     "ms": 53.31352400000105
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/before/survey.html",
+     "ms": 4.657694999999876
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/before/survey.html",
+     "ms": 1.6413119999997434
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 1.1010610000012093
+    }
+   ],
+   "totalMs": 8155.3593800000035,
+   "measuredSteps": 1
+  }
+ }
+}

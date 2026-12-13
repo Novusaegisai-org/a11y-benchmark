@@ -1,0 +1,1090 @@
+{
+ "page": "after/tickets.html",
+ "tool": "aequivia",
+ "version": "0.6.2",
+ "output": {
+  "barriers": [
+   {
+    "id": "77d78956286491a5",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "does a skip link exist and does it land somewhere useful?",
+    "ruleId": "landmark-one-main",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "selector": "html",
+    "html": "<html lang=\"en\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "646f431ae1711b0f",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+    "ruleId": "region",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "selector": "#logos",
+    "html": "<p id=\"logos\"><a href=\"http://www.w3.org/\" title=\"W3C Home\"><img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\"></a><a href=\"http://www.w3.org/WAI/\" title=\"WAI Home\"><img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\"></a></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "fb13e7f7fa8e061b",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "selector": ".inaccessible > .report[href$=\"tickets.html\"]",
+    "html": "<a href=\"../before/reports/tickets.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "b1907f09b39b1982",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "selector": ".accessible > .report[href$=\"tickets.html\"]",
+    "html": "<a href=\"./reports/tickets.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "e0a7a106af538c4b",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+    "detail": "pressing Tab moved focus to this <a>, positioned about 59px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #mnav > ul, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "selector": "#mnav > ul > li:nth-of-type(6) > a",
+    "html": "<a href=\"template.html\" data-aeq-probe=\"11\">…</a>",
+    "focusOrderRegion": "#mnav > ul",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <ul> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "da332e53ac066a84",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 436px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "selector": "#page",
+    "html": "<div id=\"page\"> <div id=\"border_t\"></div> <div id=\"border_l\"> <div id=\"border_r\"> <p class=\"skip\" id=\"startcontent\">…</p> <ul class=\"skip\"> <li><a href=\"#content\" data-aeq-probe=\"12\">…</a></li> <li><a href=\"#navtarget\" data-aeq-probe=\"13\">…</a></li>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "f16c5fbd9cec2e9b",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 118px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "selector": "#mnav > ul > li:nth-of-type(4) > div",
+    "html": "<div class=\"subnav\"><ul> <li class=\"inaccessible\"><strong>…</strong><a href=\"../before/tickets.html\" class=\"page\" data-aeq-probe=\"6\"><span class=\"hidden\">…</span>…</a><a href=\"../before/reports/tickets.html\" class=\"report\" data-aeq-probe=\"7\"><span class=\"hidden\">…</span>…</a></li> <li class=\"accessi…",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "9b6045338dad6409",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   }
+  ],
+  "unresolved": [
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".page.current",
+    "html": "<a class=\"page current\"><span class=\"hidden\">…</span>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".annotoggle",
+    "html": "<a href=\"./annotated/tickets.html\" class=\"annotoggle\">…<br>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".home > a[href$=\"home.html\"]",
+    "html": "<a href=\"home.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".news > a[href$=\"news.html\"]",
+    "html": "<a href=\"news.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".facts_set > a",
+    "html": "<a>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".survey > a[href$=\"survey.html\"]",
+    "html": "<a href=\"survey.html\">…</a>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#content > h1",
+    "html": "<h1>…</h1>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#sffloat1 > p:nth-child(1)",
+    "html": "<p>…<em><strong><span lang=\"fr\">…</span>…</strong></em></p>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "em > strong",
+    "html": "<strong><span lang=\"fr\">…</span>…</strong>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "strong > span[lang=\"fr\"]",
+    "html": "<span lang=\"fr\">…</span>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#sffloat1 > p:nth-child(2)",
+    "html": "<p>…<strong>…</strong>…</p>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#sffloat1 > p:nth-child(2) > strong",
+    "html": "<strong>…</strong>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#sfdatetable > caption",
+    "html": "<caption>…</caption>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "tr:nth-child(2) > td:nth-child(1)",
+    "html": "<td>…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[lang=\"fr\"]",
+    "html": "<td lang=\"fr\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "tr:nth-child(3) > td:nth-child(1)",
+    "html": "<td>…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#sfdatetable > tbody > tr:nth-child(3) > td:nth-child(2)",
+    "html": "<td>…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".head",
+    "html": "<caption class=\"head\">…<span lang=\"fr\">…</span>…</caption>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".head > span[lang=\"fr\"]",
+    "html": "<span lang=\"fr\">…</span>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#c6",
+    "html": "<th id=\"c6\" headers=\"c1\">…</th>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c1 c2 c6\"]",
+    "html": "<td headers=\"c1 c2 c6\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c1 c3 c6\"]",
+    "html": "<td headers=\"c1 c3 c6\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c1 c4 c6\"]",
+    "html": "<td headers=\"c1 c4 c6\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c1 c5 c6\"]",
+    "html": "<td headers=\"c1 c5 c6\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#c7",
+    "html": "<th id=\"c7\" headers=\"c1\" lang=\"fr\">…</th>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c1 c2 c7\"]",
+    "html": "<td headers=\"c1 c2 c7\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c1 c3 c7\"]",
+    "html": "<td headers=\"c1 c3 c7\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c1 c4 c7\"]",
+    "html": "<td headers=\"c1 c4 c7\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c1 c5 c7\"]",
+    "html": "<td headers=\"c1 c5 c7\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#c9",
+    "html": "<th id=\"c9\" headers=\"c8\">…</th>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c8 c2 c9\"]",
+    "html": "<td headers=\"c8 c2 c9\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c8 c3 c9\"]",
+    "html": "<td headers=\"c8 c3 c9\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c8 c4 c9\"]",
+    "html": "<td headers=\"c8 c4 c9\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c8 c5 c9\"]",
+    "html": "<td headers=\"c8 c5 c9\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#c10",
+    "html": "<th id=\"c10\" headers=\"c8\" lang=\"fr\">…</th>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c8 c2 c10\"]",
+    "html": "<td headers=\"c8 c2 c10\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c8 c3 c10\"]",
+    "html": "<td headers=\"c8 c3 c10\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c8 c4 c10\"]",
+    "html": "<td headers=\"c8 c4 c10\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c8 c5 c10\"]",
+    "html": "<td headers=\"c8 c5 c10\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#c12",
+    "html": "<th id=\"c12\" headers=\"c11\">…</th>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c11 c2 c12\"]",
+    "html": "<td headers=\"c11 c2 c12\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c11 c3 c12\"]",
+    "html": "<td headers=\"c11 c3 c12\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c11 c4 c12\"]",
+    "html": "<td headers=\"c11 c4 c12\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c11 c5 c12\"]",
+    "html": "<td headers=\"c11 c5 c12\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "#c13",
+    "html": "<th id=\"c13\" headers=\"c11\" lang=\"fr\">…</th>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c11 c2 c13\"]",
+    "html": "<td headers=\"c11 c2 c13\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c11 c3 c13\"]",
+    "html": "<td headers=\"c11 c3 c13\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c11 c4 c13\"]",
+    "html": "<td headers=\"c11 c4 c13\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "td[headers=\"c11 c5 c13\"]",
+    "html": "<td headers=\"c11 c5 c13\">…</td>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".boxcontent > h2",
+    "html": "<h2>…</h2>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "ol > li:nth-child(1)",
+    "html": "<li>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "ol > li:nth-child(2)",
+    "html": "<li>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": "ol > li:nth-child(3)",
+    "html": "<li>",
+    "pageUrl": "http://127.0.0.1:40935/after/tickets.html",
+    "journey": "page:/after/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   }
+  ],
+  "journeyRun": {
+   "journey": "page:/after/tickets.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/after/tickets.html",
+     "url": "http://127.0.0.1:40935/after/tickets.html",
+     "scanned": true,
+     "at": "2026-12-13T11:31:31.927Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.2",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/after/tickets.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/after/tickets.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/after/tickets.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/tickets.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/tickets.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/after/tickets.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 94.59875299999999
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/after/tickets.html",
+     "ms": 14.975045000000023
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/after/tickets.html",
+     "ms": 2046.686117
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/after/tickets.html",
+     "ms": 6.814773000000059
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/after/tickets.html",
+     "ms": 722.5385489999999
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 3391.427923
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 4.937152999999853
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 3.986750999999458
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 3.329623999999967
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 122.07723400000032
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 126.71979800000008
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 9.46567899999991
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 3.0806229999998322
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 13.175226999999722
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/after/tickets.html",
+     "ms": 1.7176760000002105
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/after/tickets.html",
+     "ms": 1.9446530000004714
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/after/tickets.html",
+     "ms": 1.1373739999999088
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/after/tickets.html",
+     "ms": 1.3433590000004187
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 1.3262389999999868
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 1.8686699999998382
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 1.3243929999998727
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 4.014892000000145
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 1.0125600000001214
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 1.5316119999997682
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 117.31632700000046
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 278.24310200000036
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 4.922532000000501
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 37.35093400000005
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/after/tickets.html",
+     "ms": 3.9405640000004496
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/after/tickets.html",
+     "ms": 1.3595869999999195
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 0.981633000000329
+    }
+   ],
+   "totalMs": 7025.149356000003,
+   "measuredSteps": 1
+  }
+ }
+}

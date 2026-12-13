@@ -1,0 +1,1203 @@
+{
+ "page": "after/template.html",
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/link[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<link type=\"text/css\" rel=\"stylesheet\" href=\"../css/main.css\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/link[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<link type=\"text/css\" rel=\"stylesheet\" href=\"../css/main.css\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[1]",
+    "aria": "/document[1]/paragraph[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 25,
+    "height": 0,
+    "width": 1280
+   },
+   "snippet": "<p id=\"skipnav\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[1]/a[1]",
+    "aria": "/document[1]/paragraph[1]/link[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_visible",
+   "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": -14400,
+    "top": -14400,
+    "height": 1,
+    "width": 1
+   },
+   "snippet": "<a href=\"#page\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[2]/a[1]",
+    "aria": "/document[1]/paragraph[2]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 999,
+    "top": 60,
+    "height": 16,
+    "width": 72
+   },
+   "snippet": "<a title=\"W3C Home\" href=\"http://www.w3.org/\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 121,
+    "height": 32,
+    "width": 1280
+   },
+   "snippet": "<div class=\"accessible\" id=\"mnav\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/ul[1]",
+    "aria": "/document[1]/list[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 121,
+    "height": 0,
+    "width": 1280
+   },
+   "snippet": "<ul>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[6]/div[1]/ul[1]/li[2]/a[1]",
+    "aria": "/document[1]/list[1]/listitem[6]/list[1]/listitem[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 542,
+    "top": 176,
+    "height": 20,
+    "width": 125
+   },
+   "snippet": "<a class=\"page current\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[6]/div[1]/a[1]",
+    "aria": "/document[1]/list[1]/listitem[6]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 762,
+    "top": 156,
+    "height": 42,
+    "width": 144
+   },
+   "snippet": "<a class=\"annotoggle\" href=\"./annotated/template.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 256,
+    "top": 210,
+    "height": 614,
+    "width": 768
+   },
+   "snippet": "<div id=\"border_l\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 210,
+    "height": 614,
+    "width": 758
+   },
+   "snippet": "<div id=\"border_r\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/p[1]",
+    "aria": "/document[1]/paragraph[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": -16000,
+    "top": -15984,
+    "height": 1,
+    "width": 1
+   },
+   "snippet": "<p id=\"startcontent\" class=\"skip\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/ul[1]/li[1]/a[1]",
+    "aria": "/document[1]/list[2]/listitem[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": -15734,
+    "top": 214,
+    "height": 32,
+    "width": 334
+   },
+   "snippet": "<a href=\"#content\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_unobscured",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/ul[1]/li[1]/a[1]",
+    "aria": "/document[1]/list[2]/listitem[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_obscured",
+   "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": -15734,
+    "top": 214,
+    "height": 32,
+    "width": 334
+   },
+   "snippet": "<a href=\"#content\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/ul[1]/li[1]/a[1]",
+    "aria": "/document[1]/list[2]/listitem[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_visible",
+   "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": -15734,
+    "top": 214,
+    "height": 32,
+    "width": 334
+   },
+   "snippet": "<a href=\"#content\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/ul[1]/li[2]/a[1]",
+    "aria": "/document[1]/list[2]/listitem[2]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": -15734,
+    "top": 214,
+    "height": 32,
+    "width": 334
+   },
+   "snippet": "<a href=\"#navtarget\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/ul[1]/li[2]/a[1]",
+    "aria": "/document[1]/list[2]/listitem[2]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_visible",
+   "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": -15734,
+    "top": 214,
+    "height": 32,
+    "width": 334
+   },
+   "snippet": "<a href=\"#navtarget\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 210,
+    "height": 87,
+    "width": 748
+   },
+   "snippet": "<div id=\"header\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/a[1]",
+    "aria": "/document[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 243,
+    "height": 17,
+    "width": 443
+   },
+   "snippet": "<a href=\"home.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "select_options_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/select[1]",
+    "aria": "/document[1]/form[1]/combobox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Group of related options may need <optgroup>",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 859,
+    "top": 244,
+    "height": 18,
+    "width": 102
+   },
+   "snippet": "<select id=\"qkmenu\" name=\"qkemnu\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/select[1]",
+    "aria": "/document[1]/form[1]/combobox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 859,
+    "top": 244,
+    "height": 18,
+    "width": 102
+   },
+   "snippet": "<select id=\"qkmenu\" name=\"qkemnu\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[1]/form[1]/div[1]/input[1]",
+    "aria": "/document[1]/form[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 967,
+    "top": 243,
+    "height": 20,
+    "width": 33
+   },
+   "snippet": "<input value=\"Go\" type=\"submit\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[2]/p[1]",
+    "aria": "/document[1]/paragraph[5]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 306,
+    "height": 15,
+    "width": 237
+   },
+   "snippet": "<p class=\"left\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 352,
+    "height": 456,
+    "width": 748
+   },
+   "snippet": "<div id=\"main\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/h2[1]",
+    "aria": "/document[1]/heading[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": -24000,
+    "top": -23980,
+    "height": 1,
+    "width": 1
+   },
+   "snippet": "<h2 class=\"skip\" id=\"navtarget\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[1]/ul[1]",
+    "aria": "/document[1]/list[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 352,
+    "height": 141,
+    "width": 136
+   },
+   "snippet": "<ul>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[1]/ul[1]/li[1]/a[1]",
+    "aria": "/document[1]/list[3]/listitem[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 353,
+    "height": 34,
+    "width": 135
+   },
+   "snippet": "<a>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_unobscured",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[1]/ul[1]/li[2]/a[1]",
+    "aria": "/document[1]/list[3]/listitem[2]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_obscured",
+   "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 388,
+    "height": 34,
+    "width": 135
+   },
+   "snippet": "<a href=\"news.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[1]/ul[1]/li[2]/a[1]",
+    "aria": "/document[1]/list[3]/listitem[2]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 388,
+    "height": 34,
+    "width": 135
+   },
+   "snippet": "<a href=\"news.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_unobscured",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[1]/ul[1]/li[3]/a[1]",
+    "aria": "/document[1]/list[3]/listitem[3]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_obscured",
+   "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 423,
+    "height": 34,
+    "width": 135
+   },
+   "snippet": "<a href=\"tickets.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[1]/ul[1]/li[3]/a[1]",
+    "aria": "/document[1]/list[3]/listitem[3]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 423,
+    "height": 34,
+    "width": 135
+   },
+   "snippet": "<a href=\"tickets.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_unobscured",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[1]/ul[1]/li[4]/a[1]",
+    "aria": "/document[1]/list[3]/listitem[4]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_obscured",
+   "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 458,
+    "height": 34,
+    "width": 135
+   },
+   "snippet": "<a href=\"survey.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[1]/ul[1]/li[4]/a[1]",
+    "aria": "/document[1]/list[3]/listitem[4]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 458,
+    "height": 34,
+    "width": 135
+   },
+   "snippet": "<a href=\"survey.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[2]/div[1]/h1[1]",
+    "aria": "/document[1]/heading[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 412,
+    "top": 352,
+    "height": 28,
+    "width": 456
+   },
+   "snippet": "<h1>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[2]/div[2]/h2[1]",
+    "aria": "/document[1]/heading[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 878,
+    "top": 352,
+    "height": 25,
+    "width": 136
+   },
+   "snippet": "<h2>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[2]/div[2]/p[1]/a[1]",
+    "aria": "/document[1]/paragraph[8]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 883,
+    "top": 499,
+    "height": 16,
+    "width": 126
+   },
+   "snippet": "<a class=\"more\" href=\"#\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_unobscured",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[2]/div[2]/p[1]/a[1]",
+    "aria": "/document[1]/paragraph[8]/link[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_obscured",
+   "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 883,
+    "top": 499,
+    "height": 16,
+    "width": 126
+   },
+   "snippet": "<a class=\"more\" href=\"#\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[2]/div[2]/p[1]/a[1]",
+    "aria": "/document[1]/paragraph[8]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 883,
+    "top": 499,
+    "height": 16,
+    "width": 126
+   },
+   "snippet": "<a class=\"more\" href=\"#\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[2]/div[2]/p[2]/a[1]",
+    "aria": "/document[1]/paragraph[9]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 883,
+    "top": 685,
+    "height": 16,
+    "width": 126
+   },
+   "snippet": "<a class=\"more\" href=\"#\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_unobscured",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[2]/div[2]/p[2]/a[1]",
+    "aria": "/document[1]/paragraph[9]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_obscured",
+   "message": "Confirm that when the element receives focus, it is not covered or, if covered by user action, can be uncovered without moving focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 883,
+    "top": 685,
+    "height": 16,
+    "width": 126
+   },
+   "snippet": "<a class=\"more\" href=\"#\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[3]/div[2]/div[2]/p[2]/a[1]",
+    "aria": "/document[1]/paragraph[9]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 883,
+    "top": 685,
+    "height": 16,
+    "width": 126
+   },
+   "snippet": "<a class=\"more\" href=\"#\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[2]/div[2]/div[1]/div[4]/p[1]",
+    "aria": "/document[1]/paragraph[10]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 266,
+    "top": 808,
+    "height": 16,
+    "width": 748
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[3]/p[1]",
+    "aria": "/document[1]/paragraph[11]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 15,
+    "top": 911,
+    "height": 61,
+    "width": 1252
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[3]/p[2]/a[1]",
+    "aria": "/document[1]/paragraph[12]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 19,
+    "top": 988,
+    "height": 16,
+    "width": 88
+   },
+   "snippet": "<a shape=\"rect\" href=\"http://www.w3.org/WAI/sitemap.html\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[3]/p[2]/strong[1]/a[1]",
+    "aria": "/document[1]/paragraph[12]/strong[1]/link[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 168,
+    "top": 1008,
+    "height": 16,
+    "width": 158
+   },
+   "snippet": "<a shape=\"rect\" href=\"mailto:wai-eo-editors@w3.org\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[3]/div[1]/p[1]",
+    "aria": "/document[1]/paragraph[13]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 15,
+    "top": 1040,
+    "height": 44,
+    "width": 1252
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

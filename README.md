@@ -268,7 +268,59 @@ No passing set is flagged, including the three the W3C says look like failures a
 no other number changed. As with every check that asks a person, these count as review, not as an
 answer.
 
+## Blind test 1a: the W3C BAD demo, run once under a pre-registered protocol
+
+Layer 2 is our own exam: we wrote its pages, and Aequivia was then fixed against them. Blind tests use
+test sets nobody building a tested tool has seen, with the order fixed in advance: tool versions frozen
+(tag `blind-1a-freeze`), scoring rules registered (tag `blind-1a-prereg`,
+[PREREGISTRATION-1a.md](blind/PREREGISTRATION-1a.md)), one run, everything published whatever it shows.
+
+**The set:** the W3C WAI [Before and After Demonstration](https://www.w3.org/WAI/demos/bad/) (2012,
+WCAG 2.0): 5 pages, each inaccessible and fixed, 10 pages. A separate Claude agent, with no tool's code
+in its context, downloaded, hashed and transcribed it ([its instructions](blind/HANDLER-INSTRUCTIONS-1a.md),
+[its log and output](runs/blind-1a-bad/handler/)); the team saw only hashes, counts and file formats until
+the run on 13 December 2026, 11:30 UTC.
+
+**Results:** [primary](runs/blind-1a-bad/primary.md) (BAD's own per-page conformance reports: a pass or
+fail for each of 61 criteria on each page) and [secondary](runs/blind-1a-bad/secondary.md) (its
+annotations), every count in the metrics files, every raw output in [raw/](runs/blind-1a-bad/raw/).
+All five tools ran on all 10 pages with no error.
+
+From the primary key, per criterion with an expected failure (found of 5 inaccessible pages; false
+positives of 5 fixed pages; "review" counted apart):
+
+| Criterion | axe-core | Alfa | IBM | Pa11y | Aequivia 0.6.2 |
+|---|---|---|---|---|---|
+| 1.1.1 | 5/5 | 5/5 | 5/5 | 5/5 (review) | 5/5 |
+| 1.3.1 | 0/5 | 2/5 | 5/5, 1 false positive | 5/5, 2 false positives | 5/5 |
+| 1.3.2 | not tested | not tested | 0/5 | review only | **0/5** |
+| 1.4.1 | 0/5 | 0/5 | review only | review only | 0/5 |
+| 2.1.1 | 0/5 | 0/5 | 0/5 | review only | **5/5** |
+| 2.4.1 | 0/5 | not tested | 0/5 | review only | review only, on all 10 pages |
+| 2.4.4 | 5/5 | 5/5 | 5/5 | review only | 5/5 |
+| 2.4.7 | not tested | 0/5 | review only | review only | **0/5** |
+| 3.1.1 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| 4.1.2 | 5/5 | 5/5 | 5/5 | 5/5 (review) | 5/5 |
+
+The full tables include every other criterion, including contrast (1.4.3), which most tools mostly
+leave to review, and the AAA criteria where Alfa's 10 false positives fall.
+
+How to read it: 5 pages per criterion is a very small sample, from one old demo; it shows which kinds
+of defect each tool catches here, not general accuracy. Aequivia makes one of the tools. On this set it
+reported no false positive in either key and was the only tool to find the keyboard failures (2.1.1); it
+also missed every reading-order (1.3.2) and focus-visible (2.4.7) failure, and on bypass blocks (2.4.1)
+and focus order (2.4.3) it asked for review on nearly every page, fixed ones included, which gives a
+reader nothing. Its reading-order check was added this month and passed every case on our own seeded
+pages: this is the gap a blind test exists to show. Fixes made now count only on blind test 2.
+
+Deviations and disclosures, all before the run: the handler briefly saved one file outside its folder
+(logged); the test was split into 1a (this) and 1b (InterA11y, awaiting its authors' permission); a
+planned sensitivity check excluding 2 doubtful annotation rows was dropped, as finding them would have
+meant reading the key. For publication, the handler log's home-folder path was shortened to "~/"
+([NOTICE](runs/blind-1a-bad/handler/NOTICE.md)). BAD's pages are not copied here; get them from the
+W3C and check them against the published manifest.
+
 ## Status
 
-Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) v0.3, with 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7, is published. Layer 3 (expert labels) waits
+Layer 1 (W3C ACT) is published. Blind test 1a (W3C BAD) is published; 1b (InterA11y) awaits its authors' permission. Layer 2 (seeded pages) v0.3, with 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7, is published. Layer 3 (expert labels) waits
 for an independent academic co-owner.

@@ -1,0 +1,339 @@
+{
+ "page": "before/survey.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "html-has-lang",
+    "tags": [
+     "cat.language",
+     "wcag2a",
+     "wcag311",
+     "TTv5",
+     "TT11.a",
+     "EN-301-549",
+     "EN-9.3.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.3.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "image-alt",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag111",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT7.a",
+     "TT7.b",
+     "EN-301-549",
+     "EN-9.1.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-1.1.1"
+    ],
+    "targets": [
+     [
+      "img[src$=\"border_left_top.gif\"]"
+     ],
+     [
+      "img[src$=\"border_top.gif\"]"
+     ],
+     [
+      "img[src$=\"border_right_top.gif\"]"
+     ],
+     [
+      "img[src$=\"border_left.gif\"]"
+     ],
+     [
+      "img[src$=\"top_logo_next_end.gif\"]"
+     ],
+     [
+      "img[src$=\"top_weather.gif\"]"
+     ],
+     [
+      "img[src$=\"top_logo_next_start.gif\"]"
+     ],
+     [
+      "img[src$=\"mark.gif\"]"
+     ],
+     [
+      "td[colspan=\"5\"][background=\"./img/marker2_w.gif\"][width=\"780px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "td[width=\"155px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[src$=\"marker2_t.gif\"]"
+     ],
+     [
+      "img[name=\"nav_home\"]"
+     ],
+     [
+      "tr[height=\"1px\"]:nth-child(3) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[src$=\"nav_news.gif\"]"
+     ],
+     [
+      "tr[height=\"1px\"]:nth-child(5) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[name=\"nav_facts\"]"
+     ],
+     [
+      "tr[height=\"1px\"]:nth-child(7) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[src$=\"nav_survey.gif\"]"
+     ],
+     [
+      "tr[height=\"1px\"]:nth-child(9) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]"
+     ],
+     [
+      "img[src$=\"blank_5x5.gif\"]"
+     ],
+     [
+      "img[src$=\"border_right.gif\"]"
+     ],
+     [
+      "img[src$=\"border_bottom_left.gif\"]"
+     ],
+     [
+      "img[src$=\"border_bottom.gif\"]"
+     ],
+     [
+      "img[src$=\"border_bottom_right.gif\"]"
+     ]
+    ]
+   },
+   {
+    "id": "label",
+    "tags": [
+     "cat.forms",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.n",
+     "TTv5",
+     "TT5.c",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-11.1.1"
+    ],
+    "targets": [
+     [
+      "input[value=\"1\"]"
+     ],
+     [
+      "input[value=\"2\"]"
+     ],
+     [
+      "input[value=\"3\"]"
+     ],
+     [
+      "input[value=\"4\"]"
+     ],
+     [
+      "input[value=\"5\"]"
+     ],
+     [
+      "input[value=\"6\"]"
+     ],
+     [
+      "input[value=\"mr\"]"
+     ],
+     [
+      "input[value=\"mrs\"]"
+     ],
+     [
+      "#em"
+     ],
+     [
+      "#n"
+     ],
+     [
+      "#ev"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "link-name",
+    "tags": [
+     "cat.name-role-value",
+     "wcag2a",
+     "wcag244",
+     "wcag412",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT6.a",
+     "EN-301-549",
+     "EN-9.2.4.4",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-6.2.1"
+    ],
+    "targets": [
+     [
+      "#home > a[onfocus=\"blur();\"]"
+     ],
+     [
+      "#news > a[onfocus=\"blur();\"]"
+     ],
+     [
+      "#tickets > a[onfocus=\"blur();\"]"
+     ],
+     [
+      "#survey > a[onfocus=\"blur();\"]"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#logos"
+     ],
+     [
+      "h1"
+     ],
+     [
+      ".subline"
+     ],
+     [
+      "#mnav"
+     ],
+     [
+      "#startcontent"
+     ],
+     [
+      "tr[height=\"10px\"]:nth-child(1)"
+     ],
+     [
+      "td[background=\"./img/border_left.gif\"]"
+     ],
+     [
+      "table[height=\"144px\"]"
+     ],
+     [
+      "td[bgcolor=\"#E4E4E4\"]"
+     ],
+     [
+      "td[width=\"20px\"]"
+     ],
+     [
+      "#main > div > .headline:nth-child(1)"
+     ],
+     [
+      ".headline:nth-child(2)"
+     ],
+     [
+      ".bordotabella[width=\"90%\"][cellspacing=\"2\"]:nth-child(1)"
+     ],
+     [
+      ".bordotabella[width=\"90%\"][cellspacing=\"2\"]:nth-child(3)"
+     ],
+     [
+      ".bordotabella[width=\"90%\"][cellspacing=\"2\"]:nth-child(5)"
+     ],
+     [
+      "#main > div > div"
+     ],
+     [
+      "table[height=\"17px\"][cellspacing=\"0px\"][cellpadding=\"0px\"]"
+     ],
+     [
+      "td[background=\"./img/border_right.gif\"]"
+     ],
+     [
+      "tr[height=\"10px\"]:nth-child(3)"
+     ],
+     [
+      "#meta-footer"
+     ]
+    ]
+   },
+   {
+    "id": "select-name",
+    "tags": [
+     "cat.forms",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.n",
+     "TTv5",
+     "TT5.c",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-11.1.1"
+    ],
+    "targets": [
+     [
+      "select[onchange=\"location.href = this.value;\"]"
+     ],
+     [
+      "select[name=\"cc\"]"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      ".page.current"
+     ],
+     [
+      ".annotoggle"
+     ]
+    ]
+   }
+  ]
+ }
+}

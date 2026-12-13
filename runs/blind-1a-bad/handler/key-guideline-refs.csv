@@ -1,0 +1,10 @@
+issue_id,guideline,annotation_ref
+home-03,2.4,before/annotated/home.html#annot_03
+home-03,3.1,before/annotated/home.html#annot_03
+news-06,2.4,before/annotated/news.html#annot_06
+news-06,3.1,before/annotated/news.html#annot_06
+news-08,4.1,before/annotated/news.html#annot_08
+tickets-08,3.1,before/annotated/tickets.html#annot_08
+template-04,4.1,before/annotated/template.html#annot_04
+template-09,2.4,before/annotated/template.html#annot_09
+template-09,3.1,before/annotated/template.html#annot_09

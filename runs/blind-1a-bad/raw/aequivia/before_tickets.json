@@ -1,0 +1,1467 @@
+{
+ "page": "before/tickets.html",
+ "tool": "aequivia",
+ "version": "0.6.2",
+ "output": {
+  "barriers": [
+   {
+    "id": "8a31642c5198132c",
+    "criterion": "1.4.3",
+    "basis": "engine-tag",
+    "ruleId": "color-contrast",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "table[width=\"250px\"] > tbody > tr[bgcolor=\"#A9B8BF\"] > td:nth-child(1) > b > font[color=\"41545D\"]",
+    "html": "<font>…</font>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <font> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "8a31642c5198132c",
+    "criterion": "1.4.3",
+    "basis": "engine-tag",
+    "ruleId": "color-contrast",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "table[width=\"250px\"] > tbody > tr[bgcolor=\"#A9B8BF\"] > td:nth-child(2) > b > font[color=\"41545D\"]",
+    "html": "<font>…</font>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <font> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "8a31642c5198132c",
+    "criterion": "1.4.3",
+    "basis": "engine-tag",
+    "ruleId": "color-contrast",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": ".prices > tbody > tr[bgcolor=\"#A9B8BF\"]:nth-child(1) > td:nth-child(1) > b > font[color=\"41545D\"]",
+    "html": "<font>…</font>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <font> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "8a31642c5198132c",
+    "criterion": "1.4.3",
+    "basis": "engine-tag",
+    "ruleId": "color-contrast",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": ".prices > tbody > tr[bgcolor=\"#A9B8BF\"]:nth-child(1) > td:nth-child(2) > b > font[color=\"41545D\"]",
+    "html": "<font>…</font>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <font> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "8a31642c5198132c",
+    "criterion": "1.4.3",
+    "basis": "engine-tag",
+    "ruleId": "color-contrast",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "td:nth-child(3) > b > font[color=\"41545D\"]",
+    "html": "<font>…</font>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <font> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "8a31642c5198132c",
+    "criterion": "1.4.3",
+    "basis": "engine-tag",
+    "ruleId": "color-contrast",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "td:nth-child(4) > b > font[color=\"41545D\"]",
+    "html": "<font>…</font>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <font> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "8a31642c5198132c",
+    "criterion": "1.4.3",
+    "basis": "engine-tag",
+    "ruleId": "color-contrast",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "td:nth-child(5) > b > font[color=\"41545D\"]",
+    "html": "<font>…</font>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <font> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "8a31642c5198132c",
+    "criterion": "1.4.3",
+    "basis": "engine-tag",
+    "ruleId": "color-contrast",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "font[face=\"verdana\"]",
+    "html": "<font>…</font>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <font> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "8a31642c5198132c",
+    "criterion": "1.4.3",
+    "basis": "engine-tag",
+    "ruleId": "color-contrast",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "tr[bgcolor=\"#A9B8BF\"]:nth-child(7) > td[colspan=\"5\"] > b > font[color=\"41545D\"]",
+    "html": "<font>…</font>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <font> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "b8660bb8a56d7e9d",
+    "criterion": "3.1.1",
+    "basis": "engine-tag",
+    "ruleId": "html-has-lang",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "html",
+    "html": "<html>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "1e0b92c3378ea4f2",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"border_left_top.gif\"]",
+    "html": "<img src=\"./img/border_left_top.gif\" width=\"10px\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "13b20bb7e8d556ff",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"border_top.gif\"]",
+    "html": "<img src=\"./img/border_top.gif\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "e77c2f88ca8c4b0a",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"border_right_top.gif\"]",
+    "html": "<img src=\"./img/border_right_top.gif\" width=\"10px\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "837e8c6b95f64d5f",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"border_left.gif\"]",
+    "html": "<img src=\"./img/border_left.gif\" width=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "a81b5c132e2ad5f8",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"top_logo_next_end.gif\"]",
+    "html": "<img src=\"./img/top_logo_next_end.gif\" width=\"24px\" height=\"86px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "cee29888a2515b43",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"top_weather.gif\"]",
+    "html": "<img src=\"./img/top_weather.gif\" width=\"128px\" height=\"86px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "fc17780a7a04c470",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"top_logo_next_start.gif\"]",
+    "html": "<img src=\"./img/top_logo_next_start.gif\" width=\"22px\" height=\"86px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "4ae683cecd44ce56",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"mark.gif\"]",
+    "html": "<img src=\"./img/mark.gif\" width=\"158px\" height=\"7px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "cc0b7556c3a802ba",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "td[background=\"./img/marker2_w.gif\"][colspan=\"5\"][width=\"780px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\".img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "bb817e6902cdff7c",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "td[width=\"155px\"][background=\"./img/marker2_w.gif\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "847d5801b066b625",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"marker2_t.gif\"]",
+    "html": "<img src=\"./img/marker2_t.gif\" width=\"1\" height=\"30px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "abfea471951b3828",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[name=\"nav_home\"]",
+    "html": "<img name=\"nav_home\" src=\"./img/nav_home.gif\" width=\"88\" height=\"27\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "bb817e6902cdff7c",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "tr[height=\"1px\"]:nth-child(3) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "c1128fac697f0751",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"nav_news.gif\"]",
+    "html": "<img src=\"./img/nav_news.gif\" name=\"nav_news\" width=\"90\" height=\"21\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "bb817e6902cdff7c",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "tr[height=\"1px\"]:nth-child(5) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "cdaa8edf3140280b",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[name=\"nav_facts\"]",
+    "html": "<img name=\"nav_facts\" src=\"./img/nav_facts.gif\" width=\"105\" height=\"23\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "bb817e6902cdff7c",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "tr[height=\"1px\"]:nth-child(7) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "ac9dcbe8126e1a6e",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"nav_survey.gif\"]",
+    "html": "<img src=\"./img/nav_survey.gif\" name=\"nav_survey\" width=\"107\" height=\"32\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "bb817e6902cdff7c",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "tr[height=\"1px\"]:nth-child(9) > td[background=\"./img/marker2_w.gif\"][width=\"154px\"] > img[src$=\"marker2_w.gif\"][width=\"78px\"][height=\"1px\"]",
+    "html": "<img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "d3d78fe755de5bec",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"blank_5x5.gif\"]",
+    "html": "<img src=\"./img/blank_5x5.gif\" width=\"20px\" height=\"5px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "b0dfd3d6e13b32cf",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "p:nth-child(1) > img[border=\"0\"]",
+    "html": "<img src=\"./img/headline_ticket_offers.gif\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "01b49947980f70e0",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "th > img[border=\"0\"]",
+    "html": "<img src=\"./img/headline_ticket_prices.gif\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "e4baaaa8ebf0b34c",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"border_right.gif\"]",
+    "html": "<img src=\"./img/border_right.gif\" width=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "3918a21c67c10704",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"border_bottom_left.gif\"]",
+    "html": "<img src=\"./img/border_bottom_left.gif\" width=\"10px\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "c5df9c24f5266086",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"border_bottom.gif\"]",
+    "html": "<img src=\"./img/border_bottom.gif\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "02dc7c9af6b0c586",
+    "criterion": "1.1.1",
+    "basis": "engine-tag",
+    "ruleId": "image-alt",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "img[src$=\"border_bottom_right.gif\"]",
+    "html": "<img src=\"./img/border_bottom_right.gif\" width=\"10px\" height=\"10px\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "5c7c02f039718639",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "does a skip link exist and does it land somewhere useful?",
+    "ruleId": "landmark-one-main",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "html",
+    "html": "<html>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "753258e5b5bc0937",
+    "criterion": "2.4.4",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "4.1.2"
+    ],
+    "ruleId": "link-name",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#home > a[onfocus=\"blur();\"]",
+    "html": "<a href=\"javascript://location.href='home.html';\"><img name=\"nav_home\" src=\"./img/nav_home.gif\" width=\"88\" height=\"27\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "846d0663d40f8b53",
+    "criterion": "2.4.4",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "4.1.2"
+    ],
+    "ruleId": "link-name",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#news > a[onfocus=\"blur();\"]",
+    "html": "<a href=\"javascript://location.href='news.html';\"><img src=\"./img/nav_news.gif\" name=\"nav_news\" width=\"90\" height=\"21\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "ea656f33f1202dfd",
+    "criterion": "2.4.4",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "4.1.2"
+    ],
+    "ruleId": "link-name",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#tickets > a[onfocus=\"blur();\"]",
+    "html": "<a href=\"javascript://location.href='tickets.html';\"><img name=\"nav_facts\" src=\"./img/nav_facts.gif\" width=\"105\" height=\"23\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "03ab16383377c964",
+    "criterion": "2.4.4",
+    "basis": "engine-tag",
+    "alsoEvidences": [
+     "4.1.2"
+    ],
+    "ruleId": "link-name",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#survey > a[onfocus=\"blur();\"]",
+    "html": "<a href=\"javascript://location.href='survey.html';\"><img src=\"./img/nav_survey.gif\" name=\"nav_survey\" width=\"107\" height=\"32\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "6885877549b35af5",
+    "criterion": "2.4.1",
+    "basis": "aequivia-mapping",
+    "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+    "ruleId": "region",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#logos",
+    "html": "<p id=\"logos\"><a href=\"http://www.w3.org/\" title=\"W3C Home\"><img alt=\"W3C logo\" src=\"../img/w3c.png\" height=\"48\" width=\"72\"></a><a href=\"http://www.w3.org/WAI/\" title=\"WAI Home\"><img alt=\"Web Accessibility Initiative (WAI) logo\" src=\"../img/wai.png\" height=\"48\"></a></p>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "639fb85988538f1b",
+    "criterion": "4.1.2",
+    "basis": "engine-tag",
+    "ruleId": "select-name",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "select",
+    "html": "<select>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <select> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "3d8101978766878d",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": ".inaccessible > .report[href$=\"tickets.html\"]",
+    "html": "<a href=\"./reports/tickets.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "bdfabf3ef8a6bf5d",
+    "criterion": "2.5.8",
+    "basis": "engine-tag",
+    "ruleId": "target-size",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": ".accessible > .report[href$=\"tickets.html\"]",
+    "html": "<a href=\"../after/reports/tickets.html\" class=\"report\"><span class=\"hidden\">…</span>…</a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "0c9d4ac77f3318c5",
+    "criterion": "1.3.1",
+    "basis": "engine-tag",
+    "ruleId": "td-has-header",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": ".prices",
+    "html": "<table width=\"600px\" class=\"prices\">",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "c030ef8890d02ff0",
+    "criterion": "2.4.3",
+    "basis": "aequivia-mapping",
+    "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+    "detail": "pressing Tab moved focus to this <a>, positioned about 59px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #mnav > ul, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+    "ruleId": "focus-order-backward-jump",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#mnav > ul > li:nth-of-type(6) > a",
+    "html": "<a href=\"template.html\" data-aeq-probe=\"11\">…</a>",
+    "focusOrderRegion": "#mnav > ul",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <ul> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "779994c98fe46a06",
+    "criterion": "2.1.1",
+    "basis": "aequivia-probe",
+    "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+    "ruleId": "keyboard-reachable",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#home > a",
+    "html": "<a href=\"javascript://location.href='home.html';\" data-aeq-probe=\"14\"><img name=\"nav_home\" src=\"./img/nav_home.gif\" width=\"88\" height=\"27\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "be6898a172346b07",
+    "criterion": "2.1.1",
+    "basis": "aequivia-probe",
+    "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+    "ruleId": "keyboard-reachable",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#news > a",
+    "html": "<a href=\"javascript://location.href='news.html';\" data-aeq-probe=\"15\"><img src=\"./img/nav_news.gif\" name=\"nav_news\" width=\"90\" height=\"21\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "8696e1451d757b71",
+    "criterion": "2.1.1",
+    "basis": "aequivia-probe",
+    "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+    "ruleId": "keyboard-reachable",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#tickets > a",
+    "html": "<a href=\"javascript://location.href='tickets.html';\" data-aeq-probe=\"16\"><img name=\"nav_facts\" src=\"./img/nav_facts.gif\" width=\"105\" height=\"23\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "f3572b637b540192",
+    "criterion": "2.1.1",
+    "basis": "aequivia-probe",
+    "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+    "ruleId": "keyboard-reachable",
+    "impact": "critical",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#survey > a",
+    "html": "<a href=\"javascript://location.href='survey.html';\" data-aeq-probe=\"17\"><img src=\"./img/nav_survey.gif\" name=\"nav_survey\" width=\"107\" height=\"32\"></a>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "a44d13c090882619",
+    "criterion": "1.4.10",
+    "basis": "aequivia-mapping",
+    "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+    "detail": "at a 320px-wide viewport — the width WCAG 1.4.10 tests against — text or controls in this element reach about 118px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+    "ruleId": "reflow-horizontal-scroll",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#mnav > ul > li:nth-of-type(4) > div",
+    "html": "<div class=\"subnav\"><ul> <li class=\"inaccessible\"><strong>…</strong><a class=\"page current\"><span class=\"hidden\">…</span>…</a><a href=\"./reports/tickets.html\" class=\"report\" data-aeq-probe=\"6\"><span class=\"hidden\">…</span>…</a></li> <li class=\"accessible\"><strong>…</strong><a href=\"\"../after/tick\"",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "e4e6ff520f1da771",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "ead2ff781371c3b4",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "td > table > tbody > tr:nth-of-type(2) > td:nth-of-type(2) > table:nth-of-type(1)",
+    "html": "<table width=\"780px\" height=\"144px\"> <tbody><tr height=\"86px\"> <td width=\"443px\"><div><a href=\"home.html\" data-aeq-probe=\"12\"><img src=\"./img/top_logo.gif\" width=\"443px\" height=\"86px\" alt=\"\"Red\" 'C'",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "8791f59ae1a587a1",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "td:nth-of-type(2) > table:nth-of-type(2) > tbody > tr > td:nth-of-type(1) > table",
+    "html": "<table width=\"155px\"> <tbody><tr height=\"1px\"> <td width=\"155px\"><img src=\"./img/marker2_w.gif\" width=\"78px\" height=\"1px\"></td> <td width=\"1px\" rowspan=\"9\"><img src=\"./img/marker2_t.gif\" width=\"1\" height=\"30px\"></td> </t",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "f555a3181bf473a4",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#main > table:nth-of-type(1)",
+    "html": "<table style=\"border; border: 1px dashed Silver; margin:0px;\" width=\"600px\"> <tbody><tr> <td><p>…<i><b>…</b></i></p><p>…<big style=\"font-weight:bold;\">…</big>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "df93881016e5d202",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "table:nth-of-type(1) > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > table",
+    "html": "<table width=\"250px\"> <tbody><tr> <td><b><font>…</font></b></td> <td><b><font>…</font></b></td> </tr> <tr> <td>…</td> <td>…</td>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "4ca2a4abca490c90",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#main > table:nth-of-type(3)",
+    "html": "<table width=\"600px\" class=\"prices\"> <tbody><tr> <td><b><font>…</font></b></td> <td><b><font>…</font></b></td> <td><b><font>…</font></b></td> <td><b><font>…</font></b></td> <td><b><font>…</font></b></t",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+    }
+   },
+   {
+    "id": "447cfaf879b56db7",
+    "criterion": "1.3.1",
+    "basis": "aequivia-probe",
+    "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+    "ruleId": "table-header-missing",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "selector": "#main > table:nth-of-type(4)",
+    "html": "<table style=\"border:1px dashed silver;border-bottom:none;margin-top: 25px;\" width=\"600px\"> <tbody><tr><td> <table width=\"550px\"><tbody><tr> <td width=\"430px\" style=\"border:0px;margin:0px;padding:0px;\"><div>Buy ---",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <table> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   }
+  ],
+  "unresolved": [
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".page.current",
+    "html": "<a class=\"page current\"><span class=\"hidden\">…</span>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   },
+   {
+    "ruleId": "color-contrast",
+    "criterion": "1.4.3",
+    "selector": ".annotoggle",
+    "html": "<a href=\"./annotated/tickets.html\" class=\"annotoggle\">…<br>…</a>",
+    "pageUrl": "http://127.0.0.1:40935/before/tickets.html",
+    "journey": "page:/before/tickets.html",
+    "reason": "Element's background color could not be determined due to a background image"
+   }
+  ],
+  "journeyRun": {
+   "journey": "page:/before/tickets.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/before/tickets.html",
+     "url": "http://127.0.0.1:40935/before/tickets.html",
+     "scanned": true,
+     "at": "2026-12-13T11:32:11.505Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.2",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.2",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.11",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.4.7",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/before/tickets.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.11",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/before/tickets.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-obscured",
+    "focus-order-backward-jump",
+    "focus-order-semantics",
+    "focus-visible",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "keyboard-reachable",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "no-keyboard-trap",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/before/tickets.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/before/tickets.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/before/tickets.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/before/tickets.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 101.77230100000003
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/before/tickets.html",
+     "ms": 14.656799999999976
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/before/tickets.html",
+     "ms": 2078.6886839999997
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/before/tickets.html",
+     "ms": 9.978343000000223
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/before/tickets.html",
+     "ms": 990.027055
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 3270.427878
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 4.62733500000013
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 3.925200999999106
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 3.3863149999997404
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 125.27751199999966
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 125.71368999999959
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 11.962354000000232
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 4.611988999999994
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 1.9595570000001317
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/before/tickets.html",
+     "ms": 3.3678890000001047
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/before/tickets.html",
+     "ms": 5.345204000000194
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/before/tickets.html",
+     "ms": 3.5501100000001315
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/before/tickets.html",
+     "ms": 4.003201999999874
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 5.02281099999982
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 4.805589000000509
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 3.316225999999915
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 4.840135999999802
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 1.2463619999998627
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 1.6301469999998517
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 119.89963100000023
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 291.64638300000024
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 3.588412000000062
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 35.720509000000675
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/before/tickets.html",
+     "ms": 5.256687999999485
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/before/tickets.html",
+     "ms": 1.4490000000005239
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 0.9702870000000985
+    }
+   ],
+   "totalMs": 7242.6736,
+   "measuredSteps": 1
+  }
+ }
+}

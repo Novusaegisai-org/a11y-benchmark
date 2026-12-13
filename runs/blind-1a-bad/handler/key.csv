@@ -1,0 +1,74 @@
+issue_id,page,criterion,before_file,after_file,annotation_ref,description
+home-01,home,1.1.1,before/home.html,after/home.html,before/annotated/home.html#annot_01,Image with incorrect text alternative
+home-02,home,1.1.1,before/home.html,after/home.html,before/annotated/home.html#annot_02,Image without any text alternative
+home-03,home,1.4.8,before/home.html,after/home.html,before/annotated/home.html#annot_03,Link not visually distinct
+home-04,home,1.1.1,before/home.html,after/home.html,before/annotated/home.html#annot_04,Image with inadequate text alternative
+home-05,home,2.4.4,before/home.html,after/home.html,before/annotated/home.html#annot_05,Link text is not descriptive
+home-05,home,2.4.9,before/home.html,after/home.html,before/annotated/home.html#annot_05,Link text is not descriptive
+home-06,home,1.3.1,before/home.html,after/home.html,before/annotated/home.html#annot_06,Reading sequence not meaningful
+home-06,home,1.3.2,before/home.html,after/home.html,before/annotated/home.html#annot_06,Reading sequence not meaningful
+home-07,home,2.4.4,before/home.html,after/home.html,before/annotated/home.html#annot_07,Link with image has empty text alternative
+home-07,home,2.4.9,before/home.html,after/home.html,before/annotated/home.html#annot_07,Link with image has empty text alternative
+home-07,home,4.1.2,before/home.html,after/home.html,before/annotated/home.html#annot_07,Link with image has empty text alternative
+home-08,home,1.1.1,before/home.html,after/home.html,before/annotated/home.html#annot_08,Decorative image without empty text alternative
+home-09,home,1.3.1,before/home.html,after/home.html,before/annotated/home.html#annot_09,List not marked up as such
+home-10,home,1.1.1,before/home.html,after/home.html,before/annotated/home.html#annot_10,Image with incorrect text alternative
+news-01,news,1.3.1,before/news.html,after/news.html,before/annotated/news.html#annot_01,Heading not marked up as such
+news-02,news,1.4.8,before/news.html,after/news.html,before/annotated/news.html#annot_02,Font difficult to read
+news-03,news,1.4.8,before/news.html,after/news.html,before/annotated/news.html#annot_03,Columns too close together
+news-04,news,1.3.2,before/news.html,after/news.html,before/annotated/news.html#annot_04,Reading sequence not meaningful
+news-05,news,2.4.4,before/news.html,after/news.html,before/annotated/news.html#annot_05,Link purpose unclear
+news-05,news,2.4.9,before/news.html,after/news.html,before/annotated/news.html#annot_05,Link purpose unclear
+news-06,news,1.4.1,before/news.html,after/news.html,before/annotated/news.html#annot_06,Link not visually distinct
+news-06,news,1.4.8,before/news.html,after/news.html,before/annotated/news.html#annot_06,Link not visually distinct
+news-07,news,1.3.1,before/news.html,after/news.html,before/annotated/news.html#annot_07,Emphasized text not marked up as such
+news-08,news,unmapped,before/news.html,after/news.html,before/annotated/news.html#annot_08,Text with deprecated markup
+news-09,news,1.1.1,before/news.html,after/news.html,before/annotated/news.html#annot_09,Diagram representation unclear
+news-10,news,1.1.1,before/news.html,after/news.html,before/annotated/news.html#annot_10,Image with incorrect text alternative
+tickets-01,tickets,1.1.1,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_01,Image of text without text alternative used as a heading
+tickets-01,tickets,1.3.1,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_01,Image of text without text alternative used as a heading
+tickets-01,tickets,1.4.1,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_01,Image of text without text alternative used as a heading
+tickets-01,tickets,1.4.5,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_01,Image of text without text alternative used as a heading
+tickets-02,tickets,1.3.1,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_02,Table column headings not marked up
+tickets-03,tickets,1.3.1,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_03,Using CSS to convey semantic meaning
+tickets-04,tickets,1.1.1,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_04,Image of text with incorrect text alternative
+tickets-04,tickets,1.4.4,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_04,Image of text with incorrect text alternative
+tickets-04,tickets,1.4.5,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_04,Image of text with incorrect text alternative
+tickets-05,tickets,1.3.1,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_05,Data table without semantic structure
+tickets-06,tickets,1.4.3,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_06,Insufficient color contrast
+tickets-06,tickets,1.4.6,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_06,Insufficient color contrast
+tickets-07,tickets,3.1.4,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_07,Acronyms used to indicate seat options are not explained
+tickets-08,tickets,1.3.1,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_08,No semantic markup and text is hard to read
+tickets-08,tickets,1.4.8,before/tickets.html,after/tickets.html,before/annotated/tickets.html#annot_08,No semantic markup and text is hard to read
+survey-01,survey,3.3.2,before/survey.html,after/survey.html,before/annotated/survey.html#annot_01,Instructions necessary for form completion are missing
+survey-02,survey,3.3.2,before/survey.html,after/survey.html,before/annotated/survey.html#annot_02,Radio buttons not grouped within the code
+survey-03,survey,3.3.2,before/survey.html,after/survey.html,before/annotated/survey.html#annot_03,Radio button is not associated with its label
+survey-04,survey,3.3.2,before/survey.html,after/survey.html,before/annotated/survey.html#annot_04,Select box is missing caption
+survey-05,survey,2.1.1,before/survey.html,after/survey.html,before/annotated/survey.html#annot_05,Select box not easily usable by keyboard
+survey-05,survey,2.4.1,before/survey.html,after/survey.html,before/annotated/survey.html#annot_05,Select box not easily usable by keyboard
+survey-06,survey,1.3.2,before/survey.html,after/survey.html,before/annotated/survey.html#annot_06,Reading sequence not meaningful
+survey-06,survey,2.4.3,before/survey.html,after/survey.html,before/annotated/survey.html#annot_06,Reading sequence not meaningful
+survey-06,survey,3.3.2,before/survey.html,after/survey.html,before/annotated/survey.html#annot_06,Reading sequence not meaningful
+survey-07,survey,1.3.1,before/survey.html,after/survey.html,before/annotated/survey.html#annot_07,Reading sequence not meaningful
+template-01,template,1.3.1,before/template.html,after/template.html,before/annotated/template.html#annot_01,Page title and layout causes confusion
+template-01,template,2.4.2,before/template.html,after/template.html,before/annotated/template.html#annot_01,Page title and layout causes confusion
+template-02,template,1.1.1,before/template.html,after/template.html,before/annotated/template.html#annot_02,Image with incorrect text alternative
+template-03,template,2.4.1,before/template.html,after/template.html,before/annotated/template.html#annot_03,Automatic page redirect on change
+template-03,template,3.2.2,before/template.html,after/template.html,before/annotated/template.html#annot_03,Automatic page redirect on change
+template-04,template,unmapped,before/template.html,after/template.html,before/annotated/template.html#annot_04,Script not compatible with some tools
+template-05,template,2.4.1,before/template.html,after/template.html,before/annotated/template.html#annot_05,No mechanisms to bypass repeated content
+template-06,template,1.3.1,before/template.html,after/template.html,before/annotated/template.html#annot_06,Headings not marked up as such
+template-07,template,1.1.1,before/template.html,after/template.html,before/annotated/template.html#annot_07,Images without any text alternative
+template-08,template,2.1.1,before/template.html,after/template.html,before/annotated/template.html#annot_08,Page components not focusable
+template-08,template,2.4.7,before/template.html,after/template.html,before/annotated/template.html#annot_08,Page components not focusable
+template-08,template,3.2.1,before/template.html,after/template.html,before/annotated/template.html#annot_08,Page components not focusable
+template-09,template,1.4.1,before/template.html,after/template.html,before/annotated/template.html#annot_09,Link text not descriptive and not visually distinct
+template-09,template,1.4.8,before/template.html,after/template.html,before/annotated/template.html#annot_09,Link text not descriptive and not visually distinct
+template-09,template,2.4.4,before/template.html,after/template.html,before/annotated/template.html#annot_09,Link text not descriptive and not visually distinct
+template-09,template,2.4.9,before/template.html,after/template.html,before/annotated/template.html#annot_09,Link text not descriptive and not visually distinct
+template-10,template,1.4.3,before/template.html,after/template.html,before/annotated/template.html#annot_10,Insufficient color contrast
+template-10,template,1.4.6,before/template.html,after/template.html,before/annotated/template.html#annot_10,Insufficient color contrast
+survey-08,survey,1.4.1,before/survey.php,after/survey.php,before/annotated/survey.php#annot_08,No error message
+survey-08,survey,3.3.1,before/survey.php,after/survey.php,before/annotated/survey.php#annot_08,No error message
+survey-09,survey,1.4.1,before/survey.php,after/survey.php,before/annotated/survey.php#annot_09,Providing information using color only
+survey-10,survey,3.3.1,before/survey.php,after/survey.php,before/annotated/survey.php#annot_10,No confirmation of success
