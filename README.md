@@ -250,6 +250,24 @@ its identification check compares links, not buttons (F31's own example is a but
 and redundant-entry checks did not match what these pages plant. The next release will show whether
 they are fixed.
 
+### Aequivia 0.6.2: 2026-12-seeded-v0.5
+
+**[The full table](runs/2026-12-seeded-v0.5/table.md)** · [meta](runs/2026-12-seeded-v0.5/meta.json)
+
+Aequivia 0.6.2 (13 December 2026) changes the three cross-page checks 2026-12-seeded-v0.4 found
+missing. Only Aequivia was run again; the other four tools are carried over unchanged from v0.4
+(`carried` in meta.json). On the sets:
+
+| Criterion | 0.6.1 | 0.6.2 |
+|---|---|---|
+| 3.2.4 Consistent Identification | "Sign in" / "Log on" flagged; "Search" / "Find" missed | both flagged for review |
+| 3.2.6 Consistent Help | the moved help link missed | flagged for review |
+| 3.3.7 Redundant Entry | the email asked again missed | flagged for review |
+
+No passing set is flagged, including the three the W3C says look like failures and are not, and
+no other number changed. As with every check that asks a person, these count as review, not as an
+answer.
+
 ## Status
 
 Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) v0.3, with 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7, is published. Layer 3 (expert labels) waits
