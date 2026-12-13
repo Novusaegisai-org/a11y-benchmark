@@ -1,0 +1,39 @@
+{
+ "case": {
+  "id": "seeded_3.2.6-help-order-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.2.6-help-order-fail/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.2.6-help-order-fail/page-1.html",
+   "http://127.0.0.1:38877/sets/3.2.6-help-order-fail/page-2.html"
+  ],
+  "criteria": [
+   "3.2.6"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Welcome",
+   "origin": "seeded/cases.json v0.3: The help link (Contact us) comes before the main navigation on page 1 and after the page content, in the footer, on page 2: a different order relative to the rest of the repeated content (Understanding 3.2.6)."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "perPage": [
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.6-help-order-fail/page-1.html",
+    "output": {
+     "violations": [],
+     "incomplete": []
+    }
+   },
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.6-help-order-fail/page-2.html",
+    "output": {
+     "violations": [],
+     "incomplete": []
+    }
+   }
+  ]
+ }
+}

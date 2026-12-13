@@ -1,0 +1,39 @@
+{
+ "case": {
+  "id": "seeded_3.2.4-pagination-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.2.4-pagination-pass/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.2.4-pagination-pass/page-1.html",
+   "http://127.0.0.1:38877/sets/3.2.4-pagination-pass/page-2.html"
+  ],
+  "criteria": [
+   "3.2.4"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "New books, page 1",
+   "origin": "seeded/cases.json v0.3: The next-page link reads Next: page 2 on page 1 and Next: page 3 on page 2. Not identical, but consistent: F31 gives this very case as not a failure."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "perPage": [
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.4-pagination-pass/page-1.html",
+    "output": {
+     "violations": [],
+     "incomplete": []
+    }
+   },
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.4-pagination-pass/page-2.html",
+    "output": {
+     "violations": [],
+     "incomplete": []
+    }
+   }
+  ]
+ }
+}
