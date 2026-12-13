@@ -1,0 +1,39 @@
+{
+ "case": {
+  "id": "seeded_3.2.3-subnav-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.2.3-subnav-pass/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.2.3-subnav-pass/page-1.html",
+   "http://127.0.0.1:38877/sets/3.2.3-subnav-pass/page-2.html"
+  ],
+  "criteria": [
+   "3.2.3"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Welcome",
+   "origin": "seeded/cases.json v0.3: Page 2 adds a sub-navigation inside the menu (New books, Audiobooks) between Books and Events; the repeated links keep their relative order, which Understanding 3.2.3 says is allowed."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "perPage": [
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.3-subnav-pass/page-1.html",
+    "output": {
+     "violations": [],
+     "incomplete": []
+    }
+   },
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.3-subnav-pass/page-2.html",
+    "output": {
+     "violations": [],
+     "incomplete": []
+    }
+   }
+  ]
+ }
+}

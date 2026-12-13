@@ -1,0 +1,49 @@
+{
+ "case": {
+  "id": "seeded_3.3.7-reenter-email-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-1.html",
+   "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-2.html"
+  ],
+  "steps": [
+   {
+    "page": 0,
+    "fill": {
+     "#name": "Ada Lovelace",
+     "#email": "ada@example.com"
+    },
+    "next": "#continue"
+   }
+  ],
+  "criteria": [
+   "3.3.7"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Book a room: your details",
+   "origin": "seeded/cases.json v0.3: Correct twin: step 2 fills in the email given at step 1 (auto-populated, which Understanding 3.3.7 names as meeting it)."
+  }
+ },
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "perPage": [
+   {
+    "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-1.html",
+    "output": {
+     "violations": [],
+     "incomplete": []
+    }
+   },
+   {
+    "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-2.html",
+    "output": {
+     "violations": [],
+     "incomplete": []
+    }
+   }
+  ]
+ }
+}

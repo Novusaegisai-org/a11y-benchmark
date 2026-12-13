@@ -1,0 +1,139 @@
+{
+ "case": {
+  "id": "seeded_3.3.7-reenter-email-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-1.html",
+   "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-2.html"
+  ],
+  "steps": [
+   {
+    "page": 0,
+    "fill": {
+     "#name": "Ada Lovelace",
+     "#email": "ada@example.com"
+    },
+    "next": "#continue"
+   }
+  ],
+  "criteria": [
+   "3.3.7"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Book a room: your details",
+   "origin": "seeded/cases.json v0.3: Correct twin: step 2 fills in the email given at step 1 (auto-populated, which Understanding 3.3.7 names as meeting it)."
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": {
+  "perPage": [
+   {
+    "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-1.html",
+    "output": [
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "cantTell",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+      "criteria": []
+     }
+    ]
+   },
+   {
+    "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-pass/page-2.html",
+    "output": [
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "cantTell",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+      "criteria": []
+     }
+    ]
+   }
+  ]
+ }
+}

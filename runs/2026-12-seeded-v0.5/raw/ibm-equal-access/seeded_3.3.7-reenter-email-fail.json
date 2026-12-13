@@ -1,0 +1,305 @@
+{
+ "case": {
+  "id": "seeded_3.3.7-reenter-email-fail",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-1.html",
+   "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-2.html"
+  ],
+  "steps": [
+   {
+    "page": 0,
+    "fill": {
+     "#name": "Ada Lovelace",
+     "#email": "ada@example.com"
+    },
+    "next": "#continue"
+   }
+  ],
+  "criteria": [
+   "3.3.7"
+  ],
+  "expected": "failed",
+  "source": {
+   "title": "Book a room: your details",
+   "origin": "seeded/cases.json v0.3: Step 1 asks for an email address; step 2 of the same booking asks for it again, empty, with no way to reuse the first answer (Understanding 3.3.7)."
+  }
+ },
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": {
+  "perPage": [
+   {
+    "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-1.html",
+    "output": [
+     {
+      "ruleId": "style_color_misuse",
+      "value": [
+       "VIOLATION",
+       "POTENTIAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/head[1]/style[1]",
+       "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 0,
+       "top": 0,
+       "height": 0,
+       "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility"
+     },
+     {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+       "RECOMMENDATION",
+       "MANUAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/head[1]/style[1]",
+       "aria": "/document[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 0,
+       "top": 0,
+       "height": 0,
+       "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility"
+     },
+     {
+      "ruleId": "style_focus_visible",
+      "value": [
+       "VIOLATION",
+       "POTENTIAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/body[1]/main[1]/form[1]/p[1]/input[1]",
+       "aria": "/document[1]/main[1]/form[1]/paragraph[1]/textbox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 16,
+       "top": 165,
+       "height": 25,
+       "width": 187
+      },
+      "snippet": "<input autocomplete=\"name\" name=\"name\" id=\"name\">",
+      "source": null,
+      "category": "Accessibility"
+     },
+     {
+      "ruleId": "style_focus_visible",
+      "value": [
+       "VIOLATION",
+       "POTENTIAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/body[1]/main[1]/form[1]/p[2]/input[1]",
+       "aria": "/document[1]/main[1]/form[1]/paragraph[2]/textbox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 16,
+       "top": 228,
+       "height": 25,
+       "width": 187
+      },
+      "snippet": "<input autocomplete=\"email\" type=\"email\" name=\"email\" id=\"email\">",
+      "source": null,
+      "category": "Accessibility"
+     },
+     {
+      "ruleId": "style_focus_visible",
+      "value": [
+       "VIOLATION",
+       "POTENTIAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/body[1]/main[1]/form[1]/p[3]/button[1]",
+       "aria": "/document[1]/main[1]/form[1]/paragraph[3]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 16,
+       "top": 269,
+       "height": 33,
+       "width": 94
+      },
+      "snippet": "<button type=\"submit\" id=\"continue\">",
+      "source": null,
+      "category": "Accessibility"
+     }
+    ]
+   },
+   {
+    "url": "http://127.0.0.1:38877/sets/3.3.7-reenter-email-fail/page-2.html",
+    "output": [
+     {
+      "ruleId": "style_color_misuse",
+      "value": [
+       "VIOLATION",
+       "POTENTIAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/head[1]/style[1]",
+       "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Potential_1",
+      "message": "Verify color is not used as the only visual means of conveying information",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 0,
+       "top": 0,
+       "height": 0,
+       "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility"
+     },
+     {
+      "ruleId": "style_highcontrast_visible",
+      "value": [
+       "RECOMMENDATION",
+       "MANUAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/head[1]/style[1]",
+       "aria": "/document[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "Manual_1",
+      "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 0,
+       "top": 0,
+       "height": 0,
+       "width": 0
+      },
+      "snippet": "<style>",
+      "source": null,
+      "category": "Accessibility"
+     },
+     {
+      "ruleId": "style_focus_visible",
+      "value": [
+       "VIOLATION",
+       "POTENTIAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/body[1]/main[1]/form[1]/p[1]/input[1]",
+       "aria": "/document[1]/main[1]/form[1]/paragraph[1]/textbox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 16,
+       "top": 165,
+       "height": 25,
+       "width": 187
+      },
+      "snippet": "<input data-bench-reasked=\"\" type=\"email\" name=\"email-again\" id=\"email-again\">",
+      "source": null,
+      "category": "Accessibility"
+     },
+     {
+      "ruleId": "style_focus_visible",
+      "value": [
+       "VIOLATION",
+       "POTENTIAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/body[1]/main[1]/form[1]/p[2]/input[1]",
+       "aria": "/document[1]/main[1]/form[1]/paragraph[2]/textbox[1]"
+      },
+      "ruleTime": 0,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 16,
+       "top": 228,
+       "height": 25,
+       "width": 187
+      },
+      "snippet": "<input name=\"note\" id=\"note\">",
+      "source": null,
+      "category": "Accessibility"
+     },
+     {
+      "ruleId": "style_focus_visible",
+      "value": [
+       "VIOLATION",
+       "POTENTIAL"
+      ],
+      "node": "ref: <Node>",
+      "path": {
+       "dom": "/html[1]/body[1]/main[1]/form[1]/p[3]/button[1]",
+       "aria": "/document[1]/main[1]/form[1]/paragraph[3]/button[1]"
+      },
+      "ruleTime": 1,
+      "reasonId": "potential_focus_not_visible",
+      "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+      "messageArgs": [],
+      "apiArgs": [],
+      "bounds": {
+       "left": 16,
+       "top": 269,
+       "height": 33,
+       "width": 62
+      },
+      "snippet": "<button type=\"submit\">",
+      "source": null,
+      "category": "Accessibility"
+     }
+    ]
+   }
+  ]
+ }
+}

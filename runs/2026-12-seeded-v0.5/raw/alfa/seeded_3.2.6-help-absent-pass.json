@@ -1,0 +1,185 @@
+{
+ "case": {
+  "id": "seeded_3.2.6-help-absent-pass",
+  "layer": "seeded",
+  "url": "http://127.0.0.1:38877/sets/3.2.6-help-absent-pass/page-1.html",
+  "pages": [
+   "http://127.0.0.1:38877/sets/3.2.6-help-absent-pass/page-1.html",
+   "http://127.0.0.1:38877/sets/3.2.6-help-absent-pass/page-2.html"
+  ],
+  "criteria": [
+   "3.2.6"
+  ],
+  "expected": "passed",
+  "source": {
+   "title": "Welcome",
+   "origin": "seeded/cases.json v0.3: Page 2 has no help link at all. Understanding 3.2.6: the absence of a help mechanism on some pages of a set is not a failure."
+  }
+ },
+ "tool": "alfa",
+ "version": "0.121.0",
+ "output": {
+  "perPage": [
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.6-help-absent-pass/page-1.html",
+    "output": [
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "cantTell",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+      "criteria": []
+     }
+    ]
+   },
+   {
+    "url": "http://127.0.0.1:38877/sets/3.2.6-help-absent-pass/page-2.html",
+    "output": [
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r111",
+      "criteria": [
+       "2.5.5"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r66",
+      "criteria": [
+       "1.4.6"
+      ]
+     },
+     {
+      "outcome": "failed",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r73",
+      "criteria": [
+       "1.4.8"
+      ]
+     },
+     {
+      "outcome": "cantTell",
+      "rule": "https://alfa.siteimprove.com/rules/sia-r87",
+      "criteria": []
+     }
+    ]
+   }
+  ]
+ }
+}
