@@ -1,5 +1,5 @@
 {
- "version": "0.2",
+ "version": "0.3",
  "license": "CC BY 4.0",
  "cases": [
   {
@@ -343,10 +343,248 @@
    "why": "Small links inside a sentence: the inline exception applies.",
    "reference": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
    "measured": false
+  },
+  {
+   "id": "3.2.3-main-nav-fail",
+   "criterion": "3.2.3",
+   "expected": "failed",
+   "title": "Welcome",
+   "why": "The main navigation is repeated on both pages, but page 2 lists Books before Home: the same links in a different relative order (failure technique F66).",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F66",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.3-main-nav-pass",
+   "criterion": "3.2.3",
+   "expected": "passed",
+   "title": "Welcome",
+   "why": "Correct twin: the main navigation in the same order on both pages.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F66",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.3-subnav-pass",
+   "criterion": "3.2.3",
+   "expected": "passed",
+   "title": "Welcome",
+   "why": "Page 2 adds a sub-navigation inside the menu (New books, Audiobooks) between Books and Events; the repeated links keep their relative order, which Understanding 3.2.3 says is allowed.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.3-footer-nav-fail",
+   "criterion": "3.2.3",
+   "expected": "failed",
+   "title": "Welcome",
+   "why": "The footer navigation is repeated on both pages, with Accessibility moved first on page 2 (F66).",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F66",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.3-footer-nav-pass",
+   "criterion": "3.2.3",
+   "expected": "passed",
+   "title": "Welcome",
+   "why": "Correct twin: the footer navigation in the same order on both pages.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F66",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.4-search-label-fail",
+   "criterion": "3.2.4",
+   "expected": "failed",
+   "title": "Welcome",
+   "why": "The same catalogue search, in the same header on both pages, is labelled Search on page 1 and Find on page 2: the example failure technique F31 gives.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F31",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.4-search-label-pass",
+   "criterion": "3.2.4",
+   "expected": "passed",
+   "title": "Welcome",
+   "why": "Correct twin: labelled Search on both pages.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F31",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.4-account-link-fail",
+   "criterion": "3.2.4",
+   "expected": "failed",
+   "title": "Welcome",
+   "why": "The account link in the header goes to the same sign-in page on both pages but reads Sign in on page 1 and Log on on page 2 (F31).",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F31",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.4-account-link-pass",
+   "criterion": "3.2.4",
+   "expected": "passed",
+   "title": "Welcome",
+   "why": "Correct twin: Sign in on both pages.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F31",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.4-pagination-pass",
+   "criterion": "3.2.4",
+   "expected": "passed",
+   "title": "New books, page 1",
+   "why": "The next-page link reads Next: page 2 on page 1 and Next: page 3 on page 2. Not identical, but consistent: F31 gives this very case as not a failure.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F31",
+   "measured": false,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.6-help-order-fail",
+   "criterion": "3.2.6",
+   "expected": "failed",
+   "title": "Welcome",
+   "why": "The help link (Contact us) comes before the main navigation on page 1 and after the page content, in the footer, on page 2: a different order relative to the rest of the repeated content (Understanding 3.2.6).",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-help",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.6-help-order-pass",
+   "criterion": "3.2.6",
+   "expected": "passed",
+   "title": "Welcome",
+   "why": "Correct twin: the help link before the navigation on both pages.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-help",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.2.6-help-absent-pass",
+   "criterion": "3.2.6",
+   "expected": "passed",
+   "title": "Welcome",
+   "why": "Page 2 has no help link at all. Understanding 3.2.6: the absence of a help mechanism on some pages of a set is not a failure.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-help",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ]
+  },
+  {
+   "id": "3.3.7-reenter-email-fail",
+   "criterion": "3.3.7",
+   "expected": "failed",
+   "title": "Book a room: your details",
+   "why": "Step 1 asks for an email address; step 2 of the same booking asks for it again, empty, with no way to reuse the first answer (Understanding 3.3.7).",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ],
+   "steps": [
+    {
+     "page": 0,
+     "fill": {
+      "#name": "Ada Lovelace",
+      "#email": "ada@example.com"
+     },
+     "next": "#continue"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7-reenter-email-pass",
+   "criterion": "3.3.7",
+   "expected": "passed",
+   "title": "Book a room: your details",
+   "why": "Correct twin: step 2 fills in the email given at step 1 (auto-populated, which Understanding 3.3.7 names as meeting it).",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry",
+   "measured": true,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ],
+   "steps": [
+    {
+     "page": 0,
+     "fill": {
+      "#name": "Ada Lovelace",
+      "#email": "ada@example.com"
+     },
+     "next": "#continue"
+    }
+   ]
+  },
+  {
+   "id": "3.3.7-password-confirm-pass",
+   "criterion": "3.3.7",
+   "expected": "passed",
+   "title": "Create an account",
+   "why": "Step 2 asks for the new password again to confirm it. Understanding 3.3.7 excepts security measures: re-entering a new password that is not displayed is allowed.",
+   "reference": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry",
+   "measured": false,
+   "pages": [
+    "page-1.html",
+    "page-2.html"
+   ],
+   "steps": [
+    {
+     "page": 0,
+     "fill": {
+      "#password": "correct horse battery"
+     },
+     "next": "#continue"
+    }
+   ]
   }
  ],
  "research": {
   "checked": "2026-12-12",
-  "source": "github.com/w3c/wcag @ 1c963c2 (2026-12-07): techniques/failures F1, F33, F44, F104; Understanding 1.3.2, 1.4.10, 1.4.11, 1.4.12, 2.4.3, 2.5.8"
+  "source": "github.com/w3c/wcag @ 1c963c2 (2026-12-07): techniques/failures F1, F33, F44, F104; Understanding 1.3.2, 1.4.10, 1.4.11, 1.4.12, 2.4.3, 2.5.8",
+  "sets": "github.com/w3c/wcag @ 1c963c2: Understanding 3.2.3, 3.2.4, 3.2.6, 3.3.7; F66, F31. Prior work: Auto-WCAG SC3-2-3 draft test; U.S. Access Board ICT baseline 4 (repetitive content)."
  }
 }

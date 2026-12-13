@@ -25,6 +25,10 @@ export interface SeededCase {
   readonly why: string;
   readonly reference: string;
   readonly measured: boolean;
+  /** A set of pages (files in seeded/sets/<id>/), in order; a single-page case has none. */
+  readonly pages?: readonly string[];
+  /** Form steps within the set (redundant entry). */
+  readonly steps?: Case['steps'];
 }
 
 export const SEEDED_DIR = 'seeded';
@@ -40,7 +44,8 @@ export async function serveSeeded(dir = SEEDED_DIR): Promise<{ server: Server; o
     const path = normalize(decodeURIComponent((req.url ?? '/').split('?')[0]!)).replace(/^(\.\.[/\\])+/, '');
     if (!path.endsWith('.html')) { res.writeHead(404).end(); return; }
     try {
-      const body = await readFile(join(root, path));
+      // A set of pages lives in seeded/sets/<case>/; a single page in seeded/pages/.
+      const body = await readFile(path.startsWith('/sets/') || path.startsWith('sets/') ? join(dir, path) : join(root, path));
       res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(body);
     } catch {
       res.writeHead(404).end();
@@ -56,7 +61,9 @@ export async function seededCases(origin: string, opts: { dir?: string; criteria
   return chosen.slice(0, opts.limit ?? chosen.length).map(c => ({
     id: `seeded_${c.id}`,
     layer: 'seeded',
-    url: `${origin}/${c.id}.html`,
+    url: c.pages ? `${origin}/sets/${c.id}/${c.pages[0]}` : `${origin}/${c.id}.html`,
+    ...(c.pages ? { pages: c.pages.map(p => `${origin}/sets/${c.id}/${p}`) } : {}),
+    ...(c.steps ? { steps: c.steps } : {}),
     criteria: [c.criterion],
     expected: c.expected,
     source: { title: c.title, origin: `seeded/cases.json v${version}: ${c.why}` },

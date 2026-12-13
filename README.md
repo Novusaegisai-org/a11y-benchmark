@@ -70,6 +70,24 @@ failing example, the page follows it. Version 0.2 has 38 pages for 1.3.2, 1.4.10
 and identification (3.2.3, 3.2.4) and journeys need several pages each and come next. A page that
 seems mislabelled can be disputed like any result ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
+### Sets of pages
+
+Some criteria are about a set of pages, not one: consistent navigation (3.2.3), consistent
+identification (3.2.4), consistent help (3.2.6) and redundant entry (3.3.7). Since seeded/cases.json
+v0.3, layer 2 has 16 such cases in [seeded/sets/](seeded/sets/): a few pages each, with a correct
+twin for every failure, and, where the W3C says so, a case that looks like a failure and is not
+(a sub-navigation added between repeated links, "Next: page 2" becoming "Next: page 3", a page with
+no help link, re-typing a new password to confirm it).
+
+Every tool gets the same pages, run the way it documents checking more than one page: a tool that
+checks one page at a time is run on every page and its findings are combined; Aequivia, which walks
+journeys, walks the set as one journey, filling the form where a case has one. A tool with no rule
+for a criterion is "not tested" on it, which for these four is most of them.
+
+Each set's label is measured like the single pages' (src/seeded/verify.ts): the relative order of
+the repeated links or items across the pages, the name of the repeated component, whether the
+field asked again at the next step is empty.
+
 ## Tools
 
 axe-core, Siteimprove Alfa, IBM Equal Access, Pa11y and Aequivia, each at a pinned version.
@@ -211,5 +229,5 @@ review the credit of an answer. Every tool is held to the same rule.
 
 ## Status
 
-Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) v0.2 is published; consistent navigation (3.2.3, 3.2.4) and journeys come next. Layer 3 (expert labels) waits
+Layer 1 (W3C ACT) is published. Layer 2 (seeded pages) v0.3 adds 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7; its first result follows. Layer 3 (expert labels) waits
 for an independent academic co-owner.
