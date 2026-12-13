@@ -1,0 +1,4 @@
+issue_id,page,criterion,before_file,after_file,annotation_ref,description
+S1,shop,1.1.1,before/shop.html,after/shop.html,x.html#a,"A synthetic issue, with a comma and ""quotes"""
+S2,shop,unmapped,before/shop.html,after/shop.html,x.html#b,No criterion
+S3,shop,3.3.1,before/form.php,after/form.php,x.html#c,Only after submitting

@@ -8,7 +8,7 @@ export type Expected = 'failed' | 'passed' | 'inapplicable';
 
 export interface Case {
   readonly id: string;
-  readonly layer: 'act' | 'seeded' | 'expert';
+  readonly layer: 'act' | 'seeded' | 'expert' | 'blind';
   /** Where the tool is pointed (a local mirror for ACT); for a set of pages, the first. */
   readonly url: string;
   /**

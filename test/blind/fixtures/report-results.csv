@@ -1,0 +1,5 @@
+side,page,criterion,result,report_file
+before,shop,1.1.1,fail,before/reports/shop.html
+before,shop,2.4.2,pass,before/reports/shop.html
+after,shop,1.1.1,pass,after/reports/shop.html
+after,shop,2.4.2,pass,after/reports/shop.html
