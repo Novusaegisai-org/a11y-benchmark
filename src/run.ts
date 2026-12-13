@@ -22,6 +22,7 @@ import { actCases, serveAct } from './act/cases.ts';
 import { seededCases, seededManifest, serveSeeded } from './seeded/cases.ts';
 import { compareCriteria, publish, score, type Metrics } from './score.ts';
 import { TOOLS } from './tools/index.ts';
+import { findingsOf, runCase } from './cases.ts';
 import type { Case, ToolCaseResult } from './model.ts';
 
 function args(argv: readonly string[]) {
@@ -106,9 +107,9 @@ async function main() {
         await mkdir(join(outDir, 'raw', name), { recursive: true });
         let r: ToolCaseResult;
         try {
-          const raw = await tool.run(c);
+          const raw = await runCase(tool, c);
           await writeFile(join(outDir, 'raw', name, `${safe(c.id)}.json`), `${JSON.stringify({ case: c, tool: name, version, output: raw }, null, 1)}\n`);
-          r = { tool: name, caseId: c.id, ...tool.findings(raw) };
+          r = { tool: name, caseId: c.id, ...findingsOf(tool, raw) };
         } catch (cause) {
           const error = cause instanceof Error ? cause.message.slice(0, 300) : String(cause);
           // Kept, so an error is as checkable as a result, and a rescore counts it the same way.

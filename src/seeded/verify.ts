@@ -102,3 +102,60 @@ export async function measure(page: Page, criterion: string): Promise<Verdict> {
       throw new Error(`no measurement for ${criterion}`);
   }
 }
+
+/**
+ * Sets of pages (12 Dec 2026). Each criterion's own test across the pages, on what they plant:
+ *
+ *   3.2.3  links marked data-bench-nav="<group>": the links every page shares, in the same
+ *          relative order on every page? (F66; links added in between are allowed)
+ *   3.2.4  components marked data-bench-function="<what>": the same name on every page? (F31)
+ *   3.2.6  repeated items marked data-bench-item, among them "help": the items every page shares,
+ *          in the same relative order? A page without the help item is not a failure.
+ *   3.3.7  walk the steps; on the next page, is the field marked data-bench-reasked empty?
+ */
+export async function measureSet(open: (url: string) => Promise<Page>, pages: readonly string[], criterion: string,
+  steps: readonly { page: number; fill: Readonly<Record<string, string>>; next: string }[] = []): Promise<Verdict> {
+  if (criterion === '3.3.7') {
+    const step = steps[0];
+    if (!step) throw new Error('3.3.7: no steps');
+    const page = await open(pages[step.page]!);
+    for (const [sel, value] of Object.entries(step.fill)) await page.fill(sel, value);
+    await Promise.all([page.waitForLoadState('load'), page.click(step.next)]);
+    await page.waitForSelector(`meta[name="bench-page"][content="${step.page + 2}"]`, { state: 'attached' });
+    const value = await page.$eval('[data-bench-reasked]', e => (e as HTMLInputElement).value);
+    return value.trim() === '' ? 'failed' : 'passed';
+  }
+  const read = async (url: string): Promise<Record<string, string[]>> => {
+    const page = await open(url);
+    return page.evaluate((c) => {
+      const out: Record<string, string[]> = {};
+      const attr = c === '3.2.3' ? 'data-bench-nav' : c === '3.2.4' ? 'data-bench-function' : 'data-bench-item';
+      for (const el of document.querySelectorAll(`[${attr}]`)) {
+        const group = c === '3.2.6' ? 'items' : el.getAttribute(attr)!;
+        const name = c === '3.2.6' ? el.getAttribute(attr)! : ((el as HTMLElement).getAttribute('aria-label') ?? (el as HTMLElement).textContent ?? '').trim();
+        (out[group] ??= []).push(name);
+      }
+      return out;
+    }, criterion);
+  };
+  const all = [];
+  for (const url of pages) all.push(await read(url));
+  if (criterion === '3.2.4') {
+    const names = new Map<string, Set<string>>();
+    for (const p of all) for (const [fn, n] of Object.entries(p)) for (const x of n) (names.get(fn) ?? names.set(fn, new Set()).get(fn)!).add(x);
+    if (names.size === 0) throw new Error('3.2.4: nothing marked');
+    return [...names.values()].some(s => s.size > 1) ? 'failed' : 'passed';
+  }
+  if (criterion === '3.2.3' || criterion === '3.2.6') {
+    const groups = new Set(all.flatMap(p => Object.keys(p)));
+    if (groups.size === 0) throw new Error(`${criterion}: nothing marked`);
+    for (const g of groups) {
+      const seqs = all.map(p => p[g] ?? []);
+      const shared = seqs[0]!.filter(x => seqs.every(s => s.includes(x)));
+      const orders = seqs.map(s => s.filter(x => shared.includes(x)).join('|'));
+      if (new Set(orders).size > 1) return 'failed';
+    }
+    return 'passed';
+  }
+  throw new Error(`no set measurement for ${criterion}`);
+}

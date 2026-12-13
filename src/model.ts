@@ -9,13 +9,29 @@ export type Expected = 'failed' | 'passed' | 'inapplicable';
 export interface Case {
   readonly id: string;
   readonly layer: 'act' | 'seeded' | 'expert';
-  /** Where the tool is pointed (a local mirror for ACT). */
+  /** Where the tool is pointed (a local mirror for ACT); for a set of pages, the first. */
   readonly url: string;
+  /**
+   * A set of pages, in the order a person moves through them, for criteria about a set
+   * (consistent navigation, identification and help, redundant entry). Each tool is run on the
+   * set as it documents doing so: a single-page tool on every page, its findings combined; a
+   * tool that walks journeys, as one journey (`Tool.runSet`).
+   */
+  readonly pages?: readonly string[];
+  /** Form steps within the set, for a multi-step process: on page `page`, fill, then follow `next`. */
+  readonly steps?: readonly SetStep[];
   /** The criteria this case has a correct answer for, and that answer. */
   readonly criteria: readonly string[];
   readonly expected: Expected;
   /** Where the case comes from (for ACT, the rule), for the raw outputs and disputes. */
   readonly source: { readonly ruleId?: string; readonly title: string; readonly origin: string };
+}
+
+export interface SetStep {
+  readonly page: number;
+  readonly fill: Readonly<Record<string, string>>;
+  /** The control that moves to the next page (a submit button or a link). */
+  readonly next: string;
 }
 
 export interface Finding {
@@ -56,6 +72,8 @@ export interface Tool {
    * exactly the same step as the run that produced it. Call `coverage()` first: some tools need it.
    */
   findings(raw: unknown): { readonly findings: readonly Finding[]; readonly examined?: readonly string[] };
+  /** A tool with its own way to check a set of pages (a journey) runs a set with this; without it, every page is run and the findings combined. */
+  runSet?(c: Case): Promise<unknown>;
   close?(): Promise<void>;
 }
 

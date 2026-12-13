@@ -9,7 +9,7 @@
 
 import { execFile } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { promisify } from 'node:util';
@@ -42,6 +42,35 @@ export function aequiviaTool(): Tool {
       try {
         const out = join(dir, 'report.json');
         await run(process.execPath, [cli, 'scan', c.url, '--json', out], { timeout: 180_000, maxBuffer: 16 * 1024 * 1024 });
+        return (JSON.parse(await readFile(out, 'utf8')) as Report).scan;
+      } finally {
+        await rm(dir, { recursive: true, force: true });
+      }
+    },
+    // A set of pages is one journey, the way Aequivia checks a set (consistent navigation,
+    // identification, help, redundant entry compare a step with the steps before it). Each page
+    // carries <meta name="bench-page" content="N"> so a step's arrival is that page, not the last.
+    async runSet(c: Case) {
+      const pages = c.pages!;
+      const arrive = (i: number) => ({ kind: 'selector-present', selector: `meta[name="bench-page"][content="${i + 1}"]` });
+      const steps: unknown[] = [];
+      for (let i = 0; i < pages.length; i++) {
+        const formStep = c.steps?.find(s => s.page === i);
+        const arrivedByForm = c.steps?.some(s => s.page === i - 1);
+        if (!arrivedByForm) steps.push({ name: `page-${i + 1}`, action: { kind: 'navigate', url: pages[i] }, arrival: arrive(i) });
+        if (formStep) {
+          for (const [selector, value] of Object.entries(formStep.fill)) {
+            steps.push({ name: `page-${i + 1}-fill-${steps.length}`, action: { kind: 'fill', selector, value }, arrival: { kind: 'selector-present', selector }, scan: false });
+          }
+          steps.push({ name: `page-${i + 2}`, action: { kind: 'click', selector: formStep.next }, arrival: arrive(i + 1) });
+        }
+      }
+      const dir = await mkdtemp(join(tmpdir(), 'bench-aequivia-'));
+      try {
+        const journey = join(dir, 'journey.json');
+        const out = join(dir, 'report.json');
+        await writeFile(journey, JSON.stringify({ name: c.id.replace(/[^A-Za-z0-9-]+/g, '-'), steps }, null, 1));
+        await run(process.execPath, [cli, 'scan', '--journey-file', journey, '--json', out], { timeout: 300_000, maxBuffer: 16 * 1024 * 1024 });
         return (JSON.parse(await readFile(out, 'utf8')) as Report).scan;
       } finally {
         await rm(dir, { recursive: true, force: true });

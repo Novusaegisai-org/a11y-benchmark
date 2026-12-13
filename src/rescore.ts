@@ -14,6 +14,7 @@ import { join } from 'node:path';
 
 import { compareCriteria, publish, score, type Metrics } from './score.ts';
 import { TOOLS } from './tools/index.ts';
+import { findingsOf } from './cases.ts';
 import type { Case, ToolCaseResult } from './model.ts';
 
 interface Kept { readonly case: Case; readonly tool: string; readonly version: string; readonly output?: unknown; readonly error?: string }
@@ -67,7 +68,7 @@ async function main() {
         const k = kept.get(name)!.get(c.id);
         if (!k) return { tool: name, caseId: c.id, findings: [], error: 'no output kept: the tool could not run on this case' };
         if (k.error !== undefined) return { tool: name, caseId: c.id, findings: [], error: k.error };
-        return { tool: name, caseId: c.id, ...tool.findings(k.output) };
+        return { tool: name, caseId: c.id, ...findingsOf(tool, k.output) };
       });
       byTool.set(name, score(all, results, coverage));
       versions.set(name, recorded);
