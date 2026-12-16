@@ -1,0 +1,455 @@
+{
+ "page": "testfiles/TF16/16.A-2-fail-2.html",
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style type=\"text/css\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style type=\"text/css\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 22,
+    "height": 127,
+    "width": 1264
+   },
+   "snippet": "<body onload=\"init()\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/h1[1]",
+    "aria": "/document[1]/heading[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 22,
+    "height": 37,
+    "width": 1264
+   },
+   "snippet": "<h1>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "media_keyboard_controllable",
+   "value": [
+    "VIOLATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/audio[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify media using <audio> and/or <video> elements have keyboard accessible controls",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<audio ontimeupdate=\"updateSeekBar()\" tabindex=\"0\" preload=\"\" id=\"player2\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_role_valid",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/audio[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "fail_no_valid_role",
+   "message": "The tabbable element does not have a valid widget role",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<audio ontimeupdate=\"updateSeekBar()\" tabindex=\"0\" preload=\"\" id=\"player2\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_tabbable_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/audio[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_visible",
+   "message": "Confirm the element should be tabbable and if so, it becomes visible when it has keyboard focus",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<audio ontimeupdate=\"updateSeekBar()\" tabindex=\"0\" preload=\"\" id=\"player2\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[1]",
+    "aria": "/document[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 10,
+    "top": 82,
+    "height": 30,
+    "width": 34
+   },
+   "snippet": "<input accesskey=\"P\" onclick=\"playAudio()\" title=\"Play\" value=\"\" id=\"playpause\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_mouseevent_keyboard",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[1]",
+    "aria": "/document[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm the <input> element with mouse event handler(s) 'onclick' has a corresponding keyboard handler(s)",
+   "messageArgs": [
+    "input",
+    "onclick"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 10,
+    "top": 82,
+    "height": 30,
+    "width": 34
+   },
+   "snippet": "<input accesskey=\"P\" onclick=\"playAudio()\" title=\"Play\" value=\"\" id=\"playpause\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[1]",
+    "aria": "/document[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 10,
+    "top": 82,
+    "height": 30,
+    "width": 34
+   },
+   "snippet": "<input accesskey=\"P\" onclick=\"playAudio()\" title=\"Play\" value=\"\" id=\"playpause\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[1]",
+    "aria": "/document[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 10,
+    "top": 82,
+    "height": 30,
+    "width": 34
+   },
+   "snippet": "<input accesskey=\"P\" onclick=\"playAudio()\" title=\"Play\" value=\"\" id=\"playpause\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_onchange_review",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[2]",
+    "aria": "/document[1]/slider[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_warning",
+   "message": "Confirm that the user is advised if, due to a change of element value, a form automatically submits, a new window opens, or a change in focus occurs",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 52,
+    "top": 84,
+    "height": 30,
+    "width": 204
+   },
+   "snippet": "<input max=\"6\" min=\"0\" aria-label=\"seek bar\" onchange=\"seekAudio(this)\" ondurationchange=\"setupSeekBar()\" step=\"any\" value=\"0\" id=\"seekBar\" type=\"range\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[2]",
+    "aria": "/document[1]/slider[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 52,
+    "top": 84,
+    "height": 30,
+    "width": 204
+   },
+   "snippet": "<input max=\"6\" min=\"0\" aria-label=\"seek bar\" onchange=\"seekAudio(this)\" ondurationchange=\"setupSeekBar()\" step=\"any\" value=\"0\" id=\"seekBar\" type=\"range\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[2]",
+    "aria": "/document[1]/slider[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 52,
+    "top": 84,
+    "height": 30,
+    "width": 204
+   },
+   "snippet": "<input max=\"6\" min=\"0\" aria-label=\"seek bar\" onchange=\"seekAudio(this)\" ondurationchange=\"setupSeekBar()\" step=\"any\" value=\"0\" id=\"seekBar\" type=\"range\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "element_mouseevent_keyboard",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[5]",
+    "aria": "/document[1]/button[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm the <input> element with mouse event handler(s) 'onclick' has a corresponding keyboard handler(s)",
+   "messageArgs": [
+    "input",
+    "onclick"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 370,
+    "top": 82,
+    "height": 30,
+    "width": 34
+   },
+   "snippet": "<input accesskey=\"M\" onclick=\"toggleMute()\" title=\"Mute\" value=\"\" id=\"muteButton\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "img_alt_background",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[5]",
+    "aria": "/document[1]/button[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify important background image information has a text alternative in system high contrast mode",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 370,
+    "top": 82,
+    "height": 30,
+    "width": 34
+   },
+   "snippet": "<input accesskey=\"M\" onclick=\"toggleMute()\" title=\"Mute\" value=\"\" id=\"muteButton\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/input[5]",
+    "aria": "/document[1]/button[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 370,
+    "top": 82,
+    "height": 30,
+    "width": 34
+   },
+   "snippet": "<input accesskey=\"M\" onclick=\"toggleMute()\" title=\"Mute\" value=\"\" id=\"muteButton\" type=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "page": "testfiles/TF01/01.A-1-fail-1.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "h1"
+     ],
+     [
+      "#tc_code"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

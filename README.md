@@ -320,7 +320,66 @@ meant reading the key. For publication, the handler log's home-folder path was s
 ([NOTICE](runs/blind-1a-bad/handler/NOTICE.md)). BAD's pages are not copied here; get them from the
 W3C and check them against the published manifest.
 
+## Blind test 2: the US government's ICT Testing Baseline test cases, run once
+
+A general blind test, under the same protocol: tool versions frozen (tag `blind-2-freeze`,
+[FREEZE-2.md](blind/FREEZE-2.md)), scoring rules registered (tag `blind-2-prereg`,
+[PREREGISTRATION-2.md](blind/PREREGISTRATION-2.md)), one run, everything published.
+
+**The set:** the US GSA / Section 508 [ICT Testing Baseline Alignment](https://github.com/GSA/baselinealignment)
+test cases at commit `b3da9104` (public domain, CC0; WCAG 2.0): 147 cases, each one criterion on one small
+page, with passing, failing and does-not-apply examples. It has no reading-order (1.3.2) or focus-order
+(2.4.3) cases, so it does not measure the fixes made after blind test 1a. A separate Claude agent cloned,
+hashed and turned its metadata into an answer key ([its instructions](blind/HANDLER-INSTRUCTIONS-2.md),
+[its log and output](runs/blind-2-gsa/handler/)); the team saw only hashes and counts until the run on
+16 December 2026, 19:44 UTC. The set exists so that testing tools can align with it, so some vendors may
+have tuned to it; Aequivia had never been run on it.
+
+**Results:** [primary](runs/blind-2-gsa/primary.md) (115 cases expected to pass or fail, each scored on
+its own criterion) and [secondary](runs/blind-2-gsa/secondary.md) (adds 21 does-not-apply cases as "should
+not be flagged"); every count in the metrics files, every raw output in [raw/](runs/blind-2-gsa/raw/).
+All five tools ran on all 132 pages with no error; 11 Section 508 cases have no WCAG criterion and are
+not scored.
+
+Per criterion, from the primary score (failures found of those expected; false positives; "review"
+counted apart):
+
+| Criterion | axe-core | Alfa | IBM | Pa11y | Aequivia 0.6.2 |
+|---|---|---|---|---|---|
+| 1.1.1 | 1/9, 1 false positive | 1/8, 1 false positive (+1 review) | 3/8, 1 false positive (+1 review) | 1/3, 5 false positives (+9 review) | 1/9, 1 false positive |
+| 1.2.1 | not tested | 0/3 | 0/3 | review only | not examined |
+| 1.2.2 | 0/1 (+1 review) | 0/2 | 0/1 (+1 review) | review only | 0/1 (+1 review) |
+| 1.2.5 | not tested | 0/1 | 0/1 | review only | not examined |
+| 1.3.1 | 3/20 (+2 review) | 3/22 | 3/19 (+4 review) | 2/15 (+8 review) | 4/20 (+2 review) |
+| 1.4.3 | 4/6 | 4/6 | 4/6 | 0/6 | 4/6 |
+| 1.4.5 | not tested | not tested | not tested | review only | not examined |
+| 2.1.1 | 0/2 | 0/2 | 0/1 (+1 review) | 0/2 | **1/2** |
+| 2.4.2 | 1/2 | 1/2 | 1/2 | 1/1 (+2 review) | 1/2 |
+| 2.4.4 | 1/2 | 1/2 | 1/2 | review only | 1/1 (+2 review) |
+| 2.4.6 | not tested | not tested | 0/1 | review only | 0/1 |
+| 3.1.1 | 3/4 | 3/4 | 3/4 | 2/4 | 3/4 |
+| 3.1.2 | 1/3 | 1/3 | 1/3 | review only | 1/3 |
+| 3.2.2 | not tested | not tested | 0/3 | 0/3 | not examined |
+| 3.3.1 | not tested | not tested | 0/3 | 0/3 | 0/3 |
+| 3.3.2 | 0/1 | not tested | 0/1 | 0/1 | review (the 1 failure) |
+| 3.3.4 | not tested | not tested | not tested | 0/1 | not examined |
+| 4.1.2 | 1/1, 1 false positive | 1/1, 1 false positive | 1/1, 1 false positive | 1/1, 2 false positives | 1/1, **2 false positives** |
+
+How to read it: every tool misses most of the failures in this set (Aequivia found 17 of 53, axe-core
+15 of 51, IBM 17 of 59; the totals differ because review answers are counted apart): each case is one criterion on a small page, and many need a person or an interaction
+no scanner performs. Aequivia makes one of the tools. Here it found the one keyboard failure (2.1.1) no
+other tool found, as in blind test 1a, and the most info-and-relationships failures (1.3.1); it added
+nothing to axe-core on text alternatives (1.1.1, 1 of 9, where IBM found 3 of 8), and it raised **one
+false positive more than axe-core, Alfa and IBM on name, role, value (4.1.2)**: 2 against 1. Five
+criteria it reports as not examined on these pages rather than answering. The does-not-apply cases
+added no false positive for it. Fixes made now count only on a later set nobody on the team has seen.
+
+Deviations and disclosures, all before the run: the handler's first count reported 23 WCAG criteria
+instead of 21 (2 Section 508 provision numbers matched by a loose pattern; explained without content,
+key unchanged); it normalised 29 expected values from "Pass"/"Fail" to PASS/FAIL (logged). The GSA pages
+are not copied here ([NOTICE](runs/blind-2-gsa/handler/NOTICE.md)).
+
 ## Status
 
-Layer 1 (W3C ACT) is published. Blind test 1a (W3C BAD) is published; 1b (InterA11y) awaits its authors' permission. Layer 2 (seeded pages) v0.3, with 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7, is published. Layer 3 (expert labels) waits
+Layer 1 (W3C ACT) is published. Blind test 1a (W3C BAD) and blind test 2 (GSA ICT Testing Baseline) are published; 1b (InterA11y) awaits its authors' permission. Layer 2 (seeded pages) v0.3, with 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7, is published. Layer 3 (expert labels) waits
 for an independent academic co-owner.

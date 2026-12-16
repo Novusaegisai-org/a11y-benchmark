@@ -1,0 +1,68 @@
+{
+ "page": "testfiles/TF08/08.A-3-fail-2.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "tags": [
+     "cat.color",
+     "wcag2aa",
+     "wcag143",
+     "TTv5",
+     "TT13.c",
+     "EN-301-549",
+     "EN-9.1.4.3",
+     "ACT",
+     "RGAAv4",
+     "RGAA-3.2.1"
+    ],
+    "targets": [
+     [
+      "h2"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#tc_code"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

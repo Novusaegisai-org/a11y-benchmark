@@ -1,0 +1,113 @@
+{
+ "page": "testfiles/TF14/14.A-2-fail-1.html",
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 211,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/link[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<link href=\"https://www.w3schools.com/w3css/4/w3.css\" rel=\"stylesheet\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[1]",
+    "aria": "/document[1]/paragraph[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 176,
+    "top": 16,
+    "height": 23,
+    "width": 1088
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_sensory_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[3]",
+    "aria": "/document[1]/paragraph[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_position",
+   "message": "Confirm the word(s) 'left' of the user instruction is used to indicate a logical rather than visual position",
+   "messageArgs": [
+    "left"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 176,
+    "top": 151,
+    "height": 45,
+    "width": 1088
+   },
+   "snippet": "<p>",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

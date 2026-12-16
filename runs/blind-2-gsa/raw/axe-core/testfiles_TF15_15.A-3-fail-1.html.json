@@ -1,0 +1,54 @@
+{
+ "page": "testfiles/TF15/15.A-3-fail-1.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "html-lang-valid",
+    "tags": [
+     "cat.language",
+     "wcag2a",
+     "wcag311",
+     "TTv5",
+     "TT11.a",
+     "EN-301-549",
+     "EN-9.3.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.4.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "page": "testfiles/TF01/01.A-1-fail-1.html",
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/h1[1]",
+    "aria": "/document[1]/heading[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 22,
+    "height": 37,
+    "width": 1264
+   },
+   "snippet": "<h1>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "form_submit_button_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]",
+    "aria": "/document[1]/form[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify the <form> element has a submit button or an image button",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 80,
+    "height": 273,
+    "width": 1264
+   },
+   "snippet": "<form id=\"tc_code\" action=\"\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]/input[1]",
+    "aria": "/document[1]/form[1]/textbox[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 98,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input value=\"\" id=\"firstname\" name=\"FirstName\" type=\"text\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]/input[2]",
+    "aria": "/document[1]/form[1]/textbox[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 137,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input value=\"\" id=\"lastname\" name=\"LastName\" type=\"text\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]/input[3]",
+    "aria": "/document[1]/form[1]/textbox[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 176,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input value=\"\" id=\"address\" name=\"Address\" type=\"text\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]/input[4]",
+    "aria": "/document[1]/form[1]/textbox[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 215,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input tabindex=\"-1\" value=\"\" id=\"city\" name=\"City\" type=\"text\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "widget_tabbable_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]/input[4]",
+    "aria": "/document[1]/form[1]/textbox[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "fail_no_tabbable",
+   "message": "Component with \"textbox\" role does not have a tabbable element",
+   "messageArgs": [
+    "textbox"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 215,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input tabindex=\"-1\" value=\"\" id=\"city\" name=\"City\" type=\"text\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]/input[5]",
+    "aria": "/document[1]/form[1]/textbox[5]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 254,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input value=\"\" id=\"state\" name=\"State\" type=\"text\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]/input[6]",
+    "aria": "/document[1]/form[1]/textbox[6]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 293,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input tabindex=\"-1\" value=\"\" id=\"areacode\" name=\"AreaCode\" type=\"text\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "widget_tabbable_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]/input[6]",
+    "aria": "/document[1]/form[1]/textbox[6]"
+   },
+   "ruleTime": 0,
+   "reasonId": "fail_no_tabbable",
+   "message": "Component with \"textbox\" role does not have a tabbable element",
+   "messageArgs": [
+    "textbox"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 293,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input tabindex=\"-1\" value=\"\" id=\"areacode\" name=\"AreaCode\" type=\"text\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_fields_grouped",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/form[1]/input[7]",
+    "aria": "/document[1]/form[1]/textbox[7]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Use the <fieldset> element to group logically related input elements",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 332,
+    "height": 21,
+    "width": 185
+   },
+   "snippet": "<input value=\"\" id=\"telephonenumber\" name=\"TelephoneNumber\" type=\"text\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

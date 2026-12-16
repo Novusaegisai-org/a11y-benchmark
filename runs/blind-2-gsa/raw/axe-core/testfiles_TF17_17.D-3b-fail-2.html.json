@@ -1,0 +1,42 @@
+{
+ "page": "testfiles/TF17/17.D-3b-fail-2.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "body > h1"
+     ],
+     [
+      ".able > h2"
+     ],
+     [
+      "#my-video"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

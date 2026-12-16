@@ -1,0 +1,83 @@
+{
+ "page": "testfiles/TF13/13.B-1.c-fail-4.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "aria-required-attr",
+    "tags": [
+     "cat.aria",
+     "wcag2a",
+     "wcag412",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-7.1.1"
+    ],
+    "targets": [
+     [
+      "div[aria-level=\"\"]"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#tc_code"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "aria-valid-attr-value",
+    "tags": [
+     "cat.aria",
+     "wcag2a",
+     "wcag412",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "RGAAv4",
+     "RGAA-7.1.1"
+    ],
+    "targets": [
+     [
+      "div[aria-level=\"\"]"
+     ]
+    ]
+   }
+  ]
+ }
+}

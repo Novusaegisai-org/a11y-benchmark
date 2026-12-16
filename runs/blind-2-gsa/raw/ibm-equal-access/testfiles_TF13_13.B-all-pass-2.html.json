@@ -1,0 +1,279 @@
+{
+ "page": "testfiles/TF13/13.B-all-pass-2.html",
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 518,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 494,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]",
+    "aria": "/document[1]/heading[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text 'Types of Music' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "Types of Music"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 27,
+    "width": 1264
+   },
+   "snippet": "<div aria-level=\"1\" role=\"heading\" style=\"font-weight: bold; font-size: x-large;\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]",
+    "aria": "/document[1]/heading[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 27,
+    "width": 1264
+   },
+   "snippet": "<div aria-level=\"1\" role=\"heading\" style=\"font-weight: bold; font-size: x-large;\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]",
+    "aria": "/document[1]/heading[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 8,
+    "height": 27,
+    "width": 1264
+   },
+   "snippet": "<div aria-level=\"1\" role=\"heading\" style=\"font-weight: bold; font-size: x-large;\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[2]",
+    "aria": "/document[1]/heading[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text 'Periods of Classical Music' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "Periods of Classical Music"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 85,
+    "height": 21,
+    "width": 1264
+   },
+   "snippet": "<div aria-level=\"2\" role=\"heading\" style=\"font-weight: bold; font-size: large;\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[3]",
+    "aria": "/document[1]/heading[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text 'Baroque Period - 1600 to 1750' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "Baroque Period - 1600 to 1750"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 156,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<div aria-level=\"3\" role=\"heading\" style=\"font-weight: bold; font-size: medium;\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[4]",
+    "aria": "/document[1]/heading[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text 'Classical Period - 1750 to 1830' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "Classical Period - 1750 to 1830"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 242,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<div aria-level=\"3\" role=\"heading\" style=\"font-weight: bold; font-size: medium;\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[5]",
+    "aria": "/document[1]/heading[5]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text 'Romantic Period - 1830 to 1900' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "Romantic Period - 1830 to 1900"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 328,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<div aria-level=\"3\" role=\"heading\" style=\"font-weight: bold; font-size: medium;\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[6]",
+    "aria": "/document[1]/heading[6]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text '20th Century - 1900 to 2000' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "20th Century - 1900 to 2000"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 414,
+    "height": 18,
+    "width": 1264
+   },
+   "snippet": "<div aria-level=\"3\" role=\"heading\" style=\"font-weight: bold; font-size: medium;\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}
