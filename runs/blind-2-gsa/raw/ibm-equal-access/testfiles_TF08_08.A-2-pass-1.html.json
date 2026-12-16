@@ -1,0 +1,223 @@
+{
+ "page": "testfiles/TF08/08.A-2-pass-1.html",
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style type=\"text/css\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/style[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<style type=\"text/css\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 64,
+    "top": 19,
+    "height": 381,
+    "width": 1152
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/h1[1]",
+    "aria": "/document[1]/heading[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 64,
+    "top": 19,
+    "height": 20,
+    "width": 1152
+   },
+   "snippet": "<h1>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[3]",
+    "aria": "/document[1]/paragraph[3]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text '7. Text for Testing' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "7. Text for Testing"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 64,
+    "top": 260,
+    "height": 20,
+    "width": 1152
+   },
+   "snippet": "<p class=\"thick\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[4]",
+    "aria": "/document[1]/paragraph[4]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text '8. Text for Testing' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "8. Text for Testing"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 64,
+    "top": 293,
+    "height": 20,
+    "width": 1152
+   },
+   "snippet": "<p class=\"thicker\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[5]",
+    "aria": "/document[1]/paragraph[5]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text '9. Text for Testing' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "9. Text for Testing"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 64,
+    "top": 331,
+    "height": 21,
+    "width": 1152
+   },
+   "snippet": "<p class=\"ex1\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_block_heading",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/p[6]",
+    "aria": "/document[1]/paragraph[6]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_heading",
+   "message": "Confirm this text '10. Text for Testing' is used as a heading and if so, modify to use a heading element or role",
+   "messageArgs": [
+    "10. Text for Testing"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 64,
+    "top": 370,
+    "height": 30,
+    "width": 1152
+   },
+   "snippet": "<p class=\"ex2\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

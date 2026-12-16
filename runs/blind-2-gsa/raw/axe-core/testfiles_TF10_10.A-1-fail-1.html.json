@@ -1,0 +1,90 @@
+{
+ "page": "testfiles/TF10/10.A-1-fail-1.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "html-has-lang",
+    "tags": [
+     "cat.language",
+     "wcag2a",
+     "wcag311",
+     "TTv5",
+     "TT11.a",
+     "EN-301-549",
+     "EN-9.3.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-8.3.1"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "label",
+    "tags": [
+     "cat.forms",
+     "wcag2a",
+     "wcag412",
+     "section508",
+     "section508.22.n",
+     "TTv5",
+     "TT5.c",
+     "EN-301-549",
+     "EN-9.4.1.2",
+     "ACT",
+     "RGAAv4",
+     "RGAA-11.1.1"
+    ],
+    "targets": [
+     [
+      "input"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#tc_code"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

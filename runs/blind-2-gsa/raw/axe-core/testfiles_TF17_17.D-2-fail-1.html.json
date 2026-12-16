@@ -1,0 +1,64 @@
+{
+ "page": "testfiles/TF17/17.D-2-fail-1.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "body > h1"
+     ],
+     [
+      ".able > h2"
+     ],
+     [
+      "#my-video"
+     ]
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "video-caption",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag122",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT17.a",
+     "EN-301-549",
+     "EN-9.1.2.2",
+     "RGAAv4",
+     "RGAA-4.3.1"
+    ],
+    "targets": [
+     [
+      "#my-video"
+     ]
+    ]
+   }
+  ]
+ }
+}

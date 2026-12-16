@@ -1,0 +1,71 @@
+{
+ "page": "testfiles/TF06/06.A-1-fail-1.html",
+ "tool": "axe-core",
+ "version": "4.14.1",
+ "output": {
+  "violations": [
+   {
+    "id": "image-alt",
+    "tags": [
+     "cat.text-alternatives",
+     "wcag2a",
+     "wcag111",
+     "section508",
+     "section508.22.a",
+     "TTv5",
+     "TT7.a",
+     "TT7.b",
+     "EN-301-549",
+     "EN-9.1.1.1",
+     "ACT",
+     "RGAAv4",
+     "RGAA-1.1.1"
+    ],
+    "targets": [
+     [
+      "img"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "page-has-heading-one",
+    "tags": [
+     "cat.semantics",
+     "best-practice"
+    ],
+    "targets": [
+     [
+      "html"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "tags": [
+     "cat.keyboard",
+     "best-practice",
+     "RGAAv4",
+     "RGAA-9.2.1"
+    ],
+    "targets": [
+     [
+      "#tc_code"
+     ]
+    ]
+   }
+  ],
+  "incomplete": []
+ }
+}

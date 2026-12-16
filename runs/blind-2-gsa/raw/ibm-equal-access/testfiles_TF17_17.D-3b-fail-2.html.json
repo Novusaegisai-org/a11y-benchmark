@@ -1,0 +1,327 @@
+{
+ "page": "testfiles/TF17/17.D-3b-fail-2.html",
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "style_color_misuse",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/link[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "Potential_1",
+   "message": "Verify color is not used as the only visual means of conveying information",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<link type=\"text/css\" href=\"../assets/ableplayer/build/ableplayer.min.css\" rel=\"stylesheet\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/head[1]/link[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 0,
+    "width": 0
+   },
+   "snippet": "<link type=\"text/css\" href=\"../assets/ableplayer/build/ableplayer.min.css\" rel=\"stylesheet\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 22,
+    "height": 715,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/h1[1]",
+    "aria": "/document[1]/heading[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 22,
+    "height": 37,
+    "width": 1264
+   },
+   "snippet": "<h1>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/h2[1]",
+    "aria": "/document[1]/heading[2]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": -9992,
+    "top": 100,
+    "height": 1,
+    "width": 1
+   },
+   "snippet": "<h2 class=\"able-offscreen\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "media_keyboard_controllable",
+   "value": [
+    "VIOLATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/video[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Verify media using <audio> and/or <video> elements have keyboard accessible controls",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 80,
+    "height": 507,
+    "width": 900
+   },
+   "snippet": "<video style=\"width: 100%; height: auto;\" tabindex=\"-1\" preload=\"auto\" data-root-path=\"../assets/ableplayer/\" data-debug=\"\" playsinline=\"\" data-skin=\"2020\" height=\"500\" width=\"900\" data-able-player=\"\" id=\"my-video\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "text_contrast_sufficient",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/video[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 1,
+   "reasonId": "potential_same_color",
+   "message": "The foreground text and its background color are both detected as #000000. Verify the text meets the WCAG AA requirements for minimum contrast",
+   "messageArgs": [
+    "1.00",
+    16,
+    400,
+    "#000000",
+    "#000000",
+    false,
+    false
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 80,
+    "height": 507,
+    "width": 900
+   },
+   "snippet": "<video style=\"width: 100%; height: auto;\" tabindex=\"-1\" preload=\"auto\" data-root-path=\"../assets/ableplayer/\" data-debug=\"\" playsinline=\"\" data-skin=\"2020\" height=\"500\" width=\"900\" data-able-player=\"\" id=\"my-video\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "aria_content_in_landmark",
+   "value": [
+    "RECOMMENDATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/button[1]",
+    "aria": "/document[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Content is not within a landmark element",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 80,
+    "height": 511,
+    "width": 900
+   },
+   "snippet": "<button style=\"width: 900px; height: 510.25px;\" tabindex=\"-1\" aria-hidden=\"true\" class=\"able-big-play-button icon-play\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/button[1]",
+    "aria": "/document[1]/button[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 80,
+    "height": 511,
+    "width": 900
+   },
+   "snippet": "<button style=\"width: 900px; height: 510.25px;\" tabindex=\"-1\" aria-hidden=\"true\" class=\"able-big-play-button icon-play\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_focus_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/div[1]/div[4]",
+    "aria": "/document[1]/region[1]/slider[1]"
+   },
+   "ruleTime": 2,
+   "reasonId": "potential_focus_not_visible",
+   "message": "Check the keyboard focus indicator is visible when using CSS declaration for 'border' or 'outline'",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 26,
+    "top": 646,
+    "height": 15,
+    "width": 15
+   },
+   "snippet": "<div style=\"left: -6.39845px;\" aria-valuenow=\"0\" aria-valuetext=\"0 seconds\" aria-valuemax=\"10.807\" aria-valuemin=\"0\" aria-label=\"video timeline\" role=\"slider\" tabindex=\"0\" class=\"able-seekbar-head\" orientation=\"horizontal\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "input_label_visible",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[2]/div[1]/div[4]",
+    "aria": "/document[1]/region[1]/slider[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "potential_no_label",
+   "message": "The input element does not have an associated visible label",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 26,
+    "top": 646,
+    "height": 15,
+    "width": 15
+   },
+   "snippet": "<div style=\"left: -6.39845px;\" aria-valuenow=\"0\" aria-valuetext=\"0 seconds\" aria-valuemax=\"10.807\" aria-valuemin=\"0\" aria-label=\"video timeline\" role=\"slider\" tabindex=\"0\" class=\"able-seekbar-head\" orientation=\"horizontal\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "label_name_visible",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[4]/div[6]",
+    "aria": "/document[1]/region[1]/button[10]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "Accessible name does not match or contain the visible label text",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 851,
+    "top": 675,
+    "height": 25,
+    "width": 24
+   },
+   "snippet": "<div class=\"able-button-handler-fullscreen\" aria-label=\"Enter full screen\" tabindex=\"0\" role=\"button\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}

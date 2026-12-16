@@ -1,0 +1,544 @@
+{
+ "page": "testfiles/TF10/10.C-3-fail-1.html",
+ "tool": "aequivia",
+ "version": "0.6.2",
+ "output": {
+  "barriers": [
+   {
+    "id": "00e660f7ffcb549c",
+    "criterion": "3.1.1",
+    "basis": "engine-tag",
+    "ruleId": "html-has-lang",
+    "impact": "serious",
+    "pageUrl": "http://127.0.0.1:40059/testfiles/TF10/10.C-3-fail-1.html",
+    "journey": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "selector": "html",
+    "html": "<html>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   },
+   {
+    "id": "eb2b595182e7b16c",
+    "criterion": "2.4.5",
+    "basis": "aequivia-mapping",
+    "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+    "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+    "ruleId": "multiple-ways-insufficient",
+    "impact": "moderate",
+    "pageUrl": "http://127.0.0.1:40059/testfiles/TF10/10.C-3-fail-1.html",
+    "journey": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "selector": "body",
+    "html": "<body>",
+    "location": {
+     "kind": "undetermined",
+     "reason": "no-evidence",
+     "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+    }
+   }
+  ],
+  "unresolved": [],
+  "journeyRun": {
+   "journey": "page:/testfiles/TF10/10.C-3-fail-1.html",
+   "steps": [
+    {
+     "kind": "reached",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "url": "http://127.0.0.1:40059/testfiles/TF10/10.C-3-fail-1.html",
+     "scanned": true,
+     "at": "2026-12-16T19:51:47.944Z"
+    }
+   ],
+   "completed": true
+  },
+  "attribution": {
+   "framework": "unknown",
+   "level": "unsupported",
+   "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires React with a development build or build-time markers."
+  },
+  "criteriaExamined": [
+   "1.1.1",
+   "1.2.2",
+   "1.3.1",
+   "1.3.2",
+   "1.3.4",
+   "1.3.5",
+   "1.4.1",
+   "1.4.10",
+   "1.4.11",
+   "1.4.12",
+   "1.4.13",
+   "1.4.2",
+   "1.4.3",
+   "1.4.4",
+   "2.1.1",
+   "2.1.3",
+   "2.1.4",
+   "2.2.1",
+   "2.2.2",
+   "2.3.1",
+   "2.4.1",
+   "2.4.2",
+   "2.4.3",
+   "2.4.4",
+   "2.4.5",
+   "2.4.6",
+   "2.5.2",
+   "2.5.3",
+   "2.5.8",
+   "3.1.1",
+   "3.1.2",
+   "3.3.1",
+   "3.3.2",
+   "3.3.3",
+   "3.3.8",
+   "4.1.2"
+  ],
+  "criteriaNotExamined": [
+   "2.1.2",
+   "2.4.11",
+   "2.4.7",
+   "3.2.3",
+   "3.2.4",
+   "3.2.6",
+   "3.3.7",
+   "4.1.3"
+  ],
+  "criteriaExaminedByStep": {
+   "page:/testfiles/TF10/10.C-3-fail-1.html": [
+    "1.1.1",
+    "1.2.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.4",
+    "1.3.5",
+    "1.4.1",
+    "1.4.10",
+    "1.4.11",
+    "1.4.12",
+    "1.4.13",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "2.1.1",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.4.1",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.5.2",
+    "2.5.3",
+    "2.5.8",
+    "3.1.1",
+    "3.1.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.3.8",
+    "4.1.2"
+   ]
+  },
+  "checksRunByStep": {
+   "page:/testfiles/TF10/10.C-3-fail-1.html": [
+    "accessible-auth-paste-blocked",
+    "accesskeys",
+    "area-alt",
+    "aria-allowed-attr",
+    "aria-allowed-role",
+    "aria-braille-equivalent",
+    "aria-command-name",
+    "aria-conditional-attr",
+    "aria-deprecated-role",
+    "aria-dialog-name",
+    "aria-hidden-body",
+    "aria-hidden-focus",
+    "aria-input-field-name",
+    "aria-meter-name",
+    "aria-progressbar-name",
+    "aria-prohibited-attr",
+    "aria-required-attr",
+    "aria-required-children",
+    "aria-required-parent",
+    "aria-roles",
+    "aria-tab-name",
+    "aria-text",
+    "aria-toggle-field-name",
+    "aria-tooltip-name",
+    "aria-treeitem-name",
+    "aria-valid-attr",
+    "aria-valid-attr-value",
+    "autocomplete-valid",
+    "avoid-inline-spacing",
+    "blink",
+    "button-name",
+    "bypass",
+    "character-key-shortcut",
+    "color-contrast",
+    "content-on-hover-not-hoverable",
+    "css-orientation-lock",
+    "definition-list",
+    "dlitem",
+    "document-title",
+    "duplicate-id-aria",
+    "empty-heading",
+    "empty-table-header",
+    "error-identification",
+    "error-suggestion-generic",
+    "flashing-content",
+    "focus-order-semantics",
+    "form-field-multiple-labels",
+    "frame-focusable-content",
+    "frame-tested",
+    "frame-title",
+    "frame-title-unique",
+    "heading-order",
+    "hidden-content",
+    "html-has-lang",
+    "html-lang-valid",
+    "html-xml-lang-mismatch",
+    "image-alt",
+    "image-redundant-alt",
+    "input-button-name",
+    "input-image-alt",
+    "input-purpose-unidentified",
+    "label",
+    "label-content-name-mismatch",
+    "label-title-only",
+    "landmark-banner-is-top-level",
+    "landmark-contentinfo-is-top-level",
+    "landmark-main-is-top-level",
+    "landmark-no-duplicate-banner",
+    "landmark-no-duplicate-contentinfo",
+    "landmark-no-duplicate-main",
+    "landmark-one-main",
+    "landmark-unique",
+    "language-of-parts-mismatch",
+    "link-in-text-block",
+    "link-name",
+    "link-purpose-vague",
+    "list",
+    "listitem",
+    "marquee",
+    "meta-refresh",
+    "meta-viewport",
+    "meta-viewport-large",
+    "multiple-ways-insufficient",
+    "nested-interactive",
+    "no-autoplay-audio",
+    "nontext-contrast",
+    "object-alt",
+    "orientation-restricted",
+    "p-as-heading",
+    "page-has-heading-one",
+    "placeholder-only-name",
+    "pointer-acts-on-down",
+    "presentation-role-conflict",
+    "reading-order-mismatch",
+    "reflow-horizontal-scroll",
+    "region",
+    "resize-text-clip",
+    "role-img-alt",
+    "scope-attr-valid",
+    "scrollable-region-focusable",
+    "select-name",
+    "server-side-image-map",
+    "skip-link",
+    "skip-link",
+    "summary-name",
+    "svg-img-alt",
+    "tabindex",
+    "table-duplicate-name",
+    "table-fake-caption",
+    "table-header-missing",
+    "target-size",
+    "td-has-header",
+    "td-headers-attr",
+    "text-spacing-clip",
+    "th-has-data-cells",
+    "valid-lang",
+    "video-caption",
+    "whitespace-columns"
+   ]
+  },
+  "incompleteChecks": [
+   {
+    "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "check": "keyboard-reachable",
+    "criteria": [
+     "2.1.1"
+    ],
+    "reason": "keyboard-walk-incomplete",
+    "detail": "2 elements reached before the budget ran out"
+   },
+   {
+    "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "check": "no-keyboard-trap",
+    "criteria": [
+     "2.1.2"
+    ],
+    "reason": "keyboard-walk-incomplete",
+    "detail": "2 elements reached before the budget ran out"
+   },
+   {
+    "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "check": "focus-visible",
+    "criteria": [
+     "2.4.7"
+    ],
+    "reason": "keyboard-walk-incomplete",
+    "detail": "2 elements reached before the budget ran out"
+   },
+   {
+    "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "check": "focus-obscured",
+    "criteria": [
+     "2.4.11"
+    ],
+    "reason": "keyboard-walk-incomplete",
+    "detail": "2 elements reached before the budget ran out"
+   },
+   {
+    "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "check": "focus-order-backward-jump",
+    "criteria": [
+     "2.4.3"
+    ],
+    "reason": "keyboard-walk-incomplete",
+    "detail": "2 elements reached before the budget ran out"
+   },
+   {
+    "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "check": "redundant-entry",
+    "criteria": [
+     "3.3.7"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "check": "consistent-identification",
+    "criteria": [
+     "3.2.4"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "check": "consistent-navigation-order",
+    "criteria": [
+     "3.2.3"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   },
+   {
+    "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+    "check": "consistent-help-order",
+    "criteria": [
+     "3.2.6"
+    ],
+    "reason": "no-earlier-page-to-compare"
+   }
+  ],
+  "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+  "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+  "buildMode": "preview",
+  "timings": {
+   "spans": [
+    {
+     "kind": "browser-launch",
+     "name": "browser-launch",
+     "ms": 100.77881400000001
+    },
+    {
+     "kind": "action",
+     "name": "action",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 70.101337
+    },
+    {
+     "kind": "settle",
+     "name": "settle",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 2043.3750900000002
+    },
+    {
+     "kind": "arrival",
+     "name": "arrival",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 3.533611999999721
+    },
+    {
+     "kind": "rule-pack",
+     "name": "axe-core",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 363.69138699999985
+    },
+    {
+     "kind": "probe",
+     "name": "keyboardWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 623.4576040000002
+    },
+    {
+     "kind": "probe",
+     "name": "errorIdentificationWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 4.22516399999995
+    },
+    {
+     "kind": "probe",
+     "name": "skipLinkWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 3.1445479999997588
+    },
+    {
+     "kind": "probe",
+     "name": "accessibleAuthWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.7229919999999765
+    },
+    {
+     "kind": "probe",
+     "name": "reflowWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 107.2349290000002
+    },
+    {
+     "kind": "probe",
+     "name": "textSpacingWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.6835470000000896
+    },
+    {
+     "kind": "probe",
+     "name": "contentOnHoverWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.1305680000000393
+    },
+    {
+     "kind": "probe",
+     "name": "multipleWaysWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.2616049999996903
+    },
+    {
+     "kind": "probe",
+     "name": "languageOfPartsWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.394354999999905
+    },
+    {
+     "kind": "probe",
+     "name": "inventoryFields",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.117099000000053
+    },
+    {
+     "kind": "probe",
+     "name": "readLinkIdentities",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.5478170000001228
+    },
+    {
+     "kind": "probe",
+     "name": "readNavigationOrder",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 0.9932690000000548
+    },
+    {
+     "kind": "probe",
+     "name": "readHelpOrder",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.058575000000019
+    },
+    {
+     "kind": "probe",
+     "name": "tableStructureWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.1495610000001761
+    },
+    {
+     "kind": "probe",
+     "name": "readingOrderWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.6262919999999212
+    },
+    {
+     "kind": "probe",
+     "name": "linkPurposeWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.1631630000001678
+    },
+    {
+     "kind": "probe",
+     "name": "nonTextContrastWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 3.2907239999999547
+    },
+    {
+     "kind": "probe",
+     "name": "placeholderNameWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.0033610000000408
+    },
+    {
+     "kind": "probe",
+     "name": "inputPurposeWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.4300789999997505
+    },
+    {
+     "kind": "probe",
+     "name": "resizeTextWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.2044310000001133
+    },
+    {
+     "kind": "probe",
+     "name": "orientationWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 256.7687540000002
+    },
+    {
+     "kind": "probe",
+     "name": "flashWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.7444559999999
+    },
+    {
+     "kind": "probe",
+     "name": "pointerCancellationWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 5.314958999999817
+    },
+    {
+     "kind": "probe",
+     "name": "characterKeyWalk",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 4.14471500000036
+    },
+    {
+     "kind": "probe",
+     "name": "consentOverlay",
+     "step": "page:/testfiles/TF10/10.C-3-fail-1.html",
+     "ms": 1.0534029999998893
+    },
+    {
+     "kind": "attribution",
+     "name": "framework-detect",
+     "ms": 0.8834380000002966
+    }
+   ],
+   "totalMs": 3612.2296480000005,
+   "measuredSteps": 1
+  }
+ }
+}

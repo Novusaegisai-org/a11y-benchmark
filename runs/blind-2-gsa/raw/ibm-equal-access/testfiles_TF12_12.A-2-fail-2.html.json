@@ -1,0 +1,140 @@
+{
+ "page": "testfiles/TF12/12.A-2-fail-2.html",
+ "tool": "ibm-equal-access",
+ "version": "4.0.35",
+ "output": [
+  {
+   "ruleId": "html_skipnav_exists",
+   "value": [
+    "VIOLATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify there is a way to bypass blocks of content that are repeated on multiple Web pages",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 0,
+    "top": 0,
+    "height": 102,
+    "width": 1280
+   },
+   "snippet": "<html lang=\"en-us\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "skip_main_exists",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The page does not provide a way to quickly navigate to the main content (ARIA \"main\" landmark or a skip link)",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 8,
+    "top": 20,
+    "height": 62,
+    "width": 1264
+   },
+   "snippet": "<body>",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "style_highcontrast_visible",
+   "value": [
+    "RECOMMENDATION",
+    "MANUAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Manual_1",
+   "message": "Confirm Windows high contrast mode is supported when using CSS to include, position or alter non-decorative content",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 28,
+    "top": 20,
+    "height": 62,
+    "width": 1224
+   },
+   "snippet": "<div id=\"tc_code\" style=\"margin:20px\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "table_layout_linearized",
+   "value": [
+    "RECOMMENDATION",
+    "POTENTIAL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/table[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Potential_1",
+   "message": "Verify table is not being used to format text content in columns unless the table can be linearized",
+   "messageArgs": [],
+   "apiArgs": [],
+   "bounds": {
+    "left": 28,
+    "top": 20,
+    "height": 62,
+    "width": 281
+   },
+   "snippet": "<table role=\"none\" width=\"10%\" cellspacing=\"0\" cellpadding=\"0\" border=\"1\">",
+   "source": null,
+   "category": "Accessibility"
+  },
+  {
+   "ruleId": "table_structure_misuse",
+   "value": [
+    "VIOLATION",
+    "FAIL"
+   ],
+   "node": "ref: <Node>",
+   "path": {
+    "dom": "/html[1]/body[1]/div[1]/table[1]",
+    "aria": "/document[1]"
+   },
+   "ruleTime": 0,
+   "reasonId": "Fail_1",
+   "message": "The <table> element with \"presentation\" role or \"none\" role has structural element(s) and/or attribute(s) 'th, td'",
+   "messageArgs": [
+    "table",
+    "th, td"
+   ],
+   "apiArgs": [],
+   "bounds": {
+    "left": 28,
+    "top": 20,
+    "height": 62,
+    "width": 281
+   },
+   "snippet": "<table role=\"none\" width=\"10%\" cellspacing=\"0\" cellpadding=\"0\" border=\"1\">",
+   "source": null,
+   "category": "Accessibility"
+  }
+ ]
+}
