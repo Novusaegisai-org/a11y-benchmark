@@ -1,0 +1,6 @@
+case_id,sample_file,criterion,expected,standard
+S-1,cases/a/img-noalt.html,1.1.1,FAIL,WCAG
+S-2,cases/b/img-alt.html,1.1.1,PASS,WCAG
+S-3,cases/b/img-alt.html,1.4.3,DNA,WCAG
+S-4,cases/a/img-noalt.html,508,FAIL,508
+S-5,,2.4.2,PASS,WCAG

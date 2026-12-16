@@ -1,0 +1,19 @@
+{
+  "set": "US GSA ICT Testing Baseline Alignment test cases, https://github.com/GSA/baselinealignment at commit b3da9104ab949808d7c082e701a22f7e2bb696fc (CC0 / US public domain); clone manifest over 1002 files",
+  "files": {
+    "key.csv": "168bfe1c8ee6aa09e609310b33f11546aafe47f40f59e2ad9aa654b10d2d8927",
+    "gsa-baseline.manifest.sha256": "f207630475aee8b3adc20a4e4e041e54cd42b676b5e8d4159abade4378c17c18"
+  },
+  "versions": {
+    "axe-core": "4.14.1",
+    "@axe-core/playwright": "4.14.1",
+    "@siteimprove/alfa-rules": "0.121.0",
+    "@siteimprove/alfa-act": "0.121.0",
+    "@siteimprove/alfa-playwright": "0.84.5",
+    "accessibility-checker-engine": "4.0.35",
+    "pa11y": "10.0.0",
+    "aequivia": "0.6.2",
+    "playwright": "1.62.1",
+    "playwright-core": "1.62.1"
+  }
+}
