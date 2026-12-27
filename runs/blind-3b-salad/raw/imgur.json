@@ -1,0 +1,1451 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:47:10.235Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "d0a2509f24740fad",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "button-name",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "button",
+        "html": "<button type=\"submit\" class=\"Searchbar-submitInput\"><img class=\"search\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-search.3bca12abe700ae5ca910.svg\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "02eb847b47908eac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".newPostLabel",
+        "html": "<span class=\"newPostLabel\">…</span>",
+        "detail": "axe measured text #ffffff on #1bb76e, 2.61:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Router identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "02eb847b47908eac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".Navbar-signup > .Button-label",
+        "html": "<span class=\"Button-label\">…</span>",
+        "detail": "axe measured text #ffffff on #1bb76e, 2.61:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component DT identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "e07a015485da8d9a",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".upload > img",
+        "html": "<img src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-new-post.da483e9d9559c3b4e912.svg\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Router identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "eb04a5662d09f113",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".search",
+        "html": "<img class=\"search\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-search.3bca12abe700ae5ca910.svg\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "f1e0b5c2e989c94c",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldHero",
+        "html": "<img class=\"imgEmeraldHero\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-hero.c1052743269b01371871.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d44190f3efb67735",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldAdfreeShadow",
+        "html": "<img class=\"imgEmeraldAdfreeShadow\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-adfree-shadow.3ecb38229fc68dca2a47.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b94192c86e4228e2",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldAllAccolades",
+        "html": "<img class=\"imgEmeraldAllAccolades\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-all-accolades.84c971a0abc1ce13a537.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "e514bacfce40a05e",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldExclusive",
+        "html": "<img class=\"imgEmeraldExclusive\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-exclusive.72a70b127f63ee9a5127.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "fcfa3499400d8dcd",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldSupport",
+        "html": "<img class=\"imgEmeraldSupport\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-support.7897a7bf63660e1efdef.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b3f9e463f9e54556",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "a[href$=\"imgur.com\"]",
+        "html": "<a href=\"https://imgur.com/\" class=\"GoUp-stopDrag\"><img class=\"GoUp GoUp-image GoUp-stopDrag ProfileCover-up\" src=\"//s.imgur.com/images/favicon-32x32.png\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component NP identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ee6dccdd779a5871",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<svg> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div:nth-of-type(1) > div > div:nth-of-type(3) > div > a > svg",
+        "html": "<svg width=\"94\" height=\"34\" class=\"icon stroke fill\" data-aeq-probe=\"1\"><title>…</title><path 17.336C86.8012 15.6108 86.981 15.0039 88.5637 14.3332C89.1292 14.0977 89.7077 13.9104 90.2587 13.7321C91.9506 13.1844 93.3833 12.7206 93.3833 11.2023C93.3833 9.86081 92.0884 8.71123 90.5059 8.71123C89.175 8…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component vv identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "dce289793f38c90b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div:nth-of-type(1) > div > div:nth-of-type(4) > div > form > button",
+        "html": "<button type=\"submit\" class=\"Searchbar-submitInput\" data-aeq-probe=\"4\"><img class=\"search\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-search.3bca12abe700ae5ca910.svg\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "8fc23f000cb34530",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<div> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "#emeraldFAQ > div > div:nth-of-type(2)",
+        "html": "<div class=\"row\" data-aeq-probe=\"9\"><div class=\"inner-row\"><span class=\"title\">…</span><div class=\"plus\"><svg width=\"32\" height=\"32\"><title>…</title><path 4a1 1 0 00-1 1v2H5a1 1 0 000 2h2v2a1 1 0 102 0V9h2a1 1 0 10",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LT identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "80e0f7401173d4ef",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<div> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "#emeraldFAQ > div > div:nth-of-type(3)",
+        "html": "<div class=\"row\" data-aeq-probe=\"10\"><div class=\"inner-row\"><span class=\"title\">…</span><div class=\"plus\"><svg width=\"32\" height=\"32\"><title>…</title><path></path><",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LT identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "a1762ccd463ef65a",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"New post\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(3)",
+        "html": "<div class=\"NavbarContainer-left\"><div class=\"Navbar-logo-container\"><a class=\"Navbar-logo\" href=\"/\" data-aeq-probe=\"0\"><svg width=\"94\" height=\"34\" class=\"icon stroke fill\" data-aeq-probe=\"1\"><title>…</title><path 17.336C86.8012 15.6108 86.981 15.0039 88.5637 14.3332C89.1292 14.0977 89.7077 13.9104 …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c8276a7247587a26",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 pieces of text, such as \"Exclusive Avatars & Trophies\" and \"Add a bit o’ zazz to your profile with avatars and trophies exclusive to Emer...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div:nth-of-type(2) > div > div > div:nth-of-type(4) > div > div:nth-of-type(1)",
+        "html": "<div class=\"content\"><div class=\"title\">…</div><div class=\"description\">…</div></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component bN identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "483213bd239c222b",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Celebrate and decorate the best of the best.Posts with the most Accolades get...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "html": "<div class=\"description\"><span>…<br>…</span></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component bN identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "80c6ecd2a4fe9422",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 control, such as \"Images, #tags, @users oh my!\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(4) > div > form",
+        "html": "<form class=\"Searchbar-form\" action=\"/search\"><input placeholder=\"Images, #tags, @users oh my!\" type=\"text\" class=\"Searchbar-textInput\" name=\"q\" style=\"height: 36px;\" data-aeq-probe=\"3\"><button type=\"submit\" class=\"Searchbar-submitInput\" data-aeq-probe=\"4\"><img class=\"search\" src=\"https://s.imgur.co…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "9248b90329f65b3e",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "6ec9d42d6d6fcd91",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Images, #tags, @users oh my!\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div:nth-of-type(1) > div > div:nth-of-type(4) > div > form > input",
+        "html": "<input placeholder=\"Images, #tags, @users oh my!\" type=\"text\" class=\"Searchbar-textInput\" name=\"q\" style=\"height: 36px;\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "bypass",
+        "criterion": "2.4.1",
+        "selector": "html",
+        "html": "<html lang=\"en\">",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "No valid skip link found"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "input",
+        "html": "<input placeholder=\"Images, #tags, @users oh my!\" type=\"text\" class=\"Searchbar-textInput\" name=\"q\" style=\"height: 36px;\">",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".Navbar-signin",
+        "html": "<a class=\"Navbar-signin\" href=\"https://imgur.com/signin?…\">…</a>",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".title > span",
+        "html": "<span>…<br>…</span>",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(3) > .action > .start.ButtonLink[title=\"Sign in to Imgur\"] > .Button-label",
+        "html": "<span class=\"Button-label\">…</span>",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".Emerald-Block-accolades > .body > .content > .title",
+        "html": "<div class=\"title\">…</div>",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".content > .description > span",
+        "html": "<span>…<br>…</span>",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".Emerald-Block-support > .body > .content > .title",
+        "html": "<div class=\"title\">…</div>",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".Emerald-Block-support > .body > .content > .description",
+        "html": "<div class=\"description\">…</div>",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".action > div > .action > .start.ButtonLink[title=\"Sign in to Imgur\"] > .Button-label",
+        "html": "<span class=\"Button-label\">…</span>",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html lang=\"en\">",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/emerald",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/emerald",
+          "url": "https://imgur.com/emerald",
+          "scanned": true,
+          "at": "2026-12-27T11:47:10.199Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/emerald": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/emerald": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/emerald",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/emerald",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/emerald",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/emerald",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 157.57422999999994
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/emerald",
+          "ms": 350.61610600000006
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/emerald",
+          "ms": 2079.891934
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/emerald",
+          "ms": 9.802986000000146
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/emerald",
+          "ms": 896.6002349999999
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/emerald",
+          "ms": 1055.8265890000002
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/emerald",
+          "ms": 5.297729999999319
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/emerald",
+          "ms": 3.4972060000000056
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/emerald",
+          "ms": 3.413499999999658
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/emerald",
+          "ms": 379.8173769999994
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/emerald",
+          "ms": 3629.082648999999
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/emerald",
+          "ms": 121.60424500000045
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/emerald",
+          "ms": 7.051493999999366
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/emerald",
+          "ms": 5.520070000000487
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/emerald",
+          "ms": 7.161553000001732
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/emerald",
+          "ms": 4.581744000000981
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/emerald",
+          "ms": 5.533574000000954
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/emerald",
+          "ms": 3.2953080000006594
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/emerald",
+          "ms": 3.4937599999993836
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/emerald",
+          "ms": 3.5275320000000647
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/emerald",
+          "ms": 9.394404999999097
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/emerald",
+          "ms": 4.503945999998905
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/emerald",
+          "ms": 11.69299399999909
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/emerald",
+          "ms": 3.896446000000651
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/emerald",
+          "ms": 3.2779440000012983
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/emerald",
+          "ms": 4.456940000000031
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/emerald",
+          "ms": 122.69607300000098
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/emerald",
+          "ms": 290.28645099999994
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/emerald",
+          "ms": 4.102520000000368
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/emerald",
+          "ms": 67.79188000000067
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/emerald",
+          "ms": 22.086052999999083
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/emerald",
+          "ms": 5.09633600000052
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 2.9386990000002697
+        }
+      ],
+      "totalMs": 9285.410509000003,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "b94192c86e4228e2",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldAllAccolades",
+        "html": "<img class=\"imgEmeraldAllAccolades\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-all-accolades.84c971a0abc1ce13a537.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d44190f3efb67735",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldAdfreeShadow",
+        "html": "<img class=\"imgEmeraldAdfreeShadow\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-adfree-shadow.3ecb38229fc68dca2a47.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e07a015485da8d9a",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".upload > img",
+        "html": "<img src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-new-post.da483e9d9559c3b4e912.svg\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Router identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e514bacfce40a05e",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldExclusive",
+        "html": "<img class=\"imgEmeraldExclusive\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-exclusive.72a70b127f63ee9a5127.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "eb04a5662d09f113",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".search",
+        "html": "<img class=\"search\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-search.3bca12abe700ae5ca910.svg\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f1e0b5c2e989c94c",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldHero",
+        "html": "<img class=\"imgEmeraldHero\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-hero.c1052743269b01371871.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fcfa3499400d8dcd",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".imgEmeraldSupport",
+        "html": "<img class=\"imgEmeraldSupport\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-emerald-support.7897a7bf63660e1efdef.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component JI identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "80e0f7401173d4ef",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<div> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "#emeraldFAQ > div > div:nth-of-type(3)",
+        "html": "<div class=\"row\" data-aeq-probe=\"10\"><div class=\"inner-row\"><span class=\"title\">…</span><div class=\"plus\"><svg width=\"32\" height=\"32\"><title>…</title><path></path><",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LT identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8fc23f000cb34530",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<div> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "#emeraldFAQ > div > div:nth-of-type(2)",
+        "html": "<div class=\"row\" data-aeq-probe=\"9\"><div class=\"inner-row\"><span class=\"title\">…</span><div class=\"plus\"><svg width=\"32\" height=\"32\"><title>…</title><path 4a1 1 0 00-1 1v2H5a1 1 0 000 2h2v2a1 1 0 102 0V9h2a1 1 0 10",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LT identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ee6dccdd779a5871",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<svg> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div:nth-of-type(1) > div > div:nth-of-type(3) > div > a > svg",
+        "html": "<svg width=\"94\" height=\"34\" class=\"icon stroke fill\" data-aeq-probe=\"1\"><title>…</title><path 17.336C86.8012 15.6108 86.981 15.0039 88.5637 14.3332C89.1292 14.0977 89.7077 13.9104 90.2587 13.7321C91.9506 13.1844 93.3833 12.7206 93.3833 11.2023C93.3833 9.86081 92.0884 8.71123 90.5059 8.71123C89.175 8…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component vv identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d0a2509f24740fad",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "button-name",
+        "impact": "critical",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "button",
+        "html": "<button type=\"submit\" class=\"Searchbar-submitInput\"><img class=\"search\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-search.3bca12abe700ae5ca910.svg\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "483213bd239c222b",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Celebrate and decorate the best of the best.Posts with the most Accolades get...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(2)",
+        "html": "<div class=\"description\"><span>…<br>…</span></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component bN identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "80c6ecd2a4fe9422",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 control, such as \"Images, #tags, @users oh my!\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(4) > div > form",
+        "html": "<form class=\"Searchbar-form\" action=\"/search\"><input placeholder=\"Images, #tags, @users oh my!\" type=\"text\" class=\"Searchbar-textInput\" name=\"q\" style=\"height: 36px;\" data-aeq-probe=\"3\"><button type=\"submit\" class=\"Searchbar-submitInput\" data-aeq-probe=\"4\"><img class=\"search\" src=\"https://s.imgur.co…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a1762ccd463ef65a",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"New post\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(3)",
+        "html": "<div class=\"NavbarContainer-left\"><div class=\"Navbar-logo-container\"><a class=\"Navbar-logo\" href=\"/\" data-aeq-probe=\"0\"><svg width=\"94\" height=\"34\" class=\"icon stroke fill\" data-aeq-probe=\"1\"><title>…</title><path 17.336C86.8012 15.6108 86.981 15.0039 88.5637 14.3332C89.1292 14.0977 89.7077 13.9104 …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c8276a7247587a26",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 pieces of text, such as \"Exclusive Avatars & Trophies\" and \"Add a bit o’ zazz to your profile with avatars and trophies exclusive to Emer...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div:nth-of-type(2) > div > div > div:nth-of-type(4) > div > div:nth-of-type(1)",
+        "html": "<div class=\"content\"><div class=\"title\">…</div><div class=\"description\">…</div></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component bN identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "02eb847b47908eac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".newPostLabel",
+        "html": "<span class=\"newPostLabel\">…</span>",
+        "detail": "axe measured text #ffffff on #1bb76e, 2.61:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Router identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "02eb847b47908eac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": ".Navbar-signup > .Button-label",
+        "html": "<span class=\"Button-label\">…</span>",
+        "detail": "axe measured text #ffffff on #1bb76e, 2.61:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component DT identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b3f9e463f9e54556",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "a[href$=\"imgur.com\"]",
+        "html": "<a href=\"https://imgur.com/\" class=\"GoUp-stopDrag\"><img class=\"GoUp GoUp-image GoUp-stopDrag ProfileCover-up\" src=\"//s.imgur.com/images/favicon-32x32.png\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component NP identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "dce289793f38c90b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div:nth-of-type(1) > div > div:nth-of-type(4) > div > form > button",
+        "html": "<button type=\"submit\" class=\"Searchbar-submitInput\" data-aeq-probe=\"4\"><img class=\"search\" src=\"https://s.imgur.com/desktop-assets/desktop-assets/icon-search.3bca12abe700ae5ca910.svg\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6ec9d42d6d6fcd91",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Images, #tags, @users oh my!\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "div:nth-of-type(1) > div > div:nth-of-type(4) > div > form > input",
+        "html": "<input placeholder=\"Images, #tags, @users oh my!\" type=\"text\" class=\"Searchbar-textInput\" name=\"q\" style=\"height: 36px;\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9248b90329f65b3e",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://imgur.com/emerald",
+        "journey": "page:/emerald",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

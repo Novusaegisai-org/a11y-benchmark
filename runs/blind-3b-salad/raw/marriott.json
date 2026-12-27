@@ -1,0 +1,1067 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:48:09.916Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "96f8dfcacf99c6b2",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#QuickLinkItemc0a0",
+        "html": "<li class=\"l-padding-none t-global-nav-items t-line-height-xs\" id=\"QuickLinkItemc0a0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "4b8ed1ccd683c52a",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "4ae5aeee54fadcf2",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#selectric-edit0",
+        "html": "<input aria-owns=\"selectric-list0\" aria-autocomplete=\"list\" id=\"selectric-edit0\" class=\"selectric-input\" tabindex=\"0\" data-aeq-probe=\"11\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6dbe1dc35d56c0ae",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <input> was covered by <div.selectric> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#selectric-edit0",
+        "html": "<input aria-owns=\"selectric-list0\" aria-autocomplete=\"list\" id=\"selectric-edit0\" class=\"selectric-input\" tabindex=\"0\" data-aeq-probe=\"11\">",
+        "obscuredBy": "div.selectric",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "bd2b0e60cb5f4eec",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 3 pieces of text, such as \"COVID-19\", \"My Trips\" and \"Sign In or Join\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#page-container > header",
+        "html": "<header class=\"m-header\"> <div class=\"l-header-outer-wrapper l-print-hide thin-header-wrapper\"> <a href=\"#main-body-wrapper\" class=\"hidden-label is-hidden-label clearfix analytics-click\" data-aeq-probe=\"0\">…</a> <div class=\"m-dimmer-section-nav t-dim-cover is-hidden\"></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f88affca4b0b8081",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (site map link). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "146c4872432005d2",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn More\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "section > div > div > div:nth-of-type(2) > div:nth-of-type(2) > a",
+        "html": "<a class=\"m-button m-button-secondary mi-popover custom_click_track\" href=\"https://marriott.app.link/tdEAPp3Hy4\" target=\"_blank\" data-aeq-probe=\"17\"><span class=\"mtCC-cta-span\">…</span><span aria-label=\"Opens in a new browser window.\" class=\"\"t-icon\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "93093d8edef069da",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#accountIdOrEmailAddress",
+        "html": "<input type=\"text\" name=\"accountIdOrEmailAddress\" autocomplete=\"off\" id=\"accountIdOrEmailAddress\" class=\"password-blocks js-emailValidation\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ed5d72d820ab8e38",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-first-name",
+        "html": "<input type=\"text\" name=\"firstName\" autocomplete=\"off\" id=\"field-first-name\" class=\"password-blocks \" data-aeq-probe=\"9\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a8b163d12a81c41b",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-last-name",
+        "html": "<input type=\"text\" name=\"lastName\" autocomplete=\"off\" id=\"field-last-name\" class=\"password-blocks \" data-aeq-probe=\"10\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8ef13b9e53a57fe9",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-postal",
+        "html": "<input type=\"text\" name=\"postalCode\" id=\"field-postal\" class=\"password-blocks \" data-aeq-probe=\"12\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "327f0c6743ac4061",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-first-name",
+        "html": "<input type=\"text\" name=\"firstName\" autocomplete=\"off\" id=\"field-first-name\" class=\"password-blocks \" data-aeq-probe=\"9\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "27d034b2f990913a",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-last-name",
+        "html": "<input type=\"text\" name=\"lastName\" autocomplete=\"off\" id=\"field-last-name\" class=\"password-blocks \" data-aeq-probe=\"10\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "027a9b72435ed5a8",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own postal code but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"postal-code\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-postal",
+        "html": "<input type=\"text\" name=\"postalCode\" id=\"field-postal\" class=\"password-blocks \" data-aeq-probe=\"12\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".t-no-hover-link > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "reason": "Element's background color could not be determined because it partially overlaps other elements"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#selectric-edit0",
+        "html": "<input aria-owns=\"selectric-list0\" aria-autocomplete=\"list\" id=\"selectric-edit0\" class=\"selectric-input\" tabindex=\"0\">",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/forgotPassword.mi",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/forgotPassword.mi",
+          "url": "https://www.marriott.com/forgotPassword.mi",
+          "scanned": true,
+          "at": "2026-12-27T11:48:09.877Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/forgotPassword.mi": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/forgotPassword.mi": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/forgotPassword.mi",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/forgotPassword.mi",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/forgotPassword.mi",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/forgotPassword.mi",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 101.86224900000002
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/forgotPassword.mi",
+          "ms": 1693.703013
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/forgotPassword.mi",
+          "ms": 2058.6665930000004
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/forgotPassword.mi",
+          "ms": 3.349503999999797
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/forgotPassword.mi",
+          "ms": 1515.2609030000003
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 2838.5467959999996
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 4.782839999999851
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 3.7546409999995376
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 3.2815350000000763
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 412.79467699999987
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 5200.97019
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 25.888756000000285
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 1.8160950000001321
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 2.205077999999048
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 14.46104000000014
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/forgotPassword.mi",
+          "ms": 1.8410499999990861
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/forgotPassword.mi",
+          "ms": 4.256089000000429
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/forgotPassword.mi",
+          "ms": 1.178820999999516
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/forgotPassword.mi",
+          "ms": 3.207453999999416
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 1.231749000000491
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 6.993449000001419
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 2.211518000000069
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 5.423854000000574
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 1.0849579999994603
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 1.3222659999992175
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 2.2366080000010697
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 23.273135999999795
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 346.64988599999924
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 16.437214999999924
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 63.03272300000026
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/forgotPassword.mi",
+          "ms": 7.968638999998802
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/forgotPassword.mi",
+          "ms": 2.9909239999997226
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.3565870000002178
+        }
+      ],
+      "totalMs": 14374.040835999998,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "96f8dfcacf99c6b2",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#QuickLinkItemc0a0",
+        "html": "<li class=\"l-padding-none t-global-nav-items t-line-height-xs\" id=\"QuickLinkItemc0a0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bd2b0e60cb5f4eec",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 3 pieces of text, such as \"COVID-19\", \"My Trips\" and \"Sign In or Join\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#page-container > header",
+        "html": "<header class=\"m-header\"> <div class=\"l-header-outer-wrapper l-print-hide thin-header-wrapper\"> <a href=\"#main-body-wrapper\" class=\"hidden-label is-hidden-label clearfix analytics-click\" data-aeq-probe=\"0\">…</a> <div class=\"m-dimmer-section-nav t-dim-cover is-hidden\"></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8ef13b9e53a57fe9",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-postal",
+        "html": "<input type=\"text\" name=\"postalCode\" id=\"field-postal\" class=\"password-blocks \" data-aeq-probe=\"12\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "93093d8edef069da",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#accountIdOrEmailAddress",
+        "html": "<input type=\"text\" name=\"accountIdOrEmailAddress\" autocomplete=\"off\" id=\"accountIdOrEmailAddress\" class=\"password-blocks js-emailValidation\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a8b163d12a81c41b",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-last-name",
+        "html": "<input type=\"text\" name=\"lastName\" autocomplete=\"off\" id=\"field-last-name\" class=\"password-blocks \" data-aeq-probe=\"10\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ed5d72d820ab8e38",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-first-name",
+        "html": "<input type=\"text\" name=\"firstName\" autocomplete=\"off\" id=\"field-first-name\" class=\"password-blocks \" data-aeq-probe=\"9\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6dbe1dc35d56c0ae",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <input> was covered by <div.selectric> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#selectric-edit0",
+        "html": "<input aria-owns=\"selectric-list0\" aria-autocomplete=\"list\" id=\"selectric-edit0\" class=\"selectric-input\" tabindex=\"0\" data-aeq-probe=\"11\">",
+        "obscuredBy": "div.selectric",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4ae5aeee54fadcf2",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#selectric-edit0",
+        "html": "<input aria-owns=\"selectric-list0\" aria-autocomplete=\"list\" id=\"selectric-edit0\" class=\"selectric-input\" tabindex=\"0\" data-aeq-probe=\"11\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "027a9b72435ed5a8",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own postal code but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"postal-code\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-postal",
+        "html": "<input type=\"text\" name=\"postalCode\" id=\"field-postal\" class=\"password-blocks \" data-aeq-probe=\"12\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "27d034b2f990913a",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-last-name",
+        "html": "<input type=\"text\" name=\"lastName\" autocomplete=\"off\" id=\"field-last-name\" class=\"password-blocks \" data-aeq-probe=\"10\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "327f0c6743ac4061",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "#field-first-name",
+        "html": "<input type=\"text\" name=\"firstName\" autocomplete=\"off\" id=\"field-first-name\" class=\"password-blocks \" data-aeq-probe=\"9\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4b8ed1ccd683c52a",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "146c4872432005d2",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn More\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "section > div > div > div:nth-of-type(2) > div:nth-of-type(2) > a",
+        "html": "<a class=\"m-button m-button-secondary mi-popover custom_click_track\" href=\"https://marriott.app.link/tdEAPp3Hy4\" target=\"_blank\" data-aeq-probe=\"17\"><span class=\"mtCC-cta-span\">…</span><span aria-label=\"Opens in a new browser window.\" class=\"\"t-icon\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f88affca4b0b8081",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (site map link). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.marriott.com/forgotPassword.mi",
+        "journey": "page:/forgotPassword.mi",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

@@ -1,0 +1,3708 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:52:47.685Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "08a0a72c3d5f1c76",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <button>, positioned about 440px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > button",
+        "html": "<button type=\"button\" class=\"Button2 Button2_checked Button2_size_l Button2_view_default\" aria-pressed=\"true\" autocomplete=\"off\" data-aeq-probe=\"1\"><span class=\"Button2-Text\">…</span></button>",
+        "focusOrderRegion": "#root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component ws identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d2e282315adb2dd9",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <button>, positioned about 440px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "html": "<button type=\"button\" class=\"Button2 Button2_size_l Button2_view_clear\" aria-pressed=\"false\" autocomplete=\"off\" data-aeq-probe=\"2\"><span class=\"Button2-Text\">…</span></button>",
+        "focusOrderRegion": "#root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component ws identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "3e9406428489f09f",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 379px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp-field-login",
+        "html": "<input type=\"text\" dir=\"ltr\" aria-invalid=\"false\" autocomplete=\"username\" class=\"Textinput-Control\" id=\"passp-field-login\" name=\"login\" placeholder=\"Username or&nbsp;email\" data-aeq-probe=\"3\">",
+        "focusOrderRegion": "#root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component ws identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "1d25e3b95e7e73ee",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a",
+        "html": "<a aria-label=\"Yandex\" href=\"https://yandex.com/\" tabindex=\"-1\" data-aeq-probe=\"0\"><div class=\"IdLogo\"><svg width=\"26\" height=\"26\" class=\"YaIcon\"><rect width=\"24\" height=\"24\"></rect><path 13.2401C13.0267 14.7761 13.2605 15.3104 13.2605 17.1553V19.6012H10.7561V15.4773L6.03125 5.20117H8.64412L12.3255",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Ba identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ef57ed592886e135",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > button",
+        "html": "<button type=\"button\" class=\"Button2 Button2_checked Button2_size_l Button2_view_default\" aria-pressed=\"true\" autocomplete=\"off\" data-aeq-probe=\"1\"><span class=\"Button2-Text\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6cc4cca2a1906d15",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "html": "<button type=\"button\" class=\"Button2 Button2_size_l Button2_view_clear\" aria-pressed=\"false\" autocomplete=\"off\" data-aeq-probe=\"2\"><span class=\"Button2-Text\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "f96f163b9af2c8b3",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp-field-login",
+        "html": "<input type=\"text\" dir=\"ltr\" aria-invalid=\"false\" autocomplete=\"username\" class=\"Textinput-Control\" id=\"passp-field-login\" name=\"login\" placeholder=\"Username or&nbsp;email\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Textinput identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ba3170ac507b89ee",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:sign-in",
+        "html": "<button id=\"passp:sign-in\" type=\"submit\" class=\"Button2 Button2_size_xxl Button2_view_contrast-action Button2_width_max Button2_type_submit\" aria-disabled=\"false\" autocomplete=\"off\" data-aeq-probe=\"4\"><span class=\"Button2-Text\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "0410a3e86ea17bf0",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:exp-register",
+        "html": "<a id=\"passp:exp-register\" aria-expanded=\"false\" aria-haspopup=\"false\" href=\"https://passport.yandex.com/registration?…\" class=\"Button2 Button2_type_link Button2_size_xxl Button2_view_contrast-pseudo Button2_width_max\" data-aeq-probe=\"5\"><span class=\"Button2-Text\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "9c1e3278a526b254",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(1)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_fb\" aria-label=\"Facebook\" data-aeq-probe=\"6\"><span class=\"PasspIcon PasspIcon_fb PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6e03a2c2be3a6b0d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(2)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_gg\" aria-label=\"Google\" data-aeq-probe=\"7\"><span class=\"PasspIcon PasspIcon_gg PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "8484977d98363096",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(3)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_qr\" aria-label=\"QR&nbsp;code\" data-aeq-probe=\"8\"><span class=\"AuthSocialBlock-icon\"></span><span class=\"AuthSocialBlock-name\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "a4d1f0fe1683f8cc",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(4)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_tw\" aria-label=\"Twitter\" data-aeq-probe=\"9\"><span class=\"PasspIcon PasspIcon_tw PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "20a013bdf06d52a7",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.sc-dIvqjp> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > a",
+        "html": "<a href=\"https://id.yandex.com/about\" class=\"yaIdPromoText_link\" data-aeq-probe=\"10\">…</a>",
+        "obscuredBy": "div.sc-dIvqjp",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "18fa69b5ce56d684",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > footer > div > div:nth-of-type(1) > span > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/support/common/browsers-settings/incognito.html\" class=\"Link Link_view_default\" data-aeq-probe=\"11\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "25ce7fbcdf67f39d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > footer > div > div:nth-of-type(2) > span:nth-of-type(1) > a",
+        "html": "<a href=\"https://yandex.com/support/passport/\" target=\"_blank\" class=\"Link Link_view_default\" data-aeq-probe=\"12\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "35dcb33fd6dc2c60",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > footer > div > div:nth-of-type(2) > span:nth-of-type(1) > a",
+        "html": "<a href=\"https://yandex.com/support/passport/\" target=\"_blank\" class=\"Link Link_view_default\" data-aeq-probe=\"12\">…</a>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "5fcd70c3fe64cb18",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > footer > div > div:nth-of-type(2) > span:nth-of-type(2) > a",
+        "html": "<a href=\"https://yandex.com/\" class=\"Link Link_view_default\" data-aeq-probe=\"13\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "8b558b6ca8512462",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "tbody > tr > td:nth-of-type(1) > div > div > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\" data-aeq-probe=\"14\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "b441f49759d8d4cc",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"15\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "044ce9913d689fc4",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"15\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "334c0279eeb020a8",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"16\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "009059cfe0b7df44",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"16\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "ec20feb04b40842b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"17\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "7bb66f73163d47ad",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"17\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "eace6d868d0df018",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "tbody > tr > td:nth-of-type(1) > div > div > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\" data-aeq-probe=\"18\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "22c13e9bb11ee629",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"19\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "8b7e605bf6741272",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"19\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "7bbe83057b9b37cc",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"20\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "33f3cee86a758415",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"20\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "e233130b86cb05c9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"21\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "bdd40f451769a8bc",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"21\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "fc9a09b1a9142e9c",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "tbody > tr > td:nth-of-type(1) > div > div > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\" data-aeq-probe=\"22\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "4cf1f7316985dd07",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"23\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "19654164b7ffe86a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"23\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "9808440ba0e2c71a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"24\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "e18780646ebbe8e0",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"24\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "c9143017c3c6d442",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"25\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "ced4124de727fb56",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"25\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "24f9e9d09d93b941",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "tbody > tr > td:nth-of-type(1) > div > div > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\" data-aeq-probe=\"26\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "d65d44c960be603b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"27\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "0d66b11e8dce1986",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"27\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "fdec286e8449da91",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"28\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "b1470d36e9106cda",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"28\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "966b660a5fa47a48",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"29\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "c7400ae5413f0cfd",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"29\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "afecf1f05b15b821",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"31\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "6a95a81b364917b6",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"32\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "79891fd98a3e3489",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"33\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "965bc6699e51c1a1",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <input>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp-field-login",
+        "html": "<input type=\"text\" dir=\"ltr\" aria-invalid=\"false\" autocomplete=\"username\" class=\"Textinput-Control\" id=\"passp-field-login\" name=\"login\" placeholder=\"Username or&nbsp;email\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Textinput identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b26efbb009619e29",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <button>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:sign-in",
+        "html": "<button id=\"passp:sign-in\" type=\"submit\" class=\"Button2 Button2_size_xxl Button2_view_contrast-action Button2_width_max Button2_type_submit\" aria-disabled=\"false\" autocomplete=\"off\" data-aeq-probe=\"4\"><span class=\"Button2-Text\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "e58724cb6cb96001",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <a>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:exp-register",
+        "html": "<a id=\"passp:exp-register\" aria-expanded=\"false\" aria-haspopup=\"false\" href=\"https://passport.yandex.com/registration?…\" class=\"Button2 Button2_type_link Button2_size_xxl Button2_view_contrast-pseudo Button2_width_max\" data-aeq-probe=\"5\"><span class=\"Button2-Text\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "4e09b3094b8f6071",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <button>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(1)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_fb\" aria-label=\"Facebook\" data-aeq-probe=\"6\"><span class=\"PasspIcon PasspIcon_fb PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6b2385d3e6cc4660",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <button>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(2)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_gg\" aria-label=\"Google\" data-aeq-probe=\"7\"><span class=\"PasspIcon PasspIcon_gg PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6d0b66340f2fae93",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Use Incognito mode on a shared computer\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"View my options\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#root > div > div:nth-of-type(2) > footer",
+        "html": "<footer class=\"AuthFooter\"><div class=\"AuthFooter-wrapper\"><div class=\"AuthFooter-incognitoLink\"><span class=\"AuthFooter-item\"><a target=\"_blank\" href=\"https://yandex.com/support/common/browsers-settings/incognito.html\" class=\"Link Link_view_default\" data-aeq-probe=\"11\">…</a></span></div><div class=…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ab4f1dfbad9fb364",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"QR code\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"View my options\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(3) > div > div > div > div > form",
+        "html": "<form action=\"https://passport.yandex.com/auth\"><input type=\"hidden\" name=\"retpath\"><input type=\"hidden\" name=\"fretpath\"><input type=\"hidden\" name=\"clean\"><input type=\"hidden\" name=\"service\"><input type=\"hidden\" name=\"origin\"><input type=\"hidden\" name=\"policy\"><input type=\"hidden\" name=\"is_pdd\"><inp…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "9456614f90b37bf1",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(3) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(4) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(5) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(6) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ccb9fd6ee8919b7b",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn more\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > a",
+        "html": "<a href=\"https://id.yandex.com/about\" class=\"yaIdPromoText_link\" data-aeq-probe=\"10\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "19fec86d7e6b7c49",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.37:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(1)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_fb\" aria-label=\"Facebook\" data-aeq-probe=\"6\"><span class=\"PasspIcon PasspIcon_fb PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "811a4d2335a0c60c",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.37:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(2)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_gg\" aria-label=\"Google\" data-aeq-probe=\"7\"><span class=\"PasspIcon PasspIcon_gg PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "4c631a2e2fdb9a8d",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.37:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(4)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_tw\" aria-label=\"Twitter\" data-aeq-probe=\"9\"><span class=\"PasspIcon PasspIcon_tw PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "8cb834c1e7e3365f",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 14px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:sign-in > span",
+        "html": "<span class=\"Button2-Text\" style=\"font-size: 32px !important;\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".Button2_checked > .Button2-Text",
+        "html": "<span class=\"Button2-Text\">…</span>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#passp\\:sign-in > .Button2-Text",
+        "html": "<span class=\"Button2-Text\">…</span>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#passp\\:exp-register > .Button2-Text",
+        "html": "<span class=\"Button2-Text\">…</span>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".yaIdPromoText",
+        "html": "<div class=\"yaIdPromoText\">…<a href=\"https://id.yandex.com/about\" class=\"yaIdPromoText_link\">…</a></div>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element has a 1:1 contrast ratio with the background"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".yaIdPromoText_link",
+        "html": "<a href=\"https://id.yandex.com/about\" class=\"yaIdPromoText_link\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element has a 1:1 contrast ratio with the background"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".AuthFooter-incognitoLink > .AuthFooter-item > .Link.Link_view_default[data-t=\"link:default\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/support/common/browsers-settings/incognito.html\" class=\"Link Link_view_default\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element has a 1:1 contrast ratio with the background"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".AuthFooter-mainBlock > .AuthFooter-item:nth-child(1) > .Link.Link_view_default[data-t=\"link:default\"]",
+        "html": "<a href=\"https://yandex.com/support/passport/\" target=\"_blank\" class=\"Link Link_view_default\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element has a 1:1 contrast ratio with the background"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".AuthFooter-copyright",
+        "html": "<span class=\"AuthFooter-copyright\">…</span>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element has a 1:1 contrast ratio with the background"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".Link.Link_view_default[href$=\"yandex.com\"]",
+        "html": "<a href=\"https://yandex.com/\" class=\"Link Link_view_default\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element has a 1:1 contrast ratio with the background"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(13) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh",
+        "html": "<div class=\"sc-dIvqjp fUbBAh\">",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(13) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > b",
+        "html": "<b>…</b>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(13) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(13) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(1) > .sc-kEqYlL[data-text=\"Allow selected\"][data-id=\"button-all\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(13) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(2) > .sc-kEqYlL.hSISBs[data-id=\"button-mandatory\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(13) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(3) > .sc-iqAbSa.eqKFdN[data-text=\"Mandatory only\"]",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(15) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh",
+        "html": "<div class=\"sc-dIvqjp fUbBAh\">",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(15) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > b",
+        "html": "<b>…</b>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(15) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(15) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(1) > .sc-kEqYlL[data-text=\"Allow selected\"][data-id=\"button-all\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(15) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(2) > .sc-kEqYlL.hSISBs[data-id=\"button-mandatory\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(15) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(3) > .sc-iqAbSa.eqKFdN[data-text=\"Mandatory only\"]",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(17) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh",
+        "html": "<div class=\"sc-dIvqjp fUbBAh\">",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(17) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > b",
+        "html": "<b>…</b>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(17) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(17) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(1) > .sc-kEqYlL[data-text=\"Allow selected\"][data-id=\"button-all\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(17) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(2) > .sc-kEqYlL.hSISBs[data-id=\"button-mandatory\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(17) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(3) > .sc-iqAbSa.eqKFdN[data-text=\"Mandatory only\"]",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(19) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh",
+        "html": "<div class=\"sc-dIvqjp fUbBAh\">",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(19) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > b",
+        "html": "<b>…</b>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(19) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(19) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(1) > .sc-kEqYlL[data-text=\"Allow selected\"][data-id=\"button-all\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(19) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(2) > .sc-kEqYlL.hSISBs[data-id=\"button-mandatory\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(19) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(3) > .sc-iqAbSa.eqKFdN[data-text=\"Mandatory only\"]",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(21) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh",
+        "html": "<div class=\"sc-dIvqjp fUbBAh\">",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(21) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > b",
+        "html": "<b>…</b>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(21) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(21) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(1) > .sc-kEqYlL[data-text=\"Allow selected\"][data-id=\"button-all\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(21) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(2) > .sc-kEqYlL.hSISBs[data-id=\"button-mandatory\"]",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(21) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-eCApGN.htLRdL > .sc-jSFkmK.jGLdVH > tbody > .sc-gKAblj.boPkKw > .sc-iCoHVE.knnrxv:nth-child(3) > .sc-iqAbSa.eqKFdN[data-text=\"Mandatory only\"]",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\">…</button>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "div:nth-child(13) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's contrast ratio could not be determined because of element overlap"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "div:nth-child(15) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's contrast ratio could not be determined because of element overlap"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "div:nth-child(17) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's contrast ratio could not be determined because of element overlap"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "div:nth-child(19) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's contrast ratio could not be determined because of element overlap"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "div:nth-child(21) > .sc-bdnylx.jMhaxE > .sc-gtssRu.gmjWml[data-id=\"popup\"] > .sc-dlnjPT.cuIYFB[data-id=\"table\"] > tbody > tr > .sc-hKFyIo.bdDYJz[data-id=\"types-content\"] > .sc-dIsAE.iwypAl.KDSvw > .sc-dIvqjp.fUbBAh > a[target=\"_blank\"]",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\">…</a>",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "Element's contrast ratio could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html lang=\"en\" dir=\"ltr\" class=\"is-js_yes is-inlinesvg_yes\">",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/auth",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/auth",
+          "url": "https://passport.yandex.com/auth",
+          "scanned": true,
+          "at": "2026-12-27T11:52:47.659Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/auth": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/auth": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/auth",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/auth",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/auth",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/auth",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 91.74618900000002
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/auth",
+          "ms": 57.541758000000016
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/auth",
+          "ms": 2056.176778
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/auth",
+          "ms": 10.059760000000097
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/auth",
+          "ms": 891.415512
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/auth",
+          "ms": 2530.380329
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/auth",
+          "ms": 4.34166599999935
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/auth",
+          "ms": 2.929482999999891
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/auth",
+          "ms": 3.4099639999994906
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/auth",
+          "ms": 361.7466679999998
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/auth",
+          "ms": 17285.427537
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/auth",
+          "ms": 122.84689900000012
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/auth",
+          "ms": 9.720475999998598
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/auth",
+          "ms": 3.472379999999248
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/auth",
+          "ms": 21.752220999998826
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/auth",
+          "ms": 2.476411999999982
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/auth",
+          "ms": 2.863299000000552
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/auth",
+          "ms": 1.3137930000011693
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/auth",
+          "ms": 1.8463730000003125
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/auth",
+          "ms": 1.922192999998515
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/auth",
+          "ms": 3.6412510000009206
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/auth",
+          "ms": 1.5253220000013243
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/auth",
+          "ms": 4.556053999996948
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/auth",
+          "ms": 2.732111999997869
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/auth",
+          "ms": 1.9274370000021008
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/auth",
+          "ms": 1.7988029999978608
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/auth",
+          "ms": 124.8344840000027
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/auth",
+          "ms": 304.62765600000057
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/auth",
+          "ms": 5.079970999999205
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/auth",
+          "ms": 34.645917000001646
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/auth",
+          "ms": 3.9298240000025544
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/auth",
+          "ms": 2.6119570000009844
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.9061359999977867
+        }
+      ],
+      "totalMs": 23956.206614,
+      "measuredSteps": 1
+    },
+    "consentOverlay": {
+      "detected": true,
+      "selector": "div.sc-bdnylx.jMhaxE",
+      "viewportCoverage": 0.14166666666666666,
+      "blocksPage": false,
+      "matchedWords": [
+        "cookie"
+      ]
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "1d25e3b95e7e73ee",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a",
+        "html": "<a aria-label=\"Yandex\" href=\"https://yandex.com/\" tabindex=\"-1\" data-aeq-probe=\"0\"><div class=\"IdLogo\"><svg width=\"26\" height=\"26\" class=\"YaIcon\"><rect width=\"24\" height=\"24\"></rect><path 13.2401C13.0267 14.7761 13.2605 15.3104 13.2605 17.1553V19.6012H10.7561V15.4773L6.03125 5.20117H8.64412L12.3255",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Ba identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4e09b3094b8f6071",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <button>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(1)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_fb\" aria-label=\"Facebook\" data-aeq-probe=\"6\"><span class=\"PasspIcon PasspIcon_fb PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6b2385d3e6cc4660",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <button>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(2)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_gg\" aria-label=\"Google\" data-aeq-probe=\"7\"><span class=\"PasspIcon PasspIcon_gg PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "965bc6699e51c1a1",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <input>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp-field-login",
+        "html": "<input type=\"text\" dir=\"ltr\" aria-invalid=\"false\" autocomplete=\"username\" class=\"Textinput-Control\" id=\"passp-field-login\" name=\"login\" placeholder=\"Username or&nbsp;email\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Textinput identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b26efbb009619e29",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <button>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:sign-in",
+        "html": "<button id=\"passp:sign-in\" type=\"submit\" class=\"Button2 Button2_size_xxl Button2_view_contrast-action Button2_width_max Button2_type_submit\" aria-disabled=\"false\" autocomplete=\"off\" data-aeq-probe=\"4\"><span class=\"Button2-Text\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e58724cb6cb96001",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <a>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:exp-register",
+        "html": "<a id=\"passp:exp-register\" aria-expanded=\"false\" aria-haspopup=\"false\" href=\"https://passport.yandex.com/registration?…\" class=\"Button2 Button2_type_link Button2_size_xxl Button2_view_contrast-pseudo Button2_width_max\" data-aeq-probe=\"5\"><span class=\"Button2-Text\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(3) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(4) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(5) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a0876071b8f90b94",
+        "criterion": "1.3.1",
+        "basis": "aequivia-probe",
+        "detail": "a table with two or more rows and columns of cells carries no <th>, scope, columnheader or rowheader anywhere inside it — a sighted user may read the first row as a header from its position, but nothing associates a data cell with it programmatically (WCAG 1.3.1).",
+        "ruleId": "table-header-missing",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(6) > div > div:nth-of-type(1) > table",
+        "html": "<table class=\"sc-dlnjPT cuIYFB\"><tbody><tr><td class=\"sc-hKFyIo bdDYJz\"><div class=\"sc-crzoUp sc-dIsAE iwypAl KDSvw\"><div class=\"sc-dIvqjp fUbBAh\"><b>…</b>:/app,,,",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <table> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6d0b66340f2fae93",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Use Incognito mode on a shared computer\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"View my options\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#root > div > div:nth-of-type(2) > footer",
+        "html": "<footer class=\"AuthFooter\"><div class=\"AuthFooter-wrapper\"><div class=\"AuthFooter-incognitoLink\"><span class=\"AuthFooter-item\"><a target=\"_blank\" href=\"https://yandex.com/support/common/browsers-settings/incognito.html\" class=\"Link Link_view_default\" data-aeq-probe=\"11\">…</a></span></div><div class=…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ab4f1dfbad9fb364",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"QR code\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"View my options\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(3) > div > div > div > div > form",
+        "html": "<form action=\"https://passport.yandex.com/auth\"><input type=\"hidden\" name=\"retpath\"><input type=\"hidden\" name=\"fretpath\"><input type=\"hidden\" name=\"clean\"><input type=\"hidden\" name=\"service\"><input type=\"hidden\" name=\"origin\"><input type=\"hidden\" name=\"policy\"><input type=\"hidden\" name=\"is_pdd\"><inp…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "19fec86d7e6b7c49",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.37:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(1)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_fb\" aria-label=\"Facebook\" data-aeq-probe=\"6\"><span class=\"PasspIcon PasspIcon_fb PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4c631a2e2fdb9a8d",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.37:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(4)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_tw\" aria-label=\"Twitter\" data-aeq-probe=\"9\"><span class=\"PasspIcon PasspIcon_tw PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "811a4d2335a0c60c",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.37:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(2)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_gg\" aria-label=\"Google\" data-aeq-probe=\"7\"><span class=\"PasspIcon PasspIcon_gg PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8cb834c1e7e3365f",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 14px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:sign-in > span",
+        "html": "<span class=\"Button2-Text\" style=\"font-size: 32px !important;\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "009059cfe0b7df44",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"16\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "044ce9913d689fc4",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"15\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0d66b11e8dce1986",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"27\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "19654164b7ffe86a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"23\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "20a013bdf06d52a7",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.sc-dIvqjp> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > a",
+        "html": "<a href=\"https://id.yandex.com/about\" class=\"yaIdPromoText_link\" data-aeq-probe=\"10\">…</a>",
+        "obscuredBy": "div.sc-dIvqjp",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "24f9e9d09d93b941",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "tbody > tr > td:nth-of-type(1) > div > div > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\" data-aeq-probe=\"26\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "33f3cee86a758415",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"20\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "35dcb33fd6dc2c60",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > footer > div > div:nth-of-type(2) > span:nth-of-type(1) > a",
+        "html": "<a href=\"https://yandex.com/support/passport/\" target=\"_blank\" class=\"Link Link_view_default\" data-aeq-probe=\"12\">…</a>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7bb66f73163d47ad",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"17\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8b558b6ca8512462",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "tbody > tr > td:nth-of-type(1) > div > div > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\" data-aeq-probe=\"14\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8b7e605bf6741272",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"19\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b1470d36e9106cda",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"28\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bdd40f451769a8bc",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"21\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c7400ae5413f0cfd",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"29\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ced4124de727fb56",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"25\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e18780646ebbe8e0",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <button.sc-jrsJCI> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"24\">…</button>",
+        "obscuredBy": "button.sc-jrsJCI",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "eace6d868d0df018",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "tbody > tr > td:nth-of-type(1) > div > div > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\" data-aeq-probe=\"18\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fc9a09b1a9142e9c",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "tbody > tr > td:nth-of-type(1) > div > div > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/legal/cookies_policy_eng/\" data-aeq-probe=\"22\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0410a3e86ea17bf0",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:exp-register",
+        "html": "<a id=\"passp:exp-register\" aria-expanded=\"false\" aria-haspopup=\"false\" href=\"https://passport.yandex.com/registration?…\" class=\"Button2 Button2_type_link Button2_size_xxl Button2_view_contrast-pseudo Button2_width_max\" data-aeq-probe=\"5\"><span class=\"Button2-Text\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "18fa69b5ce56d684",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > footer > div > div:nth-of-type(1) > span > a",
+        "html": "<a target=\"_blank\" href=\"https://yandex.com/support/common/browsers-settings/incognito.html\" class=\"Link Link_view_default\" data-aeq-probe=\"11\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "22c13e9bb11ee629",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"19\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "25ce7fbcdf67f39d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > footer > div > div:nth-of-type(2) > span:nth-of-type(1) > a",
+        "html": "<a href=\"https://yandex.com/support/passport/\" target=\"_blank\" class=\"Link Link_view_default\" data-aeq-probe=\"12\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "334c0279eeb020a8",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"16\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4cf1f7316985dd07",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"23\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5fcd70c3fe64cb18",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > footer > div > div:nth-of-type(2) > span:nth-of-type(2) > a",
+        "html": "<a href=\"https://yandex.com/\" class=\"Link Link_view_default\" data-aeq-probe=\"13\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6a95a81b364917b6",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"32\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6cc4cca2a1906d15",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "html": "<button type=\"button\" class=\"Button2 Button2_size_l Button2_view_clear\" aria-pressed=\"false\" autocomplete=\"off\" data-aeq-probe=\"2\"><span class=\"Button2-Text\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6e03a2c2be3a6b0d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(2)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_gg\" aria-label=\"Google\" data-aeq-probe=\"7\"><span class=\"PasspIcon PasspIcon_gg PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "79891fd98a3e3489",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"33\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7bbe83057b9b37cc",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"20\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8484977d98363096",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(3)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_qr\" aria-label=\"QR&nbsp;code\" data-aeq-probe=\"8\"><span class=\"AuthSocialBlock-icon\"></span><span class=\"AuthSocialBlock-name\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "966b660a5fa47a48",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"29\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9808440ba0e2c71a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"24\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9c1e3278a526b254",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(1)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_fb\" aria-label=\"Facebook\" data-aeq-probe=\"6\"><span class=\"PasspIcon PasspIcon_fb PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a4d1f0fe1683f8cc",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(3) > div:nth-of-type(4) > div > button:nth-of-type(4)",
+        "html": "<button type=\"button\" class=\"AuthSocialBlock-provider AuthSocialBlock-provider_code_tw\" aria-label=\"Twitter\" data-aeq-probe=\"9\"><span class=\"PasspIcon PasspIcon_tw PasspIcon_size_s\"></span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "afecf1f05b15b821",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"31\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b441f49759d8d4cc",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"15\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ba3170ac507b89ee",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp\\:sign-in",
+        "html": "<button id=\"passp:sign-in\" type=\"submit\" class=\"Button2 Button2_size_xxl Button2_view_contrast-action Button2_width_max Button2_type_submit\" aria-disabled=\"false\" autocomplete=\"off\" data-aeq-probe=\"4\"><span class=\"Button2-Text\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c9143017c3c6d442",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"25\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d65d44c960be603b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(1) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"27\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e233130b86cb05c9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"21\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ec20feb04b40842b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(3) > button",
+        "html": "<button class=\"sc-jrsJCI sc-iqAbSa emsrNO eqKFdN\" data-aeq-probe=\"17\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ef57ed592886e135",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > button",
+        "html": "<button type=\"button\" class=\"Button2 Button2_checked Button2_size_l Button2_view_default\" aria-pressed=\"true\" autocomplete=\"off\" data-aeq-probe=\"1\"><span class=\"Button2-Text\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Button2 identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f96f163b9af2c8b3",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp-field-login",
+        "html": "<input type=\"text\" dir=\"ltr\" aria-invalid=\"false\" autocomplete=\"username\" class=\"Textinput-Control\" id=\"passp-field-login\" name=\"login\" placeholder=\"Username or&nbsp;email\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Textinput identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fdec286e8449da91",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "td:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > button",
+        "html": "<button class=\"sc-jrsJCI sc-kEqYlL emsrNO hSISBs\" data-aeq-probe=\"28\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "08a0a72c3d5f1c76",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <button>, positioned about 440px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > button",
+        "html": "<button type=\"button\" class=\"Button2 Button2_checked Button2_size_l Button2_view_default\" aria-pressed=\"true\" autocomplete=\"off\" data-aeq-probe=\"1\"><span class=\"Button2-Text\">…</span></button>",
+        "focusOrderRegion": "#root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component ws identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3e9406428489f09f",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 379px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "#passp-field-login",
+        "html": "<input type=\"text\" dir=\"ltr\" aria-invalid=\"false\" autocomplete=\"username\" class=\"Textinput-Control\" id=\"passp-field-login\" name=\"login\" placeholder=\"Username or&nbsp;email\" data-aeq-probe=\"3\">",
+        "focusOrderRegion": "#root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component ws identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d2e282315adb2dd9",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <button>, positioned about 440px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "form > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > button",
+        "html": "<button type=\"button\" class=\"Button2 Button2_size_l Button2_view_clear\" aria-pressed=\"false\" autocomplete=\"off\" data-aeq-probe=\"2\"><span class=\"Button2-Text\">…</span></button>",
+        "focusOrderRegion": "#root > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component ws identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ccb9fd6ee8919b7b",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn more\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(3) > a",
+        "html": "<a href=\"https://id.yandex.com/about\" class=\"yaIdPromoText_link\" data-aeq-probe=\"10\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9456614f90b37bf1",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://passport.yandex.com/auth",
+        "journey": "page:/auth",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

@@ -1,0 +1,1884 @@
+{
+  "label": "blind-3b-salad",
+  "at": "2026-12-27T11:52:59.797Z",
+  "cli": {
+    "commit": "30fcade2672fe35a80fcbd04fcba78abdf09804e",
+    "sha256": "a9a40934c1ce9b735255b7ecd008505a8c3783e512f178b4178a68c9eab16eaf",
+    "built": "node platform/scripts/build-cli.mjs at that commit; reproducible (two builds, one hash)",
+    "run_from": "packages/cli/dist/aequivia.mjs in an aequivia-live checkout whose packages/cli has its dependencies installed (the bundle loads playwright beside it); attempt 1 ran a copy stored where it could not start"
+  },
+  "excluded": [
+    "ask"
+  ],
+  "subjects": 61,
+  "scansCompleted": 61,
+  "replay": {
+    "hits": 14018,
+    "misses": 1223
+  },
+  "matchPagesLoaded": 46,
+  "primary": {
+    "pages": 61,
+    "pagesWithRaf": 42,
+    "rafs": 559,
+    "rafsUnresolved": 197,
+    "rafsDetected": 322,
+    "findings": 88,
+    "findingsUnresolved": 0,
+    "findingsHoldingRaf": 48,
+    "pageLevel": {
+      "both": 30,
+      "neither": 12,
+      "flaggedNoRaf": 7,
+      "rafNotFlagged": 12
+    }
+  },
+  "secondary": {
+    "pages": 61,
+    "pagesWithRaf": 42,
+    "rafs": 559,
+    "rafsUnresolved": 197,
+    "rafsDetected": 322,
+    "findings": 89,
+    "findingsUnresolved": 0,
+    "findingsHoldingRaf": 48,
+    "pageLevel": {
+      "both": 30,
+      "neither": 11,
+      "flaggedNoRaf": 8,
+      "rafNotFlagged": 12
+    }
+  },
+  "pages": [
+    {
+      "id": "aboutads",
+      "url": "https://youradchoices.com/",
+      "completed": true,
+      "replay": {
+        "hits": 509,
+        "misses": 11,
+        "tlsErrors": 89
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "adorama",
+      "url": "https://www.adorama.com/MyAccount/Login",
+      "completed": true,
+      "replay": {
+        "hits": 170,
+        "misses": 17,
+        "tlsErrors": 46
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "airbnb",
+      "url": "https://www.airbnb.com/",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 19,
+        "rafsUnresolved": 19,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 19,
+        "rafsUnresolved": 19,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "bbc",
+      "url": "https://account.bbc.com/signin?",
+      "completed": true,
+      "replay": {
+        "hits": 85,
+        "misses": 4,
+        "tlsErrors": 37
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "boostmobile",
+      "url": "https://myaccount.boostmobile.com/sign-in.html",
+      "completed": true,
+      "replay": {
+        "hits": 377,
+        "misses": 115,
+        "tlsErrors": 95
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 2,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 2,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "bowiestate",
+      "url": "https://www.bowiestategrad.org/apply/index.cfm",
+      "completed": true,
+      "replay": {
+        "hits": 262,
+        "misses": 0,
+        "tlsErrors": 54
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "bugmenot",
+      "url": "http://bugmenot.com/",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 0
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "canon",
+      "url": "https://www.usa.canon.com/contact-us",
+      "completed": true,
+      "replay": {
+        "hits": 941,
+        "misses": 153,
+        "tlsErrors": 189
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 33,
+        "rafsUnresolved": 2,
+        "rafsDetected": 31,
+        "findings": 4,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 33,
+        "rafsUnresolved": 2,
+        "rafsDetected": 31,
+        "findings": 4,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "cdc",
+      "url": "https://www.cdc.gov/",
+      "completed": true,
+      "replay": {
+        "hits": 519,
+        "misses": 37,
+        "tlsErrors": 23
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 36,
+        "rafsUnresolved": 0,
+        "rafsDetected": 36,
+        "findings": 4,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      },
+      "secondary": {
+        "rafs": 36,
+        "rafsUnresolved": 0,
+        "rafsDetected": 36,
+        "findings": 4,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      }
+    },
+    {
+      "id": "cloudflare",
+      "url": "https://dash.cloudflare.com/login",
+      "completed": true,
+      "replay": {
+        "hits": 133,
+        "misses": 5,
+        "tlsErrors": 27
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 1,
+        "rafsUnresolved": 1,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 1,
+        "rafsUnresolved": 1,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "cnn",
+      "url": "https://www.cnn.com/search/",
+      "completed": true,
+      "replay": {
+        "hits": 523,
+        "misses": 75,
+        "tlsErrors": 185
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 80,
+        "rafsUnresolved": 0,
+        "rafsDetected": 80,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 80,
+        "rafsUnresolved": 0,
+        "rafsDetected": 80,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "coinbase",
+      "url": "https://www.coinbase.com/signup",
+      "completed": true,
+      "replay": {
+        "hits": 179,
+        "misses": 1,
+        "tlsErrors": 49
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 2,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 2,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "costco",
+      "url": "https://customerservice.costco.com/",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 12,
+        "rafsUnresolved": 12,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 12,
+        "rafsUnresolved": 12,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "dell",
+      "url": "https://www.dell.com/support/Assets-Online/us/en/19/...#",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 2,
+        "rafsUnresolved": 2,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 2,
+        "rafsUnresolved": 2,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "dictation",
+      "url": "https://dictation.io/",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 5,
+        "rafsUnresolved": 5,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 5,
+        "rafsUnresolved": 5,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "discordapp",
+      "url": "https://discordapp.com/",
+      "completed": true,
+      "replay": {
+        "hits": 386,
+        "misses": 9,
+        "tlsErrors": 26
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 4,
+        "rafsUnresolved": 0,
+        "rafsDetected": 4,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 4,
+        "rafsUnresolved": 0,
+        "rafsDetected": 4,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "dmv_ca",
+      "url": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+      "completed": true,
+      "replay": {
+        "hits": 193,
+        "misses": 1,
+        "tlsErrors": 53
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "dmv_fl",
+      "url": "https://www.flhsmv.gov/",
+      "completed": true,
+      "replay": {
+        "hits": 320,
+        "misses": 14,
+        "tlsErrors": 67
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "duolingo",
+      "url": "https://www.duolingo.com/",
+      "completed": true,
+      "replay": {
+        "hits": 499,
+        "misses": 15,
+        "tlsErrors": 132
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 40,
+        "rafsUnresolved": 0,
+        "rafsDetected": 40,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 40,
+        "rafsUnresolved": 0,
+        "rafsDetected": 40,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "ebay",
+      "url": "https://signup.ebay.com/pa/crte",
+      "completed": true,
+      "replay": {
+        "hits": 101,
+        "misses": 90,
+        "tlsErrors": 48
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 3,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 3,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "fandango",
+      "url": "https://www.fandango.com/account/signin",
+      "completed": true,
+      "replay": {
+        "hits": 601,
+        "misses": 37,
+        "tlsErrors": 124
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "flickr",
+      "url": "https://identity.flickr.com/sign-up",
+      "completed": true,
+      "replay": {
+        "hits": 306,
+        "misses": 5,
+        "tlsErrors": 19
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "foursquare",
+      "url": "https://foursquare.com/",
+      "completed": true,
+      "replay": {
+        "hits": 421,
+        "misses": 80,
+        "tlsErrors": 77
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "gizmodo",
+      "url": "https://gizmodo.com/about",
+      "completed": true,
+      "replay": {
+        "hits": 410,
+        "misses": 5,
+        "tlsErrors": 120
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 23,
+        "rafsUnresolved": 1,
+        "rafsDetected": 15,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 5
+      },
+      "secondary": {
+        "rafs": 23,
+        "rafsUnresolved": 1,
+        "rafsDetected": 15,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 5
+      }
+    },
+    {
+      "id": "honey",
+      "url": "http://www.joinhoney.com/install",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 0
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 4,
+        "rafsUnresolved": 4,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 4,
+        "rafsUnresolved": 4,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "ietf",
+      "url": "https://www.ietf.org/",
+      "completed": true,
+      "replay": {
+        "hits": 114,
+        "misses": 2,
+        "tlsErrors": 14
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 20,
+        "rafsUnresolved": 0,
+        "rafsDetected": 20,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 20,
+        "rafsUnresolved": 0,
+        "rafsDetected": 20,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "imageshack",
+      "url": "https://imageshack.com/",
+      "completed": true,
+      "replay": {
+        "hits": 89,
+        "misses": 4,
+        "tlsErrors": 26
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 3,
+        "rafsUnresolved": 0,
+        "rafsDetected": 3,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 3,
+        "rafsUnresolved": 0,
+        "rafsDetected": 3,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "imgur",
+      "url": "https://imgur.com/emerald",
+      "completed": true,
+      "replay": {
+        "hits": 235,
+        "misses": 19,
+        "tlsErrors": 69
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 2,
+        "rafsUnresolved": 0,
+        "rafsDetected": 2,
+        "findings": 4,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      },
+      "secondary": {
+        "rafs": 2,
+        "rafsUnresolved": 0,
+        "rafsDetected": 2,
+        "findings": 4,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      }
+    },
+    {
+      "id": "indiegogo",
+      "url": "https://support.indiegogo.com/hc/en-us/requests/new",
+      "completed": true,
+      "replay": {
+        "hits": 478,
+        "misses": 20,
+        "tlsErrors": 138
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      },
+      "secondary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      }
+    },
+    {
+      "id": "instagram",
+      "url": "https://www.instagram.com/",
+      "completed": true,
+      "replay": {
+        "hits": 110,
+        "misses": 0,
+        "tlsErrors": 35
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "linktr",
+      "url": "https://linktr.ee/s/about/",
+      "completed": true,
+      "replay": {
+        "hits": 389,
+        "misses": 42,
+        "tlsErrors": 109
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "live",
+      "url": "https://signup.live.com/",
+      "completed": true,
+      "replay": {
+        "hits": 56,
+        "misses": 0,
+        "tlsErrors": 22
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "mailnator",
+      "url": "https://www.mailinator.com/",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 3,
+        "rafsUnresolved": 3,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 3,
+        "rafsUnresolved": 3,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "marriott",
+      "url": "https://www.marriott.com/forgotPassword.mi",
+      "completed": true,
+      "replay": {
+        "hits": 924,
+        "misses": 104,
+        "tlsErrors": 207
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "mediafire",
+      "url": "https://www.mediafire.com/",
+      "completed": true,
+      "replay": {
+        "hits": 503,
+        "misses": 10,
+        "tlsErrors": 90
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 5,
+        "rafsUnresolved": 0,
+        "rafsDetected": 5,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 5,
+        "rafsUnresolved": 0,
+        "rafsDetected": 5,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "ninite",
+      "url": "https://ninite.com/",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "python",
+      "url": "https://www.python.org/",
+      "completed": true,
+      "replay": {
+        "hits": 162,
+        "misses": 6,
+        "tlsErrors": 44
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 6,
+        "rafsUnresolved": 0,
+        "rafsDetected": 6,
+        "findings": 3,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      },
+      "secondary": {
+        "rafs": 6,
+        "rafsUnresolved": 0,
+        "rafsDetected": 6,
+        "findings": 3,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      }
+    },
+    {
+      "id": "raise",
+      "url": "https://www.raise.com/user/sign𝑖",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 25,
+        "rafsUnresolved": 25,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 25,
+        "rafsUnresolved": 25,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "readnext",
+      "url": "http://www.whatshouldireadnext.com/search",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 0
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 3,
+        "rafsUnresolved": 3,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 3,
+        "rafsUnresolved": 3,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "researchgate",
+      "url": "https://www.researchgate.net/",
+      "completed": true,
+      "replay": {
+        "hits": 295,
+        "misses": 8,
+        "tlsErrors": 120
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "runpee",
+      "url": "https://runpee.com/",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 2,
+        "rafsUnresolved": 2,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 2,
+        "rafsUnresolved": 2,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "shutterstock",
+      "url": "https://www.shutterstock.com/signup?",
+      "completed": true,
+      "replay": {
+        "hits": 139,
+        "misses": 15,
+        "tlsErrors": 50
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": false
+      },
+      "primary": {
+        "rafs": 3,
+        "rafsUnresolved": 0,
+        "rafsDetected": 3,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 3,
+        "rafsUnresolved": 0,
+        "rafsDetected": 3,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "speedway",
+      "url": "https://www.speedway.com/speedy-rewards",
+      "completed": true,
+      "replay": {
+        "hits": 329,
+        "misses": 44,
+        "tlsErrors": 70
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "spotify",
+      "url": "https://www.spotify.com/us/accessibility",
+      "completed": true,
+      "replay": {
+        "hits": 517,
+        "misses": 63,
+        "tlsErrors": 207
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "ssa",
+      "url": "https://www.ssa.gov/",
+      "completed": true,
+      "replay": {
+        "hits": 255,
+        "misses": 5,
+        "tlsErrors": 46
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "stacksocial",
+      "url": "https://stacksocial.com/sign𝑖",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 3,
+        "rafsUnresolved": 3,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 3,
+        "rafsUnresolved": 3,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "steam",
+      "url": "https://store.steampowered.com/login/",
+      "completed": true,
+      "replay": {
+        "hits": 213,
+        "misses": 1,
+        "tlsErrors": 53
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 13,
+        "rafsUnresolved": 0,
+        "rafsDetected": 12,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 3
+      },
+      "secondary": {
+        "rafs": 13,
+        "rafsUnresolved": 0,
+        "rafsDetected": 12,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 3
+      }
+    },
+    {
+      "id": "telegram",
+      "url": "https://telegram.org/",
+      "completed": true,
+      "replay": {
+        "hits": 173,
+        "misses": 12,
+        "tlsErrors": 21
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 12,
+        "rafsUnresolved": 0,
+        "rafsDetected": 5,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 5
+      },
+      "secondary": {
+        "rafs": 12,
+        "rafsUnresolved": 0,
+        "rafsDetected": 5,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 5
+      }
+    },
+    {
+      "id": "tesla",
+      "url": "https://auth.tesla.com/login",
+      "completed": true,
+      "replay": {
+        "hits": 36,
+        "misses": 4,
+        "tlsErrors": 10
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "thefreedictionary",
+      "url": "https://www.thefreedictionary.com/about.htm",
+      "completed": true,
+      "replay": {
+        "hits": 124,
+        "misses": 15,
+        "tlsErrors": 35
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 6,
+        "rafsUnresolved": 0,
+        "rafsDetected": 6,
+        "findings": 3,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 3
+      },
+      "secondary": {
+        "rafs": 6,
+        "rafsUnresolved": 0,
+        "rafsDetected": 6,
+        "findings": 3,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 3
+      }
+    },
+    {
+      "id": "urbandictionary",
+      "url": "https://about.urbandictionary.com/tos/",
+      "completed": true,
+      "replay": {
+        "hits": 47,
+        "misses": 0,
+        "tlsErrors": 16
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": false
+      },
+      "primary": {
+        "rafs": 5,
+        "rafsUnresolved": 0,
+        "rafsDetected": 5,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 5,
+        "rafsUnresolved": 0,
+        "rafsDetected": 5,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "usgsgov",
+      "url": "https://www.usgs.gov/natural-hazards/earthquake-hazards/",
+      "completed": true,
+      "replay": {
+        "hits": 0,
+        "misses": 2,
+        "tlsErrors": 2
+      },
+      "matchLoad": {
+        "status": 404,
+        "title": false
+      },
+      "primary": {
+        "rafs": 112,
+        "rafsUnresolved": 112,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 112,
+        "rafsUnresolved": 112,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "venmo",
+      "url": "https://venmo.com/",
+      "completed": true,
+      "replay": {
+        "hits": 99,
+        "misses": 8,
+        "tlsErrors": 42
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 10,
+        "rafsUnresolved": 0,
+        "rafsDetected": 10,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 10,
+        "rafsUnresolved": 0,
+        "rafsDetected": 10,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "w3",
+      "url": "https://www.w3.org/",
+      "completed": true,
+      "replay": {
+        "hits": 157,
+        "misses": 6,
+        "tlsErrors": 14
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 24,
+        "rafsUnresolved": 0,
+        "rafsDetected": 5,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 5
+      },
+      "secondary": {
+        "rafs": 24,
+        "rafsUnresolved": 0,
+        "rafsDetected": 5,
+        "findings": 5,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 5
+      }
+    },
+    {
+      "id": "walmart",
+      "url": "https://www.walmart.com/account/login",
+      "completed": true,
+      "replay": {
+        "hits": 181,
+        "misses": 82,
+        "tlsErrors": 111
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "waze",
+      "url": "https://www.waze.com/carpool/go",
+      "completed": true,
+      "replay": {
+        "hits": 80,
+        "misses": 6,
+        "tlsErrors": 36
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 0,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "whitepages",
+      "url": "https://about.whitepages.com/",
+      "completed": true,
+      "replay": {
+        "hits": 200,
+        "misses": 4,
+        "tlsErrors": 39
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 4,
+        "rafsUnresolved": 0,
+        "rafsDetected": 3,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 4,
+        "rafsUnresolved": 0,
+        "rafsDetected": 3,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "wiktionary",
+      "url": "https://www.wiktionary.org/",
+      "completed": true,
+      "replay": {
+        "hits": 106,
+        "misses": 0,
+        "tlsErrors": 19
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "wordpress",
+      "url": "https://wordpress.com/features/",
+      "completed": true,
+      "replay": {
+        "hits": 265,
+        "misses": 15,
+        "tlsErrors": 74
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      },
+      "secondary": {
+        "rafs": 0,
+        "rafsUnresolved": 0,
+        "rafsDetected": 0,
+        "findings": 1,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 0
+      }
+    },
+    {
+      "id": "yandex",
+      "url": "https://passport.yandex.com/auth",
+      "completed": true,
+      "replay": {
+        "hits": 178,
+        "misses": 5,
+        "tlsErrors": 28
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      },
+      "secondary": {
+        "rafs": 1,
+        "rafsUnresolved": 0,
+        "rafsDetected": 1,
+        "findings": 2,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 1
+      }
+    },
+    {
+      "id": "yelp",
+      "url": "https://www.yelp.com/writeareview",
+      "completed": true,
+      "replay": {
+        "hits": 629,
+        "misses": 23,
+        "tlsErrors": 124
+      },
+      "matchLoad": {
+        "status": 200,
+        "title": true
+      },
+      "primary": {
+        "rafs": 27,
+        "rafsUnresolved": 3,
+        "rafsDetected": 24,
+        "findings": 3,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      },
+      "secondary": {
+        "rafs": 27,
+        "rafsUnresolved": 3,
+        "rafsDetected": 24,
+        "findings": 3,
+        "findingsUnresolved": 0,
+        "findingsHoldingRaf": 2
+      }
+    }
+  ]
+}

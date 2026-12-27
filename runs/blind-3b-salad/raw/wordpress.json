@@ -1,0 +1,3111 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:52:22.633Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "7a5661d02c663039",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": ".x-nav-link--logo",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-nav-link--logo x-link\" href=\"https://wordpress.com/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "117dab365c186412",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "button[data-dropdown-trigger=\"products\"]",
+        "html": "<button role=\"menuitem\" class=\"x-nav-link x-link\" aria-haspopup=\"true\" aria-expanded=\"false\">…<span class=\"x-nav-link-chevron\" aria-hidden=\"true\"></span> </button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "117dab365c186412",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "button[data-dropdown-trigger=\"features\"]",
+        "html": "<button role=\"menuitem\" class=\"x-nav-link x-link\" aria-haspopup=\"true\" aria-expanded=\"false\">…<span class=\"x-nav-link-chevron\" aria-hidden=\"true\"></span> </button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "117dab365c186412",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "button[data-dropdown-trigger=\"resources\"]",
+        "html": "<button role=\"menuitem\" class=\"x-nav-link x-link\" aria-haspopup=\"true\" aria-expanded=\"false\">…<span class=\"x-nav-link-chevron\" aria-hidden=\"true\"></span> </button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "bb8e80dff2532860",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": ".x-nav-link[href$=\"pricing/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-link\" href=\"https://wordpress.com/pricing/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "df75151f74b0a775",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": ".x-nav-link[href$=\"log-in/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-link\" href=\"//wordpress.com/log-in/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "044416a00ae89c04",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": ".x-nav-link--primary",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-nav-link--primary x-link\" href=\"https://wordpress.com/start/?…\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0156ac26857ec6be",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(1)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"es\" href=\"https://wordpress.com/es/funciones/\" tabindex=\"-1\" data-aeq-probe=\"45\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "673ed10d6611dc17",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(2)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"pt-br\" href=\"https://wordpress.com/pt-br/funcionalidades/\" tabindex=\"-1\" data-aeq-probe=\"46\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f4174e4db6bd6881",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(3)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"de\" href=\"https://wordpress.com/de/funktionen/\" tabindex=\"-1\" data-aeq-probe=\"47\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "13068f44fa0c6670",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(4)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"fr\" href=\"https://wordpress.com/fr/fonctionnalites/\" tabindex=\"-1\" data-aeq-probe=\"48\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "78fac5d2dc5da518",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(5)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"he\" href=\"https://wordpress.com/he/features/\" tabindex=\"-1\" data-aeq-probe=\"49\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "b54f6c08457de696",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(6)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"ja\" href=\"https://wordpress.com/ja/features/\" tabindex=\"-1\" data-aeq-probe=\"50\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5f83b424f8d2aca1",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(7)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"it\" href=\"https://wordpress.com/it/funzionalita/\" tabindex=\"-1\" data-aeq-probe=\"51\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "bb0b04fca67ad30c",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(8)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"nl\" href=\"https://wordpress.com/nl/functies/\" tabindex=\"-1\" data-aeq-probe=\"52\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "fa14c636af6f88a9",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(9)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"ru\" href=\"https://wordpress.com/ru/features/\" tabindex=\"-1\" data-aeq-probe=\"53\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "06c52d0e51d7e9ea",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(10)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"tr\" href=\"https://wordpress.com/tr/ozellikler/\" tabindex=\"-1\" data-aeq-probe=\"54\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c50ff7b8909817b9",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(11)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"id\" href=\"https://wordpress.com/id/fitur/\" tabindex=\"-1\" data-aeq-probe=\"55\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "16e06766ee551788",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(12)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"zh-cn\" href=\"https://wordpress.com/zh-cn/features/\" tabindex=\"-1\" data-aeq-probe=\"56\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7d19e8aab57ebf80",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(13)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"zh-tw\" href=\"https://wordpress.com/zh-tw/features/\" tabindex=\"-1\" data-aeq-probe=\"57\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1ac7727fca8003f4",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(14)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"ko\" href=\"https://wordpress.com/ko/features/\" tabindex=\"-1\" data-aeq-probe=\"58\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8fb265d428b08288",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(15)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"ar\" href=\"https://wordpress.com/ar/features/\" tabindex=\"-1\" data-aeq-probe=\"59\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9b8e1c17c6eb068b",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(16)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"en\" href=\"https://wordpress.com/features\" tabindex=\"-1\" data-aeq-probe=\"60\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3d9e0f70af8d8225",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(17)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"sv\" href=\"https://wordpress.com/sv/funktioner/\" tabindex=\"-1\" data-aeq-probe=\"61\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2e9cfae78820f87b",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 controls, such as \"Products\", \"Features\" and \"Resources\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "nav",
+        "html": "<nav class=\"x-nav\" aria-label=\"WordPress.com\"> <ul class=\"x-nav-list\"> <li class=\"x-nav-item\"> <a role=\"menuitem\" class=\"x-nav-link x-nav-link--logo x-link\" href=\"https://wordpress.com/\" data-aeq-probe=\"0\"> <svg class=\"x-icon x-icon--logo\"> <path 10l-2.79 10.72L41.99 10h-2.81l.65 2.3-2.45 8.78L34.7 …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "15113914130add0d",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "98ceae35f89139ac",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 2.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > select",
+        "html": "<select class=\"lp-language-picker__content\" title=\"Change Language\" data-aeq-probe=\"44\"><option disabled=\"\">…</option><option lang=\"es\">…</option><option lang=\"pt-br\">…</option><option lang=\"de\">…</option><option lang=\"fr\">…</option><option lang=\"he\">…</option><option lang=\"ja\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <select> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "button[data-dropdown-trigger=\"products\"]",
+        "html": "<button role=\"menuitem\" class=\"x-nav-link x-link\" aria-haspopup=\"true\" aria-expanded=\"false\">…<span class=\"x-nav-link-chevron\" aria-hidden=\"true\"></span> </button>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "button[data-dropdown-trigger=\"features\"]",
+        "html": "<button role=\"menuitem\" class=\"x-nav-link x-link\" aria-haspopup=\"true\" aria-expanded=\"false\">…<span class=\"x-nav-link-chevron\" aria-hidden=\"true\"></span> </button>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "button[data-dropdown-trigger=\"resources\"]",
+        "html": "<button role=\"menuitem\" class=\"x-nav-link x-link\" aria-haspopup=\"true\" aria-expanded=\"false\">…<span class=\"x-nav-link-chevron\" aria-hidden=\"true\"></span> </button>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-nav-link[href$=\"pricing/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-link\" href=\"https://wordpress.com/pricing/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-nav-link[href$=\"log-in/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-link\" href=\"//wordpress.com/log-in/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-nav-link--primary",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-nav-link--primary x-link\" href=\"https://wordpress.com/start/?…\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(2) > .x-menu-list-title",
+        "html": "<div class=\"x-menu-list-title\">…</div>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(2) > .x-menu-grid > .x-menu-grid-item:nth-child(1) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/start/?…\" tabindex=\"-1\">…<span class=\"x-menu-link-chevron\" aria-hidden=\"true\"></span> </a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"log-in/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"//wordpress.com/log-in/\" tabindex=\"-1\">…<span class=\"x-menu-link-chevron\" aria-hidden=\"true\"></span> </a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"pricing/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/pricing/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(4) > .x-menu-list-title",
+        "html": "<div class=\"x-menu-list-title\">…</div>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"hosting/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/hosting/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"domains/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/domains/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[title=\"Website Builder\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/website-builder/\" title=\"Website Builder\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(4) > .x-menu-grid > .x-menu-grid-item:nth-child(4) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/create-blog/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(4) > .x-menu-grid > .x-menu-grid-item:nth-child(5) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/professional-email/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(4) > .x-menu-grid > .x-menu-grid-item:nth-child(6) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/built-by/?…\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(4) > .x-menu-grid > .x-menu-grid-item:nth-child(7) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"//wordpress.com/setup/link-in-bio/intro?…\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(4) > .x-menu-grid > .x-menu-grid-item:nth-child(8) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"//wordpress.com/setup/newsletter/intro?…\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-grid-item:nth-child(9) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"//wordpress.com/setup/videopress/intro?…\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-grid-item:nth-child(10) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/create-a-course/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[title=\"WordPress VIP\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wpvip.com/wordpress-vip-agile-content-platform?…\" title=\"WordPress VIP\" tabindex=\"-1\">",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(5) > .x-menu-list-title",
+        "html": "<div class=\"x-menu-list-title\">…</div>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[title=\"WordPress.com Features\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/features/\" title=\"WordPress.com Features\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"themes\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"//wordpress.com/themes\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"plugins\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/plugins\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"google/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/google/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(6) > .x-menu-list-title",
+        "html": "<div class=\"x-menu-list-title\">…</div>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"support/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/support/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-grid-item:nth-child(2) > .x-menu-link[href$=\"blog/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/blog/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"go/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/go/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(6) > .x-menu-grid > .x-menu-grid-item:nth-child(4) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/business-name-generator/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(6) > .x-menu-grid > .x-menu-grid-item:nth-child(5) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/logo-maker/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"tags/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/tags/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-list:nth-child(6) > .x-menu-grid > .x-menu-grid-item:nth-child(7) > .x-menu-link.x-link[role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/webinars/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".x-menu-link[href$=\"learn/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-menu-link x-link\" href=\"https://wordpress.com/learn/\" tabindex=\"-1\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Unable to determine contrast ratio"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".has-huge-p-font-size",
+        "html": "<h2 class=\"wp-block-heading has-huge-p-font-size\">…<br>…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-has-blue-50-button > .lp-section__content > .lp-wrapper--layout-left.lp-content.lp-content--text-alignment > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-has-blue-50-button > .lp-section__content > .lp-wrapper--layout-left.lp-content.lp-content--text-alignment > .lp-button.lp-block > .wp-block-button > .wp-block-button__link.wp-element-button",
+        "html": "<a class=\"wp-block-button__link wp-element-button\" href=\"https://wordpress.com/start/?…\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__title > .lp-feature-grid__title__content",
+        "html": "<h2 class=\"lp-feature-grid__title__content\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…<a href=\"https://wordpress.com/themes\">…</a>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p > a[href$=\"themes\"]",
+        "html": "<a href=\"https://wordpress.com/themes\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(5) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(5) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(6) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(3) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(6) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__title > .lp-feature-grid__title__content",
+        "html": "<h2 class=\"lp-feature-grid__title__content\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…<a href=\"https://wordpress.com/seo/\">…</a>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"seo/\"]",
+        "html": "<a href=\"https://wordpress.com/seo/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…<a href=\"https://wordpress.com/domains/\">…</a>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p > a[href$=\"domains/\"]",
+        "html": "<a href=\"https://wordpress.com/domains/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(5) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(5) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(6) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(6) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .is-style-default.lp-block--has-color-block-style.lp-feature-grid-item > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(4) > .lp-feature-grid__content > .is-style-default.lp-block--has-color-block-style.lp-feature-grid-item > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__title > .lp-feature-grid__title__content",
+        "html": "<h2 class=\"lp-feature-grid__title__content\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…<a href=\"https://wordpress.com/plugins\">…</a>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p > a[href$=\"plugins\"]",
+        "html": "<a href=\"https://wordpress.com/plugins\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…<a href=\"https://wordpress.com/support/how-to-create-a-staging-site/\">…</a>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(5) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > p > a",
+        "html": "<a href=\"https://wordpress.com/support/how-to-create-a-staging-site/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(6) > .lp-feature-grid__title > .lp-feature-grid__title__content",
+        "html": "<h2 class=\"lp-feature-grid__title__content\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(6) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(6) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(6) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(6) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(6) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(6) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(6) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(6) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(7) > .lp-feature-grid__title > .lp-feature-grid__title__content",
+        "html": "<h2 class=\"lp-feature-grid__title__content\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(7) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(7) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(7) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(7) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(7) > .lp-feature-grid__content > .is-style-default.lp-block--has-color-block-style.lp-feature-grid-item > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(7) > .lp-feature-grid__content > .is-style-default.lp-block--has-color-block-style.lp-feature-grid-item > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__title > .lp-feature-grid__title__content",
+        "html": "<h2 class=\"lp-feature-grid__title__content\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…<a href=\"https://wordpress.com/hosting/\">…</a>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p > a[href$=\"hosting/\"]",
+        "html": "<a href=\"https://wordpress.com/hosting/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .is-style-default.lp-block--has-color-block-style.lp-feature-grid-item > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .is-style-default.lp-block--has-color-block-style.lp-feature-grid-item > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(4) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(5) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(8) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(5) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(9) > .lp-feature-grid__title > .lp-feature-grid__title__content",
+        "html": "<h2 class=\"lp-feature-grid__title__content\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(9) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(9) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(9) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(9) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(9) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(9) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(10) > .lp-feature-grid__title > .lp-feature-grid__title__content",
+        "html": "<h2 class=\"lp-feature-grid__title__content\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(10) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(10) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(10) > .lp-feature-grid__content > .is-style-default.lp-block--has-color-block-style.lp-feature-grid-item > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(10) > .lp-feature-grid__content > .is-style-default.lp-block--has-color-block-style.lp-feature-grid-item > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(11) > .lp-feature-grid__title > .lp-feature-grid__title__content",
+        "html": "<h2 class=\"lp-feature-grid__title__content\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(11) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(11) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(1) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(11) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(11) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(2) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(11) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > .wp-block-heading",
+        "html": "<h2 class=\"wp-block-heading\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-feature-grid.lp-feature-grid--has-color-block-style.is-style-feature-grid-cards:nth-child(11) > .lp-feature-grid__content > .lp-block--has-color-block-style.lp-feature-grid-item.lp-feature-grid-item--has-color-block-style:nth-child(3) > .lp-feature-grid-item__content.lp-text-left > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".has-huge-font-size",
+        "html": "<h2 class=\"wp-block-heading has-huge-font-size\">…</h2>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".color-blue-0",
+        "html": "<p class=\"color-blue-0\">…</p>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-section--has-background > .lp-section__content > .lp-wrapper--layout-left.lp-content.lp-content--text-alignment > .lp-button.lp-block > .wp-block-button > .wp-block-button__link.wp-element-button",
+        "html": "<a class=\"wp-block-button__link wp-element-button\" href=\"https://wordpress.com/start/?…\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(1) > .lp-footer-list__label.lp-bold.lp-color-primary",
+        "html": "<h3 class=\"lp-footer-list__label lp-bold lp-color-primary\">…</h3>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible.lp-footer-list__item[href$=\"hosting/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/hosting/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible[title=\"Domains\"][href$=\"domains/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/domains/\" title=\"Domains\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(1) > ul > li:nth-child(3) > .lp-link-invisible.lp-footer-list__item",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/website-builder/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(1) > ul > li:nth-child(4) > .lp-link-invisible.lp-footer-list__item",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/create-blog/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(1) > ul > li:nth-child(5) > .lp-link-invisible.lp-footer-list__item",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/professional-email/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(1) > ul > li:nth-child(6) > .lp-link-invisible.lp-footer-list__item",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/p2/?…\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible[title=\"WordPress VIP\"][data-is-external=\"1\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wpvip.com/wordpress-vip-agile-content-platform?…\" title=\"WordPress VIP\">",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible[title=\"WordPress VIP\"][data-is-external=\"1\"] > .lp-link-chevron-external",
+        "html": "<span class=\"lp-link-chevron-external\">…</span>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(1) > ul > li:nth-child(8) > .lp-link-invisible.lp-footer-list__item",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/built-by/?…\" title=\"WordPress Website Building Service\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(2) > .lp-footer-list__label.lp-bold.lp-color-primary",
+        "html": "<h3 class=\"lp-footer-list__label lp-bold lp-color-primary\">…</h3>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible.lp-footer-list__item[title=\"WordPress.com Features\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/features/\" title=\"WordPress.com Features\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible.lp-footer-list__item[href$=\"themes\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/themes\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible.lp-footer-list__item[href$=\"plugins\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/plugins\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible.lp-footer-list__item[href$=\"google/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/google/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(3) > .lp-footer-list__label.lp-bold.lp-color-primary",
+        "html": "<h3 class=\"lp-footer-list__label lp-bold lp-color-primary\">…</h3>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible.lp-footer-list__item[href$=\"support/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/support/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"forums/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/forums/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(3) > .lp-link-invisible.lp-footer-list__item[href$=\"blog/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/blog/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible.lp-footer-list__item[href$=\"go/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/go/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(3) > ul > li:nth-child(5) > .lp-link-invisible.lp-footer-list__item",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/business-name-generator/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(3) > ul > li:nth-child(6) > .lp-link-invisible.lp-footer-list__item",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/logo-maker/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible.lp-footer-list__item[href$=\"tags/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/tags/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(3) > ul > li:nth-child(8) > .lp-link-invisible.lp-footer-list__item",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/webinars/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-link-invisible.lp-footer-list__item[href$=\"learn/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/learn/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(10) > .lp-link-invisible.lp-footer-list__item[data-is-external=\"1\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://developer.wordpress.com/\">…<span class=\"lp-link-chevron-external\">…</span></a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(10) > .lp-link-invisible.lp-footer-list__item[data-is-external=\"1\"] > .lp-link-chevron-external",
+        "html": "<span class=\"lp-link-chevron-external\">…</span>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(4) > .lp-footer-list__label.lp-bold.lp-color-primary",
+        "html": "<h3 class=\"lp-footer-list__label lp-bold lp-color-primary\">…</h3>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"about/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/about/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-footer-list:nth-child(4) > ul > li:nth-child(2) > .lp-link-invisible.lp-footer-list__item",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/partners/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"press/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible lp-link-chevron-external\" href=\"https://automattic.com/press/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"tos/\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://wordpress.com/tos/\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(5) > .lp-link-invisible.lp-footer-list__item[data-is-external=\"1\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://automattic.com/privacy/\">…<span class=\"lp-link-chevron-external\">…</span></a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(5) > .lp-link-invisible.lp-footer-list__item[data-is-external=\"1\"] > .lp-link-chevron-external",
+        "html": "<span class=\"lp-link-chevron-external\">…</span>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href=\"#\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"#\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[data-is-ccpa=\"1\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://automattic.com/privacy/#california-consumer-privacy-act-ccpa\">…</a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "select",
+        "html": "<select class=\"lp-language-picker__content\" title=\"Change Language\">",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-app-button--type-google-play > .lp-app-button__content > .lp-app-button__content__label > .lp-app-button__line--top.lp-app-button__line",
+        "html": "<span class=\"lp-app-button__line lp-app-button__line--top\">…</span>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-app-button--type-google-play > .lp-app-button__content > .lp-app-button__content__label > .lp-app-button__line--bottom.lp-app-button__line",
+        "html": "<span class=\"lp-app-button__line lp-app-button__line--bottom\">…</span>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-app-button--type-app-store > .lp-app-button__content > .lp-app-button__content__label > .lp-app-button__line--top.lp-app-button__line",
+        "html": "<span class=\"lp-app-button__line lp-app-button__line--top\">…</span>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-app-button--type-app-store > .lp-app-button__content > .lp-app-button__content__label > .lp-app-button__line--bottom.lp-app-button__line",
+        "html": "<span class=\"lp-app-button__line lp-app-button__line--bottom\">…</span>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".lp-no-wrap",
+        "html": "<a class=\"lp-footer-list__item lp-flex lp-no-wrap color-blue\" href=\"https://automattic.com/\">",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[title=\"Remote Jobs\"]",
+        "html": "<a class=\"lp-footer-list__item lp-link-invisible\" href=\"https://automattic.com/work-with-us/\" title=\"Remote Jobs\">…<span class=\"lp-link-chevron-external\">…</span></a>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[title=\"Remote Jobs\"] > .lp-link-chevron-external",
+        "html": "<span class=\"lp-link-chevron-external\">…</span>",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/features/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/features/",
+          "url": "https://wordpress.com/features/",
+          "scanned": true,
+          "at": "2026-12-27T11:52:22.605Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/features/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/features/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/features/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/features/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/features/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/features/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 101.57547299999999
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/features/",
+          "ms": 127.52873700000004
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/features/",
+          "ms": 2053.420806
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/features/",
+          "ms": 10.265912999999728
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/features/",
+          "ms": 1391.7247890000003
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/features/",
+          "ms": 4899.604442
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/features/",
+          "ms": 2.0196299999988696
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/features/",
+          "ms": 1.204208999999537
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/features/",
+          "ms": 1.1549720000002708
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/features/",
+          "ms": 382.55138199999965
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/features/",
+          "ms": 3733.973057000001
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/features/",
+          "ms": 131.63319500000034
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/features/",
+          "ms": 20.240574999999808
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/features/",
+          "ms": 3.18289200000072
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/features/",
+          "ms": 17.243929999998727
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/features/",
+          "ms": 1.940139000000272
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/features/",
+          "ms": 6.091275000000678
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/features/",
+          "ms": 4.733393000000433
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/features/",
+          "ms": 6.154376000000411
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/features/",
+          "ms": 1.689990000000762
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/features/",
+          "ms": 6.575469999999768
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/features/",
+          "ms": 1.872534000000087
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/features/",
+          "ms": 68.34747099999913
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/features/",
+          "ms": 1.2022850000012113
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/features/",
+          "ms": 1.209774999999354
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/features/",
+          "ms": 1.653849000000264
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/features/",
+          "ms": 131.08249799999976
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/features/",
+          "ms": 338.16025499999887
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/features/",
+          "ms": 2.148648000000321
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/features/",
+          "ms": 47.41829900000084
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/features/",
+          "ms": 7.339533000000301
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/features/",
+          "ms": 2.4269039999999222
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.2286569999996573
+        }
+      ],
+      "totalMs": 13508.599353000001,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "044416a00ae89c04",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": ".x-nav-link--primary",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-nav-link--primary x-link\" href=\"https://wordpress.com/start/?…\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "117dab365c186412",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "button[data-dropdown-trigger=\"products\"]",
+        "html": "<button role=\"menuitem\" class=\"x-nav-link x-link\" aria-haspopup=\"true\" aria-expanded=\"false\">…<span class=\"x-nav-link-chevron\" aria-hidden=\"true\"></span> </button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "117dab365c186412",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "button[data-dropdown-trigger=\"features\"]",
+        "html": "<button role=\"menuitem\" class=\"x-nav-link x-link\" aria-haspopup=\"true\" aria-expanded=\"false\">…<span class=\"x-nav-link-chevron\" aria-hidden=\"true\"></span> </button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "117dab365c186412",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "button[data-dropdown-trigger=\"resources\"]",
+        "html": "<button role=\"menuitem\" class=\"x-nav-link x-link\" aria-haspopup=\"true\" aria-expanded=\"false\">…<span class=\"x-nav-link-chevron\" aria-hidden=\"true\"></span> </button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7a5661d02c663039",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": ".x-nav-link--logo",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-nav-link--logo x-link\" href=\"https://wordpress.com/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bb8e80dff2532860",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": ".x-nav-link[href$=\"pricing/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-link\" href=\"https://wordpress.com/pricing/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "df75151f74b0a775",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "aria-required-parent",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": ".x-nav-link[href$=\"log-in/\"][role=\"menuitem\"]",
+        "html": "<a role=\"menuitem\" class=\"x-nav-link x-link\" href=\"//wordpress.com/log-in/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0156ac26857ec6be",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(1)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"es\" href=\"https://wordpress.com/es/funciones/\" tabindex=\"-1\" data-aeq-probe=\"45\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "06c52d0e51d7e9ea",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(10)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"tr\" href=\"https://wordpress.com/tr/ozellikler/\" tabindex=\"-1\" data-aeq-probe=\"54\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "13068f44fa0c6670",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(4)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"fr\" href=\"https://wordpress.com/fr/fonctionnalites/\" tabindex=\"-1\" data-aeq-probe=\"48\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "16e06766ee551788",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(12)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"zh-cn\" href=\"https://wordpress.com/zh-cn/features/\" tabindex=\"-1\" data-aeq-probe=\"56\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1ac7727fca8003f4",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(14)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"ko\" href=\"https://wordpress.com/ko/features/\" tabindex=\"-1\" data-aeq-probe=\"58\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3d9e0f70af8d8225",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(17)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"sv\" href=\"https://wordpress.com/sv/funktioner/\" tabindex=\"-1\" data-aeq-probe=\"61\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5f83b424f8d2aca1",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(7)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"it\" href=\"https://wordpress.com/it/funzionalita/\" tabindex=\"-1\" data-aeq-probe=\"51\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "673ed10d6611dc17",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(2)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"pt-br\" href=\"https://wordpress.com/pt-br/funcionalidades/\" tabindex=\"-1\" data-aeq-probe=\"46\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "78fac5d2dc5da518",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(5)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"he\" href=\"https://wordpress.com/he/features/\" tabindex=\"-1\" data-aeq-probe=\"49\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7d19e8aab57ebf80",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(13)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"zh-tw\" href=\"https://wordpress.com/zh-tw/features/\" tabindex=\"-1\" data-aeq-probe=\"57\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8fb265d428b08288",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(15)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"ar\" href=\"https://wordpress.com/ar/features/\" tabindex=\"-1\" data-aeq-probe=\"59\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9b8e1c17c6eb068b",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(16)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"en\" href=\"https://wordpress.com/features\" tabindex=\"-1\" data-aeq-probe=\"60\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b54f6c08457de696",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(6)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"ja\" href=\"https://wordpress.com/ja/features/\" tabindex=\"-1\" data-aeq-probe=\"50\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bb0b04fca67ad30c",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(8)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"nl\" href=\"https://wordpress.com/nl/functies/\" tabindex=\"-1\" data-aeq-probe=\"52\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c50ff7b8909817b9",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(11)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"id\" href=\"https://wordpress.com/id/fitur/\" tabindex=\"-1\" data-aeq-probe=\"55\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f4174e4db6bd6881",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(3)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"de\" href=\"https://wordpress.com/de/funktionen/\" tabindex=\"-1\" data-aeq-probe=\"47\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fa14c636af6f88a9",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a:nth-of-type(9)",
+        "html": "<a class=\"lp-language-picker__link lp-hidden\" lang=\"ru\" href=\"https://wordpress.com/ru/features/\" tabindex=\"-1\" data-aeq-probe=\"53\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2e9cfae78820f87b",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 controls, such as \"Products\", \"Features\" and \"Resources\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "nav",
+        "html": "<nav class=\"x-nav\" aria-label=\"WordPress.com\"> <ul class=\"x-nav-list\"> <li class=\"x-nav-item\"> <a role=\"menuitem\" class=\"x-nav-link x-nav-link--logo x-link\" href=\"https://wordpress.com/\" data-aeq-probe=\"0\"> <svg class=\"x-icon x-icon--logo\"> <path 10l-2.79 10.72L41.99 10h-2.81l.65 2.3-2.45 8.78L34.7 …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "98ceae35f89139ac",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 2.51:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > select",
+        "html": "<select class=\"lp-language-picker__content\" title=\"Change Language\" data-aeq-probe=\"44\"><option disabled=\"\">…</option><option lang=\"es\">…</option><option lang=\"pt-br\">…</option><option lang=\"de\">…</option><option lang=\"fr\">…</option><option lang=\"he\">…</option><option lang=\"ja\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <select> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "15113914130add0d",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://wordpress.com/features/",
+        "journey": "page:/features/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

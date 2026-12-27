@@ -1,0 +1,2694 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:50:48.909Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "fdfc3fa17c185e17",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "section:nth-child(11) > a",
+        "html": "<a href=\"http://encyclopedia.thefreedictionary.com/GNU+Free+Documentation+License\">…</a>",
+        "detail": "axe measured text #2484c6 on #ffffff, 4.04:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7b78e94d0c07b652",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(1) > .links-list > li:nth-child(1) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/download.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c7f13d91485cd899",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(1) > .links-list > li:nth-child(2) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/Word-of-the-Day.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c77229a14ddc5052",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(1) > .links-list > li:nth-child(4) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/help.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f0aae1227daadc6c",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(2) > .links-list > li:nth-child(1) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#sitecontent\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "48b4c257a205b027",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(2) > .links-list > li:nth-child(2) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#link\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "75968a8575110980",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(2) > .links-list > li:nth-child(3) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#searchbox\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e064083caef7faab",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".footer-nav > li:nth-child(1) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/about.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "417b1b225abfc31a",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".footer-nav > li:nth-child(2) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/privacy-policy.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "50ea6ccfb1cff4bb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "a[onclick=\"social.feedback()\"]",
+        "html": "<a>…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "b5739ce65cab0a7e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".footer-nav > li:nth-child(4) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/advertise-with-us.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9f7449f97debf333",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".copyright",
+        "html": "<strong class=\"copyright\">…<a href=\"http://www.farlex.com/\">…</a></strong>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <strong> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6c52d1f85ff8a371",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "a[href$=\"www.farlex.com\"]",
+        "html": "<a href=\"http://www.farlex.com/\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "14a3841c8b9b8e71",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "75ede2881cbf485b",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "section:nth-child(11) > a",
+        "html": "<a href=\"http://encyclopedia.thefreedictionary.com/GNU+Free+Documentation+License\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d4edb790294aff09",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "select-name",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".popup-holder > .language-block > .select-holder > select",
+        "html": "<select>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <select> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "46a5dc42d4c8603a",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <select>, positioned about 352px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > div:nth-of-type(1) > div > select",
+        "html": "<select data-aeq-probe=\"21\"> <option selected=\"\">…</option><option>…</option><option>…</option><option>…</option><option>…</option><option>…</option><option>…</option><option",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "b8001be63b276577",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 294px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "html": "<a title=\"iPhone/iPad app\" class=\"i\" href=\"http://up.thefreedictionary.com/trc.ashx?…\" data-aeq-probe=\"22\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "16bb6b3d43d87298",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 227px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "html": "<a title=\"Android app\" class=\"i\" href=\"http://up.thefreedictionary.com/trc.ashx?…\" data-aeq-probe=\"23\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "871dc2c14806cfd4",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 123px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(3) > ul > li:nth-of-type(1) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/download.htm\" data-aeq-probe=\"24\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a940e2a6396b2263",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 105px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(3) > ul > li:nth-of-type(2) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/Word-of-the-Day.htm\" data-aeq-probe=\"25\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8ac5f2cafbbe7be8",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 87px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(3) > ul > li:nth-of-type(3) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/help.htm\" data-aeq-probe=\"26\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "81b8937ed7502d71",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 2010px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #w1 > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1_tfd",
+        "html": "<input type=\"radio\" name=\"SearchBy\" id=\"f1_tfd\" checked=\"\" data-aeq-probe=\"1\">",
+        "focusOrderRegion": "#w1 > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d9d9e6a225d878eb",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 2013px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #w1 > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1_SearchBy > a",
+        "html": "<a title=\"Help\" href=\"//www.thefreedictionary.com/_/help/help1.htm\" class=\"mobile-hidden link\" data-aeq-probe=\"3\">…</a>",
+        "focusOrderRegion": "#w1 > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "78a9c07408e91024",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 1983px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #w1 > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "focusOrderRegion": "#w1 > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f21b0991c4cc9d4f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9006ded4bd33d6f6",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#w1Slider > form > fieldset > div:nth-of-type(2) > a",
+        "html": "<a class=\"i keyboard-link mobile-hidden\" data-aeq-probe=\"5\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1c529aa5dac6e02a",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > a",
+        "html": "<a class=\"i popup-opener\" data-aeq-probe=\"16\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c4211c4b3918d76f",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > ul > li:nth-of-type(1) > a",
+        "html": "<a data-aeq-probe=\"17\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "a1ad768fb99679eb",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > ul > li:nth-of-type(2) > a",
+        "html": "<a data-aeq-probe=\"18\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "190b3ff9704e8c7d",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > ul > li:nth-of-type(3) > a",
+        "html": "<a data-aeq-probe=\"19\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "39587bb20250e1f7",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > ul > li:nth-of-type(4) > a",
+        "html": "<a data-aeq-probe=\"20\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "a1a3e2306fd4b578",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a.login-button> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(3) > ul > li:nth-of-type(3) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/help.htm\" data-aeq-probe=\"26\">…</a>",
+        "obscuredBy": "a.login-button",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "062fe0ddc16216e5",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(4) > ul > li:nth-of-type(1) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#sitecontent\" data-aeq-probe=\"27\">…</a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d4633730f62aa2c4",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <ul.social-networks> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(4) > ul > li:nth-of-type(2) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#link\" data-aeq-probe=\"28\">…</a>",
+        "obscuredBy": "ul.social-networks",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c2a4c6c12d56b20c",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.header-block> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(4) > ul > li:nth-of-type(3) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#searchbox\" data-aeq-probe=\"29\">…</a>",
+        "obscuredBy": "div.header-block",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5e2f05faed4a00db",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBoxClose",
+        "html": "<a id=\"popupBoxClose\" class=\"popup-opener style01\" data-aeq-probe=\"30\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "58c0cdff457838bd",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#footer > footer > div > ul > li:nth-of-type(3) > a",
+        "html": "<a data-aeq-probe=\"46\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "1e2754e885356613",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <input>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5cf0ef625cfdd3e3",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <input>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#w1Slider > form > fieldset > div:nth-of-type(2) > input:nth-of-type(2)",
+        "html": "<input type=\"submit\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "187a86388d4d598e",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <input>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1_tfd_word",
+        "html": "<input type=\"radio\" name=\"TFDBy\" id=\"f1_tfd_word\" checked=\"\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3f045e0d5363e834",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <a>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#regButton",
+        "html": "<a href=\"https://secure.thefreedictionary.com/Registration.aspx\" id=\"regButton\" class=\"reg-button br20\" data-aeq-probe=\"11\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5cde1f0a7e5250e6",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <a>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#loginBlock > a:nth-of-type(2)",
+        "html": "<a href=\"https://secure.thefreedictionary.com/Login.aspx\" class=\"login-button\" data-aeq-probe=\"12\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f020b13ce68de36f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 links and 7 pieces of text, such as \"11,655,521,570\", \"11,655,521,570 visitors served\" and \"Sign up with one click:\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#header",
+        "html": "<header id=\"header\" style=\"\"> <div class=\"header-top\"> <div class=\"logo-holder\"> <strong class=\"i logo\"><a href=\"https://www.thefreedictionary.com/\" data-aeq-probe=\"0\">…</a></strong> <span class=\"note\"><span id=\"ps\">…</span>…</span> </div> <div class=\"open-close\"> <a class=\"opener\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "bb0ba7cbc8963782",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 links and 3 pieces of text, such as \"Kindle\", \"Windows\" and \"Windows Phone\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#footer > aside",
+        "html": "<aside class=\"footer-top\"> <div class=\"heading\"> <strong class=\"title\">…</strong><strong class=\"i logo footer-logo\"><a href=\"/\" data-aeq-probe=\"32\">…</a></strong> </div> <div class=\"footer-block mobile-hidden\"> <strong class=\"title\">…</strong> <ul class=\"logos-list\"> <li class=\"apple\"><a title=\"\"iPh…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <aside> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9631ef1806ff79fb",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link, 1 control and 1 piece of text, such as \"Keyboard\", \"?\" and \"Google\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#w1Slider > form",
+        "html": "<form class=\"search-form\" action=\"//www.thefreedictionary.com/_/search.aspx\"><input name=\"tab\" type=\"hidden\"> <fieldset> <div class=\"row\" id=\"f1_SearchBy\"> <ul class=\"radio-list\"> <li><input type=\"radio\" name=\"SearchBy\" id=\"f1_tfd\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <form> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d787586cc437c763",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (search). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "fe7681802e4b6e61",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "353037aa0e1b36ee",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search...\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "cf844bf491d0dbd9",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#loginBlock > div > ul > li:nth-of-type(1) > a",
+        "html": "<a href=\"https://secure.thefreedictionary.com/ExtLogin/FacebookLogin.aspx\" rel=\"nofollow\" data-aeq-probe=\"13\" style=\"font-size: 26px !important;\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "abcdeb05898040d2",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#loginBlock > div > ul > li:nth-of-type(2) > a",
+        "html": "<a href=\"https://secure.thefreedictionary.com/Login.aspx?…\" rel=\"nofollow\" data-aeq-probe=\"14\" style=\"font-size: 26px !important;\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "23094b75c6805275",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#googleLogin > a",
+        "html": "<a style=\"font-size: 26px !important;\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "6ea5328663ecb46f",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#loginBlock > div > ul > li:nth-of-type(4) > a",
+        "html": "<a href=\"https://secure.thefreedictionary.com/ExtLogin/Yahoo.aspx\" rel=\"nofollow\" data-aeq-probe=\"15\" style=\"font-size: 26px !important;\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3574386896dd5d9c",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > a",
+        "html": "<a class=\"i popup-opener\" data-aeq-probe=\"16\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#regButton",
+        "html": "<a href=\"https://secure.thefreedictionary.com/Registration.aspx\" id=\"regButton\" class=\"reg-button br20\">…</a>",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".login-button",
+        "html": "<a href=\"https://secure.thefreedictionary.com/Login.aspx\" class=\"login-button\">…</a>",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".soc-log-msg",
+        "html": "<span class=\"soc-log-msg\">…</span>",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/about.htm",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/about.htm",
+          "url": "https://www.thefreedictionary.com/about.htm",
+          "scanned": true,
+          "at": "2026-12-27T11:50:48.883Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/about.htm": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/about.htm": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/about.htm",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/about.htm",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/about.htm",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/about.htm",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 98.46038899999996
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/about.htm",
+          "ms": 82.791024
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/about.htm",
+          "ms": 2058.24765
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/about.htm",
+          "ms": 11.335150999999769
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/about.htm",
+          "ms": 1330.026422
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/about.htm",
+          "ms": 2758.618727
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/about.htm",
+          "ms": 1.9893640000000232
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/about.htm",
+          "ms": 1.0278849999995145
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/about.htm",
+          "ms": 1.0152710000002116
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/about.htm",
+          "ms": 351.0842540000003
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/about.htm",
+          "ms": 2161.1963910000004
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/about.htm",
+          "ms": 113.8400330000004
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/about.htm",
+          "ms": 1.410368999999264
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/about.htm",
+          "ms": 7.335713000000396
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/about.htm",
+          "ms": 0.8419279999998253
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/about.htm",
+          "ms": 1.7360939999998664
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/about.htm",
+          "ms": 5.693293000000267
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/about.htm",
+          "ms": 1.787674999999581
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/about.htm",
+          "ms": 2.779395999999906
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/about.htm",
+          "ms": 1.138598000001366
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/about.htm",
+          "ms": 4.3720570000004955
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/about.htm",
+          "ms": 1.2528849999998783
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/about.htm",
+          "ms": 13.580535999999483
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/about.htm",
+          "ms": 1.481270999998742
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/about.htm",
+          "ms": 1.0035989999996673
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/about.htm",
+          "ms": 7.243436000000656
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/about.htm",
+          "ms": 119.21967199999926
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/about.htm",
+          "ms": 279.43817800000033
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/about.htm",
+          "ms": 3.100191999999879
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/about.htm",
+          "ms": 34.75179299999945
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/about.htm",
+          "ms": 4.515607999999702
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/about.htm",
+          "ms": 1.5879339999992226
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.1227099999996426
+        }
+      ],
+      "totalMs": 9465.025497999997,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "190b3ff9704e8c7d",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > ul > li:nth-of-type(3) > a",
+        "html": "<a data-aeq-probe=\"19\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1c529aa5dac6e02a",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > a",
+        "html": "<a class=\"i popup-opener\" data-aeq-probe=\"16\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "39587bb20250e1f7",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > ul > li:nth-of-type(4) > a",
+        "html": "<a data-aeq-probe=\"20\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "58c0cdff457838bd",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#footer > footer > div > ul > li:nth-of-type(3) > a",
+        "html": "<a data-aeq-probe=\"46\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5e2f05faed4a00db",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBoxClose",
+        "html": "<a id=\"popupBoxClose\" class=\"popup-opener style01\" data-aeq-probe=\"30\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9006ded4bd33d6f6",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#w1Slider > form > fieldset > div:nth-of-type(2) > a",
+        "html": "<a class=\"i keyboard-link mobile-hidden\" data-aeq-probe=\"5\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a1ad768fb99679eb",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > ul > li:nth-of-type(2) > a",
+        "html": "<a data-aeq-probe=\"18\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c4211c4b3918d76f",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > ul > li:nth-of-type(1) > a",
+        "html": "<a data-aeq-probe=\"17\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "187a86388d4d598e",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <input>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1_tfd_word",
+        "html": "<input type=\"radio\" name=\"TFDBy\" id=\"f1_tfd_word\" checked=\"\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1e2754e885356613",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <input>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3f045e0d5363e834",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <a>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#regButton",
+        "html": "<a href=\"https://secure.thefreedictionary.com/Registration.aspx\" id=\"regButton\" class=\"reg-button br20\" data-aeq-probe=\"11\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5cde1f0a7e5250e6",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <a>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#loginBlock > a:nth-of-type(2)",
+        "html": "<a href=\"https://secure.thefreedictionary.com/Login.aspx\" class=\"login-button\" data-aeq-probe=\"12\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5cf0ef625cfdd3e3",
+        "criterion": "2.1.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Does the page tell keyboard users how to leave these elements, and does that way work? If not, this is a keyboard trap.",
+        "detail": "pressing Tab moved focus only among 5 elements, including this <input>, and never on to the rest of the page. Unless the page tells keyboard users another way out, they cannot leave.",
+        "ruleId": "no-keyboard-trap",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#w1Slider > form > fieldset > div:nth-of-type(2) > input:nth-of-type(2)",
+        "html": "<input type=\"submit\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d4edb790294aff09",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "select-name",
+        "impact": "critical",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".popup-holder > .language-block > .select-holder > select",
+        "html": "<select>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <select> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "75ede2881cbf485b",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "section:nth-child(11) > a",
+        "html": "<a href=\"http://encyclopedia.thefreedictionary.com/GNU+Free+Documentation+License\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9631ef1806ff79fb",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link, 1 control and 1 piece of text, such as \"Keyboard\", \"?\" and \"Google\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#w1Slider > form",
+        "html": "<form class=\"search-form\" action=\"//www.thefreedictionary.com/_/search.aspx\"><input name=\"tab\" type=\"hidden\"> <fieldset> <div class=\"row\" id=\"f1_SearchBy\"> <ul class=\"radio-list\"> <li><input type=\"radio\" name=\"SearchBy\" id=\"f1_tfd\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <form> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bb0ba7cbc8963782",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 links and 3 pieces of text, such as \"Kindle\", \"Windows\" and \"Windows Phone\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#footer > aside",
+        "html": "<aside class=\"footer-top\"> <div class=\"heading\"> <strong class=\"title\">…</strong><strong class=\"i logo footer-logo\"><a href=\"/\" data-aeq-probe=\"32\">…</a></strong> </div> <div class=\"footer-block mobile-hidden\"> <strong class=\"title\">…</strong> <ul class=\"logos-list\"> <li class=\"apple\"><a title=\"\"iPh…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <aside> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f020b13ce68de36f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 links and 7 pieces of text, such as \"11,655,521,570\", \"11,655,521,570 visitors served\" and \"Sign up with one click:\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#header",
+        "html": "<header id=\"header\" style=\"\"> <div class=\"header-top\"> <div class=\"logo-holder\"> <strong class=\"i logo\"><a href=\"https://www.thefreedictionary.com/\" data-aeq-probe=\"0\">…</a></strong> <span class=\"note\"><span id=\"ps\">…</span>…</span> </div> <div class=\"open-close\"> <a class=\"opener\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fe7681802e4b6e61",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "417b1b225abfc31a",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".footer-nav > li:nth-child(2) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/privacy-policy.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "48b4c257a205b027",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(2) > .links-list > li:nth-child(2) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#link\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "50ea6ccfb1cff4bb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "a[onclick=\"social.feedback()\"]",
+        "html": "<a>…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6c52d1f85ff8a371",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "a[href$=\"www.farlex.com\"]",
+        "html": "<a href=\"http://www.farlex.com/\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "75968a8575110980",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(2) > .links-list > li:nth-child(3) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#searchbox\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7b78e94d0c07b652",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(1) > .links-list > li:nth-child(1) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/download.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9f7449f97debf333",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".copyright",
+        "html": "<strong class=\"copyright\">…<a href=\"http://www.farlex.com/\">…</a></strong>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <strong> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b5739ce65cab0a7e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".footer-nav > li:nth-child(4) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/advertise-with-us.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c77229a14ddc5052",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(1) > .links-list > li:nth-child(4) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/help.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c7f13d91485cd899",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(1) > .links-list > li:nth-child(2) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/Word-of-the-Day.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e064083caef7faab",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".footer-nav > li:nth-child(1) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/about.htm\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f0aae1227daadc6c",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": ".holder-list:nth-child(2) > .links-list > li:nth-child(1) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#sitecontent\">…</a>",
+        "detail": "axe measured text #2484c6 on #f8f8f8, 3.8:1, needs 4.5:1 (8.3pt (11px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fdfc3fa17c185e17",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "section:nth-child(11) > a",
+        "html": "<a href=\"http://encyclopedia.thefreedictionary.com/GNU+Free+Documentation+License\">…</a>",
+        "detail": "axe measured text #2484c6 on #ffffff, 4.04:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "23094b75c6805275",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#googleLogin > a",
+        "html": "<a style=\"font-size: 26px !important;\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <a> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3574386896dd5d9c",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > a",
+        "html": "<a class=\"i popup-opener\" data-aeq-probe=\"16\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6ea5328663ecb46f",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#loginBlock > div > ul > li:nth-of-type(4) > a",
+        "html": "<a href=\"https://secure.thefreedictionary.com/ExtLogin/Yahoo.aspx\" rel=\"nofollow\" data-aeq-probe=\"15\" style=\"font-size: 26px !important;\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "abcdeb05898040d2",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#loginBlock > div > ul > li:nth-of-type(2) > a",
+        "html": "<a href=\"https://secure.thefreedictionary.com/Login.aspx?…\" rel=\"nofollow\" data-aeq-probe=\"14\" style=\"font-size: 26px !important;\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cf844bf491d0dbd9",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 12px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#loginBlock > div > ul > li:nth-of-type(1) > a",
+        "html": "<a href=\"https://secure.thefreedictionary.com/ExtLogin/FacebookLogin.aspx\" rel=\"nofollow\" data-aeq-probe=\"13\" style=\"font-size: 26px !important;\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "062fe0ddc16216e5",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(4) > ul > li:nth-of-type(1) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#sitecontent\" data-aeq-probe=\"27\">…</a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a1a3e2306fd4b578",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a.login-button> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(3) > ul > li:nth-of-type(3) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/help.htm\" data-aeq-probe=\"26\">…</a>",
+        "obscuredBy": "a.login-button",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c2a4c6c12d56b20c",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.header-block> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(4) > ul > li:nth-of-type(3) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#searchbox\" data-aeq-probe=\"29\">…</a>",
+        "obscuredBy": "div.header-block",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d4633730f62aa2c4",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <ul.social-networks> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(4) > ul > li:nth-of-type(2) > a",
+        "html": "<a href=\"https://www.thefreedictionary.com/lookup.htm#link\" data-aeq-probe=\"28\">…</a>",
+        "obscuredBy": "ul.social-networks",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f21b0991c4cc9d4f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "14a3841c8b9b8e71",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "353037aa0e1b36ee",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search...\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "16bb6b3d43d87298",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 227px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "html": "<a title=\"Android app\" class=\"i\" href=\"http://up.thefreedictionary.com/trc.ashx?…\" data-aeq-probe=\"23\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "46a5dc42d4c8603a",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <select>, positioned about 352px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#popupBox > div > div > div:nth-of-type(1) > div > select",
+        "html": "<select data-aeq-probe=\"21\"> <option selected=\"\">…</option><option>…</option><option>…</option><option>…</option><option>…</option><option>…</option><option>…</option><option",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "78a9c07408e91024",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 1983px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #w1 > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1Word",
+        "html": "<input type=\"search\" autocomplete=\"off\" placeholder=\"Search...\" id=\"f1Word\" name=\"Word\" data-aeq-probe=\"4\">",
+        "focusOrderRegion": "#w1 > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "81b8937ed7502d71",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 2010px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #w1 > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1_tfd",
+        "html": "<input type=\"radio\" name=\"SearchBy\" id=\"f1_tfd\" checked=\"\" data-aeq-probe=\"1\">",
+        "focusOrderRegion": "#w1 > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "871dc2c14806cfd4",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 123px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(3) > ul > li:nth-of-type(1) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/download.htm\" data-aeq-probe=\"24\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8ac5f2cafbbe7be8",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 87px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(3) > ul > li:nth-of-type(3) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/help.htm\" data-aeq-probe=\"26\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a940e2a6396b2263",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 105px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(3) > ul > li:nth-of-type(2) > a",
+        "html": "<a href=\"//www.thefreedictionary.com/Word-of-the-Day.htm\" data-aeq-probe=\"25\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b8001be63b276577",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 294px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #header, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "html": "<a title=\"iPhone/iPad app\" class=\"i\" href=\"http://up.thefreedictionary.com/trc.ashx?…\" data-aeq-probe=\"22\">…</a>",
+        "focusOrderRegion": "#header",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d9d9e6a225d878eb",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 2013px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #w1 > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "#f1_SearchBy > a",
+        "html": "<a title=\"Help\" href=\"//www.thefreedictionary.com/_/help/help1.htm\" class=\"mobile-hidden link\" data-aeq-probe=\"3\">…</a>",
+        "focusOrderRegion": "#w1 > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d787586cc437c763",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (search). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.thefreedictionary.com/about.htm",
+        "journey": "page:/about.htm",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

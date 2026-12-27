@@ -1,0 +1,1964 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:49:38.658Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "0c8f313d113f45d1",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "#bttLink > span:nth-child(2)",
+        "html": "<span>…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <span> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "77463b7f6156b716",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > a",
+        "html": "<a href=\"/register\" class=\"c-btn-primary ga4-click\" data-aeq-probe=\"18\">…<span class=\"i-arrow-right\" aria-hidden=\"true\"><svg class=\"i-arrow-right\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a5ebd7b38da8fcf8",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a",
+        "html": "<a href=\"/register\" class=\"c-btn ga4-click\" data-aeq-probe=\"19\">…<span class=\"i-arrow-right\" aria-hidden=\"true\"><svg class=\"i-arrow-right\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8e89562b48222ac2",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "section > div > div > ul > li:nth-of-type(1) > button",
+        "html": "<button class=\"dot-button\" aria-current=\"true\" data-aeq-probe=\"23\"><span class=\"sr-only\">…</span></button>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "46bd61dd17628350",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "section > div > div > ul > li:nth-of-type(2) > button",
+        "html": "<button class=\"dot-button\" data-aeq-probe=\"24\"><span class=\"sr-only\">…</span></button>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9eb070a0be93be5d",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "section > div > div > ul > li:nth-of-type(3) > button",
+        "html": "<button class=\"dot-button\" data-aeq-probe=\"25\"><span class=\"sr-only\">…</span></button>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d9b458d79e58a534",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "section > div > div > ul > li:nth-of-type(4) > button",
+        "html": "<button class=\"dot-button\" data-aeq-probe=\"26\"><span class=\"sr-only\">…</span></button>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "43cbe9ce7c5d639a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"/register\" class=\"c-btn-secondary ga4-click\" data-aeq-probe=\"30\">…<span class=\"i-arrow-right\" aria-hidden=\"true\"><svg class=\"i-arrow-right\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "07af8ad280f23fc2",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+        "html": "<a class=\"ga4-click\" href=\"/speedy-rewards/monthly-perks\" tabindex=\"0\" data-aeq-probe=\"36\"><span>…</span></a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8d0e221c4fde29cd",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+        "html": "<a class=\"ga4-click\" href=\"/speedy-rewards/fuel-savings\" tabindex=\"0\" data-aeq-probe=\"37\"><span>…</span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "79b81287900f24fc",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(5) > a",
+        "html": "<a class=\"ga4-click\" href=\"/speedy-rewards/points-with-partners\" tabindex=\"0\" data-aeq-probe=\"38\"><span>…</span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5ca4f3c54a2a694a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.grid-x> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > h2 > a",
+        "html": "<a href=\"/shop/\" class=\"footer-nav__parent ga4-click\" data-aeq-probe=\"41\">…<span class=\"i-arrow-down\"><svg class=\"i-arrow-down\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "div.grid-x",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "14079afa736d8dc7",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.grid-x> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(3) > h2 > a",
+        "html": "<a href=\"/cards/\" class=\"footer-nav__parent ga4-click\" data-aeq-probe=\"49\">…<span class=\"i-arrow-down\"><svg class=\"i-arrow-down\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "div.grid-x",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2f6360dddf53950a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.grid-x> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "footer > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(4) > a",
+        "html": "<a href=\"/locations\" class=\"ga4-click footer-nav__parent is-single-link\" data-aeq-probe=\"61\">…</a>",
+        "obscuredBy": "div.grid-x",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "475eedd31b41e497",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "footer > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "html": "<a class=\"js-event-click ga4-click\" target=\"_blank\" rel=\"noopener\" href=\"https://itunes.apple.com/us/app/speedway-gas-prices-speedy/id568047979?…\" data-aeq-probe=\"78\"> <img class=\"lazy\" alt=\"\"Download\"",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9d40ef58a1ced649",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "footer > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "html": "<a class=\"js-event-click ga4-click\" target=\"_blank\" rel=\"noopener\" href=\"https://play.google.com/store/apps/details?…\" data-aeq-probe=\"79\"> <img class=\"lazy\" alt=\"Download the Speedway app on Google Play\">",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "b6607c6d1d25877e",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+        "html": "<a class=\"ga4-click\" href=\"/about/privacy-policy\" data-aeq-probe=\"80\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2eb720d6659ad2f6",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(2) > a",
+        "html": "<a class=\"ga4-click\" href=\"/about/terms-and-conditions\" data-aeq-probe=\"81\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5b169ec8c64e35a5",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(3) > a",
+        "html": "<a class=\"ga4-click\" href=\"/accessibility-statement\" data-aeq-probe=\"82\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5b4009fc703243c7",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(4) > a",
+        "html": "<a class=\"ga4-click\" href=\"/about/privacy-policy#section-14\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"83\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "bfa7e5b5a968e52e",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(5) > a",
+        "html": "<a class=\"ga4-click\" href=\"https://7dataassure-forms.7-eleven.com/email\" data-aeq-probe=\"84\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "159ceb467a01b6c1",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "html": "<a class=\"js-event-click\" href=\"https://www.facebook.com/SpeedwayStores\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"85\"> <span class=\"icon-facebook\" aria-hidden=\"true\"></span> <span class=\"screen-reader-text\">…</span>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d15cd835d5ab0fec",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "html": "<a class=\"js-event-click\" href=\"https://twitter.com/Speedway\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"86\"> <span class=\"icon-twitter\" aria-hidden=\"true\"></span> <span class=\"screen-reader-text\">…</span>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "dfbf4fd9bb2b620b",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+        "html": "<a class=\"js-event-click\" href=\"https://instagram.com/speedwaystores\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"87\"> <span class=\"icon-instagram\" aria-hidden=\"true\"></span> <span class=\"screen-reader-text\">…</span>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "23b99553fe9de86d",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+        "html": "<a class=\"js-event-click\" href=\"https://www.youtube.com/user/SpeedwayCStores\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"88\"> <span class=\"icon-youtube-play\" aria-hidden=\"true\"></span> <span class=\"screen-reader-text\">YouTube",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "4b5ece963beec778",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "#bttLink",
+        "html": "<a id=\"bttLink\" href=\"#\" data-aeq-probe=\"89\"> <span class=\"i-arrow-up\"><svg class=\"i-arrow-up\" aria-hidden=\"true\"><use></use></svg></span> <span>…</span> </a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "047fad5807c394d1",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "333158682f7ab60b",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn More\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div:nth-of-type(1) > section > div > div:nth-of-type(1) > div > a",
+        "html": "<a href=\"/speedy-rewards/monthly-perks\" class=\"c-btn-primary ga4-click\" data-aeq-probe=\"21\">…<span class=\"i-arrow-right\" aria-hidden=\"true\"><svg class=\"i-arrow-right\" aria-hidden=\"true\"><use",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3f9fb9ed328d9448",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn More\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > a",
+        "html": "<a class=\"js-event-click ga4-click\" href=\"https://speedway.cardcash.com/\" -",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "447f54f15881e633",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 489px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1)",
+        "html": "<div class=\"c-cta-card__carousel__slide is-selected\" style=\"position: absolute; left: 400%; height: 417.625px; font-size: 32px !important;\"> <section style=\"font-size: 32px !important;\"> <div class=\"grid-x grid-margin-x align-center-middle\" style=\"font-size: 32px !important;\"> <div class=\"\"cell\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "aria-prohibited-attr",
+        "criterion": "4.1.2",
+        "selector": ".c-cta-card__carousel",
+        "html": "<div class=\"c-cta-card__carousel flickity-enabled is-draggable\" aria-label=\"Track of slides. Use arrow keys to navigate.\">",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".u-full-width.u-hide-for-mobile-nav > .header__toolbar.u-hide-for-mobile-nav > .header__toolbar__site.u-hide-for-mobile-nav > li:nth-child(1) > .ga4-click[href$=\"about/\"][data-ga4-section=\"Header\"]",
+        "html": "<a href=\"/about/\" class=\"ga4-click\">…</a>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".u-full-width.u-hide-for-mobile-nav > .header__toolbar.u-hide-for-mobile-nav > .header__toolbar__site.u-hide-for-mobile-nav > li:nth-child(2) > .ga4-click[href$=\"careers/\"][data-ga4-section=\"Header\"]",
+        "html": "<a href=\"/careers/\" class=\"ga4-click\">…</a>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "button[aria-controls=\"menu-rewards-desktop\"]",
+        "html": "<button class=\"header__nav__parent is-dropdown-target\" aria-expanded=\"false\" aria-controls=\"menu-rewards-desktop\">…<span class=\"i-arrow-down\"><svg class=\"i-arrow-down\" aria-hidden=\"true\"><use></use></svg></span></button>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "button[aria-controls=\"menu-shop-desktop\"]",
+        "html": "<button class=\"header__nav__parent is-dropdown-target\" aria-expanded=\"false\" aria-controls=\"menu-shop-desktop\">…<span class=\"i-arrow-down\"><svg class=\"i-arrow-down\" aria-hidden=\"true\"><use></use></svg></span></button>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "button[aria-controls=\"menu-cards-desktop\"]",
+        "html": "<button class=\"header__nav__parent is-dropdown-target\" aria-expanded=\"false\" aria-controls=\"menu-cards-desktop\">…<span class=\"i-arrow-down\"><svg class=\"i-arrow-down\" aria-hidden=\"true\"><use></use></svg></span></button>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#menu-main-desktop > .header__nav__primary > li[data-nav=\"locations\"] > .header__nav__parent[href$=\"locations\"][data-ga4-event=\"navigation_header_click\"]",
+        "html": "<a href=\"/locations\" class=\"header__nav__parent ga4-click\">…</a>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#menu-main-desktop > .header__nav__primary > li[data-nav=\"delivery\"] > .header__nav__parent[href$=\"delivery\"][data-ga4-event=\"navigation_header_click\"]",
+        "html": "<a href=\"/in-store/delivery\" class=\"header__nav__parent ga4-click\">…</a>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#menu-main-desktop > .header__nav__primary > .u-hide-for-mobile-nav[data-nav=\"account\"] > .header__account__login > strong > .ga4-click[data-ga4-event=\"register_cta_click\"][href$=\"register\"]",
+        "html": "<a class=\"ga4-click\" href=\"/register\">…</a>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#menu-main-desktop > .header__nav__primary > .u-hide-for-mobile-nav[data-nav=\"account\"] > .header__account__login > strong > .ga4-click[data-ga4-event=\"login_cta_click\"][href$=\"login\"]",
+        "html": "<a class=\"ga4-click\" href=\"/login\">…</a>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".c-btn-primary[data-ga4-event=\"register_cta_click\"][href$=\"register\"]",
+        "html": "<a href=\"/register\" class=\"c-btn-primary ga4-click\">",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".is-selected > section > .align-center-middle.grid-x.grid-margin-x > .medium-7.large-5.medium-order-1 > div > h2",
+        "html": "<h2>…</h2>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".is-selected > section > .align-center-middle.grid-x.grid-margin-x > .medium-7.large-5.medium-order-1 > div > p",
+        "html": "<p>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[data-ga4-name=\"Monthly Perks\"]",
+        "html": "<a href=\"/speedy-rewards/monthly-perks\" class=\"c-btn-primary ga4-click\">",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".u-py-2 > h2",
+        "html": "<h2>…</h2>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".cell:nth-child(1) > .u-card > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".cell:nth-child(1) > .u-card > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[data-ga4-event=\"redemptions_cta_click\"]",
+        "html": "<a class=\"ga4-click js-event-click\" href=\"/speedy-rewards/redeem\">",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".cell:nth-child(2) > .u-card > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".cell:nth-child(2) > .u-card > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[data-ga4-event=\"sweepstakes_cta_click\"]",
+        "html": "<a class=\"ga4-click js-event-click\" href=\"/speedy-rewards/sweepstakes\">",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".cell:nth-child(3) > .u-card > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".cell:nth-child(3) > .u-card > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[data-ga4-event=\"rewards_cta_click\"]",
+        "html": "<a class=\"ga4-click js-event-click\" href=\"/shop/\">…<span class=\"i-arrow-right\" aria-hidden=\"true\"><svg class=\"i-arrow-right\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".c-btn-secondary",
+        "html": "<a href=\"/register\" class=\"c-btn-secondary ga4-click\">",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#bttLink > span:nth-child(2)",
+        "html": "<span>…</span>",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/speedy-rewards",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/speedy-rewards",
+          "url": "https://www.speedway.com/speedy-rewards",
+          "scanned": true,
+          "at": "2026-12-27T11:49:38.628Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/speedy-rewards": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/speedy-rewards": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/speedy-rewards",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/speedy-rewards",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/speedy-rewards",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/speedy-rewards",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 126.152758
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/speedy-rewards",
+          "ms": 1407.702329
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/speedy-rewards",
+          "ms": 2052.366701
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/speedy-rewards",
+          "ms": 10.1908269999999
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/speedy-rewards",
+          "ms": 1427.8151089999997
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 6092.574122
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 4.93504700000085
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 3.808379000000059
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 3.284547000001112
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 640.6962340000009
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 3581.7881020000004
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 133.3543490000011
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 1.5848949999999604
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 9.759409000000232
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 28.054965000001175
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/speedy-rewards",
+          "ms": 2.119203000000198
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/speedy-rewards",
+          "ms": 6.8666380000013305
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/speedy-rewards",
+          "ms": 2.978787000000011
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/speedy-rewards",
+          "ms": 6.459086999999272
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 1.6051929999994172
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 7.091609999999491
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 2.6566060000004654
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 8.668751000001066
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 1.539190999999846
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 1.8784359999990556
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 1.233738999999332
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 129.3096999999998
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 293.73314200000095
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 3.429027000000133
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 84.86013199999798
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/speedy-rewards",
+          "ms": 8.451490999999805
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/speedy-rewards",
+          "ms": 5.0143779999998515
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.979870999999548
+        }
+      ],
+      "totalMs": 16093.942755000002,
+      "measuredSteps": 1
+    },
+    "consentOverlay": {
+      "detected": true,
+      "selector": "#ccpa-banner",
+      "viewportCoverage": 0.1763888888888889,
+      "blocksPage": false,
+      "matchedWords": [
+        "cookie"
+      ]
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "447f54f15881e633",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 489px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1)",
+        "html": "<div class=\"c-cta-card__carousel__slide is-selected\" style=\"position: absolute; left: 400%; height: 417.625px; font-size: 32px !important;\"> <section style=\"font-size: 32px !important;\"> <div class=\"grid-x grid-margin-x align-center-middle\" style=\"font-size: 32px !important;\"> <div class=\"\"cell\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "07af8ad280f23fc2",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+        "html": "<a class=\"ga4-click\" href=\"/speedy-rewards/monthly-perks\" tabindex=\"0\" data-aeq-probe=\"36\"><span>…</span></a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "14079afa736d8dc7",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.grid-x> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(3) > h2 > a",
+        "html": "<a href=\"/cards/\" class=\"footer-nav__parent ga4-click\" data-aeq-probe=\"49\">…<span class=\"i-arrow-down\"><svg class=\"i-arrow-down\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "div.grid-x",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "159ceb467a01b6c1",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "html": "<a class=\"js-event-click\" href=\"https://www.facebook.com/SpeedwayStores\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"85\"> <span class=\"icon-facebook\" aria-hidden=\"true\"></span> <span class=\"screen-reader-text\">…</span>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "23b99553fe9de86d",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+        "html": "<a class=\"js-event-click\" href=\"https://www.youtube.com/user/SpeedwayCStores\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"88\"> <span class=\"icon-youtube-play\" aria-hidden=\"true\"></span> <span class=\"screen-reader-text\">YouTube",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2eb720d6659ad2f6",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(2) > a",
+        "html": "<a class=\"ga4-click\" href=\"/about/terms-and-conditions\" data-aeq-probe=\"81\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2f6360dddf53950a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.grid-x> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "footer > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(4) > a",
+        "html": "<a href=\"/locations\" class=\"ga4-click footer-nav__parent is-single-link\" data-aeq-probe=\"61\">…</a>",
+        "obscuredBy": "div.grid-x",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "43cbe9ce7c5d639a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"/register\" class=\"c-btn-secondary ga4-click\" data-aeq-probe=\"30\">…<span class=\"i-arrow-right\" aria-hidden=\"true\"><svg class=\"i-arrow-right\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "46bd61dd17628350",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "section > div > div > ul > li:nth-of-type(2) > button",
+        "html": "<button class=\"dot-button\" data-aeq-probe=\"24\"><span class=\"sr-only\">…</span></button>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "475eedd31b41e497",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "footer > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "html": "<a class=\"js-event-click ga4-click\" target=\"_blank\" rel=\"noopener\" href=\"https://itunes.apple.com/us/app/speedway-gas-prices-speedy/id568047979?…\" data-aeq-probe=\"78\"> <img class=\"lazy\" alt=\"\"Download\"",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4b5ece963beec778",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "#bttLink",
+        "html": "<a id=\"bttLink\" href=\"#\" data-aeq-probe=\"89\"> <span class=\"i-arrow-up\"><svg class=\"i-arrow-up\" aria-hidden=\"true\"><use></use></svg></span> <span>…</span> </a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5b169ec8c64e35a5",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(3) > a",
+        "html": "<a class=\"ga4-click\" href=\"/accessibility-statement\" data-aeq-probe=\"82\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5b4009fc703243c7",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(4) > a",
+        "html": "<a class=\"ga4-click\" href=\"/about/privacy-policy#section-14\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"83\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5ca4f3c54a2a694a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.grid-x> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > h2 > a",
+        "html": "<a href=\"/shop/\" class=\"footer-nav__parent ga4-click\" data-aeq-probe=\"41\">…<span class=\"i-arrow-down\"><svg class=\"i-arrow-down\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "div.grid-x",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "77463b7f6156b716",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > a",
+        "html": "<a href=\"/register\" class=\"c-btn-primary ga4-click\" data-aeq-probe=\"18\">…<span class=\"i-arrow-right\" aria-hidden=\"true\"><svg class=\"i-arrow-right\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "79b81287900f24fc",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(5) > a",
+        "html": "<a class=\"ga4-click\" href=\"/speedy-rewards/points-with-partners\" tabindex=\"0\" data-aeq-probe=\"38\"><span>…</span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8d0e221c4fde29cd",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+        "html": "<a class=\"ga4-click\" href=\"/speedy-rewards/fuel-savings\" tabindex=\"0\" data-aeq-probe=\"37\"><span>…</span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8e89562b48222ac2",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "section > div > div > ul > li:nth-of-type(1) > button",
+        "html": "<button class=\"dot-button\" aria-current=\"true\" data-aeq-probe=\"23\"><span class=\"sr-only\">…</span></button>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9d40ef58a1ced649",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "footer > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "html": "<a class=\"js-event-click ga4-click\" target=\"_blank\" rel=\"noopener\" href=\"https://play.google.com/store/apps/details?…\" data-aeq-probe=\"79\"> <img class=\"lazy\" alt=\"Download the Speedway app on Google Play\">",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9eb070a0be93be5d",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "section > div > div > ul > li:nth-of-type(3) > button",
+        "html": "<button class=\"dot-button\" data-aeq-probe=\"25\"><span class=\"sr-only\">…</span></button>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a5ebd7b38da8fcf8",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a",
+        "html": "<a href=\"/register\" class=\"c-btn ga4-click\" data-aeq-probe=\"19\">…<span class=\"i-arrow-right\" aria-hidden=\"true\"><svg class=\"i-arrow-right\" aria-hidden=\"true\"><use></use></svg></span></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b6607c6d1d25877e",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(1) > a",
+        "html": "<a class=\"ga4-click\" href=\"/about/privacy-policy\" data-aeq-probe=\"80\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bfa7e5b5a968e52e",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(1) > ul > li:nth-of-type(5) > a",
+        "html": "<a class=\"ga4-click\" href=\"https://7dataassure-forms.7-eleven.com/email\" data-aeq-probe=\"84\">…</a>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d15cd835d5ab0fec",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "html": "<a class=\"js-event-click\" href=\"https://twitter.com/Speedway\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"86\"> <span class=\"icon-twitter\" aria-hidden=\"true\"></span> <span class=\"screen-reader-text\">…</span>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d9b458d79e58a534",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "section > div > div > ul > li:nth-of-type(4) > button",
+        "html": "<button class=\"dot-button\" data-aeq-probe=\"26\"><span class=\"sr-only\">…</span></button>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "dfbf4fd9bb2b620b",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.cookie-banner> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+        "html": "<a class=\"js-event-click\" href=\"https://instagram.com/speedwaystores\" target=\"_blank\" rel=\"noopener\" data-aeq-probe=\"87\"> <span class=\"icon-instagram\" aria-hidden=\"true\"></span> <span class=\"screen-reader-text\">…</span>",
+        "obscuredBy": "div.cookie-banner",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0c8f313d113f45d1",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "#bttLink > span:nth-child(2)",
+        "html": "<span>…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <span> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "333158682f7ab60b",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn More\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div:nth-of-type(1) > section > div > div:nth-of-type(1) > div > a",
+        "html": "<a href=\"/speedy-rewards/monthly-perks\" class=\"c-btn-primary ga4-click\" data-aeq-probe=\"21\">…<span class=\"i-arrow-right\" aria-hidden=\"true\"><svg class=\"i-arrow-right\" aria-hidden=\"true\"><use",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3f9fb9ed328d9448",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn More\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > a",
+        "html": "<a class=\"js-event-click ga4-click\" href=\"https://speedway.cardcash.com/\" -",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "047fad5807c394d1",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.speedway.com/speedy-rewards",
+        "journey": "page:/speedy-rewards",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

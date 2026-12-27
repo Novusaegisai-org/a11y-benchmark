@@ -1,0 +1,1126 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:50:06.580Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "0c4eab20239412d4",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": ".cell.m-w-50.w-100:nth-child(1) > .fw5",
+        "html": "<h3 class=\"fw5\">…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e1449aab4702ecce",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": ".c-notification",
+        "html": "<section class=\"c-notification\" style=\"background-color: #ba5701;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <section> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "45918ca6cf807fc6",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 4 pieces of text, such as \"SEARCH\", \"MENU\" and \"LANGUAGES\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": "#banner > div > nav",
+        "html": "<nav class=\"fs1 fx print-dn ae-exclude\"><a class=\"fx fx-ai-c hover-yellow px2 white\" href=\"https://search.ssa.gov/search?…\" id=\"ssa-search\" title=\"SEARCH\" data-aeq-probe=\"3\"><svg class=\"svg1\"><path 2.092-2.092 3.132-.78 3.814q0 1.713.558 3.281t1.59 2.847l-6.196 6.187q-.315.315-.315.776.0.469.311.78t…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6011c339784255ef",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "666864168c022640",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 280px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": "#content",
+        "html": "<main class=\"content\" id=\"content\" role=\"main\" style=\"font-size: 40px !important;\"> <!-- --> <section class=\"bg-red-500 white\" style=\"font-size: 40px !important;\"> <div class=\"fw5 ta-c wrapper pa2\" style=\"font-size: 40px !important;\"> <a class=\"hover-teal js-ga-event ts-stroke white\" href=\"\"https://…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <main> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[data-event-action=\"Feature Hero Image Click\"] > .c-fi-text",
+        "html": "<div class=\"c-fi-text\">…</div>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".c-fi-link[href$=\"onlineservices/\"][data-event-action=\"Feature Image Click\"] > .c-fi-text",
+        "html": "<div class=\"c-fi-text\">…</div>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".c-fi-link[href$=\"retirement/\"][data-event-action=\"Feature Image Click\"] > .c-fi-text",
+        "html": "<div class=\"c-fi-text\">…</div>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".c-fi-link[href$=\"disability/\"][data-event-action=\"Feature Image Click\"] > .c-fi-text",
+        "html": "<div class=\"c-fi-text\">…</div>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".c-fi-link[href$=\"medicare/\"][data-event-action=\"Feature Image Click\"] > .c-fi-text",
+        "html": "<div class=\"c-fi-text\">…</div>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".py2",
+        "html": "<h3 class=\"bg-teal-gradient fs2 ma0 px3 py2 white\">…</h3>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"blog.ssa.gov\"]",
+        "html": "<a class=\"bg-teal-gradient bs1 fx fx-ai-c fx-jc-c hover-teal js-ga-event pa3 ta-c ts-stroke white\" href=\"//blog.ssa.gov\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".bg-ocean-blue-gradient",
+        "html": "<a class=\"bg-ocean-blue-gradient bs1 fx fx-ai-c fx-jc-c hover-teal js-ga-event pa3 ta-c ts-stroke white\" href=\"/news/newsletter/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".bg-red-gradient",
+        "html": "<a class=\"bg-red-gradient bs1 fx fx-ai-c fx-jc-c hover-teal js-ga-event pa3 ta-c ts-stroke white\" href=\"/news/press/releases/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".bg-black",
+        "html": "<a class=\"bg-black bgi-cover b...\" href=\"/socialmedia/\" style=\"background-image:lin...\">",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".bg-blue-gradient",
+        "html": "<a class=\"bg-blue-gradient bs1 fx fx-ai-c fx-jc-c hover-teal js-ga-event pa3 ta-c ts-stroke white m-pa1\" href=\"/agency/commissioner/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".l-w-15.m-w-25.cell:nth-child(1) > .mb1.fs1",
+        "html": "<h3 class=\"fs1 mb1\">…</h3>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"retirement/\"]",
+        "html": "<a class=\"db\" href=\"/benefits/retirement/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"disability/\"]",
+        "html": "<a class=\"db\" href=\"/benefits/disability/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"medicare/\"]",
+        "html": "<a class=\"db\" href=\"/benefits/medicare/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"survivors/\"]",
+        "html": "<a class=\"db\" href=\"/benefits/survivors/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"ssi/\"]",
+        "html": "<a class=\"db\" href=\"/benefits/ssi/\" title=\"Supplemental Security Income\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".l-w-15.m-w-25.cell:nth-child(2) > .mb1.fs1",
+        "html": "<h3 class=\"fs1 mb1\">…</h3>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"onlineservices/\"]",
+        "html": "<a class=\"db\" href=\"/onlineservices/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"faq.ssa.gov/\"]",
+        "html": "<a class=\"db\" href=\"https://faq.ssa.gov/\" title=\"Frequently Asked Questions\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"contact/\"]",
+        "html": "<a class=\"db\" href=\"/agency/contact/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"forms/\"]",
+        "html": "<a class=\"db\" href=\"/forms/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"glossary/\"]",
+        "html": "<a class=\"db\" href=\"/agency/glossary/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"pubs/\"]",
+        "html": "<a class=\"db\" href=\"/pubs/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".l-w-15.m-w-25.cell:nth-child(3) > .mb1.fs1",
+        "html": "<h3 class=\"fs1 mb1\">…</h3>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"agency/\"]",
+        "html": "<a class=\"db\" href=\"/agency/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"accessibility/\"]",
+        "html": "<a class=\"db\" href=\"/accessibility/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"foia/\"]",
+        "html": "<a class=\"db\" href=\"/foia/\" title=\"Freedom of Information Act\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"guidance/\"]",
+        "html": "<a class=\"db\" href=\"/guidance/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"open/\"]",
+        "html": "<a class=\"db\" href=\"/open/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"plain-language/\"]",
+        "html": "<a class=\"db\" href=\"/agency/plain-language/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"privacy/\"]",
+        "html": "<a class=\"db\" href=\"/privacy/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".l-w-15.m-w-25.cell:nth-child(4) > .mb1.fs1",
+        "html": "<h3 class=\"fs1 mb1\">…</h3>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"blog.ssa.gov/\"]",
+        "html": "<a class=\"db\" href=\"https://blog.ssa.gov/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".l-w-15.m-w-25.cell:nth-child(4) > ul > li:nth-child(2) > .db[auto-tracked=\"true\"]",
+        "html": "<a class=\"db\" href=\"https://facebook.com/socialsecurity/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".l-w-15.m-w-25.cell:nth-child(4) > ul > li:nth-child(3) > .db[auto-tracked=\"true\"]",
+        "html": "<a class=\"db\" href=\"https://instagram.com/socialsecurity/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".l-w-15.m-w-25.cell:nth-child(4) > ul > li:nth-child(4) > .db[auto-tracked=\"true\"]",
+        "html": "<a class=\"db\" href=\"https://twitter.com/socialsecurity/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(5) > .db[auto-tracked=\"true\"]",
+        "html": "<a class=\"db\" href=\"https://youtube.com/socialsecurityonline/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".db[href$=\"socialmedia/\"]",
+        "html": "<a class=\"db\" href=\"/socialmedia/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".l-w-15.m-w-25.cell:nth-child(5) > .mb1.fs1",
+        "html": "<h3 class=\"fs1 mb1\">…</h3>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"www.benefits.gov\"]",
+        "html": "<a class=\"db\" href=\"https://www.benefits.gov/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"www.mymoney.gov\"]",
+        "html": "<a class=\"db\" href=\"https://www.mymoney.gov/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"www.regulations.gov\"]",
+        "html": "<a class=\"db\" href=\"https://www.regulations.gov/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"www.usa.gov\"]",
+        "html": "<a class=\"db\" href=\"https://www.usa.gov/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".m-w-25.cell.w-100:nth-child(6) > .mb1.fs1",
+        "html": "<h3 class=\"fs1 mb1\">…</h3>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"oig.ssa.gov/\"]",
+        "html": "<a class=\"db\" href=\"https://oig.ssa.gov/\">…</a>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".l-w-100 > p > em",
+        "html": "<em>…</em>",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html class=\"js\" lang=\"en\">",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/",
+          "url": "https://www.ssa.gov/",
+          "scanned": true,
+          "at": "2026-12-27T11:50:06.555Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 104.366264
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/",
+          "ms": 38.45239800000002
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/",
+          "ms": 2051.603123
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/",
+          "ms": 9.436184999999568
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/",
+          "ms": 1044.5756929999998
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/",
+          "ms": 4801.704781999999
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/",
+          "ms": 4.532236999999441
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/",
+          "ms": 3.2534279999999853
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/",
+          "ms": 3.3367639999996754
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/",
+          "ms": 365.73395900000105
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/",
+          "ms": 2087.7398439999997
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/",
+          "ms": 111.33499599999959
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/",
+          "ms": 1.5162619999991875
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/",
+          "ms": 5.376818999999159
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/",
+          "ms": 6.903299999999945
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/",
+          "ms": 2.1664749999999913
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/",
+          "ms": 4.618899000000965
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/",
+          "ms": 2.151094999999259
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/",
+          "ms": 3.899913999999626
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/",
+          "ms": 1.4752240000016172
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/",
+          "ms": 4.567361000001256
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/",
+          "ms": 1.7439940000003844
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/",
+          "ms": 4.357568000001265
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/",
+          "ms": 2.4399849999990693
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/",
+          "ms": 2.233515999998417
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/",
+          "ms": 1.2097969999995257
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/",
+          "ms": 114.73446700000022
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/",
+          "ms": 301.6606790000005
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/",
+          "ms": 3.020339000000604
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/",
+          "ms": 124.67652999999882
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/",
+          "ms": 6.238396000000648
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/",
+          "ms": 4.13643200000115
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.6695729999992182
+        }
+      ],
+      "totalMs": 11226.866297999999,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "45918ca6cf807fc6",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 4 pieces of text, such as \"SEARCH\", \"MENU\" and \"LANGUAGES\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": "#banner > div > nav",
+        "html": "<nav class=\"fs1 fx print-dn ae-exclude\"><a class=\"fx fx-ai-c hover-yellow px2 white\" href=\"https://search.ssa.gov/search?…\" id=\"ssa-search\" title=\"SEARCH\" data-aeq-probe=\"3\"><svg class=\"svg1\"><path 2.092-2.092 3.132-.78 3.814q0 1.713.558 3.281t1.59 2.847l-6.196 6.187q-.315.315-.315.776.0.469.311.78t…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "666864168c022640",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 280px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": "#content",
+        "html": "<main class=\"content\" id=\"content\" role=\"main\" style=\"font-size: 40px !important;\"> <!-- --> <section class=\"bg-red-500 white\" style=\"font-size: 40px !important;\"> <div class=\"fw5 ta-c wrapper pa2\" style=\"font-size: 40px !important;\"> <a class=\"hover-teal js-ga-event ts-stroke white\" href=\"\"https://…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <main> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e1449aab4702ecce",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": ".c-notification",
+        "html": "<section class=\"c-notification\" style=\"background-color: #ba5701;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <section> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6011c339784255ef",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0c4eab20239412d4",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://www.ssa.gov/",
+        "journey": "page:/",
+        "selector": ".cell.m-w-50.w-100:nth-child(1) > .fw5",
+        "html": "<h3 class=\"fw5\">…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

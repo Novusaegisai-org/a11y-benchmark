@@ -1,0 +1,2205 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:50:20.436Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "69ebad1257896251",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": ".mainmenu_footer_logo > img",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/shared/images/responsive/logo_valve_footer.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0d23111aeb92cf40",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "img[width=\"176\"]",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/shared/images/header/globalheader_logo.png?…\" width=\"176\" height=\"44\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "eb6dfd42ef617b3b",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#store_search_link > img",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/images/blank.gif\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "376ca063058d6779",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "img[width=\"265\"]",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/images/v6/why_join_preview.png\" width=\"265\" height=\"176\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "44be7b8609854102",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "a[rel=\"noopener\"] > img",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/images/ico/ico_facebook.gif\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7acbdf42914fa09a",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "a[href$=\"steam_games\"] > img",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/images/ico/ico_twitter.gif\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d7a11c9ac295e188",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_username",
+        "html": "<input class=\"text_input\" type=\"text\" name=\"username\" id=\"input_username\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "205fc3b34f12fb91",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_password",
+        "html": "<input class=\"text_input\" type=\"password\" name=\"password\" id=\"input_password\" autocomplete=\"off\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "42bbe23374138cd8",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "html",
+        "html": "<html class=\" responsive\" lang=\"en\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a50538c651270031",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#logo_holder > a",
+        "html": "<a href=\"https://store.steampowered.com/\"> <img src=\"https://steamstore-a.akamaihd.net/public/shared/images/header/globalheader_logo.png?…\" width=\"176\" height=\"44\"> </a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "267edb661de1bfa4",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#store_search_link",
+        "html": "<a href=\"#\" id=\"store_search_link\"><img src=\"https://steamstore-a.akamaihd.net/public/images/blank.gif\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d01b3a85eb6d6dbd",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": ".mainmenu_contents_items > .menuitem:nth-child(1)",
+        "html": "<a class=\"menuitem\" href=\"https://store.steampowered.com/login/?…\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c9de9f7ffa387d9b",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 764px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#logo_holder > a",
+        "html": "<a href=\"https://store.steampowered.com/\" data-aeq-probe=\"9\"> <img src=\"https://steamstore-a.akamaihd.net/public/shared/images/header/globalheader_logo.png?…\" width=\"176\" height=\"44\"> </a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "fd2c2c74fae5a449",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 825px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_header > div > div:nth-of-type(2) > a:nth-of-type(1)",
+        "html": "<a class=\"menuitem supernav\" href=\"https://store.steampowered.com/\" data-aeq-probe=\"10\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f896720fc5a80629",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 825px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_header > div > div:nth-of-type(2) > a:nth-of-type(2)",
+        "html": "<a class=\"menuitem supernav\" style=\"display: block\" href=\"https://steamcommunity.com/\" data-aeq-probe=\"11\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "cb3b341b5270fddd",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 825px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_header > div > div:nth-of-type(2) > a:nth-of-type(3)",
+        "html": "<a class=\"menuitem\" href=\"https://store.steampowered.com/about/\" data-aeq-probe=\"12\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ad59f35b664be0bc",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 825px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_header > div > div:nth-of-type(2) > a:nth-of-type(4)",
+        "html": "<a class=\"menuitem\" href=\"https://help.steampowered.com/en/\" data-aeq-probe=\"13\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "56c5e71d53dc6eca",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 819px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_action_menu > div:nth-of-type(1) > a",
+        "html": "<a class=\"header_installsteam_btn_content\" href=\"https://store.steampowered.com/about/\" data-aeq-probe=\"14\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c3c2affea9be8a2d",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 679px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#foryou_tab > span > a",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/?…\" data-aeq-probe=\"17\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3e02da8c30881d9a",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 679px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#genre_tab > span > a:nth-of-type(1)",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/games/?…\" data-aeq-probe=\"18\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d7b37b7b46551217",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 679px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#software_tab > span > a:nth-of-type(1)",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/software/?…\" data-aeq-probe=\"19\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a6ec9a45821525e9",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 679px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#hardware_tab > span > a:nth-of-type(1)",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/controller/?…\" data-aeq-probe=\"20\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9da965b318484012",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 690px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#store_nav_area > div:nth-of-type(2) > div > a",
+        "html": "<a class=\"tab \" href=\"https://store.steampowered.com/news/?…\" data-aeq-probe=\"21\"> <span>…</span> </a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "580f352eebba4a78",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 539px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_username",
+        "html": "<input class=\"text_input\" type=\"text\" name=\"username\" id=\"input_username\" data-aeq-probe=\"23\">",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "be094c45c848504f",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<div> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#responsive_page_menu > div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+        "html": "<div class=\"menuitem\" data-aeq-probe=\"4\">…</div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31e041c55012568e",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<span> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#language_pulldown",
+        "html": "<span class=\"pulldown global_action_link\" id=\"language_pulldown\" data-aeq-probe=\"16\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "70032cb4ecd1c1e1",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_username",
+        "html": "<input class=\"text_input\" type=\"text\" name=\"username\" id=\"input_username\" data-aeq-probe=\"23\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "52c473da491cb090",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 7 links and 5 pieces of text, such as \"Steamworks\", \"Jobs\" and \"Steam Distribution\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#footer > div > div:nth-of-type(9)",
+        "html": "<div class=\"valve_links\"> <a href=\"http://www.valvesoftware.com/about.html\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"34\">…</a>…<a href=\"http://www.steampowered.com/steamworks/\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"35\">…</a>…<a href=\"http://www.valvesoftware.com/jobs.html\" target=…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a6920f58ebeae694",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 pieces of text, such as \"© 2019 Valve Corporation. All rights reserved. All trademarks are property of...\" and \"VAT included in all prices where applicable. Privacy Policy | Legal | Steam S...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#footer_text",
+        "html": "<div id=\"footer_text\"> <div>…</div> <div>…<a href=\"https://store.steampowered.com/privacy_agreement/\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"30\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1cd935fa853f4a18",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Your Store\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#foryou_tab > span",
+        "html": "<span class=\"pulldown\"> <a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/?…\" data-aeq-probe=\"17\">…</a> <span></span> </span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f89da59ca3d9880d",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"About Valve | Steamworks | Jobs | Steam Distribution | Gift Cards | Steam | @...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#footer > div",
+        "html": "<div class=\"footer_content\"> <div class=\"rule\"></div> <div id=\"footer_nav\"> <span class=\"pulldown btnv6_blue_hoverfade btn_small\" id=\"footer_steam_pulldown\"> <span>…</span> </span> <div class=\"popup_block_new\" id=\"footer_steam_dropdown\" style=\"display: none;\"> <div class=\"popup_body popup_menu\"> <a …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6fd7c9300c0d2ddb",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"NEWS FEEDS\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#footer_feeds_pulldown",
+        "html": "<span class=\"pulldown btnv6_blue_hoverfade btn_small\" id=\"footer_feeds_pulldown\"> <span>…</span> </span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0952bfb9b6e9966b",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d0e64d3ba07b3ba4",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"search the store\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#store_nav_search_term",
+        "html": "<input id=\"store_nav_search_term\" name=\"term\" type=\"text\" class=\"default\" placeholder=\"search the store\" autocomplete=\"off\" data-aeq-probe=\"22\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8881d509ca5aa52f",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_password",
+        "html": "<input class=\"text_input\" type=\"password\" name=\"password\" id=\"input_password\" autocomplete=\"off\" data-aeq-probe=\"24\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".supernav_container > .supernav[data-tooltip-content=\".submenu_store\"][data-tooltip-type=\"selector\"]",
+        "html": "<a class=\"menuitem supernav\" href=\"https://store.steampowered.com/\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".supernav_container > .supernav[data-tooltip-content=\".submenu_community\"][href$=\"steamcommunity.com/\"]",
+        "html": "<a class=\"menuitem supernav\" style=\"display: block\" href=\"https://steamcommunity.com/\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".menuitem:nth-child(5)",
+        "html": "<a class=\"menuitem\" href=\"https://store.steampowered.com/about/\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".supernav_container > .menuitem:nth-child(6)",
+        "html": "<a class=\"menuitem\" href=\"https://help.steampowered.com/en/\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".header_installsteam_btn_content",
+        "html": "<a class=\"header_installsteam_btn_content\" href=\"https://store.steampowered.com/about/\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#language_pulldown",
+        "html": "<span class=\"pulldown global_action_link\" id=\"language_pulldown\">…</span>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#foryou_tab > .pulldown > .pulldown_desktop",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/?…\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#genre_tab > .pulldown > .pulldown_desktop",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/games/?…\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#software_tab > .pulldown > .pulldown_desktop",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/software/?…\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#hardware_tab > .pulldown > .pulldown_desktop",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/controller/?…\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".tab:nth-child(9) > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#store_nav_search_term",
+        "html": "<input id=\"store_nav_search_term\" name=\"term\" type=\"text\" class=\"default\" placeholder=\"search the store\" autocomplete=\"off\">",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#footer_steam_pulldown > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#footer_valve_pulldown > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#footer_help_pulldown > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#footer_feeds_pulldown > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#footer_text > div:nth-child(1)",
+        "html": "<div>…</div>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#footer_text > div:nth-child(2)",
+        "html": "<div>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(2) > a[rel=\"noreferrer\"][target=\"_blank\"]:nth-child(1)",
+        "html": "<a href=\"https://store.steampowered.com/privacy_agreement/\" target=\"_blank\" rel=\"noreferrer\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(2) > a[rel=\"noreferrer\"][target=\"_blank\"]:nth-child(2)",
+        "html": "<a href=\"https://store.steampowered.com/legal/\" target=\"_blank\" rel=\"noreferrer\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(2) > a[rel=\"noreferrer\"][target=\"_blank\"]:nth-child(3)",
+        "html": "<a href=\"https://store.steampowered.com/subscriber_agreement/\" target=\"_blank\" rel=\"noreferrer\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "div:nth-child(2) > a[rel=\"noreferrer\"][target=\"_blank\"]:nth-child(4)",
+        "html": "<a href=\"https://store.steampowered.com/steam_refunds/\" target=\"_blank\" rel=\"noreferrer\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".valve_links",
+        "html": "<div class=\"valve_links\">",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".valve_links > a[rel=\"noreferrer\"][target=\"_blank\"]:nth-child(1)",
+        "html": "<a href=\"http://www.valvesoftware.com/about.html\" target=\"_blank\" rel=\"noreferrer\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".valve_links > a[rel=\"noreferrer\"][target=\"_blank\"]:nth-child(2)",
+        "html": "<a href=\"http://www.steampowered.com/steamworks/\" target=\"_blank\" rel=\"noreferrer\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".valve_links > a[rel=\"noreferrer\"][target=\"_blank\"]:nth-child(3)",
+        "html": "<a href=\"http://www.valvesoftware.com/jobs.html\" target=\"_blank\" rel=\"noreferrer\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".valve_links > a[rel=\"noreferrer\"][target=\"_blank\"]:nth-child(4)",
+        "html": "<a href=\"https://partner.steamgames.com/steamdirect\" target=\"_blank\" rel=\"noreferrer\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[rel=\"noreferrer\"][target=\"_blank\"]:nth-child(5)",
+        "html": "<a href=\"https://store.steampowered.com/digitalgiftcards/\" target=\"_blank\" rel=\"noreferrer\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[rel=\"noopener\"]",
+        "html": "<a href=\"https://steamcommunity.com/linkfilter/?…\" target=\"_blank\" rel=\"noopener\"><img src=\"https://steamstore-a.akamaihd.net/public/images/ico/ico_facebook.gif\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"steam_games\"]",
+        "html": "<a href=\"http://twitter.com/steam_games\" target=\"_blank\" rel=\"noreferrer\"><img src=\"https://steamstore-a.akamaihd.net/public/images/ico/ico_twitter.gif\">…</a>",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html class=\" responsive\" lang=\"en\">",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/login/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/login/",
+          "url": "https://store.steampowered.com/login/",
+          "scanned": true,
+          "at": "2026-12-27T11:50:20.419Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/login/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/login/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/login/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/login/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/login/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/login/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 91.81082199999997
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/login/",
+          "ms": 124.415951
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/login/",
+          "ms": 2051.628906
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/login/",
+          "ms": 9.605970999999954
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/login/",
+          "ms": 913.537214
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/login/",
+          "ms": 2846.37399
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/login/",
+          "ms": 5.2725289999998495
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/login/",
+          "ms": 4.203215000000455
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/login/",
+          "ms": 3.8597450000006575
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/login/",
+          "ms": 375.1660809999994
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/login/",
+          "ms": 1908.6613740000003
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/login/",
+          "ms": 125.35517900000013
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/login/",
+          "ms": 10.988429999999425
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/login/",
+          "ms": 6.3269470000013825
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/login/",
+          "ms": 10.478571000001466
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/login/",
+          "ms": 3.424866999999722
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/login/",
+          "ms": 4.321512000000439
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/login/",
+          "ms": 2.229733000000124
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/login/",
+          "ms": 2.913735000000088
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/login/",
+          "ms": 2.1194699999996374
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/login/",
+          "ms": 5.707706999999573
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/login/",
+          "ms": 1.820639999999912
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/login/",
+          "ms": 4.3355589999991935
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/login/",
+          "ms": 1.2179500000002008
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/login/",
+          "ms": 1.3300280000003113
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/login/",
+          "ms": 1.77371999999923
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/login/",
+          "ms": 124.2164789999988
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/login/",
+          "ms": 302.99197900000036
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/login/",
+          "ms": 2.4700790000006236
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/login/",
+          "ms": 42.77332799999931
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/login/",
+          "ms": 3.6226349999997183
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/login/",
+          "ms": 2.4229820000000473
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.1850869999998395
+        }
+      ],
+      "totalMs": 8998.562415,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "0d23111aeb92cf40",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "img[width=\"176\"]",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/shared/images/header/globalheader_logo.png?…\" width=\"176\" height=\"44\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "376ca063058d6779",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "img[width=\"265\"]",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/images/v6/why_join_preview.png\" width=\"265\" height=\"176\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "44be7b8609854102",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "a[rel=\"noopener\"] > img",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/images/ico/ico_facebook.gif\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "69ebad1257896251",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": ".mainmenu_footer_logo > img",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/shared/images/responsive/logo_valve_footer.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7acbdf42914fa09a",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "a[href$=\"steam_games\"] > img",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/images/ico/ico_twitter.gif\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "eb6dfd42ef617b3b",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#store_search_link > img",
+        "html": "<img src=\"https://steamstore-a.akamaihd.net/public/images/blank.gif\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31e041c55012568e",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<span> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#language_pulldown",
+        "html": "<span class=\"pulldown global_action_link\" id=\"language_pulldown\" data-aeq-probe=\"16\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "be094c45c848504f",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<div> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#responsive_page_menu > div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2)",
+        "html": "<div class=\"menuitem\" data-aeq-probe=\"4\">…</div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "205fc3b34f12fb91",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_password",
+        "html": "<input class=\"text_input\" type=\"password\" name=\"password\" id=\"input_password\" autocomplete=\"off\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d7a11c9ac295e188",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_username",
+        "html": "<input class=\"text_input\" type=\"text\" name=\"username\" id=\"input_username\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1cd935fa853f4a18",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Your Store\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#foryou_tab > span",
+        "html": "<span class=\"pulldown\"> <a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/?…\" data-aeq-probe=\"17\">…</a> <span></span> </span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "52c473da491cb090",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 7 links and 5 pieces of text, such as \"Steamworks\", \"Jobs\" and \"Steam Distribution\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#footer > div > div:nth-of-type(9)",
+        "html": "<div class=\"valve_links\"> <a href=\"http://www.valvesoftware.com/about.html\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"34\">…</a>…<a href=\"http://www.steampowered.com/steamworks/\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"35\">…</a>…<a href=\"http://www.valvesoftware.com/jobs.html\" target=…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6fd7c9300c0d2ddb",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"NEWS FEEDS\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#footer_feeds_pulldown",
+        "html": "<span class=\"pulldown btnv6_blue_hoverfade btn_small\" id=\"footer_feeds_pulldown\"> <span>…</span> </span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a6920f58ebeae694",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 pieces of text, such as \"© 2019 Valve Corporation. All rights reserved. All trademarks are property of...\" and \"VAT included in all prices where applicable. Privacy Policy | Legal | Steam S...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#footer_text",
+        "html": "<div id=\"footer_text\"> <div>…</div> <div>…<a href=\"https://store.steampowered.com/privacy_agreement/\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"30\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f89da59ca3d9880d",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"About Valve | Steamworks | Jobs | Steam Distribution | Gift Cards | Steam | @...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#footer > div",
+        "html": "<div class=\"footer_content\"> <div class=\"rule\"></div> <div id=\"footer_nav\"> <span class=\"pulldown btnv6_blue_hoverfade btn_small\" id=\"footer_steam_pulldown\"> <span>…</span> </span> <div class=\"popup_block_new\" id=\"footer_steam_dropdown\" style=\"display: none;\"> <div class=\"popup_body popup_menu\"> <a …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "267edb661de1bfa4",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#store_search_link",
+        "html": "<a href=\"#\" id=\"store_search_link\"><img src=\"https://steamstore-a.akamaihd.net/public/images/blank.gif\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a50538c651270031",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#logo_holder > a",
+        "html": "<a href=\"https://store.steampowered.com/\"> <img src=\"https://steamstore-a.akamaihd.net/public/shared/images/header/globalheader_logo.png?…\" width=\"176\" height=\"44\"> </a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "70032cb4ecd1c1e1",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_username",
+        "html": "<input class=\"text_input\" type=\"text\" name=\"username\" id=\"input_username\" data-aeq-probe=\"23\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d0e64d3ba07b3ba4",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"search the store\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#store_nav_search_term",
+        "html": "<input id=\"store_nav_search_term\" name=\"term\" type=\"text\" class=\"default\" placeholder=\"search the store\" autocomplete=\"off\" data-aeq-probe=\"22\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8881d509ca5aa52f",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_password",
+        "html": "<input class=\"text_input\" type=\"password\" name=\"password\" id=\"input_password\" autocomplete=\"off\" data-aeq-probe=\"24\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "42bbe23374138cd8",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "html",
+        "html": "<html class=\" responsive\" lang=\"en\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d01b3a85eb6d6dbd",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": ".mainmenu_contents_items > .menuitem:nth-child(1)",
+        "html": "<a class=\"menuitem\" href=\"https://store.steampowered.com/login/?…\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3e02da8c30881d9a",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 679px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#genre_tab > span > a:nth-of-type(1)",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/games/?…\" data-aeq-probe=\"18\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "56c5e71d53dc6eca",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 819px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_action_menu > div:nth-of-type(1) > a",
+        "html": "<a class=\"header_installsteam_btn_content\" href=\"https://store.steampowered.com/about/\" data-aeq-probe=\"14\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "580f352eebba4a78",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 539px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#input_username",
+        "html": "<input class=\"text_input\" type=\"text\" name=\"username\" id=\"input_username\" data-aeq-probe=\"23\">",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9da965b318484012",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 690px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#store_nav_area > div:nth-of-type(2) > div > a",
+        "html": "<a class=\"tab \" href=\"https://store.steampowered.com/news/?…\" data-aeq-probe=\"21\"> <span>…</span> </a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a6ec9a45821525e9",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 679px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#hardware_tab > span > a:nth-of-type(1)",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/controller/?…\" data-aeq-probe=\"20\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ad59f35b664be0bc",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 825px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_header > div > div:nth-of-type(2) > a:nth-of-type(4)",
+        "html": "<a class=\"menuitem\" href=\"https://help.steampowered.com/en/\" data-aeq-probe=\"13\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c3c2affea9be8a2d",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 679px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#foryou_tab > span > a",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/?…\" data-aeq-probe=\"17\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c9de9f7ffa387d9b",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 764px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#logo_holder > a",
+        "html": "<a href=\"https://store.steampowered.com/\" data-aeq-probe=\"9\"> <img src=\"https://steamstore-a.akamaihd.net/public/shared/images/header/globalheader_logo.png?…\" width=\"176\" height=\"44\"> </a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cb3b341b5270fddd",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 825px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_header > div > div:nth-of-type(2) > a:nth-of-type(3)",
+        "html": "<a class=\"menuitem\" href=\"https://store.steampowered.com/about/\" data-aeq-probe=\"12\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d7b37b7b46551217",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 679px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#software_tab > span > a:nth-of-type(1)",
+        "html": "<a class=\"pulldown_desktop\" href=\"https://store.steampowered.com/software/?…\" data-aeq-probe=\"19\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f896720fc5a80629",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 825px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_header > div > div:nth-of-type(2) > a:nth-of-type(2)",
+        "html": "<a class=\"menuitem supernav\" style=\"display: block\" href=\"https://steamcommunity.com/\" data-aeq-probe=\"11\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fd2c2c74fae5a449",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 825px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div:nth-of-type(1) > div:nth-of-type(7), which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "#global_header > div > div:nth-of-type(2) > a:nth-of-type(1)",
+        "html": "<a class=\"menuitem supernav\" href=\"https://store.steampowered.com/\" data-aeq-probe=\"10\">…</a>",
+        "focusOrderRegion": "div:nth-of-type(1) > div:nth-of-type(7)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0952bfb9b6e9966b",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://store.steampowered.com/login/",
+        "journey": "page:/login/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

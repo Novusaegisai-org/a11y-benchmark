@@ -1,0 +1,1236 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:49:21.539Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "cf93ccfbb6ab3d41",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "button-name",
+        "impact": "critical",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".MuiIconButton-root",
+        "html": "<button class=\"MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeLarge css-1w8s6so\" tabindex=\"0\" type=\"button\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component H identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6eedc73458ac6d7b",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "frame-title",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "iframe",
+        "html": "<iframe src=\"https://accounts.shutterstock.com/sandboxes/marketing?…\" style=\"display: block; height: 0;\" height=\"0\" width=\"0\"></iframe>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <iframe> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "14f0a4a0d76457a7",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".MuiInputBase-inputAdornedEnd",
+        "html": "<input aria-invalid=\"false\" type=\"password\" class=\"MuiInputBase-input MuiInput-input MuiInputBase-inputSizeSmall MuiInputBase-inputAdornedEnd css-186x7cf\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component H identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "fe9f9235320ed713",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".CreateUserValuePropsTrialFlex10_panelLegalNote__0wvcw > a:nth-child(1)",
+        "html": "<a href=\"https://www.shutterstock.com/account/plans\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component g identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "335ac32b7b7cb2a0",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".CreateUserValuePropsTrialFlex10_panelLegalNote__0wvcw > a:nth-child(2)",
+        "html": "<a href=\"https://support.shutterstock.com/s/article/What-is-a-Shutterstock-FLEX-subscription-with-credits?…\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component g identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ab486aadccc43009",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".CreateUserValuePropsTrialFlex10_panelLegalNote__0wvcw > a:nth-child(3)",
+        "html": "<a href=\"https://www.shutterstock.com/help\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component g identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "25a06e1538206ea8",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)",
+        "html": "<a href=\"https://www.shutters.../\" target=\"_blank\" rel=\"noopener noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component l identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "25a06e1538206ea8",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(2)",
+        "html": "<a href=\"https://www.shutters.../\" target=\"_blank\" rel=\"noopener noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component l identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "25a06e1538206ea8",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(3)",
+        "html": "<a href=\"https://www.shutters.../\" target=\"_blank\" rel=\"noopener noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component l identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "12b5cf6c9dd0667e",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "a[data-test-id=\"login-link\"]",
+        "html": "<a href=\"/login\" target=\"_self\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "df81c61e1073e304",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "ul",
+        "html": "<ul class=\"ValueProps_list__fdDG4\" style=\"margin-top: 0px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Y identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "e66728815161e387",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 links and 10 pieces of text, such as \"Get images, videos, and music free for 1 month\", \"*Offer not available in India\" and \"Full access: Enjoy our entire library of more than 316 million photos, illust...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "#root > div > main",
+        "html": "<main class=\"FormPageContent_root__UwUHx\" role=\"main\" style=\"align-items: center;\"><div class=\"FormPageContent_inner__Z+cAO FormPageContent_fullWidth__3MuLT\"><div><div class=\"FormPagePanel_root__HbtU4\"><div class=\"FormPagePanelSection_root__12Xuy CreateUserPage_hiddenXxs__vfgK- \"><div style=\"max-hei…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component E identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "41c60d40dfd569ba",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "91cec9ad789fb1fb",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "#mui-1",
+        "html": "<input aria-invalid=\"false\" autocomplete=\"off\" name=\"not_a_username\" type=\"email\" class=\"MuiInputBase-input MuiInput-input MuiInputBase-inputSizeSmall css-186x7cf\" id=\"mui-1\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component k identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "55b55abc907bf5fe",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2) > div > div > input",
+        "html": "<input aria-invalid=\"false\" type=\"password\" class=\"MuiInputBase-input MuiInput-input MuiInputBase-inputSizeSmall MuiInputBase-inputAdornedEnd css-186x7cf\" data-aeq-probe=\"8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component H identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "e844292bd2dd5b90",
+        "criterion": "1.3.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this orientation is not essential to the content — WCAG 1.3.4 exempts a piano keyboard, a cheque-deposit camera, a virtual-reality view and their like, and nothing observable distinguishes an essential orientation from an imposed one.",
+        "detail": "in portrait orientation this page shows 308 characters of text against 1238 in the other — most of the content is unavailable one way round (WCAG 1.3.4). A candidate for review, not a determined failure: a responsive layout legitimately hides some content on a narrow viewport, and 1.3.4 exempts content where one orientation is essential.",
+        "ruleId": "orientation-restricted",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "body",
+        "html": "",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".MuiButton-contained",
+        "html": "<button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-disableElevation MuiButton-fullWidth css-df622d\" tabindex=\"0\" type=\"submit\">",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".GoogleLogin_buttonContent__5MvDk > div:nth-child(2)",
+        "html": "<div style=\"overflow: hidden; white-space: nowrap; text-overflow: ellipsis; line-height: normal;\">…</div>",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".FacebookLogin_buttonContent__NqoCo > div:nth-child(2)",
+        "html": "<div style=\"overflow: hidden; white-space: nowrap; text-overflow: ellipsis; line-height: normal;\">…</div>",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".AppleLogin_buttonContent__3Gnig > div:nth-child(2)",
+        "html": "<div style=\"overflow: hidden; white-space: nowrap; text-overflow: ellipsis; line-height: normal;\">…</div>",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html lang=\"en\">",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "reason": "CSS Media queries must not lock display orientation"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "iframe html",
+        "html": "<html lang=\"en\">",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/signup",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/signup",
+          "url": "https://accounts.shutterstock.com/users/new?next=%2Foauth%2Fauthorize%3Fstate%3D9131b1707a4746653dc25f302190be1c%26redirect_uri%3Dhttps%253A%252F%252Fwww.shutterstock.com%252Fnext-oauth%252Fcallback%253Flanding_page%253D%25252Fsignup%25253Fsite%25253Dimage%252526view%25253Dfreetrialflex10%2526realm%253Dcustomer%26scope%3Dlicenses.create%2520licenses.view%2520organization.view%2520purchases.view%2520purchases.create%2520user.edit%2520user.email%2520user.view%2520user.address%2520organization.address%2520collections.view%2520collections.edit%2520media.upload%2520media.submit%2520media.edit%26site%3Dimage%26view%3Dfreetrialflex10%26client_id%3Da0b76-a7f5e-fedec-bbebe-fa65b-85719",
+          "scanned": true,
+          "at": "2026-12-27T11:49:21.515Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "2.1.2",
+      "2.4.11",
+      "2.4.7",
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/signup": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/signup": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-order-semantics",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/signup",
+        "check": "keyboard-reachable",
+        "criteria": [
+          "2.1.1"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "11 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/signup",
+        "check": "no-keyboard-trap",
+        "criteria": [
+          "2.1.2"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "11 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/signup",
+        "check": "focus-visible",
+        "criteria": [
+          "2.4.7"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "11 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/signup",
+        "check": "focus-obscured",
+        "criteria": [
+          "2.4.11"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "11 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/signup",
+        "check": "focus-order-backward-jump",
+        "criteria": [
+          "2.4.3"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "11 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/signup",
+        "check": "focus-removed-on-focus",
+        "criteria": [
+          "2.4.7"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "11 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/signup",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/signup",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/signup",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/signup",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 89.99483900000001
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/signup",
+          "ms": 283.872105
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/signup",
+          "ms": 2050.249566
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/signup",
+          "ms": 3.628853999999592
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/signup",
+          "ms": 671.9952400000002
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/signup",
+          "ms": 2589.541501
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/signup",
+          "ms": 2.0546589999994467
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/signup",
+          "ms": 1.3130110000001878
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/signup",
+          "ms": 1.2620679999999993
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/signup",
+          "ms": 357.5531609999998
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/signup",
+          "ms": 2586.43833
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/signup",
+          "ms": 117.48709100000087
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/signup",
+          "ms": 9.411656000000221
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/signup",
+          "ms": 2.83835100000033
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/signup",
+          "ms": 4.436868999999206
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/signup",
+          "ms": 5.796178999999029
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/signup",
+          "ms": 1.7182800000009593
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/signup",
+          "ms": 0.9835610000009183
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/signup",
+          "ms": 1.2988079999995534
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/signup",
+          "ms": 1.0597859999998036
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/signup",
+          "ms": 3.542394999998578
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/signup",
+          "ms": 1.2872539999989385
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/signup",
+          "ms": 3.69314200000008
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/signup",
+          "ms": 0.9585409999999683
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/signup",
+          "ms": 1.0263750000012806
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/signup",
+          "ms": 1.6650079999999434
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/signup",
+          "ms": 113.76601599999958
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/signup",
+          "ms": 277.24294200000077
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/signup",
+          "ms": 1.680702999999994
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/signup",
+          "ms": 36.573544999999285
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/signup",
+          "ms": 5.298268000000462
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/signup",
+          "ms": 1.2218950000005862
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.805475999999544
+        }
+      ],
+      "totalMs": 9231.695474999999,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "14f0a4a0d76457a7",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".MuiInputBase-inputAdornedEnd",
+        "html": "<input aria-invalid=\"false\" type=\"password\" class=\"MuiInputBase-input MuiInput-input MuiInputBase-inputSizeSmall MuiInputBase-inputAdornedEnd css-186x7cf\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component H identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cf93ccfbb6ab3d41",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "button-name",
+        "impact": "critical",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".MuiIconButton-root",
+        "html": "<button class=\"MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeLarge css-1w8s6so\" tabindex=\"0\" type=\"button\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component H identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "df81c61e1073e304",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "ul",
+        "html": "<ul class=\"ValueProps_list__fdDG4\" style=\"margin-top: 0px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Y identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e844292bd2dd5b90",
+        "criterion": "1.3.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this orientation is not essential to the content — WCAG 1.3.4 exempts a piano keyboard, a cheque-deposit camera, a virtual-reality view and their like, and nothing observable distinguishes an essential orientation from an imposed one.",
+        "detail": "in portrait orientation this page shows 308 characters of text against 1238 in the other — most of the content is unavailable one way round (WCAG 1.3.4). A candidate for review, not a determined failure: a responsive layout legitimately hides some content on a narrow viewport, and 1.3.4 exempts content where one orientation is essential.",
+        "ruleId": "orientation-restricted",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "body",
+        "html": "",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "12b5cf6c9dd0667e",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "a[data-test-id=\"login-link\"]",
+        "html": "<a href=\"/login\" target=\"_self\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component u identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "25a06e1538206ea8",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(1)",
+        "html": "<a href=\"https://www.shutters.../\" target=\"_blank\" rel=\"noopener noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component l identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "25a06e1538206ea8",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(2)",
+        "html": "<a href=\"https://www.shutters.../\" target=\"_blank\" rel=\"noopener noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component l identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "25a06e1538206ea8",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "a[target=\"_blank\"][rel=\"noopener noreferrer\"]:nth-child(3)",
+        "html": "<a href=\"https://www.shutters.../\" target=\"_blank\" rel=\"noopener noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component l identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "335ac32b7b7cb2a0",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".CreateUserValuePropsTrialFlex10_panelLegalNote__0wvcw > a:nth-child(2)",
+        "html": "<a href=\"https://support.shutterstock.com/s/article/What-is-a-Shutterstock-FLEX-subscription-with-credits?…\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component g identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ab486aadccc43009",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".CreateUserValuePropsTrialFlex10_panelLegalNote__0wvcw > a:nth-child(3)",
+        "html": "<a href=\"https://www.shutterstock.com/help\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component g identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fe9f9235320ed713",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": ".CreateUserValuePropsTrialFlex10_panelLegalNote__0wvcw > a:nth-child(1)",
+        "html": "<a href=\"https://www.shutterstock.com/account/plans\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component g identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e66728815161e387",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 links and 10 pieces of text, such as \"Get images, videos, and music free for 1 month\", \"*Offer not available in India\" and \"Full access: Enjoy our entire library of more than 316 million photos, illust...\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "#root > div > main",
+        "html": "<main class=\"FormPageContent_root__UwUHx\" role=\"main\" style=\"align-items: center;\"><div class=\"FormPageContent_inner__Z+cAO FormPageContent_fullWidth__3MuLT\"><div><div class=\"FormPagePanel_root__HbtU4\"><div class=\"FormPagePanelSection_root__12Xuy CreateUserPage_hiddenXxs__vfgK- \"><div style=\"max-hei…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component E identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6eedc73458ac6d7b",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "frame-title",
+        "impact": "serious",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "iframe",
+        "html": "<iframe src=\"https://accounts.shutterstock.com/sandboxes/marketing?…\" style=\"display: block; height: 0;\" height=\"0\" width=\"0\"></iframe>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <iframe> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "55b55abc907bf5fe",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2) > div > div > input",
+        "html": "<input aria-invalid=\"false\" type=\"password\" class=\"MuiInputBase-input MuiInput-input MuiInputBase-inputSizeSmall MuiInputBase-inputAdornedEnd css-186x7cf\" data-aeq-probe=\"8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component H identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "91cec9ad789fb1fb",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "#mui-1",
+        "html": "<input aria-invalid=\"false\" autocomplete=\"off\" name=\"not_a_username\" type=\"email\" class=\"MuiInputBase-input MuiInput-input MuiInputBase-inputSizeSmall css-186x7cf\" id=\"mui-1\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component k identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "41c60d40dfd569ba",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://accounts.shutterstock.com/users/new?…",
+        "journey": "page:/signup",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

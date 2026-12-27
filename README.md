@@ -379,7 +379,56 @@ instead of 21 (2 Section 508 provision numbers matched by a loose pattern; expla
 key unchanged); it normalised 29 expected values from "Pass"/"Fail" to PASS/FAIL (logged). The GSA pages
 are not copied here ([NOTICE](runs/blind-2-gsa/handler/NOTICE.md)).
 
+## Blind test 3: reflow content loss, on the SALAD dataset's labels, run once
+
+Aequivia's reflow content-loss check (WCAG 1.4.10, F102; `reflow-content-lost`) against labels nobody on
+the team wrote: the dataset of Chiou, Winn, Alotaibi and Halfond, "Automatically Detecting Reflow
+Accessibility Issues in Responsive Web Pages" (ICSE 2024; Zenodo 10140605, CC BY 4.0). 61 saved pages
+(62 minus `ask`, which the team used to build the replay), replayed offline from their recorded traffic.
+Only Aequivia is run; no other tool here has a reflow check. Registered in
+[blind/PREREGISTRATION-3.md](blind/PREREGISTRATION-3.md) and, after a void first attempt,
+[blind/PREREGISTRATION-3b.md](blind/PREREGISTRATION-3b.md); run once by a handler on 27 Dec 2026
+([log](runs/blind-3b-salad/HANDLER-LOG.md), [result](runs/blind-3b-salad/result.json), raw reports in
+runs/blind-3b-salad/raw/). Aequivia: command line built from aequivia-live commit 30fcade (not a release).
+
+**Read this first.** The labels are Responsive Accessibility Failures: controls that keyboard users cannot
+reach once the page is zoomed or narrow. Aequivia's check finds content lost at 320px after opening menus
+by clicking. Different things: recall on these labels is a lower bound for what the check finds of
+keyboard-unreachable controls, and "findings holding a label" is not a precision.
+
+**Pre-registered result** (all 61 pages):
+
+| | |
+|---|---|
+| Scans completed | 61 / 61 |
+| Labels (RAFs) detected | **322 / 559 (58%)**; 197 labels named no element on the replayed page |
+| Findings holding at least one label | 48 / 88 |
+| Pages with labels and findings / labels and none / findings and no labels / neither | 30 / 12 / 7 / 12 |
+| All `reflow-*` rules (secondary) | the same, plus one finding on a page without labels |
+
+**What the 58% hides, found after the run** (not pre-registered; [analysis](src/blind/posthoc-salad-regions.ts)):
+
+- **15 pages never loaded.** Their main page is not in the recording, so the browser got an empty 404 and
+  Aequivia scanned that. The URLs came from the appendix PDF's text, which damaged several (a mathematical
+  italic "i" in "sign-in", a truncated path, a lost query string); for the rest, the address in the
+  appendix is not the one recorded (not examined further). They hold 190 of the 197 unresolved labels. This is a fault of the harness, not of
+  the tool. On the **46 pages that loaded**: 314 of 361 labels detected (87%), 7 unresolved; findings
+  holding a label 46 / 86; 28 of 29 pages with labels flagged, 7 of 17 without labels flagged.
+- **The matching rule is generous.** A label counts as detected when it sits anywhere inside a flagged
+  region, and the regions are coarse: the median region holding a detected label has about 200 elements.
+  Of the 314, about 86 sit in a region of at most 10% of the page and 179 in one of at most 25%; all in
+  one of at most half. A stricter, element-level match would find far fewer.
+
+**For comparison**, the paper's own tool on its own labels (appendix sums, minus `ask`): 520 true positives,
+96 false positives, 33 false negatives: 84.4% precision, 94.0% recall, with a matching of its own.
+
+**What we take from it.** On pages that load, the check flags the region of almost every page where
+keyboard-unreachable controls are, without being built for keyboard reachability; but it names a
+region, not the control, so it says where to look rather than what is wrong. To be fixed after this
+publication and measured on a different set: take each page's address from its recording, not the PDF;
+and have the check report the lost items themselves so a match can be made per element.
+
 ## Status
 
-Layer 1 (W3C ACT) is published. Blind test 1a (W3C BAD) and blind test 2 (GSA ICT Testing Baseline) are published; 1b (InterA11y) awaits its authors' permission. Layer 2 (seeded pages) v0.3, with 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7, is published. Layer 3 (expert labels) waits
+Layer 1 (W3C ACT) is published. Blind test 1a (W3C BAD), blind test 2 (GSA ICT Testing Baseline) and blind test 3 (reflow, SALAD dataset) are published; 1b (InterA11y) awaits its authors' permission. Layer 2 (seeded pages) v0.3, with 16 sets of pages for 3.2.3, 3.2.4, 3.2.6 and 3.3.7, is published. Layer 3 (expert labels) waits
 for an independent academic co-owner.

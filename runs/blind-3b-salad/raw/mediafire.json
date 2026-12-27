@@ -1,0 +1,1262 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:48:23.580Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "790121a31ba73cf4",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "#cookie-accept-footer",
+        "html": "<div id=\"cookie-accept-footer\" class=\"CookieAcceptance\" style=\"display: block;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "216035836c686478",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": ".minFooterShow > a[href$=\"about/\"]",
+        "html": "<a href=\"/about/\" title=\"Learn more about the MediaFire team\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "deb065c96f36a728",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"jobs.php\"]",
+        "html": "<a href=\"/about/jobs.php\" target=\"_blank\" title=\"Learn more about career opportunites at MediaFire\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "938ed589e58008d0",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"press/\"]",
+        "html": "<a href=\"/press/\" title=\"Information about MediaFire products and links to brand assets\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "200e250f3f3a8194",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": ".minFooterShow:nth-child(1) > a[href$=\"mobile/\"]",
+        "html": "<a href=\"/software/mobile/\" title=\"Learn more about MediaFire's Android and iOS apps\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d0ffe2a49dceea55",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"vividengine.com\"]",
+        "html": "<a href=\"https://vividengine.com/\" target=\"_blank\" title=\"Powerful On-Demand Video Processing CDN - Video transformations, optimization, and delivery using simple and robust URL parameters.\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e7328a7f0f05403c",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[href=\"/upgrade/index.php?plan=Pro\"]",
+        "html": "<a href=\"/upgrade/index.php?…\" title=\"View MediaFire Pro plans\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d6a909a624fcf42f",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[title=\"View MediaFire Business plans\"]",
+        "html": "<a href=\"/upgrade/index.php?…\" title=\"View MediaFire Business plans\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3e8d7818e4d5b483",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 5 links and 6 pieces of text, such as \"About Us\", \"Careers\" and \"Press\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "#fauxFoot",
+        "html": "<footer id=\"fauxFoot\" class=\"footer\" role=\"contentinfo\"> <div class=\"footerColWrap cf\"> <span class=\"texasNote\">…</span> <div class=\"footerCol\"><h3><a href=\"/about/\" title=\"Learn more about the MediaFire company\" data-aeq-probe=\"7\">…</a></h3> <ul> <li class=\"minFooterShow\"><a href=\"/about/\" title=\"L…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <footer> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "74605652ae2330a2",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#home_mainCTA > h1",
+        "html": "<h1>…</h1>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#hf_share > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#hf_share > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#hf_collab > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#hf_collab > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#hf_store > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#hf_store > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#hf_access > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#hf_access > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#home_testimonials > .sectionMaxWidth > h2",
+        "html": "<h2>…</h2>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#home_secondaryCTA > .sectionMaxWidth > h2",
+        "html": "<h2>…<span>…</span></h2>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "h2 > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_10gb > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_10gb > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_downloads > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_downloads > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_share > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_share > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_multi_upload > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_multi_upload > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_organize > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_organize > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_1_time_links > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#tf_1_time_links > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#home_appfeature > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#home_appfeature > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#home_appfeature > a[href$=\"mobile/\"]",
+        "html": "<a href=\"/software/mobile/\" title=\"View the MediaFire mobile apps for Android and iOS\">…</a>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_1tb > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_1tb > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_no_ads > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_no_ads > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_web_uploads > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_web_uploads > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_direct_download > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_direct_download > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_bulk_download > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_bulk_download > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_1_time > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pf_1_time > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".texasNote",
+        "html": "<span class=\"texasNote\">…</span>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#cookie-accept-footer > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".fc-dns-link > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/",
+          "url": "https://www.mediafire.com/",
+          "scanned": true,
+          "at": "2026-12-27T11:48:23.550Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 92.39700099999999
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/",
+          "ms": 213.29375999999996
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/",
+          "ms": 2047.166108
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/",
+          "ms": 9.208517000000029
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/",
+          "ms": 1005.6222429999998
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/",
+          "ms": 2569.2220519999996
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/",
+          "ms": 4.735005999999885
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/",
+          "ms": 3.854753999999957
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/",
+          "ms": 3.4432340000003023
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/",
+          "ms": 363.69475000000057
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/",
+          "ms": 3591.906653000001
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/",
+          "ms": 111.7558599999993
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/",
+          "ms": 1.218007999999827
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/",
+          "ms": 4.988806999999724
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/",
+          "ms": 21.575002999999924
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/",
+          "ms": 2.155547000000297
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/",
+          "ms": 3.821176999999807
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/",
+          "ms": 1.2426180000002205
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/",
+          "ms": 2.9158840000000055
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/",
+          "ms": 1.4492430000009335
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/",
+          "ms": 4.783750000000509
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/",
+          "ms": 1.656180999998469
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/",
+          "ms": 3.430771999999706
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/",
+          "ms": 0.9188090000006923
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/",
+          "ms": 1.3402170000008482
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/",
+          "ms": 1.1353520000011486
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/",
+          "ms": 111.75252700000055
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/",
+          "ms": 315.9721360000003
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/",
+          "ms": 5.287444999999934
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/",
+          "ms": 36.99342799999977
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/",
+          "ms": 7.60451699999976
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/",
+          "ms": 1.8765760000005685
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.949294000000009
+        }
+      ],
+      "totalMs": 10549.367229000003,
+      "measuredSteps": 1
+    },
+    "consentOverlay": {
+      "detected": true,
+      "selector": "#cookie-accept-footer",
+      "viewportCoverage": 0.09971788194444445,
+      "blocksPage": false,
+      "matchedWords": [
+        "cookie"
+      ]
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "3e8d7818e4d5b483",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 5 links and 6 pieces of text, such as \"About Us\", \"Careers\" and \"Press\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "#fauxFoot",
+        "html": "<footer id=\"fauxFoot\" class=\"footer\" role=\"contentinfo\"> <div class=\"footerColWrap cf\"> <span class=\"texasNote\">…</span> <div class=\"footerCol\"><h3><a href=\"/about/\" title=\"Learn more about the MediaFire company\" data-aeq-probe=\"7\">…</a></h3> <ul> <li class=\"minFooterShow\"><a href=\"/about/\" title=\"L…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <footer> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "200e250f3f3a8194",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": ".minFooterShow:nth-child(1) > a[href$=\"mobile/\"]",
+        "html": "<a href=\"/software/mobile/\" title=\"Learn more about MediaFire's Android and iOS apps\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "216035836c686478",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": ".minFooterShow > a[href$=\"about/\"]",
+        "html": "<a href=\"/about/\" title=\"Learn more about the MediaFire team\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "938ed589e58008d0",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"press/\"]",
+        "html": "<a href=\"/press/\" title=\"Information about MediaFire products and links to brand assets\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d0ffe2a49dceea55",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"vividengine.com\"]",
+        "html": "<a href=\"https://vividengine.com/\" target=\"_blank\" title=\"Powerful On-Demand Video Processing CDN - Video transformations, optimization, and delivery using simple and robust URL parameters.\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d6a909a624fcf42f",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[title=\"View MediaFire Business plans\"]",
+        "html": "<a href=\"/upgrade/index.php?…\" title=\"View MediaFire Business plans\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "deb065c96f36a728",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"jobs.php\"]",
+        "html": "<a href=\"/about/jobs.php\" target=\"_blank\" title=\"Learn more about career opportunites at MediaFire\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e7328a7f0f05403c",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "a[href=\"/upgrade/index.php?plan=Pro\"]",
+        "html": "<a href=\"/upgrade/index.php?…\" title=\"View MediaFire Pro plans\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "790121a31ba73cf4",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "#cookie-accept-footer",
+        "html": "<div id=\"cookie-accept-footer\" class=\"CookieAcceptance\" style=\"display: block;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "74605652ae2330a2",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.mediafire.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

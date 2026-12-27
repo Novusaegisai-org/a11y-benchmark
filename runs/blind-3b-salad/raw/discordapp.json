@@ -1,0 +1,3507 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:42:49.949Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "225b2d5a0ccb9206",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".fieldWrapClosed-2LtmRz",
+        "html": "<span class=\"fieldWrapClosed-2LtmRz fieldWrap-FPKPdL fieldWrapClosedBrand-1jWc-T\">…</span>",
+        "detail": "axe measured text #ffffff on #7289da, 3.33:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component RegistrationForm identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "1d2c728301bfc214",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".buttonPrimary-3RahU_",
+        "html": "<a class=\"buttonPrimary-3RahU_ button-2A8AGi\" href=\"//discordapp.com/register\">…</a>",
+        "detail": "axe measured text #ffffff on #7289da, 3.33:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "739a08af871a76ef",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".navigationSection-1CjCJZ:nth-child(2) > .navigationHeader-2Vp4n_",
+        "html": "<h3 class=\"navigationHeader-2Vp4n_\">…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component VisibilitySensor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "a28fa52252629746",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".smallBox-2uBS8W",
+        "html": "<img src=\"/assets/81d74b2ebb053fbccee41865a47d48c3.svg\" class=\"smallBox-2uBS8W\" style=\"transform:[object Object],[object Object]\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component AnimatedComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "58563ddfc72c465e",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html lang=\"en-US\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "45ce4ea7a8df3bbf",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".headerLogo-TcWpbY > a[href=\"/\"]",
+        "html": "<a href=\"/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "9601a7018bf90b85",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".headerNavRight-yKnar8",
+        "html": "<ul class=\"headerNavRight-yKnar8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component DesktopHeader identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "194de4149c19e9f0",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=no\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c02527b266228487",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "h1",
+        "html": "<h1 class=\"themeHeader-1Dn4KU\">…</h1>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Hero identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d0bc8a923fa9c06e",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"download\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/download\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "02b841c8ea3eb706",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"branding\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/branding\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "933c4e0a593295a5",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"nitro\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/nitro\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "a0bc1ff5ff8f863b",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"sell-your-game\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/sell-your-game\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "afdc987f8d441685",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"rich-presence\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/rich-presence\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b5663df850ba807d",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"verification\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/verification\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6aebd0838a583994",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"applications\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/applications\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "640ae7705c5304c8",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"docs\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/docs\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b58db1657c7777e7",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".navigationSection-1CjCJZ:nth-child(4) > .route-MFNjyu:nth-child(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//support.discordapp.com/hc/en-us\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "19280b94b086aae4",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"guidelines\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/guidelines\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "57e18701a94d1ac5",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"feedback.discordapp.com\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//feedback.discordapp.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "84ef0814afcfb663",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"terms\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/terms\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "cbf43fcac9a31be7",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"privacy\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/privacy\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c3c1e27a6bce950d",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"status.discordapp.com\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//status.discordapp.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "75f5795cf0183268",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"company\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/company\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "85d71beab8116edf",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"blog.discordapp.com/\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//blog.discordapp.com/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7cc364eebc008df5",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"jobs\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/jobs\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "297492dfed54f68c",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"partners\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/partners\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "9e0eccdba09e9c3f",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"hypesquad\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/hypesquad\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7e017fc442d45cec",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"merch.discordapp.com/\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//merch.discordapp.com/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "0c3842fb3066bb84",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href=\"mailto:press@discordapp.com\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"mailto://press@discordapp.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "9e4b560c5d4ca5cf",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"open-source\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/open-source\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "26b44fdae591ba8f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > div > header:nth-of-type(1) > nav > div > a",
+        "html": "<a href=\"/\" data-aeq-probe=\"0\"><div style=\"flex-shrink:1;flex-grow:1;flex-basis:auto\" class=\"flex-21ywRf flexHorizontal-2e8SIr flexJustifyStart-3Hopvt flexAlignStretch-2lwI1M flexNowrap-2g1HIq\"><svg class=\"clyde-2-VPBZ logo-1U_ovC flexChild-FMspoG\" style=\"flex-grow:0;flex-shrink:0\"><ellipse></ellips…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "2f99b29546e7f40a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+        "html": "<a href=\"/download\" data-aeq-probe=\"1\"><span class=\"mainNavLink-Z3uwQ7 navLink-DPGG6D\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "1afc22bf813e408e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(1) > li:nth-of-type(2) > a",
+        "html": "<a href=\"/nitro\" data-aeq-probe=\"2\"><span class=\"mainNavLink-Z3uwQ7 navLink-DPGG6D\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "4d1dfe9957806f52",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(1) > li:nth-of-type(3) > a",
+        "html": "<a href=\"/jobs\" data-aeq-probe=\"3\"><span class=\"mainNavLink-Z3uwQ7 navLink-DPGG6D\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "3712fded58af6fbe",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(2) > li:nth-of-type(1) > a",
+        "html": "<a class=\"rightNavLink-5uvsNo navLink-DPGG6D\" href=\"https://twitter.com/discordapp\" rel=\"me\" target=\"_blank\" data-aeq-probe=\"4\"><img src=\"/assets/efc9b24f5779403afd12f5fc8594497f.svg\" alt=\"Discord's Twitter\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d1d856634965e48e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(2) > li:nth-of-type(2) > a",
+        "html": "<a class=\"rightNavLink-5uvsNo navLink-DPGG6D\" href=\"//www.facebook.com/discordapp\" rel=\"me\" target=\"_blank\" data-aeq-probe=\"5\"><img src=\"/assets/9b3163fa3bb9d1eb2be647fed797a211.svg\" alt=\"Discord's Facebook\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "9d0037bd65cb3aab",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(2) > li:nth-of-type(3) > a",
+        "html": "<a class=\"rightNavLink-5uvsNo navLink-DPGG6D\" href=\"//www.instagram.com/discordapp/\" rel=\"me\" target=\"_blank\" data-aeq-probe=\"6\"><img src=\"/assets/a9c828bc42fdacefb74f400a0b875e2e.svg\" alt=\"Discord's Instagram\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "2b978f4e10891ef4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(2) > li:nth-of-type(4) > a",
+        "html": "<a class=\"appButton-3GZ9-9\" href=\"//discordapp.com/login\" data-aeq-probe=\"7\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "e20f507a51932e0d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(2) > form > button",
+        "html": "<button class=\"fieldButtonClosed-2vtDnY fieldButton-1JS8q_ fieldButtonBrand-XGxhle\" data-aeq-probe=\"8\"><span class=\"spinner-2enMB9 loaderHidden-3Jk4VV loader-2lImrl\"><span class=\"inner-1gJC7_\"><span class=\"wanderingCubesItem-WPXqao loaderItem-1Rzjkg\"></span><span class=\"wanderingCubesItem-WPXqao loa…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component RegistrationForm identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "1121b498f0efe7e9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+        "html": "<a class=\"logo-28n2Vu\" href=\"/\" data-aeq-probe=\"9\"><img alt=\"Home\" src=\"/assets/8c9701b98ad4372b58f13fd9f65f966e.svg\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "1c81c42794e2bb73",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/download\" data-aeq-probe=\"10\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "99919369d4093992",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/branding\" data-aeq-probe=\"11\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "99431aba8e6bea99",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/nitro\" data-aeq-probe=\"12\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "fca09fb177d8821f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/sell-your-game\" data-aeq-probe=\"13\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d2ce9831bd7975d5",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/rich-presence\" data-aeq-probe=\"14\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c5bcadb64d7115ba",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/verification\" data-aeq-probe=\"15\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "416be21bb8006443",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(4)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/applications\" data-aeq-probe=\"16\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "999ce62236c7d41c",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(5)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/docs\" data-aeq-probe=\"17\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ce79b4538ec8bffe",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//support.discordapp.com/hc/en-us\" data-aeq-probe=\"18\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ca4499cdf1d16632",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/guidelines\" data-aeq-probe=\"19\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7454d458949bc0e4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//feedback.discordapp.com\" data-aeq-probe=\"20\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "3bb46fe0e0580e53",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(4)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/terms\" data-aeq-probe=\"21\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "8a965814810f8441",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(5)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/privacy\" data-aeq-probe=\"22\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "da8806d16aeb9e6a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(6)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//status.discordapp.com\" data-aeq-probe=\"23\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "a053618611ddd8ca",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(5) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/company\" data-aeq-probe=\"24\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "2ca33216d9b70e48",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(5) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//blog.discordapp.com/\" data-aeq-probe=\"25\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b913849c0d2591e7",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(5) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/jobs\" data-aeq-probe=\"26\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b3abef955e70f6f3",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/partners\" data-aeq-probe=\"27\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "dc4ad679984fb7f9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/hypesquad\" data-aeq-probe=\"28\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7467f220f418c69a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//merch.discordapp.com/\" data-aeq-probe=\"29\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "3b357558195f52de",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(4)",
+        "html": "<a class=\"route-MFNjyu\" href=\"mailto://press@discordapp.com\" data-aeq-probe=\"30\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d2194c2e1905ce50",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(5)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/open-source\" data-aeq-probe=\"31\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "90ff656838a61a0f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > div > footer > div > div:nth-of-type(3) > a",
+        "html": "<a class=\"buttonPrimary-3RahU_ button-2A8AGi\" href=\"//discordapp.com/register\" data-aeq-probe=\"32\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "0dfb196508e76e11",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 4 links, 3 images and 1 piece of text, such as \"Login\", \"https://twitter.com/discordapp\" and \"https://www.facebook.com/discordapp\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "#app-mount > div > div > div > header:nth-of-type(1) > nav",
+        "html": "<nav class=\"headerInner-3WwzEA\"><div class=\"headerLogo-TcWpbY\"><a href=\"/\" data-aeq-probe=\"0\"><div style=\"flex-shrink:1;flex-grow:1;flex-basis:auto\" class=\"flex-21ywRf flexHorizontal-2e8SIr flexJustifyStart-3Hopvt flexAlignStretch-2lwI1M flexNowrap-2g1HIq\"><svg class=\"clyde-2-VPBZ logo-1U_ovC flexCh…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component DesktopHeader identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "f2e21f84cc4e01c8",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 5 images, such as \"Bomb\", \"Coin\" and \"Game Cartridge\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "#app-mount > div > div > section",
+        "html": "<section class=\"landingHero-2uevov grid-2XqRZk undefined\"><div class=\"gridContent-3t3OFU\"><h1 class=\"themeHeader-1Dn4KU\">…</h1><p class=\"blurb-mO0Ipq\">…</p><div class=\"\"bu\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Hero identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "962cdd847a8ad328",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "0d1f16ef9bea7aa1",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 45px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > div > div:nth-of-type(2) > form > button > span:nth-of-type(2)",
+        "html": "<span class=\"fieldWrapClosed-2LtmRz fieldWrap-FPKPdL fieldWrapClosedBrand-1jWc-T\" style=\"font-size: 30px !important;\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component RegistrationForm identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".navigationSection-1CjCJZ:nth-child(2) > .navigationHeader-2Vp4n_",
+        "html": "<h3 class=\"navigationHeader-2Vp4n_\">…</h3>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"download\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"branding\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"nitro\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".navigationSection-1CjCJZ:nth-child(3) > .navigationHeader-2Vp4n_",
+        "html": "<h3 class=\"navigationHeader-2Vp4n_\">…</h3>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"sell-your-game\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"rich-presence\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"verification\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"applications\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/applications\">…</a>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"docs\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/docs\">…</a>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".navigationSection-1CjCJZ:nth-child(4) > .navigationHeader-2Vp4n_",
+        "html": "<h3 class=\"navigationHeader-2Vp4n_\">…</h3>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".navigationSection-1CjCJZ:nth-child(4) > .route-MFNjyu:nth-child(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//support.discordapp.com/hc/en-us\">…</a>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"guidelines\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"feedback.discordapp.com\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//feedback.discordapp.com\">…</a>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"terms\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"privacy\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"status.discordapp.com\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//status.discordapp.com\">…</a>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".navigationSection-1CjCJZ:nth-child(5) > .navigationHeader-2Vp4n_",
+        "html": "<h3 class=\"navigationHeader-2Vp4n_\">…</h3>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"company\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"blog.discordapp.com/\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//blog.discordapp.com/\">…</a>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"jobs\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".navigationSection-1CjCJZ:nth-child(6) > .navigationHeader-2Vp4n_",
+        "html": "<h3 class=\"navigationHeader-2Vp4n_\">…</h3>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"partners\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"hypesquad\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"merch.discordapp.com/\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//merch.discordapp.com/\">…</a>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href=\"mailto:press@discordapp.com\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"mailto://press@discordapp.com\">…</a>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".route-MFNjyu[href$=\"open-source\"] > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "h2",
+        "html": "<h2 class=\"readyToJoin-3kZFcp\">…</h2>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".joinOtherPlayers-370EmJ",
+        "html": "<h3 class=\"joinOtherPlayers-370EmJ\">…</h3>",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html lang=\"en-US\">",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/",
+          "url": "https://discordapp.com/",
+          "scanned": true,
+          "at": "2026-12-27T11:42:49.912Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 126.09043699999995
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/",
+          "ms": 1833.7254010000001
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/",
+          "ms": 2082.3759349999996
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/",
+          "ms": 5.8374189999995
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/",
+          "ms": 1355.565138
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/",
+          "ms": 2497.8320029999995
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/",
+          "ms": 4.691577000001416
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/",
+          "ms": 3.2261390000003303
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/",
+          "ms": 3.6655080000000453
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/",
+          "ms": 356.3946529999994
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/",
+          "ms": 3101.875806
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/",
+          "ms": 132.48196199999984
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/",
+          "ms": 2.6241789999985485
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/",
+          "ms": 8.962095999999292
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/",
+          "ms": 9.218217999999979
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/",
+          "ms": 6.750014999999621
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/",
+          "ms": 9.538484000000608
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/",
+          "ms": 6.3639860000002955
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/",
+          "ms": 8.570713000000978
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/",
+          "ms": 2.864607999999862
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/",
+          "ms": 12.179680999999619
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/",
+          "ms": 3.6621029999987513
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/",
+          "ms": 15.32676999999967
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/",
+          "ms": 2.1893159999999625
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/",
+          "ms": 10.180889999999636
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/",
+          "ms": 4.085801000001084
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/",
+          "ms": 135.5985209999999
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/",
+          "ms": 313.97525999999925
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/",
+          "ms": 5.941408999999112
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/",
+          "ms": 102.77471700000024
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/",
+          "ms": 10.168722999998863
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/",
+          "ms": 4.197996000000785
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 2.012765000001309
+        }
+      ],
+      "totalMs": 12180.948228999998,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "a28fa52252629746",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".smallBox-2uBS8W",
+        "html": "<img src=\"/assets/81d74b2ebb053fbccee41865a47d48c3.svg\" class=\"smallBox-2uBS8W\" style=\"transform:[object Object],[object Object]\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component AnimatedComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9601a7018bf90b85",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".headerNavRight-yKnar8",
+        "html": "<ul class=\"headerNavRight-yKnar8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component DesktopHeader identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0dfb196508e76e11",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 4 links, 3 images and 1 piece of text, such as \"Login\", \"https://twitter.com/discordapp\" and \"https://www.facebook.com/discordapp\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "#app-mount > div > div > div > header:nth-of-type(1) > nav",
+        "html": "<nav class=\"headerInner-3WwzEA\"><div class=\"headerLogo-TcWpbY\"><a href=\"/\" data-aeq-probe=\"0\"><div style=\"flex-shrink:1;flex-grow:1;flex-basis:auto\" class=\"flex-21ywRf flexHorizontal-2e8SIr flexJustifyStart-3Hopvt flexAlignStretch-2lwI1M flexNowrap-2g1HIq\"><svg class=\"clyde-2-VPBZ logo-1U_ovC flexCh…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component DesktopHeader identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f2e21f84cc4e01c8",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 5 images, such as \"Bomb\", \"Coin\" and \"Game Cartridge\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "#app-mount > div > div > section",
+        "html": "<section class=\"landingHero-2uevov grid-2XqRZk undefined\"><div class=\"gridContent-3t3OFU\"><h1 class=\"themeHeader-1Dn4KU\">…</h1><p class=\"blurb-mO0Ipq\">…</p><div class=\"\"bu\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Hero identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1d2c728301bfc214",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".buttonPrimary-3RahU_",
+        "html": "<a class=\"buttonPrimary-3RahU_ button-2A8AGi\" href=\"//discordapp.com/register\">…</a>",
+        "detail": "axe measured text #ffffff on #7289da, 3.33:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "225b2d5a0ccb9206",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".fieldWrapClosed-2LtmRz",
+        "html": "<span class=\"fieldWrapClosed-2LtmRz fieldWrap-FPKPdL fieldWrapClosedBrand-1jWc-T\">…</span>",
+        "detail": "axe measured text #ffffff on #7289da, 3.33:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component RegistrationForm identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0d1f16ef9bea7aa1",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 45px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > div > div:nth-of-type(2) > form > button > span:nth-of-type(2)",
+        "html": "<span class=\"fieldWrapClosed-2LtmRz fieldWrap-FPKPdL fieldWrapClosedBrand-1jWc-T\" style=\"font-size: 30px !important;\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component RegistrationForm identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "45ce4ea7a8df3bbf",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".headerLogo-TcWpbY > a[href=\"/\"]",
+        "html": "<a href=\"/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1121b498f0efe7e9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+        "html": "<a class=\"logo-28n2Vu\" href=\"/\" data-aeq-probe=\"9\"><img alt=\"Home\" src=\"/assets/8c9701b98ad4372b58f13fd9f65f966e.svg\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1afc22bf813e408e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(1) > li:nth-of-type(2) > a",
+        "html": "<a href=\"/nitro\" data-aeq-probe=\"2\"><span class=\"mainNavLink-Z3uwQ7 navLink-DPGG6D\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1c81c42794e2bb73",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/download\" data-aeq-probe=\"10\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "26b44fdae591ba8f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > div > header:nth-of-type(1) > nav > div > a",
+        "html": "<a href=\"/\" data-aeq-probe=\"0\"><div style=\"flex-shrink:1;flex-grow:1;flex-basis:auto\" class=\"flex-21ywRf flexHorizontal-2e8SIr flexJustifyStart-3Hopvt flexAlignStretch-2lwI1M flexNowrap-2g1HIq\"><svg class=\"clyde-2-VPBZ logo-1U_ovC flexChild-FMspoG\" style=\"flex-grow:0;flex-shrink:0\"><ellipse></ellips…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2b978f4e10891ef4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(2) > li:nth-of-type(4) > a",
+        "html": "<a class=\"appButton-3GZ9-9\" href=\"//discordapp.com/login\" data-aeq-probe=\"7\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2ca33216d9b70e48",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(5) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//blog.discordapp.com/\" data-aeq-probe=\"25\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2f99b29546e7f40a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+        "html": "<a href=\"/download\" data-aeq-probe=\"1\"><span class=\"mainNavLink-Z3uwQ7 navLink-DPGG6D\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3712fded58af6fbe",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(2) > li:nth-of-type(1) > a",
+        "html": "<a class=\"rightNavLink-5uvsNo navLink-DPGG6D\" href=\"https://twitter.com/discordapp\" rel=\"me\" target=\"_blank\" data-aeq-probe=\"4\"><img src=\"/assets/efc9b24f5779403afd12f5fc8594497f.svg\" alt=\"Discord's Twitter\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3b357558195f52de",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(4)",
+        "html": "<a class=\"route-MFNjyu\" href=\"mailto://press@discordapp.com\" data-aeq-probe=\"30\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3bb46fe0e0580e53",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(4)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/terms\" data-aeq-probe=\"21\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "416be21bb8006443",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(4)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/applications\" data-aeq-probe=\"16\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4d1dfe9957806f52",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(1) > li:nth-of-type(3) > a",
+        "html": "<a href=\"/jobs\" data-aeq-probe=\"3\"><span class=\"mainNavLink-Z3uwQ7 navLink-DPGG6D\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7454d458949bc0e4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//feedback.discordapp.com\" data-aeq-probe=\"20\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7467f220f418c69a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//merch.discordapp.com/\" data-aeq-probe=\"29\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8a965814810f8441",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(5)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/privacy\" data-aeq-probe=\"22\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "90ff656838a61a0f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > div > footer > div > div:nth-of-type(3) > a",
+        "html": "<a class=\"buttonPrimary-3RahU_ button-2A8AGi\" href=\"//discordapp.com/register\" data-aeq-probe=\"32\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "99431aba8e6bea99",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/nitro\" data-aeq-probe=\"12\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "99919369d4093992",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/branding\" data-aeq-probe=\"11\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "999ce62236c7d41c",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(5)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/docs\" data-aeq-probe=\"17\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9d0037bd65cb3aab",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(2) > li:nth-of-type(3) > a",
+        "html": "<a class=\"rightNavLink-5uvsNo navLink-DPGG6D\" href=\"//www.instagram.com/discordapp/\" rel=\"me\" target=\"_blank\" data-aeq-probe=\"6\"><img src=\"/assets/a9c828bc42fdacefb74f400a0b875e2e.svg\" alt=\"Discord's Instagram\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a053618611ddd8ca",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(5) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/company\" data-aeq-probe=\"24\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b3abef955e70f6f3",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/partners\" data-aeq-probe=\"27\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b913849c0d2591e7",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(5) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/jobs\" data-aeq-probe=\"26\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c5bcadb64d7115ba",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(3)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/verification\" data-aeq-probe=\"15\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ca4499cdf1d16632",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/guidelines\" data-aeq-probe=\"19\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ce79b4538ec8bffe",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//support.discordapp.com/hc/en-us\" data-aeq-probe=\"18\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d1d856634965e48e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > header:nth-of-type(1) > nav > ul:nth-of-type(2) > li:nth-of-type(2) > a",
+        "html": "<a class=\"rightNavLink-5uvsNo navLink-DPGG6D\" href=\"//www.facebook.com/discordapp\" rel=\"me\" target=\"_blank\" data-aeq-probe=\"5\"><img src=\"/assets/9b3163fa3bb9d1eb2be647fed797a211.svg\" alt=\"Discord's Facebook\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d2194c2e1905ce50",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(5)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/open-source\" data-aeq-probe=\"31\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d2ce9831bd7975d5",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/rich-presence\" data-aeq-probe=\"14\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "da8806d16aeb9e6a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > a:nth-of-type(6)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//status.discordapp.com\" data-aeq-probe=\"23\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "dc4ad679984fb7f9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(6) > a:nth-of-type(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/hypesquad\" data-aeq-probe=\"28\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e20f507a51932e0d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(1) > div > div > div:nth-of-type(2) > form > button",
+        "html": "<button class=\"fieldButtonClosed-2vtDnY fieldButton-1JS8q_ fieldButtonBrand-XGxhle\" data-aeq-probe=\"8\"><span class=\"spinner-2enMB9 loaderHidden-3Jk4VV loader-2lImrl\"><span class=\"inner-1gJC7_\"><span class=\"wanderingCubesItem-WPXqao loaderItem-1Rzjkg\"></span><span class=\"wanderingCubesItem-WPXqao loa…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component RegistrationForm identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fca09fb177d8821f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "div > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+        "html": "<a class=\"route-MFNjyu\" href=\"/sell-your-game\" data-aeq-probe=\"13\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "02b841c8ea3eb706",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"branding\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/branding\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0c3842fb3066bb84",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href=\"mailto:press@discordapp.com\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"mailto://press@discordapp.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "19280b94b086aae4",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"guidelines\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/guidelines\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "297492dfed54f68c",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"partners\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/partners\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "57e18701a94d1ac5",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"feedback.discordapp.com\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//feedback.discordapp.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "640ae7705c5304c8",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"docs\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/docs\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6aebd0838a583994",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"applications\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/developers/applications\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "75f5795cf0183268",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"company\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/company\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7cc364eebc008df5",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"jobs\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/jobs\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7e017fc442d45cec",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"merch.discordapp.com/\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//merch.discordapp.com/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "84ef0814afcfb663",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"terms\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/terms\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "85d71beab8116edf",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"blog.discordapp.com/\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//blog.discordapp.com/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "933c4e0a593295a5",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"nitro\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/nitro\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9e0eccdba09e9c3f",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"hypesquad\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/hypesquad\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9e4b560c5d4ca5cf",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"open-source\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/open-source\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a0bc1ff5ff8f863b",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"sell-your-game\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/sell-your-game\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "afdc987f8d441685",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"rich-presence\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/rich-presence\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b5663df850ba807d",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"verification\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/verification\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b58db1657c7777e7",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".navigationSection-1CjCJZ:nth-child(4) > .route-MFNjyu:nth-child(2)",
+        "html": "<a class=\"route-MFNjyu\" href=\"//support.discordapp.com/hc/en-us\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c3c1e27a6bce950d",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"status.discordapp.com\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"//status.discordapp.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TrackClick identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cbf43fcac9a31be7",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "a[href$=\"privacy\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/privacy\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d0bc8a923fa9c06e",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".route-MFNjyu[href$=\"download\"]",
+        "html": "<a class=\"route-MFNjyu\" href=\"/download\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "194de4149c19e9f0",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=no\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "58563ddfc72c465e",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html lang=\"en-US\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c02527b266228487",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "h1",
+        "html": "<h1 class=\"themeHeader-1Dn4KU\">…</h1>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Hero identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "962cdd847a8ad328",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "739a08af871a76ef",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://discordapp.com/",
+        "journey": "page:/",
+        "selector": ".navigationSection-1CjCJZ:nth-child(2) > .navigationHeader-2Vp4n_",
+        "html": "<h3 class=\"navigationHeader-2Vp4n_\">…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component VisibilitySensor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

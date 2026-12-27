@@ -1,0 +1,3355 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:50:30.914Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "f6bdd2543b641b42",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".navbar-twitter > a[href$=\"telegram\"][data-track=\"Follow/Twitter\"][target=\"_blank\"]",
+        "html": "<a href=\"https://twitter.com/telegram\" target=\"_blank\"><i class=\"icon icon-twitter\"></i>…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d34f0ed209624c7b",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".active > a[href=\"/\"]",
+        "html": "<a href=\"/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f84e590cf49605fb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"faq\"]",
+        "html": "<a href=\"/faq\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f0ceae0df3369c71",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(3) > a[href$=\"apps\"]",
+        "html": "<a href=\"/apps\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "53e84caa7b5304e1",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".hidden-xs:nth-child(4) > a[href$=\"api\"]",
+        "html": "<a href=\"//core.telegram.org/api\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "468b0e512f0f97e0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".hidden-xs:nth-child(5) > a[href$=\"mtproto\"]",
+        "html": "<a href=\"//core.telegram.org/mtproto\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a1df72da7700ddf0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".side_blog_header",
+        "html": "<a href=\"/blog\" class=\"side_blog_header\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".side_blog_entry[href$=\"video-editor-gifs\"] > .side_blog_title",
+        "html": "<div class=\"side_blog_title\">…</div>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".side_blog_entry[href$=\"400-million\"] > .side_blog_title",
+        "html": "<div class=\"side_blog_title\">…</div>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"coronavirus\"] > .side_blog_title",
+        "html": "<div class=\"side_blog_title\">…</div>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "467da3a3e0901c0e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "p",
+        "html": "<p class=\"tl_main_logo_lead\">…</p>",
+        "detail": "axe measured text #8c8c8c on #ffffff, 3.36:1, needs 4.5:1 (15.0pt (20px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "cd5ee8b8fda65743",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_link_android",
+        "html": "<a href=\"/dl/android\" class=\"tl_main_download_link tl_main_download_link_android\" target=\"_blank\">",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2257cf7d458bf5fa",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_link_android > b",
+        "html": "<b>…</b>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <b> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "85ea575c6e31a78d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_link_ios",
+        "html": "<a href=\"/dl/ios\" class=\"tl_main_download_link tl_main_download_link_ios\" target=\"_blank\">",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2257cf7d458bf5fa",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_link_ios > b:nth-child(2)",
+        "html": "<b>…</b>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <b> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "2257cf7d458bf5fa",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "b:nth-child(3)",
+        "html": "<b>…</b>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <b> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "a1df72da7700ddf0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_recent_news_header > a[href$=\"blog\"]",
+        "html": "<a href=\"/blog\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (17.3pt (23px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2e5a12d77f1229e8",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"video-editor-gifs\"] > .dev_blog_card_wrap > .dev_blog_card_alltext_wrap > h4",
+        "html": "<h4 class=\"dev_blog_card_title\">…</h4>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h4> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"video-editor-gifs\"] > .dev_blog_card_wrap > .dev_blog_card_date",
+        "html": "<div class=\"dev_blog_card_date\">…</div>",
+        "detail": "axe measured text #888888 on #ffffff, 3.54:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2e5a12d77f1229e8",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"400-million\"] > .dev_blog_card_wrap > .dev_blog_card_alltext_wrap > h4",
+        "html": "<h4 class=\"dev_blog_card_title\">…</h4>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h4> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"400-million\"] > .dev_blog_card_wrap > .dev_blog_card_date",
+        "html": "<div class=\"dev_blog_card_date\">…</div>",
+        "detail": "axe measured text #888888 on #ffffff, 3.54:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(1) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(2) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(3) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(4) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(5) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "975b1e0653f5851d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_card_lead > a[href$=\"api\"]",
+        "html": "<a href=\"https://core.telegram.org/api\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3cd5b26ba1b88b6e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_card_lead > a:nth-child(3)",
+        "html": "<a href=\"https://core.telegram.org/mtproto\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(6) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(7) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(8) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(9) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(1) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(2) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(3) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(4) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(5) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(6) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(7) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(8) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(9) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f84e590cf49605fb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"faq\"]",
+        "html": "<a href=\"/faq\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a1df72da7700ddf0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"blog\"]",
+        "html": "<a href=\"/blog\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "69d1037462351536",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"jobs\"]",
+        "html": "<a href=\"/jobs\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ae52e97a738dbc22",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"ios\"]",
+        "html": "<a href=\"/dl/ios\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "609830d019e96d55",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"android\"]",
+        "html": "<a href=\"/dl/android\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "bc16f6cfd0534a83",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href=\"/dl/wp\"]",
+        "html": "<a href=\"/dl/wp\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2268ab8a27de4196",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"desktop.telegram.org/\"]",
+        "html": "<a href=\"//desktop.telegram.org/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9beb6b73afc05669",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"macos.telegram.org/\"]",
+        "html": "<a href=\"//macos.telegram.org/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8ca1987acfcd42b2",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"web\"]",
+        "html": "<a href=\"/dl/web\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "53e84caa7b5304e1",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"api\"]",
+        "html": "<a href=\"//core.telegram.org/api\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "efd6d44788735079",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href=\"//translations.telegram.org/\"]",
+        "html": "<a href=\"//translations.telegram.org/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f01a4c7c3bf84958",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"instantview.telegram.org/\"]",
+        "html": "<a href=\"//instantview.telegram.org/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7a6b52c8078bad7d",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the heading genuinely empty, or does it carry a real accessible name axe could not resolve (e.g. an icon font with no text alternative)?",
+        "ruleId": "empty-heading",
+        "impact": "minor",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_desktop_header",
+        "html": "<h3 class=\"tl_main_download_desktop_header\"></h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8b1c081ee06c1e0a",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".footer_column_telegram > h5",
+        "html": "<h5>…</h5>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h5> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "90166f81b1fdb7c5",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "7be5374de196e1fd",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"video-editor-gifs\"] > .dev_blog_card_wrap > img",
+        "html": "<img class=\"dev_blog_card_image\" src=\"https://telegram.org/file/464001876/2/61q3quSkA-o.229990/0448e8588e48b3942c\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "08bc680056161f3e",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"400-million\"] > .dev_blog_card_wrap > img",
+        "html": "<img class=\"dev_blog_card_image\" src=\"https://telegram.org/file/464001203/2/XmPHuiOyJME.220492/57fb79cc8f9c73faa6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "881b1971703db3b2",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "e7c1b3c438da7bb7",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_logo[href=\"/\"]",
+        "html": "<a href=\"/\" class=\"tl_main_logo\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "34132f8ab93726de",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_page_head",
+        "html": "<div class=\"tl_page_head navbar navbar-static-top navbar navbar-tg\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "49a50f3d8bed8f51",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"faq\"]",
+        "html": "<a href=\"/faq\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e8e5bc5943c22a27",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"blog\"]",
+        "html": "<a href=\"/blog\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "41989d0742a1fb27",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"jobs\"]",
+        "html": "<a href=\"/jobs\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "88f110a104e32bdb",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href=\"//translations.telegram.org/\"]",
+        "html": "<a href=\"//translations.telegram.org/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5639f78e550cdee9",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"instantview.telegram.org/\"]",
+        "html": "<a href=\"//instantview.telegram.org/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "cc397d9267c0ae4e",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 2 pieces of text, such as \"Telegram for PC/Mac/Linux\" and \"Telegram for macOS\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(3) > div > div > div > div",
+        "html": "<div class=\"tl_main_download_desktop_links clearfix\"> <a href=\"//desktop.telegram.org/\" class=\"tl_main_download_desktop_link tl_main_download_link_td\" data-aeq-probe=\"13\">…<b>…</b> </a><a href=\"//macos.telegram.org/\" class=\"\"tl_main_download_desktop_link\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0c0fce7bbd4c925f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Jobs\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(3)",
+        "html": "<li><a href=\"/jobs\" data-aeq-probe=\"23\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "30186262e4a5c8ef",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Windows Phone\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > ul > li:nth-of-type(3)",
+        "html": "<li><a href=\"/dl/wp\" data-aeq-probe=\"27\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "17cb5ca7a3610a65",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Web-browser\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > ul > li:nth-of-type(3)",
+        "html": "<li><a href=\"/dl/web\" data-aeq-probe=\"31\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "e9025a68ac67be05",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Translations\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(5) > ul > li:nth-of-type(2)",
+        "html": "<li><a href=\"//translations.telegram.org/\" data-aeq-probe=\"34\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "f6ffa3eb6717fb5b",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".tl_main_download_link_td",
+        "html": "<a href=\"//desktop.telegram.org/\" class=\"tl_main_download_desktop_link tl_main_download_link_td\">…<b>…</b> </a>",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".tl_main_download_link_td > b",
+        "html": "<b>…</b>",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".tl_main_download_link_osx",
+        "html": "<a href=\"//macos.telegram.org/\" class=\"tl_main_download_desktop_link tl_main_download_link_osx\">…<b>…</b> </a>",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".tl_main_download_link_osx > b",
+        "html": "<b>…</b>",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "video-caption",
+        "criterion": "1.2.2",
+        "selector": ".tl_main_video_player__android",
+        "html": "<video class=\"tl_main_video_player tl_main_video_player__android\"><source type=\"video/mp4\" src=\"/img/t_main_Android_demo.mp4\"></video>",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "reason": "Check that captions are available for the element"
+      },
+      {
+        "ruleId": "video-caption",
+        "criterion": "1.2.2",
+        "selector": ".tl_main_video_player__ios",
+        "html": "<video class=\"tl_main_video_player tl_main_video_player__ios\"><source type=\"video/mp4\" src=\"/img/t_main_iOS_demo.mp4\"></video>",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "reason": "Check that captions are available for the element"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/",
+          "url": "https://telegram.org/",
+          "scanned": true,
+          "at": "2026-12-27T11:50:30.897Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 101.803651
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/",
+          "ms": 1350.662378
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/",
+          "ms": 2073.05956
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/",
+          "ms": 3.481630999999652
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/",
+          "ms": 854.8204920000003
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/",
+          "ms": 2551.264395
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/",
+          "ms": 4.689323999999942
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/",
+          "ms": 3.3059290000001056
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/",
+          "ms": 3.1756059999997888
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/",
+          "ms": 366.4279369999995
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/",
+          "ms": 1815.9017640000002
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/",
+          "ms": 115.5434949999999
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/",
+          "ms": 11.166105999998763
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/",
+          "ms": 4.622253999999884
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/",
+          "ms": 2.433614999999918
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/",
+          "ms": 3.7708809999985533
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/",
+          "ms": 3.262307000000874
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/",
+          "ms": 1.6011539999999513
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/",
+          "ms": 1.4188650000014604
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/",
+          "ms": 1.1879829999998037
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/",
+          "ms": 4.04285499999969
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/",
+          "ms": 1.5042749999993248
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/",
+          "ms": 4.123110000000452
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/",
+          "ms": 1.0780460000005405
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/",
+          "ms": 1.178288999999495
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/",
+          "ms": 1.2171120000002702
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/",
+          "ms": 115.94353899999987
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/",
+          "ms": 300.39607799999976
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/",
+          "ms": 3.6858460000003106
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/",
+          "ms": 48.341567999999825
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/",
+          "ms": 5.011163000001034
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/",
+          "ms": 1.3699219999998604
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.9918390000002546
+        }
+      ],
+      "totalMs": 9762.482969,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "08bc680056161f3e",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"400-million\"] > .dev_blog_card_wrap > img",
+        "html": "<img class=\"dev_blog_card_image\" src=\"https://telegram.org/file/464001203/2/XmPHuiOyJME.220492/57fb79cc8f9c73faa6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be5374de196e1fd",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"video-editor-gifs\"] > .dev_blog_card_wrap > img",
+        "html": "<img class=\"dev_blog_card_image\" src=\"https://telegram.org/file/464001876/2/61q3quSkA-o.229990/0448e8588e48b3942c\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0c0fce7bbd4c925f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Jobs\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(3)",
+        "html": "<li><a href=\"/jobs\" data-aeq-probe=\"23\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "17cb5ca7a3610a65",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Web-browser\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(4) > ul > li:nth-of-type(3)",
+        "html": "<li><a href=\"/dl/web\" data-aeq-probe=\"31\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "30186262e4a5c8ef",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Windows Phone\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(3) > ul > li:nth-of-type(3)",
+        "html": "<li><a href=\"/dl/wp\" data-aeq-probe=\"27\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cc397d9267c0ae4e",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 2 pieces of text, such as \"Telegram for PC/Mac/Linux\" and \"Telegram for macOS\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(3) > div > div > div > div",
+        "html": "<div class=\"tl_main_download_desktop_links clearfix\"> <a href=\"//desktop.telegram.org/\" class=\"tl_main_download_desktop_link tl_main_download_link_td\" data-aeq-probe=\"13\">…<b>…</b> </a><a href=\"//macos.telegram.org/\" class=\"\"tl_main_download_desktop_link\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e9025a68ac67be05",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Translations\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(5) > ul > li:nth-of-type(2)",
+        "html": "<li><a href=\"//translations.telegram.org/\" data-aeq-probe=\"34\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2257cf7d458bf5fa",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_link_android > b",
+        "html": "<b>…</b>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <b> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2257cf7d458bf5fa",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_link_ios > b:nth-child(2)",
+        "html": "<b>…</b>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <b> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2257cf7d458bf5fa",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "b:nth-child(3)",
+        "html": "<b>…</b>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <b> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2268ab8a27de4196",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"desktop.telegram.org/\"]",
+        "html": "<a href=\"//desktop.telegram.org/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2e5a12d77f1229e8",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"video-editor-gifs\"] > .dev_blog_card_wrap > .dev_blog_card_alltext_wrap > h4",
+        "html": "<h4 class=\"dev_blog_card_title\">…</h4>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h4> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2e5a12d77f1229e8",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"400-million\"] > .dev_blog_card_wrap > .dev_blog_card_alltext_wrap > h4",
+        "html": "<h4 class=\"dev_blog_card_title\">…</h4>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h4> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(1) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(2) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(3) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(4) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(5) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(6) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(7) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(8) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(5) > .tl_main_cards > .tl_main_card_cell:nth-child(9) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(1) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(2) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(3) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(4) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(5) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(6) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(7) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(8) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "31a643cab0e8acac",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_body:nth-child(6) > .tl_main_cards > .tl_main_card_cell:nth-child(9) > .tl_main_card_wrap > .tl_main_card_header",
+        "html": "<h3 class=\"tl_main_card_header\">…</h3>",
+        "detail": "axe measured text #a19679 on #ffffff, 2.93:1, needs 3:1 (19.5pt (26px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3cd5b26ba1b88b6e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_card_lead > a:nth-child(3)",
+        "html": "<a href=\"https://core.telegram.org/mtproto\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "467da3a3e0901c0e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "p",
+        "html": "<p class=\"tl_main_logo_lead\">…</p>",
+        "detail": "axe measured text #8c8c8c on #ffffff, 3.36:1, needs 4.5:1 (15.0pt (20px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "468b0e512f0f97e0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".hidden-xs:nth-child(5) > a[href$=\"mtproto\"]",
+        "html": "<a href=\"//core.telegram.org/mtproto\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "53e84caa7b5304e1",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".hidden-xs:nth-child(4) > a[href$=\"api\"]",
+        "html": "<a href=\"//core.telegram.org/api\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "53e84caa7b5304e1",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"api\"]",
+        "html": "<a href=\"//core.telegram.org/api\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "609830d019e96d55",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"android\"]",
+        "html": "<a href=\"/dl/android\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "69d1037462351536",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"jobs\"]",
+        "html": "<a href=\"/jobs\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "85ea575c6e31a78d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_link_ios",
+        "html": "<a href=\"/dl/ios\" class=\"tl_main_download_link tl_main_download_link_ios\" target=\"_blank\">",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8ca1987acfcd42b2",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"web\"]",
+        "html": "<a href=\"/dl/web\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "975b1e0653f5851d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_card_lead > a[href$=\"api\"]",
+        "html": "<a href=\"https://core.telegram.org/api\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9beb6b73afc05669",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"macos.telegram.org/\"]",
+        "html": "<a href=\"//macos.telegram.org/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a1df72da7700ddf0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".side_blog_header",
+        "html": "<a href=\"/blog\" class=\"side_blog_header\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a1df72da7700ddf0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_recent_news_header > a[href$=\"blog\"]",
+        "html": "<a href=\"/blog\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (17.3pt (23px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a1df72da7700ddf0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"blog\"]",
+        "html": "<a href=\"/blog\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ae52e97a738dbc22",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"ios\"]",
+        "html": "<a href=\"/dl/ios\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bc16f6cfd0534a83",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href=\"/dl/wp\"]",
+        "html": "<a href=\"/dl/wp\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd5ee8b8fda65743",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_link_android",
+        "html": "<a href=\"/dl/android\" class=\"tl_main_download_link tl_main_download_link_android\" target=\"_blank\">",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d34f0ed209624c7b",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".active > a[href=\"/\"]",
+        "html": "<a href=\"/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "efd6d44788735079",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href=\"//translations.telegram.org/\"]",
+        "html": "<a href=\"//translations.telegram.org/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f01a4c7c3bf84958",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"instantview.telegram.org/\"]",
+        "html": "<a href=\"//instantview.telegram.org/\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f0ceae0df3369c71",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(3) > a[href$=\"apps\"]",
+        "html": "<a href=\"/apps\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f6bdd2543b641b42",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".navbar-twitter > a[href$=\"telegram\"][data-track=\"Follow/Twitter\"][target=\"_blank\"]",
+        "html": "<a href=\"https://twitter.com/telegram\" target=\"_blank\"><i class=\"icon icon-twitter\"></i>…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".side_blog_entry[href$=\"video-editor-gifs\"] > .side_blog_title",
+        "html": "<div class=\"side_blog_title\">…</div>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".side_blog_entry[href$=\"400-million\"] > .side_blog_title",
+        "html": "<div class=\"side_blog_title\">…</div>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"coronavirus\"] > .side_blog_title",
+        "html": "<div class=\"side_blog_title\">…</div>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"video-editor-gifs\"] > .dev_blog_card_wrap > .dev_blog_card_date",
+        "html": "<div class=\"dev_blog_card_date\">…</div>",
+        "detail": "axe measured text #888888 on #ffffff, 3.54:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f6c98c77e76e1646",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".dev_blog_card_link_wrap[href$=\"400-million\"] > .dev_blog_card_wrap > .dev_blog_card_date",
+        "html": "<div class=\"dev_blog_card_date\">…</div>",
+        "detail": "axe measured text #888888 on #ffffff, 3.54:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f84e590cf49605fb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"faq\"]",
+        "html": "<a href=\"/faq\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (11.3pt (15px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f84e590cf49605fb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"faq\"]",
+        "html": "<a href=\"/faq\">…</a>",
+        "detail": "axe measured text #0088cc on #ffffff, 3.89:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e7c1b3c438da7bb7",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_logo[href=\"/\"]",
+        "html": "<a href=\"/\" class=\"tl_main_logo\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "41989d0742a1fb27",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"jobs\"]",
+        "html": "<a href=\"/jobs\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "49a50f3d8bed8f51",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href$=\"faq\"]",
+        "html": "<a href=\"/faq\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5639f78e550cdee9",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"instantview.telegram.org/\"]",
+        "html": "<a href=\"//instantview.telegram.org/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "88f110a104e32bdb",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "a[href=\"//translations.telegram.org/\"]",
+        "html": "<a href=\"//translations.telegram.org/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e8e5bc5943c22a27",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"blog\"]",
+        "html": "<a href=\"/blog\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "90166f81b1fdb7c5",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "34132f8ab93726de",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_page_head",
+        "html": "<div class=\"tl_page_head navbar navbar-static-top navbar navbar-tg\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "881b1971703db3b2",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f6ffa3eb6717fb5b",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8b1c081ee06c1e0a",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".footer_column_telegram > h5",
+        "html": "<h5>…</h5>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h5> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7a6b52c8078bad7d",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the heading genuinely empty, or does it carry a real accessible name axe could not resolve (e.g. an icon font with no text alternative)?",
+        "ruleId": "empty-heading",
+        "impact": "minor",
+        "pageUrl": "https://telegram.org/",
+        "journey": "page:/",
+        "selector": ".tl_main_download_desktop_header",
+        "html": "<h3 class=\"tl_main_download_desktop_header\"></h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 3,
+      "rationale": "journey core (×3) × impact minor (×1) × traffic 1.00 = 3.00",
+      "resolvesInstances": null
+    }
+  ]
+}

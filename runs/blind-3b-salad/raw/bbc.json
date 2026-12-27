@@ -1,0 +1,625 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:39:44.300Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "509692fc0dbfc345",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"email\"> — the page marked it invalid but named no text description of what is wrong (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://account.bbc.com/signin?…",
+        "journey": "page:/signin",
+        "selector": "#user-identifier-input",
+        "html": "<input type=\"email\" class=\"field__input\" id=\"user-identifier-input\" required=\"\" aria-required=\"true\" aria-invalid=\"true\" autocomplete=\"username\" name=\"username\" data-aeq-probe=\"1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TextInput identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7c09d6c505bb1748",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"password\"> — the page marked it invalid but named no text description of what is wrong (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://account.bbc.com/signin?…",
+        "journey": "page:/signin",
+        "selector": "#password-input",
+        "html": "<input type=\"password\" class=\"field__input field__input--password-toggle\" id=\"password-input\" required=\"\" aria-required=\"true\" aria-invalid=\"true\" autocomplete=\"current-password\" name=\"password\" data-aeq-probe=\"2\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TextInput identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "a9a7d00b901fa405",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://account.bbc.com/signin?…",
+        "journey": "page:/signin",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html class=\"js b-reith-sans-font orb-js id-svg flexbox oninput formvalidation touchevents b-reith-sans-loaded\" lang=\"en-GB\" dir=\"ltr\">",
+        "pageUrl": "https://account.bbc.com/signin?…",
+        "journey": "page:/signin",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/signin",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/signin",
+          "url": "https://account.bbc.com/signin?realm=&isCasso=false&action=sign-in&redirectUri=https%3A%2F%2Fsession.bbc.co.uk%2Fsession%2Fcallback&service=IdSignInService&nonce=2dtZJJBz-oN3RP2skBzhVq5oxbBU2YurmGzQ",
+          "scanned": true,
+          "at": "2026-12-27T11:39:44.279Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/signin": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/signin": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/signin",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/signin",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/signin",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/signin",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 180.64232500000003
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/signin",
+          "ms": 241.62978599999997
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/signin",
+          "ms": 2081.325673
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/signin",
+          "ms": 8.53356599999961
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/signin",
+          "ms": 1010.854848
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/signin",
+          "ms": 1442.8850509999997
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/signin",
+          "ms": 119.54949399999987
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/signin",
+          "ms": 3.440360999999939
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/signin",
+          "ms": 4.568087999999989
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/signin",
+          "ms": 359.37695900000017
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/signin",
+          "ms": 1734.1044510000002
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/signin",
+          "ms": 6.232755999999426
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/signin",
+          "ms": 3.2365260000005946
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/signin",
+          "ms": 3.4688740000001417
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/signin",
+          "ms": 3.701728999999432
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/signin",
+          "ms": 2.245828000000074
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/signin",
+          "ms": 7.048671000000468
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/signin",
+          "ms": 2.6616359999998167
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/signin",
+          "ms": 6.575638999999683
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/signin",
+          "ms": 1.269365000000107
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/signin",
+          "ms": 3.3477609999999913
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/signin",
+          "ms": 1.294238000000405
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/signin",
+          "ms": 3.471144000000095
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/signin",
+          "ms": 1.1495069999991756
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/signin",
+          "ms": 1.18500800000038
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/signin",
+          "ms": 1.6001200000000608
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/signin",
+          "ms": 2.0335639999993873
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/signin",
+          "ms": 274.73977300000024
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/signin",
+          "ms": 5.994958000000224
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/signin",
+          "ms": 27.59548199999972
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/signin",
+          "ms": 5.776565999999548
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/signin",
+          "ms": 1.6857680000002802
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.9561760000005961
+        }
+      ],
+      "totalMs": 7554.181690999999,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "509692fc0dbfc345",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"email\"> — the page marked it invalid but named no text description of what is wrong (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://account.bbc.com/signin?…",
+        "journey": "page:/signin",
+        "selector": "#user-identifier-input",
+        "html": "<input type=\"email\" class=\"field__input\" id=\"user-identifier-input\" required=\"\" aria-required=\"true\" aria-invalid=\"true\" autocomplete=\"username\" name=\"username\" data-aeq-probe=\"1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TextInput identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7c09d6c505bb1748",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"password\"> — the page marked it invalid but named no text description of what is wrong (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://account.bbc.com/signin?…",
+        "journey": "page:/signin",
+        "selector": "#password-input",
+        "html": "<input type=\"password\" class=\"field__input field__input--password-toggle\" id=\"password-input\" required=\"\" aria-required=\"true\" aria-invalid=\"true\" autocomplete=\"current-password\" name=\"password\" data-aeq-probe=\"2\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component TextInput identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a9a7d00b901fa405",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://account.bbc.com/signin?…",
+        "journey": "page:/signin",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

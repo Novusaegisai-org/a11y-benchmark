@@ -1,0 +1,699 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:51:31.469Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "f977a9da7fdb6233",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": "html",
+        "html": "<html lang=\"en\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "4f04cc1608295b62",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": ".header-logo",
+        "html": "<a class=\"header-logo\" href=\"/\" aria-atomic=\"true\" aria-label=\"Walmart. Save Money. Live Better. Home Page\"><span class=\"spark elc-icon elc-icon-spark elc-icon-36\"></span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1b829d27357407af",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"text\"> — the browser marked it invalid but nothing in the page told assistive technology, or named the problem in text (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": "#email",
+        "html": "<input type=\"text\" id=\"email\" name=\"email\" placeholder=\"Email address (required)\" required=\"\" autocomplete=\"email\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "fd693a2769646fd0",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"password\"> — the browser marked it invalid but nothing in the page told assistive technology, or named the problem in text (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": "#password",
+        "html": "<input type=\"password\" id=\"password\" name=\"password\" placeholder=\"Password (required)\" required=\"\" autocomplete=\"current-password\" aria-invalid=\"false\" data-aeq-probe=\"2\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "938aa855d161a1d9",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a:nth-child(4) > .u-sentenceCase.u-sentenceCase--no-transform",
+        "html": "<span class=\"u-sentenceCase u-sentenceCase--no-transform\">…</span>",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "reason": "Element's background color could not be determined because it partially overlaps other elements"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/account/login",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/account/login",
+          "url": "https://www.walmart.com/account/login",
+          "scanned": true,
+          "at": "2026-12-27T11:51:31.445Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/account/login": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/account/login": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/account/login",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/account/login",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/account/login",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/account/login",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 115.93299900000005
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/account/login",
+          "ms": 42.99857700000007
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/account/login",
+          "ms": 2588.1325070000003
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/account/login",
+          "ms": 9.354655999999977
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/account/login",
+          "ms": 871.3845160000001
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/account/login",
+          "ms": 1111.8448429999994
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/account/login",
+          "ms": 106.76771399999961
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/account/login",
+          "ms": 3.478721000000405
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/account/login",
+          "ms": 4.274113000000398
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/account/login",
+          "ms": 360.64564299999984
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/account/login",
+          "ms": 1680.9414770000003
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/account/login",
+          "ms": 4.685207999999875
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/account/login",
+          "ms": 1.1110380000000077
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/account/login",
+          "ms": 1.6255350000001272
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/account/login",
+          "ms": 2.3248829999993177
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/account/login",
+          "ms": 3.6435609999998633
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/account/login",
+          "ms": 2.0304919999998674
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/account/login",
+          "ms": 0.9994940000005954
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/account/login",
+          "ms": 1.0485120000003008
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/account/login",
+          "ms": 0.9372039999998378
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/account/login",
+          "ms": 4.261021999999684
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/account/login",
+          "ms": 1.2727110000005268
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/account/login",
+          "ms": 3.9467560000002777
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/account/login",
+          "ms": 1.0449710000002597
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/account/login",
+          "ms": 1.2029860000002373
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/account/login",
+          "ms": 1.7366460000002917
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/account/login",
+          "ms": 2.2733720000005633
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/account/login",
+          "ms": 275.92865299999994
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/account/login",
+          "ms": 3.3578600000000733
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/account/login",
+          "ms": 28.65143100000023
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/account/login",
+          "ms": 4.708378999999695
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/account/login",
+          "ms": 2.066367000000355
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.3185469999998531
+        }
+      ],
+      "totalMs": 7245.931394000002,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "1b829d27357407af",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"text\"> — the browser marked it invalid but nothing in the page told assistive technology, or named the problem in text (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": "#email",
+        "html": "<input type=\"text\" id=\"email\" name=\"email\" placeholder=\"Email address (required)\" required=\"\" autocomplete=\"email\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fd693a2769646fd0",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"password\"> — the browser marked it invalid but nothing in the page told assistive technology, or named the problem in text (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": "#password",
+        "html": "<input type=\"password\" id=\"password\" name=\"password\" placeholder=\"Password (required)\" required=\"\" autocomplete=\"current-password\" aria-invalid=\"false\" data-aeq-probe=\"2\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4f04cc1608295b62",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": ".header-logo",
+        "html": "<a class=\"header-logo\" href=\"/\" aria-atomic=\"true\" aria-label=\"Walmart. Save Money. Live Better. Home Page\"><span class=\"spark elc-icon elc-icon-spark elc-icon-36\"></span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f977a9da7fdb6233",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": "html",
+        "html": "<html lang=\"en\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "938aa855d161a1d9",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.walmart.com/account/login",
+        "journey": "page:/account/login",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

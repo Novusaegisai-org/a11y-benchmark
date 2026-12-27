@@ -1,0 +1,1303 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:40:01.995Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "effeabecc74d1a27",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "label[for=\"phoneID\"]",
+        "html": "<label for=\"phoneID\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7210511b7b11eefd",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "label[for=\"pinID\"]",
+        "html": "<label for=\"pinID\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1e3e70679cccab27",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": ".other-options > ul > li:nth-child(1) > a",
+        "html": "<a href=\"https://myaccount.boostmobile.com/forgotpin\">…</a>",
+        "detail": "axe measured text #13a4a2 on #fefefe, 3.03:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "83a009bf52943d05",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": ".other-options > ul > li:nth-child(2) > a",
+        "html": "<a href=\"https://myaccount.boostmobile.com/reportloststolen\">…</a>",
+        "detail": "axe measured text #13a4a2 on #fefefe, 3.03:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0829f60b87c94388",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "li:nth-child(4) > a > img",
+        "html": "<img src=\"/content/dam/boostmobile/social/snapchat.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "154959a08f8f47eb",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": ".social > li:nth-child(4) > a",
+        "html": "<a href=\"https://www.snapchat.com/add/boostmobile\"><img src=\"/content/dam/boostmobile/social/snapchat.png\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "15eb0a62067a18d3",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": ".col-xs-3",
+        "html": "<ul class=\"col-md-6 col-xs-3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "01ab4b24124815dc",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"tel\"> — the browser marked it invalid but nothing in the page told assistive technology, or named the problem in text (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#phoneID",
+        "html": "<input class=\"standard form-control ng-invalid ng-touched ng-dirty\" id=\"phoneID\" required=\"\" type=\"tel\" data-aeq-probe=\"13\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5360965d5e527236",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"tel\"> — the browser marked it invalid but nothing in the page told assistive technology, or named the problem in text (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#pinID",
+        "html": "<input autocomplete=\"off\" class=\"standard form-control secured tlPrivate ng-invalid ng-touched ng-dirty\" id=\"pinID\" required=\"\" type=\"tel\" data-aeq-probe=\"14\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7b8b79ee1bda6b31",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Re-Boost\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(2) > div > div > ul > li:nth-of-type(2)",
+        "html": "<li><a href=\"https://www.boostmobile.com/reboost.html\" data-aeq-probe=\"4\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "82fe933059d39d36",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Coverage Map\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(2) > div > ul > li:nth-of-type(2)",
+        "html": "<li class=\"hidden-xs hidden-sm\"><a href=\"https://www.boostmobile.com/coveragemap.html?…\" data-aeq-probe=\"1\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "955753cf23f88b1e",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Activate a Device\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(2) > div > div > ul > li:nth-of-type(1)",
+        "html": "<li><a href=\"/activations.html\" data-aeq-probe=\"3\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "4c08a75c080489b7",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Store Locator\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(2) > div > ul > li:nth-of-type(3)",
+        "html": "<li class=\"hidden-xs hidden-sm\"><a href=\"https://www.boostmobile.com/stores.html\" data-aeq-probe=\"2\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "051767171af645e3",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 image, such as \"home-primarynav-boostmobile\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(3) > div > div > div:nth-of-type(5) > a",
+        "html": "<a href=\"https://www.boostmobile.com/\" class=\"logomark\" data-aeq-probe=\"6\"><img src=\"/content/dam/boostmobile/logo/logo.svg\" alt=\"home-logo-boostmobile\" class=\"valign-bottom\"><img src=\"/content/dam/boostmobile/logo/boostWord.png\" alt=\"home-primarynav-boostmobile\" class=\"wordmark hidden-xs hidden-sm\"…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ad5d888b6917e842",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control has no visible text, so its icon is what identifies it, and the icon measures 2.29:1 contrast at best against the colour around it — below the 3:1 WCAG 1.4.11 sets for a graphical object needed to understand a control (G207), measured from the pixels the browser painted.",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#asapp-chat-sdk-badge",
+        "html": "<button aria-controls=\"asapp-chat-sdk-iframe\" aria-expanded=\"false\" class=\"boost asappChatSDKBadge asappChatSDKBadge_right asappChatSDKBadge_badge asappChatSDKBadge_closed\" id=\"asapp-chat-sdk-badge\" title=\"Open our Customer Support\" type=\"button\" data-aeq-probe=\"33\"> <svg class=\"icon icon_chatOutlin…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d5ae3ce52dbd4d7a",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#globalSearch",
+        "html": "<input id=\"globalSearch\" type=\"text\" name=\"addsearch\" placeholder=\"Search\" data-aeq-probe=\"10\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "eabef36bcfc7b305",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#phoneID",
+        "html": "<input class=\"standard form-control ng-invalid ng-touched ng-dirty\" id=\"phoneID\" required=\"\" type=\"tel\" data-aeq-probe=\"13\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "dc3c862b2d288e0b",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#pinID",
+        "html": "<input autocomplete=\"off\" class=\"standard form-control secured tlPrivate ng-invalid ng-touched ng-dirty\" id=\"pinID\" required=\"\" type=\"tel\" data-aeq-probe=\"14\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "aria-prohibited-attr",
+        "criterion": "4.1.2",
+        "selector": "#asapp-chat-sdk-iframe",
+        "html": "<div aria-labelledby=\"asapp-chat-sdk-frame-el\" class=\"asappChatSDKIFrame asappChatSDKIFrame_closed asappChatSDKIFrame_right asappChatSDKIFrame_undefined asappChatSDKIFrame_closedFinished\" id=\"asapp-chat-sdk-iframe\" style=\"height: 0px;\">",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "reason": "aria-labelledby attribute is not well supported, but the elements referenced by aria-labelledby are visible in the page. Verify the label is not necessary."
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#phoneID",
+        "html": "<input class=\"standard form-control ng-untouched ng-pristine ng-invalid\" id=\"phoneID\" required=\"\" type=\"tel\">",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#pinID",
+        "html": "<input autocomplete=\"off\" class=\"standard form-control secured tlPrivate ng-untouched ng-pristine ng-invalid\" id=\"pinID\" required=\"\" type=\"tel\">",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html lang=\"en\" class=\"asappChatSDKHostHTML_chatRight\">",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "reason": "CSS Media queries must not lock display orientation"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "#asapp-chat-sdk-frame-el html",
+        "html": "<html lang=\"en\">",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/sign-in.html",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/sign-in.html",
+          "url": "https://myaccount.boostmobile.com/sign-in.html",
+          "scanned": true,
+          "at": "2026-12-27T11:40:01.959Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "angular",
+      "level": "unsupported",
+      "note": "angular: source attribution has never been measured on this framework. Barriers are found and ranked normally, but none will carry a source location."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "2.1.2",
+      "2.4.11",
+      "2.4.7",
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/sign-in.html": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/sign-in.html": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-order-semantics",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/sign-in.html",
+        "check": "keyboard-reachable",
+        "criteria": [
+          "2.1.1"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "18 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/sign-in.html",
+        "check": "no-keyboard-trap",
+        "criteria": [
+          "2.1.2"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "18 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/sign-in.html",
+        "check": "focus-visible",
+        "criteria": [
+          "2.4.7"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "18 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/sign-in.html",
+        "check": "focus-obscured",
+        "criteria": [
+          "2.4.11"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "18 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/sign-in.html",
+        "check": "focus-order-backward-jump",
+        "criteria": [
+          "2.4.3"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "18 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/sign-in.html",
+        "check": "focus-removed-on-focus",
+        "criteria": [
+          "2.4.7"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "18 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/sign-in.html",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/sign-in.html",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/sign-in.html",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/sign-in.html",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 153.637987
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/sign-in.html",
+          "ms": 370.9149070000001
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/sign-in.html",
+          "ms": 2960.460069
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/sign-in.html",
+          "ms": 9.614416999999776
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/sign-in.html",
+          "ms": 1586.9984690000001
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/sign-in.html",
+          "ms": 5367.658917000001
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/sign-in.html",
+          "ms": 135.27742899999976
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/sign-in.html",
+          "ms": 3.7848009999997885
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/sign-in.html",
+          "ms": 3.771400999999969
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/sign-in.html",
+          "ms": 406.691327999999
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/sign-in.html",
+          "ms": 5265.884568999998
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/sign-in.html",
+          "ms": 11.133072000000539
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/sign-in.html",
+          "ms": 1.875251000001299
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/sign-in.html",
+          "ms": 3.209968999999546
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/sign-in.html",
+          "ms": 10.156904999999824
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/sign-in.html",
+          "ms": 3.222494999998162
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/sign-in.html",
+          "ms": 4.509438999997656
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/sign-in.html",
+          "ms": 3.805441000000428
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/sign-in.html",
+          "ms": 4.196724000001268
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/sign-in.html",
+          "ms": 1.7167420000005222
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/sign-in.html",
+          "ms": 5.108223999999609
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/sign-in.html",
+          "ms": 2.352772999998706
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/sign-in.html",
+          "ms": 84.32480399999986
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/sign-in.html",
+          "ms": 3.0504870000004303
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/sign-in.html",
+          "ms": 2.503090999998676
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/sign-in.html",
+          "ms": 4.094404999999824
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/sign-in.html",
+          "ms": 10.115961999999854
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/sign-in.html",
+          "ms": 317.75275500000134
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/sign-in.html",
+          "ms": 4.472600000000966
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/sign-in.html",
+          "ms": 67.67672099999982
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/sign-in.html",
+          "ms": 9.747433000000456
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/sign-in.html",
+          "ms": 4.761646999999357
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 3.40700100000322
+        }
+      ],
+      "totalMs": 16827.888235,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "0829f60b87c94388",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "li:nth-child(4) > a > img",
+        "html": "<img src=\"/content/dam/boostmobile/social/snapchat.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "051767171af645e3",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 image, such as \"home-primarynav-boostmobile\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(3) > div > div > div:nth-of-type(5) > a",
+        "html": "<a href=\"https://www.boostmobile.com/\" class=\"logomark\" data-aeq-probe=\"6\"><img src=\"/content/dam/boostmobile/logo/logo.svg\" alt=\"home-logo-boostmobile\" class=\"valign-bottom\"><img src=\"/content/dam/boostmobile/logo/boostWord.png\" alt=\"home-primarynav-boostmobile\" class=\"wordmark hidden-xs hidden-sm\"…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4c08a75c080489b7",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Store Locator\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(2) > div > ul > li:nth-of-type(3)",
+        "html": "<li class=\"hidden-xs hidden-sm\"><a href=\"https://www.boostmobile.com/stores.html\" data-aeq-probe=\"2\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7b8b79ee1bda6b31",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Re-Boost\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(2) > div > div > ul > li:nth-of-type(2)",
+        "html": "<li><a href=\"https://www.boostmobile.com/reboost.html\" data-aeq-probe=\"4\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "82fe933059d39d36",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Coverage Map\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(2) > div > ul > li:nth-of-type(2)",
+        "html": "<li class=\"hidden-xs hidden-sm\"><a href=\"https://www.boostmobile.com/coveragemap.html?…\" data-aeq-probe=\"1\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "955753cf23f88b1e",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Activate a Device\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Open Navigation\", \"\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "div:nth-of-type(2) > div > div > ul > li:nth-of-type(1)",
+        "html": "<li><a href=\"/activations.html\" data-aeq-probe=\"3\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ad5d888b6917e842",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control has no visible text, so its icon is what identifies it, and the icon measures 2.29:1 contrast at best against the colour around it — below the 3:1 WCAG 1.4.11 sets for a graphical object needed to understand a control (G207), measured from the pixels the browser painted.",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#asapp-chat-sdk-badge",
+        "html": "<button aria-controls=\"asapp-chat-sdk-iframe\" aria-expanded=\"false\" class=\"boost asappChatSDKBadge asappChatSDKBadge_right asappChatSDKBadge_badge asappChatSDKBadge_closed\" id=\"asapp-chat-sdk-badge\" title=\"Open our Customer Support\" type=\"button\" data-aeq-probe=\"33\"> <svg class=\"icon icon_chatOutlin…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1e3e70679cccab27",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": ".other-options > ul > li:nth-child(1) > a",
+        "html": "<a href=\"https://myaccount.boostmobile.com/forgotpin\">…</a>",
+        "detail": "axe measured text #13a4a2 on #fefefe, 3.03:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7210511b7b11eefd",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "label[for=\"pinID\"]",
+        "html": "<label for=\"pinID\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "83a009bf52943d05",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": ".other-options > ul > li:nth-child(2) > a",
+        "html": "<a href=\"https://myaccount.boostmobile.com/reportloststolen\">…</a>",
+        "detail": "axe measured text #13a4a2 on #fefefe, 3.03:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "effeabecc74d1a27",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "label[for=\"phoneID\"]",
+        "html": "<label for=\"phoneID\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "154959a08f8f47eb",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": ".social > li:nth-child(4) > a",
+        "html": "<a href=\"https://www.snapchat.com/add/boostmobile\"><img src=\"/content/dam/boostmobile/social/snapchat.png\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "01ab4b24124815dc",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"tel\"> — the browser marked it invalid but nothing in the page told assistive technology, or named the problem in text (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#phoneID",
+        "html": "<input class=\"standard form-control ng-invalid ng-touched ng-dirty\" id=\"phoneID\" required=\"\" type=\"tel\" data-aeq-probe=\"13\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5360965d5e527236",
+        "criterion": "3.3.1",
+        "basis": "aequivia-probe",
+        "detail": "<input type=\"tel\"> — the browser marked it invalid but nothing in the page told assistive technology, or named the problem in text (WCAG 3.3.1).",
+        "ruleId": "error-identification",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#pinID",
+        "html": "<input autocomplete=\"off\" class=\"standard form-control secured tlPrivate ng-invalid ng-touched ng-dirty\" id=\"pinID\" required=\"\" type=\"tel\" data-aeq-probe=\"14\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d5ae3ce52dbd4d7a",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#globalSearch",
+        "html": "<input id=\"globalSearch\" type=\"text\" name=\"addsearch\" placeholder=\"Search\" data-aeq-probe=\"10\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "dc3c862b2d288e0b",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#pinID",
+        "html": "<input autocomplete=\"off\" class=\"standard form-control secured tlPrivate ng-invalid ng-touched ng-dirty\" id=\"pinID\" required=\"\" type=\"tel\" data-aeq-probe=\"14\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "eabef36bcfc7b305",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": "#phoneID",
+        "html": "<input class=\"standard form-control ng-invalid ng-touched ng-dirty\" id=\"phoneID\" required=\"\" type=\"tel\" data-aeq-probe=\"13\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "15eb0a62067a18d3",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://myaccount.boostmobile.com/sign-in.html",
+        "journey": "page:/sign-in.html",
+        "selector": ".col-xs-3",
+        "html": "<ul class=\"col-md-6 col-xs-3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

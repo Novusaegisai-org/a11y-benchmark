@@ -1,0 +1,886 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:52:59.059Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "1575465dc175dbfe",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "html",
+        "html": "<html lang=\"en-US\" style=\"margin: 0;padding: 0; border: 0; font-size: 100%; font: inherit; vertical-align: baseline;\" class=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "546f08e5fcd15807",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": ".css-11pbobi > .margin-b3__09f24__l9v5d.border-color--default__09f24__NPAKY:nth-child(1)",
+        "html": "<div class=\" margin-b3__09f24__l9v5d border-color--default__09f24__NPAKY\"><h1 class=\"css-rlqqlq\">…</h1></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LemonReset identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b60c26f0a77bd6ba",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "#search_description",
+        "html": "<input aria-label=\"Find\" aria-describedby=\" 6b992fdc-3826-4375-af91-21433a383a00\" autocomplete=\"off\" role=\"textbox\" aria-autocomplete=\"list\" tabindex=\"0\" name=\"find_desc\" id=\"search_description\" class=\"input__09f24__yaqh1 input__09f24__SFQrU original-input__09f24__C6NyQ\" type=\"text\" placeholder=\"Try…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component w identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "8ae2dff0558fab81",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "#search_location",
+        "html": "<input aria-label=\"Near\" aria-describedby=\" 1da30e6b-bde2-4c57-a7b9-757d8d345aa1\" autocomplete=\"off\" role=\"textbox\" aria-autocomplete=\"list\" tabindex=\"0\" id=\"search_location\" class=\"input__09f24__yaqh1 input__09f24__SFQrU original-input__09f24__C6NyQ\" type=\"text\" placeholder=\"address, neighborhood, …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component w identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "aa3af8338bce9991",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 21 links and 27 pieces of text, such as \"About Yelp\", \"Careers\" and \"Press\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "yelp-react-root > div > div > div:nth-of-type(3) > footer",
+        "html": "<footer class=\" footer__09f24__NKwLz border-color--default__09f24__NPAKY background-color--silver-light__09f24__u9k0W\"><div class=\" page-wrapper__09f24__rXVxs\"><div class=\" arrange__09f24__LDfbs gutter-auto__09f24__W9jlL layout-equal__09f24__odeM0 layout-stack-small__09f24__QROpe border-color--defau…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LemonReset identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c09c97e500b62fcd",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Sign Up\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "yelp-react-root > div > div > div:nth-of-type(1) > header",
+        "html": "<header class=\" header__09f24__VwVdc border--bottom__09f24___mg5X border-color--default__09f24__NPAKY\" aria-label=\"Yelp Header\"><div class=\" header-container__09f24__wgQ23 border-color--default__09f24__NPAKY\"><div class=\" arrange__09f24__LDfbs grid__09f24__S5_aJ vertical-align-middle__09f24__zU9sE b…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LemonReset identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "a0b05b031b84c51f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 control, such as \"Search\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "#header_find_form",
+        "html": "<form class=\" find-near-form__09f24__xAgew\" action=\"/search\" id=\"header_find_form\" role=\"search\"><div class=\" undefined arrange__09f24__LDfbs border-color--default__09f24__NPAKY\"><div class=\" arrange-unit__09f24__rqHTg arrange-unit-fill__09f24__CUubG border-color--default__09f24__NPAKY\"><div class=\"…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LemonReset identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "e54ede461d46498a",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (search). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "b6f05db30554ca58",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 10px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "div > div > div:nth-of-type(2) > span > a:nth-of-type(1) > span",
+        "html": "<span class=\"css-1enow5j\" style=\"font-size: 32px !important;\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Text identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "aria-valid-attr-value",
+        "criterion": "4.1.2",
+        "selector": "#search_description",
+        "html": "<input aria-label=\"Find\" aria-describedby=\" 6b992fdc-3826-4375-...\" autocomplete=\"off\" role=\"textbox\" aria-autocomplete=\"list\" tabindex=\"0\" name=\"find_desc\" id=\"search_description\" class=\"input__09f24__yaqh1 ...\" type=\"text\" placeholder=\"Try lunch, yoga stud...\" ...>",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "reason": "ARIA attributes must conform to valid values"
+      },
+      {
+        "ruleId": "aria-valid-attr-value",
+        "criterion": "4.1.2",
+        "selector": "#search_location",
+        "html": "<input aria-label=\"Near\" aria-describedby=\" 1da30e6b-bde2-4c57-...\" autocomplete=\"off\" role=\"textbox\" aria-autocomplete=\"list\" tabindex=\"0\" id=\"search_location\" class=\"input__09f24__yaqh1 ...\" type=\"text\" placeholder=\"address, neighborhoo...\" ...>",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "reason": "ARIA attributes must conform to valid values"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/writeareview",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/writeareview",
+          "url": "https://www.yelp.com/writeareview",
+          "scanned": true,
+          "at": "2026-12-27T11:52:59.027Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/writeareview": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/writeareview": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/writeareview",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/writeareview",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/writeareview",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/writeareview",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 94.71804299999997
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/writeareview",
+          "ms": 257.731
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/writeareview",
+          "ms": 2061.6963690000002
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/writeareview",
+          "ms": 10.408640999999989
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/writeareview",
+          "ms": 870.2380390000003
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/writeareview",
+          "ms": 2727.8792839999996
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/writeareview",
+          "ms": 4.915082000000439
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/writeareview",
+          "ms": 3.695748000000094
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/writeareview",
+          "ms": 3.1559449999995195
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/writeareview",
+          "ms": 365.07136400000036
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/writeareview",
+          "ms": 3389.6455459999997
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/writeareview",
+          "ms": 112.22837700000127
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/writeareview",
+          "ms": 4.507711000000199
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/writeareview",
+          "ms": 2.399964000000182
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/writeareview",
+          "ms": 4.297109000001001
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/writeareview",
+          "ms": 1.7895279999993363
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/writeareview",
+          "ms": 4.094911999998658
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/writeareview",
+          "ms": 1.6518429999996442
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/writeareview",
+          "ms": 4.6477670000003855
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/writeareview",
+          "ms": 1.2843190000003233
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/writeareview",
+          "ms": 4.170414000000164
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/writeareview",
+          "ms": 1.532151999999769
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/writeareview",
+          "ms": 4.227679999999964
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/writeareview",
+          "ms": 0.9826540000012756
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/writeareview",
+          "ms": 1.2787719999996625
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/writeareview",
+          "ms": 1.616319000000658
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/writeareview",
+          "ms": 120.46252400000049
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/writeareview",
+          "ms": 301.12014199999976
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/writeareview",
+          "ms": 2.5877160000000003
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/writeareview",
+          "ms": 35.05279999999948
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/writeareview",
+          "ms": 7.398943000000145
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/writeareview",
+          "ms": 1.6303379999990284
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.9597589999993943
+        }
+      ],
+      "totalMs": 10409.076804000002,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "a0b05b031b84c51f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 control, such as \"Search\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "#header_find_form",
+        "html": "<form class=\" find-near-form__09f24__xAgew\" action=\"/search\" id=\"header_find_form\" role=\"search\"><div class=\" undefined arrange__09f24__LDfbs border-color--default__09f24__NPAKY\"><div class=\" arrange-unit__09f24__rqHTg arrange-unit-fill__09f24__CUubG border-color--default__09f24__NPAKY\"><div class=\"…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LemonReset identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "aa3af8338bce9991",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 21 links and 27 pieces of text, such as \"About Yelp\", \"Careers\" and \"Press\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "yelp-react-root > div > div > div:nth-of-type(3) > footer",
+        "html": "<footer class=\" footer__09f24__NKwLz border-color--default__09f24__NPAKY background-color--silver-light__09f24__u9k0W\"><div class=\" page-wrapper__09f24__rXVxs\"><div class=\" arrange__09f24__LDfbs gutter-auto__09f24__W9jlL layout-equal__09f24__odeM0 layout-stack-small__09f24__QROpe border-color--defau…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LemonReset identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c09c97e500b62fcd",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Sign Up\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "yelp-react-root > div > div > div:nth-of-type(1) > header",
+        "html": "<header class=\" header__09f24__VwVdc border--bottom__09f24___mg5X border-color--default__09f24__NPAKY\" aria-label=\"Yelp Header\"><div class=\" header-container__09f24__wgQ23 border-color--default__09f24__NPAKY\"><div class=\" arrange__09f24__LDfbs grid__09f24__S5_aJ vertical-align-middle__09f24__zU9sE b…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LemonReset identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b6f05db30554ca58",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 10px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "div > div > div:nth-of-type(2) > span > a:nth-of-type(1) > span",
+        "html": "<span class=\"css-1enow5j\" style=\"font-size: 32px !important;\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Text identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8ae2dff0558fab81",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "#search_location",
+        "html": "<input aria-label=\"Near\" aria-describedby=\" 1da30e6b-bde2-4c57-a7b9-757d8d345aa1\" autocomplete=\"off\" role=\"textbox\" aria-autocomplete=\"list\" tabindex=\"0\" id=\"search_location\" class=\"input__09f24__yaqh1 input__09f24__SFQrU original-input__09f24__C6NyQ\" type=\"text\" placeholder=\"address, neighborhood, …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component w identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b60c26f0a77bd6ba",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "#search_description",
+        "html": "<input aria-label=\"Find\" aria-describedby=\" 6b992fdc-3826-4375-af91-21433a383a00\" autocomplete=\"off\" role=\"textbox\" aria-autocomplete=\"list\" tabindex=\"0\" name=\"find_desc\" id=\"search_description\" class=\"input__09f24__yaqh1 input__09f24__SFQrU original-input__09f24__C6NyQ\" type=\"text\" placeholder=\"Try…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component w identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1575465dc175dbfe",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "html",
+        "html": "<html lang=\"en-US\" style=\"margin: 0;padding: 0; border: 0; font-size: 100%; font: inherit; vertical-align: baseline;\" class=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "546f08e5fcd15807",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": ".css-11pbobi > .margin-b3__09f24__l9v5d.border-color--default__09f24__NPAKY:nth-child(1)",
+        "html": "<div class=\" margin-b3__09f24__l9v5d border-color--default__09f24__NPAKY\"><h1 class=\"css-rlqqlq\">…</h1></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component LemonReset identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e54ede461d46498a",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (search). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.yelp.com/writeareview",
+        "journey": "page:/writeareview",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}
