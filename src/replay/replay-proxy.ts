@@ -46,6 +46,29 @@ export function loadFlows(file: string): Map<string, Recorded> {
   return out;
 }
 
+/**
+ * The page a recording is of (28 Dec 2026): the first GET answered with HTML or a redirect, in the
+ * order recorded. Blind test 3b took each address from the dataset's appendix PDF, whose extracted
+ * text had damaged several and differed from the recording for others; 15 of 61 pages never loaded.
+ */
+export function mainDocument(file: string): string | undefined {
+  for (const flow of readAll(readFileSync(file))) {
+    if (!flow || typeof flow !== 'object' || Array.isArray(flow) || Buffer.isBuffer(flow)) continue;
+    const req = (flow as Record<string, TNet>)['request'] as Record<string, TNet> | undefined;
+    const res = (flow as Record<string, TNet>)['response'] as Record<string, TNet> | undefined;
+    if (!req || !res || typeof res !== 'object' || text(req['method']).toUpperCase() !== 'GET') continue;
+    const status = Number(res['status_code']);
+    const type = (Array.isArray(res['headers']) ? res['headers'] : []).find(h => Array.isArray(h) && text(h[0]).toLowerCase() === 'content-type');
+    const html = Array.isArray(type) && /text\/html/i.test(text(type[1]));
+    if (!html && !(status >= 300 && status < 400)) continue;
+    const scheme = text(req['scheme']);
+    const port = Number(req['port']);
+    const defaultPort = (scheme === 'https' && port === 443) || (scheme === 'http' && port === 80);
+    return `${scheme}://${text(req['host'])}${defaultPort ? '' : `:${port}`}${text(req['path'])}`;
+  }
+  return undefined;
+}
+
 /** Headers that describe the original connection, not the response: never replayed. */
 const HOP = new Set(['transfer-encoding', 'connection', 'keep-alive', 'content-length', 'strict-transport-security', 'alt-svc']);
 
