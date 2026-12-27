@@ -9,6 +9,11 @@
  * ones, the saved page is replayed (src/replay/replay-proxy.ts), Aequivia's command line scans it once
  * through the replay, the raw output is kept, and the page is replayed again to match findings to
  * labels in a browser (src/blind/salad.ts). Only totals are printed; per-page results go to the files.
+ *
+ * Attempt 2 (blind-3b, 27 Dec 2026): attempt 1 measured nothing, because the command line could not
+ * start where it was stored and this runner swallowed its errors. Now it checks the command line
+ * starts before anything runs, stops at the first scan that writes no report (with the command
+ * line's own error), and records whether each page loaded in the matching browser.
  */
 
 import { execFile } from 'node:child_process';
@@ -48,6 +53,15 @@ for (const [name, want] of Object.entries(reg.files)) {
 const cliHash = await sha256File(cli);
 if (cliHash !== reg.cli.sha256) { console.error(`the command line's SHA-256 ${cliHash} is not the registered ${reg.cli.sha256}; stopping`); process.exit(1); }
 
+// The command line must start before anything runs (attempt 1: it could not, and nothing said so).
+try {
+  await run(process.execPath, [cli, '--version'], { timeout: 60_000 });
+} catch (e) {
+  const err = e as { stderr?: string; message?: string };
+  console.error(`the command line does not start: ${(err.stderr ?? err.message ?? '').split('\n').slice(0, 3).join(' | ')}; stopping`);
+  process.exit(1);
+}
+
 const subjects = subjectsFromAppendix(await readFile(join(data, 'appendix.txt'), 'utf8')).filter(s => !reg.exclude.includes(s.id));
 const gtDir = join(data, 'gt', 'Ground Truth');
 const cacheDir = join(data, 'caches', 'Subject Caches');
@@ -55,17 +69,22 @@ const out = join('runs', label);
 await mkdir(join(out, 'raw'), { recursive: true });
 
 interface Barrier { readonly ruleId: string; readonly selector: string }
-const pages: { id: string; url: string; completed: boolean; replay: { hits: number; misses: number; tlsErrors: number }; primary: PageMatch; secondary: PageMatch }[] = [];
+const pages: { id: string; url: string; completed: boolean; replay: { hits: number; misses: number; tlsErrors: number }; matchLoad: { status: number | null; title: boolean; error?: string }; primary: PageMatch; secondary: PageMatch }[] = [];
 
 for (const s of subjects) {
   const scanReplay = await startReplay(join(cacheDir, s.id));
   let scan: { barriers: Barrier[]; journeyRun: { completed: boolean } } | undefined;
-  try {
-    const file = join(out, 'raw', `${s.id}.json`);
-    await run(process.execPath, [cli, 'scan', s.url, '--proxy-server', scanReplay.url, '--ignore-https-errors', '--json', file], { timeout: 600_000, maxBuffer: 64 * 1024 * 1024 })
-      .catch(() => undefined); // exit 2 (barriers found) is not a failure; the report decides
-    scan = JSON.parse(await readFile(file, 'utf8')).scan;
-  } catch { scan = undefined; }
+  const file = join(out, 'raw', `${s.id}.json`);
+  let cliError = '';
+  // A non-zero exit can mean barriers were found; the report decides. No report is a failure.
+  await run(process.execPath, [cli, 'scan', s.url, '--proxy-server', scanReplay.url, '--ignore-https-errors', '--json', file], { timeout: 600_000, maxBuffer: 64 * 1024 * 1024 })
+    .catch(e => { cliError = String((e as { stderr?: string }).stderr ?? e).split('\n').filter(Boolean).slice(-3).join(' | '); });
+  try { scan = JSON.parse(await readFile(file, 'utf8')).scan; } catch { scan = undefined; }
+  if (!scan) {
+    await scanReplay.stop();
+    console.error(`\n${s.id}: the command line wrote no report (${cliError || 'no error given'}); stopping, as the pre-registration says`);
+    process.exit(1);
+  }
   const replayStats = { hits: scanReplay.hits(), misses: scanReplay.misses.length, tlsErrors: scanReplay.tunnels().tlsErrors.length };
   await scanReplay.stop();
 
@@ -75,12 +94,18 @@ for (const s of subjects) {
   const browser = await chromium.launch({ proxy: { server: matchReplay.url, bypass: '<-loopback>' } });
   try {
     const page = await (await browser.newContext({ ignoreHTTPSErrors: true, viewport: { width: 1280, height: 720 } })).newPage();
-    await page.goto(s.url, { waitUntil: 'load', timeout: 60_000 }).catch(() => undefined);
+    let matchLoad: { status: number | null; title: boolean; error?: string };
+    try {
+      const res = await page.goto(s.url, { waitUntil: 'load', timeout: 60_000 });
+      matchLoad = { status: res?.status() ?? null, title: (await page.title()).trim().length > 0 };
+    } catch (e) {
+      matchLoad = { status: null, title: false, error: String(e).split('\n')[0]!.slice(0, 160) };
+    }
     const match = new Function(`return ${MATCH_IN_PAGE}`)() as never;
     const xpaths = rafs.map(r => r.xpath);
     const primary = await page.evaluate(match, { xpaths, selectors: pick(reg.primaryRules) } as never) as PageMatch;
     const secondary = await page.evaluate(match, { xpaths, selectors: pick(reg.secondaryRules) } as never) as PageMatch;
-    pages.push({ id: s.id, url: s.url, completed: Boolean(scan?.journeyRun?.completed), replay: replayStats, primary, secondary });
+    pages.push({ id: s.id, url: s.url, completed: Boolean(scan?.journeyRun?.completed), replay: replayStats, matchLoad, primary, secondary });
   } finally {
     await browser.close();
     await matchReplay.stop();
@@ -92,6 +117,7 @@ const result = {
   label, at: new Date().toISOString(), cli: reg.cli, excluded: reg.exclude, subjects: pages.length,
   scansCompleted: pages.filter(p => p.completed).length,
   replay: { hits: pages.reduce((n, p) => n + p.replay.hits, 0), misses: pages.reduce((n, p) => n + p.replay.misses, 0) },
+  matchPagesLoaded: pages.filter(p => p.matchLoad.status !== null && p.matchLoad.status < 400 && p.matchLoad.title).length,
   primary: totals(pages.map(p => p.primary)),
   secondary: totals(pages.map(p => p.secondary)),
   pages,
@@ -99,6 +125,7 @@ const result = {
 await writeFile(join(out, 'result.json'), JSON.stringify(result, null, 2));
 const t = result.primary;
 console.log(`\n${result.subjects} pages, ${result.scansCompleted} scans completed; replay ${result.replay.hits} answered, ${result.replay.misses} not recorded`);
+console.log(`matching browser: ${result.matchPagesLoaded} of ${result.subjects} pages loaded with a title`);
 console.log(`primary (${reg.primaryRules.join(', ')}): RAFs detected ${t.rafsDetected}/${t.rafs} (${t.rafsUnresolved} unresolved); findings holding an RAF ${t.findingsHoldingRaf}/${t.findings}`);
 console.log(`page level: both ${t.pageLevel.both}, neither ${t.pageLevel.neither}, flagged with no RAF ${t.pageLevel.flaggedNoRaf}, RAF not flagged ${t.pageLevel.rafNotFlagged}`);
 console.log(`saved ${join(out, 'result.json')}`);
