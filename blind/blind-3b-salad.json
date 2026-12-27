@@ -1,0 +1,27 @@
+{
+  "test": "blind-3b-salad",
+  "dataset": "Zenodo 10140605 (CC BY 4.0): Chiou, Winn, Alotaibi, Halfond, Automatically Detecting Reflow Accessibility Issues in Responsive Web Pages, ICSE 2024",
+  "files": {
+    "Ground_Truth.zip": "94474d8971d1e0a15dec21f2198b363dd9bff176bc5c5eaa8642484b93c82a74",
+    "Subject_Caches.zip": "21d74e3f7476281149e114e4b7ecc04a300486b562f44ffd2e92a0971eff0742",
+    "Appendix.pdf": "e9d9596d107f8470a1fed135f53652d65971f60cd20a6c2661ff137d96d31608"
+  },
+  "cli": {
+    "commit": "30fcade2672fe35a80fcbd04fcba78abdf09804e",
+    "sha256": "a9a40934c1ce9b735255b7ecd008505a8c3783e512f178b4178a68c9eab16eaf",
+    "built": "node platform/scripts/build-cli.mjs at that commit; reproducible (two builds, one hash)",
+    "run_from": "packages/cli/dist/aequivia.mjs in an aequivia-live checkout whose packages/cli has its dependencies installed (the bundle loads playwright beside it); attempt 1 ran a copy stored where it could not start"
+  },
+  "exclude": [
+    "ask"
+  ],
+  "primaryRules": [
+    "reflow-content-lost"
+  ],
+  "secondaryRules": [
+    "reflow-content-lost",
+    "reflow-horizontal-scroll",
+    "reflow-content-cut-off",
+    "reflow-vertical-text-scroll"
+  ]
+}
