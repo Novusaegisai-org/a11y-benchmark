@@ -1,0 +1,1028 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:50:56.601Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "30b4066e4748ae6d",
+        "criterion": "2.4.2",
+        "basis": "engine-tag",
+        "ruleId": "document-title",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "f5e1578f9d462eba",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "15d6431938bbd65c",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "b568976a56210d91",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "p:nth-child(2) > a:nth-child(1)",
+        "html": "<a href=\"http://about.urbandictionary.com/tos\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6dab7ed486264bad",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "p:nth-child(2) > a:nth-child(2)",
+        "html": "<a href=\"mailto://legal@urbandictionary.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6dab7ed486264bad",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "p:nth-child(25) > a",
+        "html": "<a href=\"mailto://legal@urbandictionary.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "bf52394d8db6f6f2",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "p:nth-child(27) > a",
+        "html": "<a href=\"http://tos.urbandictionary.com/privacy\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "19ac5ae7bde387cd",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "a[title=\"Yannick\"]",
+        "html": "<a href=\"https://www.flaticon.com/authors/yannick\" title=\"Yannick\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7af6855cf977e8ac",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "a[href$=\"flaticon.com/\"]",
+        "html": "<a href=\"https://www.flaticon.com/\" title=\"Flaticon\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c0cda6f81aa0b032",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "a[title=\"Creative Commons BY 3.0\"]",
+        "html": "<a href=\"http://creativecommons.org/licenses/by/3.0/\" title=\"Creative Commons BY 3.0\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8c7826d93d573a31",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "a[href=\"/\"]",
+        "html": "<a class=\"navbar-item\" href=\"/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8bc30ff5da35c826",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": ".content",
+        "html": "<div class=\"content section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c210313dfa669169",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 5 links and 3 pieces of text, such as \"Content Guidelines\", \"DMCA\" and \"Return to Urban Dictionary\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "nav",
+        "html": "<nav class=\"navbar is-ud\"><div class=\"container\"><div class=\"navbar-brand\"><a class=\"navbar-item\" href=\"/\" data-aeq-probe=\"0\"><svg width=\"101\" height=\"24\"><path 21.2721C17.5328 21.7168 16.6212 21.9255 16.16 21.9255C15.6173 21.9255 14.7979 21.7498 13.7018 21.4093C12.6056 21.0579 11.8351 20.734 1",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "91d53ff8da1ed639",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      }
+    ],
+    "unresolved": [],
+    "journeyRun": {
+      "journey": "page:/tos/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/tos/",
+          "url": "https://about.urbandictionary.com/tos/",
+          "scanned": true,
+          "at": "2026-12-27T11:50:56.579Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/tos/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/tos/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/tos/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/tos/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/tos/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/tos/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 106.95836399999996
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/tos/",
+          "ms": 41.46508700000004
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/tos/",
+          "ms": 2047.5420959999997
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/tos/",
+          "ms": 10.752835999999661
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/tos/",
+          "ms": 780.2044860000001
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/tos/",
+          "ms": 1526.0557920000006
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/tos/",
+          "ms": 4.731929000000491
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/tos/",
+          "ms": 3.1682700000001205
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/tos/",
+          "ms": 3.4792969999998604
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/tos/",
+          "ms": 363.01676399999997
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/tos/",
+          "ms": 1612.02369
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/tos/",
+          "ms": 2.349128999999266
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/tos/",
+          "ms": 0.9662560000006124
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/tos/",
+          "ms": 1.354008000000249
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/tos/",
+          "ms": 0.6189490000006117
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/tos/",
+          "ms": 1.1777410000004238
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/tos/",
+          "ms": 1.9906229999996867
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/tos/",
+          "ms": 1.6564220000000205
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/tos/",
+          "ms": 1.4027020000003176
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/tos/",
+          "ms": 0.8796720000000278
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/tos/",
+          "ms": 5.840012999999999
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/tos/",
+          "ms": 1.544633000000431
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/tos/",
+          "ms": 3.7421159999994416
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/tos/",
+          "ms": 0.9042680000002292
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/tos/",
+          "ms": 1.0246909999996205
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/tos/",
+          "ms": 1.080804000000171
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/tos/",
+          "ms": 1.4291940000002796
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/tos/",
+          "ms": 284.41036799999983
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/tos/",
+          "ms": 3.1568090000000666
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/tos/",
+          "ms": 25.001154999999926
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/tos/",
+          "ms": 4.387952000000041
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/tos/",
+          "ms": 1.2400970000007874
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.0010569999994914
+        }
+      ],
+      "totalMs": 6846.557270000002,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "19ac5ae7bde387cd",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "a[title=\"Yannick\"]",
+        "html": "<a href=\"https://www.flaticon.com/authors/yannick\" title=\"Yannick\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6dab7ed486264bad",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "p:nth-child(2) > a:nth-child(2)",
+        "html": "<a href=\"mailto://legal@urbandictionary.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6dab7ed486264bad",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "p:nth-child(25) > a",
+        "html": "<a href=\"mailto://legal@urbandictionary.com\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7af6855cf977e8ac",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "a[href$=\"flaticon.com/\"]",
+        "html": "<a href=\"https://www.flaticon.com/\" title=\"Flaticon\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b568976a56210d91",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "p:nth-child(2) > a:nth-child(1)",
+        "html": "<a href=\"http://about.urbandictionary.com/tos\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bf52394d8db6f6f2",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "p:nth-child(27) > a",
+        "html": "<a href=\"http://tos.urbandictionary.com/privacy\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c0cda6f81aa0b032",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "a[title=\"Creative Commons BY 3.0\"]",
+        "html": "<a href=\"http://creativecommons.org/licenses/by/3.0/\" title=\"Creative Commons BY 3.0\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c210313dfa669169",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 5 links and 3 pieces of text, such as \"Content Guidelines\", \"DMCA\" and \"Return to Urban Dictionary\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "nav",
+        "html": "<nav class=\"navbar is-ud\"><div class=\"container\"><div class=\"navbar-brand\"><a class=\"navbar-item\" href=\"/\" data-aeq-probe=\"0\"><svg width=\"101\" height=\"24\"><path 21.2721C17.5328 21.7168 16.6212 21.9255 16.16 21.9255C15.6173 21.9255 14.7979 21.7498 13.7018 21.4093C12.6056 21.0579 11.8351 20.734 1",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "30b4066e4748ae6d",
+        "criterion": "2.4.2",
+        "basis": "engine-tag",
+        "ruleId": "document-title",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8c7826d93d573a31",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "a[href=\"/\"]",
+        "html": "<a class=\"navbar-item\" href=\"/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f5e1578f9d462eba",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "15d6431938bbd65c",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8bc30ff5da35c826",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": ".content",
+        "html": "<div class=\"content section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "91d53ff8da1ed639",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://about.urbandictionary.com/tos/",
+        "journey": "page:/tos/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

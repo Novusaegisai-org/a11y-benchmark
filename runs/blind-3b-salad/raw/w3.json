@@ -1,0 +1,1775 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:51:23.329Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "ff93d6ded28cb8c4",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html lang=\"en\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "17160232ae2a00b5",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[accesskey=\"1\"]",
+        "html": "<a tabindex=\"2\" href=\"/\"><img src=\"/2008/site/images/logo-w3c-mobile-lg\" width=\"90\" height=\"53\" alt=\"W3C\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "97ce714441e9d848",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_container > div:nth-child(1)",
+        "html": "<div style=\"background: #cbe0fb; padding: 1em; text-align: center;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <div> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "0d374085fc09e537",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[accesskey=\"1\"]",
+        "html": "<a tabindex=\"2\" href=\"/\"><img src=\"/2008/site/images/logo-w3c-mobile-lg\" width=\"90\" height=\"53\" alt=\"W3C\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d2bf550879d12398",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "input",
+        "html": "<input tabindex=\"3\" class=\"text\" name=\"q\" title=\"Search\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5e8a609ba803a1b7",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[accesskey=\"2\"]",
+        "html": "<a tabindex=\"1\" title=\"Skip to content (e.g., when browsing via audio)\" href=\"#w3c_most-recently\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "369efda524e793e5",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href=\"/\"]",
+        "html": "<a href=\"/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "614931d6d7b18a73",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"standards/\"]",
+        "html": "<a href=\"/standards/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "636ff30317a88571",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(3) > a[href$=\"participate/\"]",
+        "html": "<a href=\"/participate/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1fa158dd4c3bbc61",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(4) > a[href$=\"membership\"]",
+        "html": "<a href=\"/Consortium/membership\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e28ebd76c1533099",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": ".footer_top_nav > .last-item > a[href$=\"Consortium/\"]",
+        "html": "<a href=\"/Consortium/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "4bcb4472ff532069",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"contact\"]",
+        "html": "<a href=\"/Consortium/contact\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "21069bea432f849f",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[accesskey=\"0\"]",
+        "html": "<a href=\"/Help/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9aa227f93d58d277",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"sponsor/\"]",
+        "html": "<a href=\"/Consortium/sponsor/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "647d2ca9038cde15",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[href=\"/Consortium/siteindex\"]",
+        "html": "<a href=\"/Consortium/siteindex\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "60594ac98c313e48",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_signature > a",
+        "html": "<a href=\"https://lists.w3.org/Archives/Public/site-comments/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1724b5ff4a05547a",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Web for All\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > h3:nth-of-type(1) > span",
+        "html": "<span class=\"ribbon\"><a href=\"Consortium/mission.html#principles\" data-aeq-probe=\"9\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a></span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "efb5eea1ec029ffd",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"W3C Work Groups\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > h3:nth-of-type(3) > span",
+        "html": "<span class=\"ribbon\"><a href=\"/groups/\" data-aeq-probe=\"22\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a></span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9e864f26f41e7e66",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Internationalization\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2)",
+        "html": "<li><a href=\"/International/\" data-aeq-probe=\"11\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "e653837b72e465b1",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Web Security\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(3)",
+        "html": "<li><a href=\"Security/\" data-aeq-probe=\"12\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "b2b09039599a8694",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Automotive and Transportation\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > ul:nth-of-type(2) > li:nth-of-type(1)",
+        "html": "<li><a href=\"auto/\" data-aeq-probe=\"15\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "a08c3c7c317dc5d0",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (site map link). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0b1b1762cd76a1ac",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 23px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_nav",
+        "html": "<div id=\"w3c_nav\" style=\"font-size: 32px !important;\"> <form action=\"https://www.w3.org/Help/search\" style=\"font-size: 32px !important;\"> <!-- --> <div class=\"w3c_sec_nav\" style=\"font-size: 32px !important;\"><!-- --><p style=\"\"margin-left:\" 2.4%; 10px;(102, 102, 102);",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".alt-logo",
+        "html": "<span class=\"alt-logo\">…</span>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".tMargin.category:nth-child(2) > .ribbon > a",
+        "html": "<a href=\"Consortium/mission.html#principles\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".ribbon > a[href$=\"standards/\"]",
+        "html": "<a href=\"standards/\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".ribbon > a[href$=\"groups/\"]",
+        "html": "<a href=\"/groups/\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".ribbon > a[href$=\"participate/\"]",
+        "html": "<a href=\"participate/\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[accesskey=\"2\"]",
+        "html": "<a tabindex=\"1\" title=\"Skip to content (e.g., when browsing via audio)\" href=\"#w3c_most-recently\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[title=\"More Talks…\"]",
+        "html": "<a title=\"More Talks…\" href=\"/Talks/\">…<img src=\"/2008/site/images/header-link\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"> </a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#w3c_home_talks > div > .vevent_list > li",
+        "html": "<li>…</li>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[title=\"More Events…\"]",
+        "html": "<a title=\"More Events…\" href=\"/participate/eventscal.html\">…<img src=\"/2008/site/images/header-link\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".single > .dtstart > .year",
+        "html": "<span class=\"year\">…</span>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".single > .dd-mmm",
+        "html": "<span class=\"dd-mmm\">…</span>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".vevent:nth-child(1) > .info-wrap > .summary > .uri.url",
+        "html": "<a href=\"https://systematic-paris-region.org/evenement/web-technologies-for-applications-workshop-and-coding-contest/\" class=\"uri url\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".vevent:nth-child(1) > .info-wrap > .location",
+        "html": "<p class=\"location\">…</p>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".vevent:nth-child(2) > .date > .dtstart > .year",
+        "html": "<span class=\"year\">…</span>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".vevent:nth-child(2) > .date > .dd-mmm:nth-child(3)",
+        "html": "<span class=\"dd-mmm\">…</span>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".dd-mmm:nth-child(8)",
+        "html": "<span class=\"dd-mmm\">…</span>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".vevent:nth-child(2) > .info-wrap > .summary > .uri.url",
+        "html": "<a href=\"https://www.w3.org/2023/09/TPAC/\" class=\"uri url\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".vevent:nth-child(2) > .info-wrap > .location",
+        "html": "<p class=\"location\">…</p>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "h2:nth-child(1) > a[href$=\"Consortium/\"]",
+        "html": "<a href=\"/Consortium/\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "h2:nth-child(4) > a[href$=\"support/\"]",
+        "html": "<a href=\"support/\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[title=\"More Blog Entries…\"]",
+        "html": "<a title=\"More Blog Entries…\" href=\"/blog/\">…<img src=\"/2008/site/images/header-link\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"> </a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"Recruitment/\"]",
+        "html": "<a href=\"/Consortium/Recruitment/\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[title=\"Read all Member testimonials\"]",
+        "html": "<a title=\"Read all Member testimonials\" href=\"/Consortium/Member/Testimonial/\">…<img src=\"/2008/site/images/header-link\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#w3c_home_video > h2 > a",
+        "html": "<a href=\"https://www.w3.org/WAI/videos/standards-and-benefits/\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's contrast could not be determined because it uses complex text shadows"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".w3c_footer-nav:nth-child(2) > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(1) > a[href=\"/\"]",
+        "html": "<a href=\"/\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(2) > a[href$=\"standards/\"]",
+        "html": "<a href=\"/standards/\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(3) > a[href$=\"participate/\"]",
+        "html": "<a href=\"/participate/\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(4) > a[href$=\"membership\"]",
+        "html": "<a href=\"/Consortium/membership\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".footer_top_nav > .last-item > a[href$=\"Consortium/\"]",
+        "html": "<a href=\"/Consortium/\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".w3c_footer-nav:nth-child(3) > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"contact\"]",
+        "html": "<a href=\"/Consortium/contact\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[accesskey=\"0\"]",
+        "html": "<a href=\"/Help/\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"sponsor/\"]",
+        "html": "<a href=\"/Consortium/sponsor/\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href=\"/Consortium/siteindex\"]",
+        "html": "<a href=\"/Consortium/siteindex\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#w3c_signature > a",
+        "html": "<a href=\"https://lists.w3.org/Archives/Public/site-comments/\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".w3c_footer-nav:nth-child(4) > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".copyright",
+        "html": "<p class=\"copyright\">",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".copyright > a[href$=\"w3.org/\"]",
+        "html": "<a href=\"https://www.w3.org/\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "abbr[title=\"World Wide Web Consortium\"]",
+        "html": "<abbr title=\"World Wide Web Consortium\">…</abbr>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a:nth-child(5)",
+        "html": "<a href=\"https://www.w3.org/Consortium/Legal/ipr-notice#Legal_Disclaimer\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a:nth-child(6)",
+        "html": "<a href=\"https://www.w3.org/Consortium/Legal/ipr-notice#W3C_Trademarks\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[rel=\"license\"]",
+        "html": "<a rel=\"license\" href=\"https://www.w3.org/Consortium/Legal/copyright-software\" title=\"W3C Software and Document License\">…</a>",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/",
+          "url": "https://www.w3.org/",
+          "scanned": true,
+          "at": "2026-12-27T11:51:23.309Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 103.923022
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/",
+          "ms": 71.28870099999995
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/",
+          "ms": 2041.216835
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/",
+          "ms": 2.9545170000001235
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/",
+          "ms": 1179.8451260000002
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/",
+          "ms": 6130.28428
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/",
+          "ms": 4.86402100000123
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/",
+          "ms": 4.041156999999657
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/",
+          "ms": 3.335946999999578
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/",
+          "ms": 361.46899200000007
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/",
+          "ms": 1788.1610949999995
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/",
+          "ms": 115.7659079999994
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/",
+          "ms": 5.52701100000013
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/",
+          "ms": 3.200765000001411
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/",
+          "ms": 12.303099999999176
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/",
+          "ms": 2.2655219999996916
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/",
+          "ms": 2.4448339999999007
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/",
+          "ms": 1.4523189999999886
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/",
+          "ms": 1.460981999998694
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/",
+          "ms": 1.0766480000002048
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/",
+          "ms": 5.995120999999926
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/",
+          "ms": 2.1917859999994107
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/",
+          "ms": 4.978123000000778
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/",
+          "ms": 1.0291049999996176
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/",
+          "ms": 2.067721999999776
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/",
+          "ms": 1.5902069999992818
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/",
+          "ms": 115.71907900000042
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/",
+          "ms": 273.02986299999975
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/",
+          "ms": 1.9296629999989818
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/",
+          "ms": 66.48468599999978
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/",
+          "ms": 5.879355000000942
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/",
+          "ms": 2.429975999999442
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.3157650000011927
+        }
+      ],
+      "totalMs": 12321.521232999998,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "1724b5ff4a05547a",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Web for All\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > h3:nth-of-type(1) > span",
+        "html": "<span class=\"ribbon\"><a href=\"Consortium/mission.html#principles\" data-aeq-probe=\"9\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a></span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9e864f26f41e7e66",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Internationalization\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2)",
+        "html": "<li><a href=\"/International/\" data-aeq-probe=\"11\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b2b09039599a8694",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Automotive and Transportation\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > ul:nth-of-type(2) > li:nth-of-type(1)",
+        "html": "<li><a href=\"auto/\" data-aeq-probe=\"15\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e653837b72e465b1",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Web Security\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(3)",
+        "html": "<li><a href=\"Security/\" data-aeq-probe=\"12\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <li> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "efb5eea1ec029ffd",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"W3C Work Groups\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_main > div:nth-of-type(2) > h3:nth-of-type(3) > span",
+        "html": "<span class=\"ribbon\"><a href=\"/groups/\" data-aeq-probe=\"22\">…<img src=\"/2008/site/images/header-link.gif\" alt=\"Header link\" width=\"13\" height=\"13\" class=\"header-link\"></a></span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0b1b1762cd76a1ac",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 23px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_nav",
+        "html": "<div id=\"w3c_nav\" style=\"font-size: 32px !important;\"> <form action=\"https://www.w3.org/Help/search\" style=\"font-size: 32px !important;\"> <!-- --> <div class=\"w3c_sec_nav\" style=\"font-size: 32px !important;\"><!-- --><p style=\"\"margin-left:\" 2.4%; 10px;(102, 102, 102);",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0d374085fc09e537",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[accesskey=\"1\"]",
+        "html": "<a tabindex=\"2\" href=\"/\"><img src=\"/2008/site/images/logo-w3c-mobile-lg\" width=\"90\" height=\"53\" alt=\"W3C\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5e8a609ba803a1b7",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[accesskey=\"2\"]",
+        "html": "<a tabindex=\"1\" title=\"Skip to content (e.g., when browsing via audio)\" href=\"#w3c_most-recently\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d2bf550879d12398",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "input",
+        "html": "<input tabindex=\"3\" class=\"text\" name=\"q\" title=\"Search\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "17160232ae2a00b5",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[accesskey=\"1\"]",
+        "html": "<a tabindex=\"2\" href=\"/\"><img src=\"/2008/site/images/logo-w3c-mobile-lg\" width=\"90\" height=\"53\" alt=\"W3C\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1fa158dd4c3bbc61",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(4) > a[href$=\"membership\"]",
+        "html": "<a href=\"/Consortium/membership\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "21069bea432f849f",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[accesskey=\"0\"]",
+        "html": "<a href=\"/Help/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "369efda524e793e5",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(1) > a[href=\"/\"]",
+        "html": "<a href=\"/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4bcb4472ff532069",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"contact\"]",
+        "html": "<a href=\"/Consortium/contact\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "60594ac98c313e48",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_signature > a",
+        "html": "<a href=\"https://lists.w3.org/Archives/Public/site-comments/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "614931d6d7b18a73",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(2) > a[href$=\"standards/\"]",
+        "html": "<a href=\"/standards/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "636ff30317a88571",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "li:nth-child(3) > a[href$=\"participate/\"]",
+        "html": "<a href=\"/participate/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "647d2ca9038cde15",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[href=\"/Consortium/siteindex\"]",
+        "html": "<a href=\"/Consortium/siteindex\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9aa227f93d58d277",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "a[href$=\"sponsor/\"]",
+        "html": "<a href=\"/Consortium/sponsor/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e28ebd76c1533099",
+        "criterion": "2.5.8",
+        "basis": "engine-tag",
+        "ruleId": "target-size",
+        "impact": "serious",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": ".footer_top_nav > .last-item > a[href$=\"Consortium/\"]",
+        "html": "<a href=\"/Consortium/\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "97ce714441e9d848",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "#w3c_container > div:nth-child(1)",
+        "html": "<div style=\"background: #cbe0fb; padding: 1em; text-align: center;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <div> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ff93d6ded28cb8c4",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html lang=\"en\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a08c3c7c317dc5d0",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (site map link). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.w3.org/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

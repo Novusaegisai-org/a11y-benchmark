@@ -1,0 +1,1385 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:45:22.352Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "6b5fc5b71098a4b0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": ".flickr-input-label--floating",
+        "html": "<label for=\"sign-up-first-name\" class=\"flickr-input-label pos-absolute user-select-none flickr-input-label--floating cursor-text\">…</label>",
+        "detail": "axe measured text #128fdc on #ffffff, 3.5:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "b0210e0aaae05711",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "label[for=\"sign-up-last-name\"]",
+        "html": "<label for=\"sign-up-last-name\" class=\"flickr-input-label pos-absolute user-select-none cursor-text\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "af336eceb1515573",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "label[for=\"sign-up-age\"]",
+        "html": "<label for=\"sign-up-age\" class=\"flickr-input-label pos-absolute user-select-none cursor-text\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6ad4117cc06c4f3d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "label[for=\"sign-up-email\"]",
+        "html": "<label for=\"sign-up-email\" class=\"flickr-input-label pos-absolute user-select-none cursor-text\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ec084885fc01a555",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "label[for=\"sign-up-password\"]",
+        "html": "<label for=\"sign-up-password\" class=\"flickr-input-label pos-absolute user-select-none cursor-text\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1a2a525de7626f08",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "span[data-v-40558ae2=\"\"]",
+        "html": "<span class=\"user-select-none\">…</span>",
+        "detail": "axe measured text #ffffff on #128fdc, 3.5:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "418f8de42c958b65",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": ".f-size-1",
+        "html": "<p class=\"text-center c-grey-dark ma-0 f-size-1\">",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f327152ac5a092f6",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "html",
+        "html": "<html lang=\"en-us\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "f2763f6b2ed9dfeb",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "a[place=\"general-terms-of-services-link\"]",
+        "html": "<a href=\"https://www.flickr.com/help/terms\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "182c13f3ac327260",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "a[place=\"general-privacy-policy-link\"]",
+        "html": "<a href=\"https://www.flickr.com/help/privacy\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7c051e04717ecd32",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": ".router-link-active",
+        "html": "<a href=\"/\" class=\"router-link-active\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5feb9a9ad3d82d2a",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": ".global-toolbar",
+        "html": "<div class=\"global-toolbar w-100 bg-black toolbar\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "680eee4d5d9d3b2c",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 523px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div > div > div:nth-of-type(2) > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-first-name",
+        "html": "<input id=\"sign-up-first-name\" type=\"text\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"0\">",
+        "focusOrderRegion": "div > div > div:nth-of-type(2) > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "682387f1910fe7f4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-first-name",
+        "html": "<input id=\"sign-up-first-name\" type=\"text\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "75de43651d2cb5b7",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > button",
+        "html": "<button class=\"flex align-center c-white\" data-aeq-probe=\"9\"><span>…</span><svg style=\"fill: currentcolor; height: 1.5rem; width: 1.5rem;\"><!----><use></use></svg></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e8197b7ad726d539",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"033120190455 by Henry , CC BY\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "div > div > div:nth-of-type(2)",
+        "html": "<div class=\"card-container flex align-center justify-center grow over-y-auto w-100 pa-5 pb-6\"><div class=\"pa-4 b-rad-1 bg-white card pos-relative flickr-card--slim\"><!----><div class=\"content-container\"><div class=\"flex justify-center mb-2\"><svg",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8d46e250f6ac9f19",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "0ba98581d3be3b8e",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-first-name",
+        "html": "<input id=\"sign-up-first-name\" type=\"text\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "da03e32a2b13e651",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-last-name",
+        "html": "<input id=\"sign-up-last-name\" type=\"text\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6c2588ccebf58e09",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-email",
+        "html": "<input id=\"sign-up-email\" type=\"email\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ebdda3822191079e",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-password",
+        "html": "<input id=\"sign-up-password\" type=\"password\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".footer-offset > .pos-relative[data-v-664babbd=\"\"][data-v-5c277b76=\"\"] > button > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".mr-3.c-white[href$=\"help\"]",
+        "html": "<a href=\"https://www.flickr.com/help\" target=\"_blank\" class=\"mr-3 ma-0 c-white\">…</a>",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".mr-3.c-white.ma-0:nth-child(2)",
+        "html": "<a href=\"https://www.flickr.com/help/privacy\" target=\"_blank\" class=\"mr-3 ma-0 c-white\">…</a>",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".c-white.ma-0[target=\"_blank\"]:nth-child(3)",
+        "html": "<a href=\"https://www.flickr.com/help/terms\" target=\"_blank\" class=\"ma-0 c-white\">…</a>",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".bg-attribution",
+        "html": "<p class=\"bg-attribution pos-absolute f-size-2 c-grey d-none-mobile-only\"><span>…</span>…<span>…</span>…</p>",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "span[place=\"title\"]",
+        "html": "<span>…</span>",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "span[place=\"photographer\"]",
+        "html": "<span>…</span>",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "reason": "Element's background color could not be determined due to a background image"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/sign-up",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/sign-up",
+          "url": "https://identity.flickr.com/sign-up",
+          "scanned": true,
+          "at": "2026-12-27T11:45:22.301Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "vue",
+      "level": "conditional",
+      "note": "Vue: source attribution resolves where the build-time attribute is present (Aequivia's Vite plugin, development or production build). Without it, a development build names the component file but no line, and a production build gives no source location."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/sign-up": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/sign-up": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/sign-up",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/sign-up",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/sign-up",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/sign-up",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 149.47758299999998
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/sign-up",
+          "ms": 152.236984
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/sign-up",
+          "ms": 3164.320701
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/sign-up",
+          "ms": 9.678481999999804
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/sign-up",
+          "ms": 883.1687139999999
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/sign-up",
+          "ms": 1439.4580569999998
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/sign-up",
+          "ms": 4.887794000000213
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/sign-up",
+          "ms": 4.175911999999698
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/sign-up",
+          "ms": 3.8212320000002364
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/sign-up",
+          "ms": 361.97782000000007
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/sign-up",
+          "ms": 2658.8557200000005
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/sign-up",
+          "ms": 132.08894800000053
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/sign-up",
+          "ms": 3.962908999999854
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/sign-up",
+          "ms": 9.895198000000164
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/sign-up",
+          "ms": 6.710841000000073
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/sign-up",
+          "ms": 5.078285000001415
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/sign-up",
+          "ms": 6.093366999999489
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/sign-up",
+          "ms": 3.480749000000287
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/sign-up",
+          "ms": 3.6510880000005272
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/sign-up",
+          "ms": 3.5897039999999834
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/sign-up",
+          "ms": 9.812090999999782
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/sign-up",
+          "ms": 4.413323000000673
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/sign-up",
+          "ms": 12.608675000001313
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/sign-up",
+          "ms": 4.0732869999992545
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/sign-up",
+          "ms": 4.210772000000361
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/sign-up",
+          "ms": 5.750566000000617
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/sign-up",
+          "ms": 118.14081899999837
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/sign-up",
+          "ms": 282.5404630000012
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/sign-up",
+          "ms": 4.104277000000366
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/sign-up",
+          "ms": 42.585031999999046
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/sign-up",
+          "ms": 8.388480999999956
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/sign-up",
+          "ms": 2.2477899999994406
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.9290039999996225
+        }
+      ],
+      "totalMs": 9507.414668000003,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "182c13f3ac327260",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "a[place=\"general-privacy-policy-link\"]",
+        "html": "<a href=\"https://www.flickr.com/help/privacy\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7c051e04717ecd32",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": ".router-link-active",
+        "html": "<a href=\"/\" class=\"router-link-active\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f2763f6b2ed9dfeb",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "a[place=\"general-terms-of-services-link\"]",
+        "html": "<a href=\"https://www.flickr.com/help/terms\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e8197b7ad726d539",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"033120190455 by Henry , CC BY\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "div > div > div:nth-of-type(2)",
+        "html": "<div class=\"card-container flex align-center justify-center grow over-y-auto w-100 pa-5 pb-6\"><div class=\"pa-4 b-rad-1 bg-white card pos-relative flickr-card--slim\"><!----><div class=\"content-container\"><div class=\"flex justify-center mb-2\"><svg",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1a2a525de7626f08",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "span[data-v-40558ae2=\"\"]",
+        "html": "<span class=\"user-select-none\">…</span>",
+        "detail": "axe measured text #ffffff on #128fdc, 3.5:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "418f8de42c958b65",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": ".f-size-1",
+        "html": "<p class=\"text-center c-grey-dark ma-0 f-size-1\">",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <p> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6ad4117cc06c4f3d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "label[for=\"sign-up-email\"]",
+        "html": "<label for=\"sign-up-email\" class=\"flickr-input-label pos-absolute user-select-none cursor-text\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6b5fc5b71098a4b0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": ".flickr-input-label--floating",
+        "html": "<label for=\"sign-up-first-name\" class=\"flickr-input-label pos-absolute user-select-none flickr-input-label--floating cursor-text\">…</label>",
+        "detail": "axe measured text #128fdc on #ffffff, 3.5:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "af336eceb1515573",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "label[for=\"sign-up-age\"]",
+        "html": "<label for=\"sign-up-age\" class=\"flickr-input-label pos-absolute user-select-none cursor-text\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b0210e0aaae05711",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "label[for=\"sign-up-last-name\"]",
+        "html": "<label for=\"sign-up-last-name\" class=\"flickr-input-label pos-absolute user-select-none cursor-text\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ec084885fc01a555",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "label[for=\"sign-up-password\"]",
+        "html": "<label for=\"sign-up-password\" class=\"flickr-input-label pos-absolute user-select-none cursor-text\">…</label>",
+        "detail": "axe measured text #898989 on #ffffff, 3.49:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <label> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "682387f1910fe7f4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-first-name",
+        "html": "<input id=\"sign-up-first-name\" type=\"text\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "75de43651d2cb5b7",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(1) > button",
+        "html": "<button class=\"flex align-center c-white\" data-aeq-probe=\"9\"><span>…</span><svg style=\"fill: currentcolor; height: 1.5rem; width: 1.5rem;\"><!----><use></use></svg></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0ba98581d3be3b8e",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-first-name",
+        "html": "<input id=\"sign-up-first-name\" type=\"text\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6c2588ccebf58e09",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-email",
+        "html": "<input id=\"sign-up-email\" type=\"email\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "da03e32a2b13e651",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-last-name",
+        "html": "<input id=\"sign-up-last-name\" type=\"text\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ebdda3822191079e",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-password",
+        "html": "<input id=\"sign-up-password\" type=\"password\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5feb9a9ad3d82d2a",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": ".global-toolbar",
+        "html": "<div class=\"global-toolbar w-100 bg-black toolbar\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f327152ac5a092f6",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "html",
+        "html": "<html lang=\"en-us\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "680eee4d5d9d3b2c",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 523px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside div > div > div:nth-of-type(2) > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "#sign-up-first-name",
+        "html": "<input id=\"sign-up-first-name\" type=\"text\" class=\"flickr-input b-rad-1 outline-none grow c-black elevation-0 cursor-text\" data-aeq-probe=\"0\">",
+        "focusOrderRegion": "div > div > div:nth-of-type(2) > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8d46e250f6ac9f19",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://identity.flickr.com/sign-up",
+        "journey": "page:/sign-up",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

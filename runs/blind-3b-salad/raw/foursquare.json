@@ -1,0 +1,1929 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:46:12.798Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "29837332bb0ef5e8",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-66 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/cookiepolicy/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "be5808d7a2302e69",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-67 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/your-privacy-choices/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "4ba2488ff0ebd1bb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-555 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/privacy-center/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1204f9dc39dbdf2c",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-557 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/terms/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "32f62e01e578a012",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-563 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3ec2f1f06d169797",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-564 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/company/careers/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "477fa9c02be72d14",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the heading genuinely empty, or does it carry a real accessible name axe could not resolve (e.g. an icon font with no text alternative)?",
+        "ruleId": "empty-heading",
+        "impact": "minor",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "h1",
+        "html": "<h1 class=\"site-title\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h1> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "4b5f0199853ac18d",
+        "criterion": "2.5.3",
+        "basis": "engine-tag",
+        "ruleId": "label-content-name-mismatch",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#onetrust-policy-text > a",
+        "html": "<a href=\"https://location.foursquare.com/legal/cookiepolicy/\" aria-label=\"More information about your privacy\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "3cab298b3ec5e745",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "a[rel=\"home\"]",
+        "html": "<a href=\"https://foursquare.com/\" rel=\"home\"> <img width=\"1240\" src=\"https://foursquare.com/wp-content/uploads/sites/4/2022/10/header-logo.svg\" class=\"attachment-full size-full\" alt=\"\" height=\"32\"> </a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1077085c16f36a5d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(1) > div > h1 > a",
+        "html": "<a href=\"https://foursquare.com/\" rel=\"home\" data-aeq-probe=\"1\"> <img width=\"1240\" src=\"https://foursquare.com/wp-content/uploads/sites/4/2022/10/header-logo.svg\" class=\"attachment-full size-full\" alt=\"\" height=\"32\"> </a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0e68f87ebe53cf92",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-63 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://business.foursquare.com/\" data-aeq-probe=\"2\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "71dfa1781bce7c7a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-62 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://foursquare.com/city-guide\" data-aeq-probe=\"3\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "66ccd4f61261037c",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-61 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/\" data-aeq-probe=\"4\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ee2f55221e97d74d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-29 > a",
+        "html": "<a href=\"https://foursquare.com/about-us/\" data-aeq-probe=\"5\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "983bafa12446f956",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://business.foursquare.com/\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"6\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "012f86487effc286",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://business.foursquare.com/\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"6\">…</a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3cadaf41c867c4c2",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://foursquare.com/city-guide\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"7\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a4610008f8b5717a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://foursquare.com/city-guide\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"7\">…</a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "fbabaafc4862713f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(3) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://location.foursquare.com/\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"8\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f06398bac877b918",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(3) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://location.foursquare.com/\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"8\">…</a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a427dee3d75aca01",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-66 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/cookiepolicy/\" data-aeq-probe=\"9\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9cd7e52f0b112604",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-66 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/cookiepolicy/\" data-aeq-probe=\"9\">…</a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "35ffd2a097c7a0dc",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-67 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/your-privacy-choices/\" data-aeq-probe=\"10\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0e2d3a1ccf3e668b",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-67 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/your-privacy-choices/\" data-aeq-probe=\"10\">…</a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "309e9dc4654a6933",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-555 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/privacy-center/\" data-aeq-probe=\"11\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "cff3df53416170f6",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-555 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/privacy-center/\" data-aeq-probe=\"11\">…</a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0dfcd6bf0b91b9a1",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-557 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/terms/\" data-aeq-probe=\"12\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0515ec5c776e8d0f",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <button> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-557 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/terms/\" data-aeq-probe=\"12\">…</a>",
+        "obscuredBy": "button",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "44088c975b81b1d7",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-563 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/\" data-aeq-probe=\"13\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a52af1212dc638a3",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-563 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/\" data-aeq-probe=\"13\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f21b996fb5d451f0",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-564 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/company/careers/\" data-aeq-probe=\"14\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ae7a3f65abb2baf9",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.ot-sdk-three> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-564 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/company/careers/\" data-aeq-probe=\"14\">…</a>",
+        "obscuredBy": "div.ot-sdk-three",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "683f8c2b1e3a7104",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link, such as \"About\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Menu\", \"More Options\", \"More Options › \", \"More Options › \", \"More Options › \", \"More Options › \", \"More Options › \" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#site-navigation",
+        "html": "<nav id=\"site-navigation\" class=\"main-navigation\"> <div class=\"foursquare-menu\"> <div class=\"menu-primary-menu-container\"><ul id=\"primary-menu\" class=\"menu\"><li id=\"menu-item-63\" class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-63\"><a target=\"_blank\" rel=\"noopener\" href=\"http…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9dcd16f3024417e4",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".banner-paragraph > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".banner-head > h2",
+        "html": "<h2>…</h2>",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".banner-box:nth-child(1) > .banner-content > .banner-box_title",
+        "html": "<h3 class=\"banner-box_title\">…</h3>",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".banner-box:nth-child(1) > .banner-content > .banner-box_desc",
+        "html": "<p class=\"banner-box_desc\">…</p>",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".banner-box:nth-child(2) > .banner-content > .banner-box_title",
+        "html": "<h3 class=\"banner-box_title\">…</h3>",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".banner-box:nth-child(2) > .banner-content > .banner-box_desc",
+        "html": "<p class=\"banner-box_desc\">…</p>",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".banner-box:nth-child(3) > .banner-content > .banner-box_title",
+        "html": "<h3 class=\"banner-box_title\">…</h3>",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".banner-box:nth-child(3) > .banner-content > .banner-box_desc",
+        "html": "<p class=\"banner-box_desc\">…</p>",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because element contains an image node"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/",
+          "url": "https://foursquare.com/",
+          "scanned": true,
+          "at": "2026-12-27T11:46:12.755Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 163.497976
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/",
+          "ms": 120.85845100000006
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/",
+          "ms": 2081.2465620000003
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/",
+          "ms": 11.137091000000055
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/",
+          "ms": 1267.94949
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/",
+          "ms": 1576.623098
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/",
+          "ms": 2.8791080000000875
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/",
+          "ms": 2.472927000000709
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/",
+          "ms": 1.9550679999993008
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/",
+          "ms": 379.85004000000026
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/",
+          "ms": 40732.218054
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/",
+          "ms": 134.84276099999988
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/",
+          "ms": 14.139423000000534
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/",
+          "ms": 6.3735949999972945
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/",
+          "ms": 16.351071000004595
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/",
+          "ms": 5.184802000003401
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/",
+          "ms": 11.05594800000108
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/",
+          "ms": 14.880230000002484
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/",
+          "ms": 8.984977000000072
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/",
+          "ms": 5.240613000001758
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/",
+          "ms": 14.475432999999612
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/",
+          "ms": 4.614962999999989
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/",
+          "ms": 13.680002000000968
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/",
+          "ms": 3.395423000001756
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/",
+          "ms": 4.020602000004146
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/",
+          "ms": 4.141338000001269
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/",
+          "ms": 140.70544800000062
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/",
+          "ms": 328.9460239999971
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/",
+          "ms": 6.291697000000568
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/",
+          "ms": 70.85529099999985
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/",
+          "ms": 20.625429999992775
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/",
+          "ms": 4.1442019999958575
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 2.094985000003362
+        }
+      ],
+      "totalMs": 47175.73212300001,
+      "measuredSteps": 1
+    },
+    "consentOverlay": {
+      "detected": true,
+      "selector": "#onetrust-banner-sdk",
+      "viewportCoverage": 0.14103732638888888,
+      "blocksPage": false,
+      "matchedWords": [
+        "cookie",
+        "consent",
+        "accept all",
+        "reject all"
+      ]
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "683f8c2b1e3a7104",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link, such as \"About\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the buttons \"Menu\", \"More Options\", \"More Options › \", \"More Options › \", \"More Options › \", \"More Options › \", \"More Options › \" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#site-navigation",
+        "html": "<nav id=\"site-navigation\" class=\"main-navigation\"> <div class=\"foursquare-menu\"> <div class=\"menu-primary-menu-container\"><ul id=\"primary-menu\" class=\"menu\"><li id=\"menu-item-63\" class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-63\"><a target=\"_blank\" rel=\"noopener\" href=\"http…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1204f9dc39dbdf2c",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-557 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/terms/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "29837332bb0ef5e8",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-66 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/cookiepolicy/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "32f62e01e578a012",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-563 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3ec2f1f06d169797",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-564 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/company/careers/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4ba2488ff0ebd1bb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-555 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/privacy-center/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "be5808d7a2302e69",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-67 > a[rel=\"noopener\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/your-privacy-choices/\">…</a>",
+        "detail": "axe measured text #999999 on #ffffff, 2.84:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "012f86487effc286",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://business.foursquare.com/\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"6\">…</a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0515ec5c776e8d0f",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <button> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-557 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/terms/\" data-aeq-probe=\"12\">…</a>",
+        "obscuredBy": "button",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0e2d3a1ccf3e668b",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-67 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/your-privacy-choices/\" data-aeq-probe=\"10\">…</a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9cd7e52f0b112604",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-66 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/cookiepolicy/\" data-aeq-probe=\"9\">…</a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a4610008f8b5717a",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://foursquare.com/city-guide\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"7\">…</a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a52af1212dc638a3",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <a> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-563 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/\" data-aeq-probe=\"13\">…</a>",
+        "obscuredBy": "a",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ae7a3f65abb2baf9",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.ot-sdk-three> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-564 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/company/careers/\" data-aeq-probe=\"14\">…</a>",
+        "obscuredBy": "div.ot-sdk-three",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cff3df53416170f6",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-555 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/privacy-center/\" data-aeq-probe=\"11\">…</a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f06398bac877b918",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(3) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://location.foursquare.com/\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"8\">…</a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3cab298b3ec5e745",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "a[rel=\"home\"]",
+        "html": "<a href=\"https://foursquare.com/\" rel=\"home\"> <img width=\"1240\" src=\"https://foursquare.com/wp-content/uploads/sites/4/2022/10/header-logo.svg\" class=\"attachment-full size-full\" alt=\"\" height=\"32\"> </a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0dfcd6bf0b91b9a1",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-557 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/terms/\" data-aeq-probe=\"12\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0e68f87ebe53cf92",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-63 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://business.foursquare.com/\" data-aeq-probe=\"2\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1077085c16f36a5d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(1) > div > h1 > a",
+        "html": "<a href=\"https://foursquare.com/\" rel=\"home\" data-aeq-probe=\"1\"> <img width=\"1240\" src=\"https://foursquare.com/wp-content/uploads/sites/4/2022/10/header-logo.svg\" class=\"attachment-full size-full\" alt=\"\" height=\"32\"> </a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "309e9dc4654a6933",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-555 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/privacy-center/\" data-aeq-probe=\"11\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "35ffd2a097c7a0dc",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-67 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/your-privacy-choices/\" data-aeq-probe=\"10\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3cadaf41c867c4c2",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://foursquare.com/city-guide\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"7\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "44088c975b81b1d7",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-563 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/\" data-aeq-probe=\"13\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "66ccd4f61261037c",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-61 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/\" data-aeq-probe=\"4\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "71dfa1781bce7c7a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-62 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://foursquare.com/city-guide\" data-aeq-probe=\"3\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "983bafa12446f956",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://business.foursquare.com/\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"6\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a427dee3d75aca01",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-66 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/legal/cookiepolicy/\" data-aeq-probe=\"9\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ee2f55221e97d74d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-29 > a",
+        "html": "<a href=\"https://foursquare.com/about-us/\" data-aeq-probe=\"5\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f21b996fb5d451f0",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#menu-item-564 > a",
+        "html": "<a target=\"_blank\" rel=\"noopener\" href=\"https://location.foursquare.com/company/careers/\" data-aeq-probe=\"14\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fbabaafc4862713f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(3) > div > p:nth-of-type(1) > a",
+        "html": "<a href=\"https://location.foursquare.com/\" target=\"_blank\" rel=\"noreferrer noopener\" data-aeq-probe=\"8\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4b5f0199853ac18d",
+        "criterion": "2.5.3",
+        "basis": "engine-tag",
+        "ruleId": "label-content-name-mismatch",
+        "impact": "serious",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "#onetrust-policy-text > a",
+        "html": "<a href=\"https://location.foursquare.com/legal/cookiepolicy/\" aria-label=\"More information about your privacy\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9dcd16f3024417e4",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "477fa9c02be72d14",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the heading genuinely empty, or does it carry a real accessible name axe could not resolve (e.g. an icon font with no text alternative)?",
+        "ruleId": "empty-heading",
+        "impact": "minor",
+        "pageUrl": "https://foursquare.com/",
+        "journey": "page:/",
+        "selector": "h1",
+        "html": "<h1 class=\"site-title\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h1> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 3,
+      "rationale": "journey core (×3) × impact minor (×1) × traffic 1.00 = 3.00",
+      "resolvesInstances": null
+    }
+  ]
+}

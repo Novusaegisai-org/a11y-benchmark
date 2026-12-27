@@ -1,0 +1,625 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:50:10.667Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "bd2370ea00d1f7e6",
+        "criterion": "2.4.2",
+        "basis": "engine-tag",
+        "ruleId": "document-title",
+        "impact": "serious",
+        "pageUrl": "https://stacksocial.com/sign%F0%9D%91%96",
+        "journey": "page:/sign%F0%9D%91%96",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "035e82f03085b672",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://stacksocial.com/sign%F0%9D%91%96",
+        "journey": "page:/sign%F0%9D%91%96",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "60e54a3f9cfbaedc",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://stacksocial.com/sign%F0%9D%91%96",
+        "journey": "page:/sign%F0%9D%91%96",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "pageUrl": "https://stacksocial.com/sign%F0%9D%91%96",
+        "journey": "page:/sign%F0%9D%91%96",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/sign%F0%9D%91%96",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/sign%F0%9D%91%96",
+          "url": "https://stacksocial.com/sign%F0%9D%91%96",
+          "scanned": true,
+          "at": "2026-12-27T11:50:10.646Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/sign%F0%9D%91%96": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/sign%F0%9D%91%96": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/sign%F0%9D%91%96",
+        "check": "reflow-content-lost",
+        "criteria": [
+          "1.4.10"
+        ],
+        "reason": "error",
+        "detail": "the page could not be loaded again at 1280 and 320 px"
+      },
+      {
+        "step": "page:/sign%F0%9D%91%96",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/sign%F0%9D%91%96",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/sign%F0%9D%91%96",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/sign%F0%9D%91%96",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 96.93129999999996
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 16.524067000000002
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 2053.943063
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 7.702669999999671
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 417.06639099999984
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 3.9378929999998036
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.323519000000033
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.0138200000001234
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.1475940000000264
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 333.72180000000026
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 41.35558399999991
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.7892520000000331
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.3898300000000745
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.6691169999999147
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 0.7712670000000799
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.4016080000001239
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.5997349999997823
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.4041330000000016
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.2121040000001813
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.06637499999988
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.908665999999812
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.1129449999998542
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 3.4820919999997386
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.0126329999998234
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 0.9851019999996424
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.2399049999999079
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.0256240000003345
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 249.52057700000023
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.8705449999997654
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 5.892644999999902
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 6.153126000000157
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/sign%F0%9D%91%96",
+          "ms": 1.1497309999999743
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.9920040000001791
+        }
+      ],
+      "totalMs": 3263.3167169999992,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "bd2370ea00d1f7e6",
+        "criterion": "2.4.2",
+        "basis": "engine-tag",
+        "ruleId": "document-title",
+        "impact": "serious",
+        "pageUrl": "https://stacksocial.com/sign%F0%9D%91%96",
+        "journey": "page:/sign%F0%9D%91%96",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "035e82f03085b672",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://stacksocial.com/sign%F0%9D%91%96",
+        "journey": "page:/sign%F0%9D%91%96",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "60e54a3f9cfbaedc",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://stacksocial.com/sign%F0%9D%91%96",
+        "journey": "page:/sign%F0%9D%91%96",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

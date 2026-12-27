@@ -1,0 +1,625 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:51:00.687Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "0d8a52e442b294ae",
+        "criterion": "2.4.2",
+        "basis": "engine-tag",
+        "ruleId": "document-title",
+        "impact": "serious",
+        "pageUrl": "https://www.usgs.gov/natural-hazards/earthquake-hazards/",
+        "journey": "page:/natural-hazards/earthquake-hazards/",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "dcd701316a62d3f3",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://www.usgs.gov/natural-hazards/earthquake-hazards/",
+        "journey": "page:/natural-hazards/earthquake-hazards/",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "cd08ff73035db756",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.usgs.gov/natural-hazards/earthquake-hazards/",
+        "journey": "page:/natural-hazards/earthquake-hazards/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "pageUrl": "https://www.usgs.gov/natural-hazards/earthquake-hazards/",
+        "journey": "page:/natural-hazards/earthquake-hazards/",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/natural-hazards/earthquake-hazards/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "url": "https://www.usgs.gov/natural-hazards/earthquake-hazards/",
+          "scanned": true,
+          "at": "2026-12-27T11:51:00.662Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/natural-hazards/earthquake-hazards/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/natural-hazards/earthquake-hazards/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/natural-hazards/earthquake-hazards/",
+        "check": "reflow-content-lost",
+        "criteria": [
+          "1.4.10"
+        ],
+        "reason": "error",
+        "detail": "the page could not be loaded again at 1280 and 320 px"
+      },
+      {
+        "step": "page:/natural-hazards/earthquake-hazards/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/natural-hazards/earthquake-hazards/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/natural-hazards/earthquake-hazards/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/natural-hazards/earthquake-hazards/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 95.246712
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 18.654458000000034
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 2055.115785
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 9.11815499999966
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 399.40459199999987
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 3.75476800000024
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.4096129999998084
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.0539739999999256
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 0.9555449999998018
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 331.451188
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 41.81590700000015
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.694003000000066
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.2065889999998944
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.3738280000002305
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 0.7963989999998375
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.302447999999913
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.5832350000000588
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 0.8971940000001268
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 2.5464640000000145
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.1754590000000462
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.7640260000002854
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 0.996469000000161
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 2.770444000000225
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 0.8778369999999995
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 0.9809549999999945
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.1093080000000555
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 0.9292669999999816
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 249.03907400000026
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 1.441066999999748
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 4.439232000000175
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 4.23775599999999
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/natural-hazards/earthquake-hazards/",
+          "ms": 0.9990279999997256
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.8940809999999146
+        }
+      ],
+      "totalMs": 3241.03486,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "0d8a52e442b294ae",
+        "criterion": "2.4.2",
+        "basis": "engine-tag",
+        "ruleId": "document-title",
+        "impact": "serious",
+        "pageUrl": "https://www.usgs.gov/natural-hazards/earthquake-hazards/",
+        "journey": "page:/natural-hazards/earthquake-hazards/",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "dcd701316a62d3f3",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://www.usgs.gov/natural-hazards/earthquake-hazards/",
+        "journey": "page:/natural-hazards/earthquake-hazards/",
+        "selector": "html",
+        "html": "<html><head></head><body></body></html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd08ff73035db756",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.usgs.gov/natural-hazards/earthquake-hazards/",
+        "journey": "page:/natural-hazards/earthquake-hazards/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

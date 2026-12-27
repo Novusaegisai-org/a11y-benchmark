@@ -1,0 +1,3066 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:49:06.053Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "6860f6517da87197",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "button-name",
+        "impact": "critical",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "button",
+        "html": "<button><svg aria-hidden=\"true\" class=\"nova-legacy-e-icon nova-legacy-e-icon--size-s nova-legacy-e-icon--theme-bare nova-legacy-e-icon--color-grey nova-legacy-e-icon--luminosity-medium\"><use></use></svg></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component IndexSearchField identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d83f81b18023e693",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-header__sign-up",
+        "html": "<a class=\"index-header__sign-up gtm-new-index-page-join-btn-atf\" href=\"signup.SignUp.html?…\">…</a>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (10.5pt (14px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(1) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(2) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(3) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(4) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(5) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(6) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(7) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(8) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(9) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(10) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-signup__join-btn-label",
+        "html": "<span class=\"index-signup__join-btn-label\">…</span>",
+        "detail": "axe measured text #fffffe on #40ba9b, 2.4:1, needs 4.5:1 (13.5pt (18px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-qualified-researchers-find-out-more > .index-footer__card > .index-footer__info > .index-footer__btn > .index-footer__btn-label",
+        "html": "<span class=\"index-footer__btn-label\">…</span>",
+        "detail": "axe measured text #40ba9b on #fffffe, 2.4:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-advertising-find-out-more > .index-footer__card > .index-footer__info > .index-footer__btn > .index-footer__btn-label",
+        "html": "<span class=\"index-footer__btn-label\">…</span>",
+        "detail": "axe measured text #40ba9b on #fffffe, 2.4:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"about\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"blog\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"careers\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".nova-legacy-l-flex--gutter-xs.nova-legacy-l-flex--direction-column\\@s-only.nova-legacy-l-flex--align-items-stretch\\@s-up:nth-child(1) > .index-footer__base-item.nova-legacy-l-flex__item:nth-child(4) > .gtm-home-footer-other > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"terms-of-service\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"privacy-policy\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"ip-policy\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"imprint\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-footer-researcher-directory > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-footer-qa-directory > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-footer-publication-directory > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"jobs\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".nova-legacy-l-flex--gutter-xs.nova-legacy-l-flex--direction-column\\@s-only.nova-legacy-l-flex--align-items-stretch\\@s-up:nth-child(2) > .index-footer__base-item.nova-legacy-l-flex__item:nth-child(5) > .gtm-home-footer-other > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".nova-legacy-l-flex--gutter-xs.nova-legacy-l-flex--direction-column\\@s-only.nova-legacy-l-flex--align-items-stretch\\@s-up:nth-child(2) > .index-footer__base-item.nova-legacy-l-flex__item:nth-child(6) > .gtm-home-footer-other > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "cb4f48a76acda45d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-footer__base-copyright",
+        "html": "<div class=\"index-footer__base-copyright\">…<!-- -->…<!-- -->…</div>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component ErrorBoundary identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d38c804a56e7e0dd",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > a",
+        "html": "<a href=\"/\" target=\"_top\" rel=\"noopener\" class=\"index-header__logo\" data-aeq-probe=\"0\"><img src=\"https://c5.rgstatic.net/m/419438641133902/images/icons/svgicons/new-index-logo.svg\" alt=\"ResearchGate\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "a029a90e3ea0bc06",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+        "html": "<a class=\"index-header__log-in\" href=\"login?…\" data-aeq-probe=\"1\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "dfca3f46d839b007",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(2)",
+        "html": "<a class=\"index-header__sign-up gtm-new-index-page-join-btn-atf\" href=\"signup.SignUp.html?…\" data-aeq-probe=\"2\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "188b744b4158a331",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a",
+        "html": "<a href=\"signup.SignUp.html?…\" class=\"index-main__join-btn-link gtm-new-index-page-join-btn-atf\" data-aeq-probe=\"3\"><div class=\"index-main__join-btn\"><span class=\"index-main__join-btn-label\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "52915b98e3c376c9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/engineering?…\" data-aeq-probe=\"6\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "48c7b60153fa5353",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Mathematics?…\" data-aeq-probe=\"7\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "850fe93db9dd1323",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(3) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/biology?…\" data-aeq-probe=\"8\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "873797d19c110dde",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(4) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Computer-Science?…\" data-aeq-probe=\"9\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "da9f4258bae2000a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(5) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Climate-Change?…\" data-aeq-probe=\"10\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "007e3343cc13b576",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(6) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Medicine?…\" data-aeq-probe=\"11\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "075aa67dd7b9d7d7",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(7) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/physics?…\" data-aeq-probe=\"12\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "aefcc259dfdfc2c4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(8) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Social-Science?…\" data-aeq-probe=\"13\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "60f320995d55ad8d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(9) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Astrophysics?…\" data-aeq-probe=\"14\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "35560a7f6cbef29c",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(10) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Chemistry?…\" data-aeq-probe=\"15\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "8d642f42f17c8bcb",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(7) > div > a",
+        "html": "<a href=\"signup.SignUp.html?…\" class=\"index-signup__join-btn-link gtm-new-index-page-join-btn-btf\" data-aeq-probe=\"16\"><div class=\"index-signup__join-btn\"><span class=\"index-signup__join-btn-label\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "38100f4edc1adedf",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+        "html": "<a href=\"about\" class=\"gtm-home-footer-other\" data-aeq-probe=\"19\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "3f7b781fd4596769",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > a",
+        "html": "<a href=\"blog\" class=\"gtm-home-footer-other\" data-aeq-probe=\"20\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "f5819f9fcb86c596",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(3) > a",
+        "html": "<a href=\"careers\" class=\"gtm-home-footer-other\" data-aeq-probe=\"21\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "5b9a37f3f5847d0e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(4) > a",
+        "html": "<a href=\"deref/https%3A%2F%2Fexplore.researchgate.net?…\" class=\"gtm-home-footer-other\" data-aeq-probe=\"22\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "51b6dcce98a52a0d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(5) > a",
+        "html": "<a href=\"terms-of-service\" class=\"gtm-home-footer-other\" data-aeq-probe=\"23\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7aa56e8be3dbcab4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(6) > a",
+        "html": "<a href=\"privacy-policy\" class=\"gtm-home-footer-other\" data-aeq-probe=\"24\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "7db675313ba47ef4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(7) > a",
+        "html": "<a href=\"ip-policy\" class=\"gtm-home-footer-other\" data-aeq-probe=\"25\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "54df360ee1faec3d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(8) > a",
+        "html": "<a href=\"imprint\" class=\"gtm-home-footer-other\" data-aeq-probe=\"26\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "8d551b8777afda16",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > a",
+        "html": "<a href=\"directory/profiles\" class=\"gtm-home-footer-researcher-directory\" data-aeq-probe=\"27\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d96932197b33a246",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > a",
+        "html": "<a href=\"topics\" class=\"gtm-home-footer-qa-directory\" data-aeq-probe=\"28\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b061cc31ef26499b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > a",
+        "html": "<a href=\"directory/publications\" class=\"gtm-home-footer-publication-directory\" data-aeq-probe=\"29\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "e86e0805d189d2a8",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > a",
+        "html": "<a href=\"jobs\" class=\"gtm-home-footer-other\" data-aeq-probe=\"30\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b202b4d3181dfdd8",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(5) > a",
+        "html": "<a href=\"https://www.researchgate.net/marketing-solutions?…\" class=\"gtm-home-footer-other\" data-aeq-probe=\"31\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "70fc9f7dda0e80b9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(6) > a",
+        "html": "<a href=\"scientific-recruitment?…\" class=\"gtm-home-footer-other\" data-aeq-probe=\"32\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6b9e3c9d74aa2c09",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e5c59ee184fe3037",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search publications\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > input",
+        "html": "<input class=\"index-search-field__input\" placeholder=\"Search publications\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component IndexSearchField identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "h1",
+        "html": "<h1 class=\"index-main__header\">…</h1>",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".index-main__join-btn-label",
+        "html": "<span class=\"index-main__join-btn-label\">…</span>",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "#_aim_236-10094-35820459 html",
+        "html": "<html>",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/",
+          "url": "https://www.researchgate.net/",
+          "scanned": true,
+          "at": "2026-12-27T11:49:06.028Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "2.1.2",
+      "2.4.11",
+      "2.4.7",
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-order-semantics",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/",
+        "check": "keyboard-reachable",
+        "criteria": [
+          "2.1.1"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "33 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/",
+        "check": "no-keyboard-trap",
+        "criteria": [
+          "2.1.2"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "33 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/",
+        "check": "focus-visible",
+        "criteria": [
+          "2.4.7"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "33 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/",
+        "check": "focus-obscured",
+        "criteria": [
+          "2.4.11"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "33 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/",
+        "check": "focus-order-backward-jump",
+        "criteria": [
+          "2.4.3"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "33 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/",
+        "check": "focus-removed-on-focus",
+        "criteria": [
+          "2.4.7"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "33 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 85.61773399999998
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/",
+          "ms": 214.72475399999996
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/",
+          "ms": 2434.438421
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/",
+          "ms": 10.459000000000287
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/",
+          "ms": 792.4311930000003
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/",
+          "ms": 4515.769001
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/",
+          "ms": 4.847109000000273
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/",
+          "ms": 3.3537109999997483
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/",
+          "ms": 1.8228990000006888
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/",
+          "ms": 360.4485620000014
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/",
+          "ms": 2220.312691000001
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/",
+          "ms": 116.71293999999943
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/",
+          "ms": 9.51367399999981
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/",
+          "ms": 5.0795149999994464
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/",
+          "ms": 5.9523950000002515
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/",
+          "ms": 1.3609429999996792
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/",
+          "ms": 1.7583749999994325
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/",
+          "ms": 1.0418589999990218
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/",
+          "ms": 1.2268070000009175
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/",
+          "ms": 1.044807000000219
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/",
+          "ms": 3.6421339999997144
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/",
+          "ms": 1.330973999998605
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/",
+          "ms": 4.012688999999227
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/",
+          "ms": 1.292927000000418
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/",
+          "ms": 1.4414980000001378
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/",
+          "ms": 1.502766999999949
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/",
+          "ms": 106.3628349999999
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/",
+          "ms": 288.71582900000067
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/",
+          "ms": 2.697303999999349
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/",
+          "ms": 45.91289499999948
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/",
+          "ms": 6.287774000000354
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/",
+          "ms": 1.6641600000002654
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.9849099999992177
+        }
+      ],
+      "totalMs": 11253.765086,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "6860f6517da87197",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "button-name",
+        "impact": "critical",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "button",
+        "html": "<button><svg aria-hidden=\"true\" class=\"nova-legacy-e-icon nova-legacy-e-icon--size-s nova-legacy-e-icon--theme-bare nova-legacy-e-icon--color-grey nova-legacy-e-icon--luminosity-medium\"><use></use></svg></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component IndexSearchField identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(1) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(2) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(3) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(4) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(5) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(6) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(7) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(8) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(9) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-connect__keyword-item:nth-child(10) > .index-connect__keyword-badge > .index-connect__keyword-name",
+        "html": "<span class=\"index-connect__keyword-name\">…</span>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (13.5pt (18px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-signup__join-btn-label",
+        "html": "<span class=\"index-signup__join-btn-label\">…</span>",
+        "detail": "axe measured text #fffffe on #40ba9b, 2.4:1, needs 4.5:1 (13.5pt (18px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-qualified-researchers-find-out-more > .index-footer__card > .index-footer__info > .index-footer__btn > .index-footer__btn-label",
+        "html": "<span class=\"index-footer__btn-label\">…</span>",
+        "detail": "axe measured text #40ba9b on #fffffe, 2.4:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-advertising-find-out-more > .index-footer__card > .index-footer__info > .index-footer__btn > .index-footer__btn-label",
+        "html": "<span class=\"index-footer__btn-label\">…</span>",
+        "detail": "axe measured text #40ba9b on #fffffe, 2.4:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"about\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"blog\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"careers\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".nova-legacy-l-flex--gutter-xs.nova-legacy-l-flex--direction-column\\@s-only.nova-legacy-l-flex--align-items-stretch\\@s-up:nth-child(1) > .index-footer__base-item.nova-legacy-l-flex__item:nth-child(4) > .gtm-home-footer-other > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"terms-of-service\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"privacy-policy\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"ip-policy\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"imprint\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-footer-researcher-directory > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-footer-qa-directory > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".gtm-home-footer-publication-directory > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "a[href$=\"jobs\"] > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".nova-legacy-l-flex--gutter-xs.nova-legacy-l-flex--direction-column\\@s-only.nova-legacy-l-flex--align-items-stretch\\@s-up:nth-child(2) > .index-footer__base-item.nova-legacy-l-flex__item:nth-child(5) > .gtm-home-footer-other > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7be97a28c3dd732d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".nova-legacy-l-flex--gutter-xs.nova-legacy-l-flex--direction-column\\@s-only.nova-legacy-l-flex--align-items-stretch\\@s-up:nth-child(2) > .index-footer__base-item.nova-legacy-l-flex__item:nth-child(6) > .gtm-home-footer-other > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cb4f48a76acda45d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-footer__base-copyright",
+        "html": "<div class=\"index-footer__base-copyright\">…<!-- -->…<!-- -->…</div>",
+        "detail": "axe measured text #677469 on #ebefee, 4.23:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component ErrorBoundary identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d83f81b18023e693",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": ".index-header__sign-up",
+        "html": "<a class=\"index-header__sign-up gtm-new-index-page-join-btn-atf\" href=\"signup.SignUp.html?…\">…</a>",
+        "detail": "axe measured text #40ba9b on #ffffff, 2.4:1, needs 4.5:1 (10.5pt (14px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "007e3343cc13b576",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(6) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Medicine?…\" data-aeq-probe=\"11\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "075aa67dd7b9d7d7",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(7) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/physics?…\" data-aeq-probe=\"12\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "188b744b4158a331",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > a",
+        "html": "<a href=\"signup.SignUp.html?…\" class=\"index-main__join-btn-link gtm-new-index-page-join-btn-atf\" data-aeq-probe=\"3\"><div class=\"index-main__join-btn\"><span class=\"index-main__join-btn-label\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "35560a7f6cbef29c",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(10) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Chemistry?…\" data-aeq-probe=\"15\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "38100f4edc1adedf",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+        "html": "<a href=\"about\" class=\"gtm-home-footer-other\" data-aeq-probe=\"19\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3f7b781fd4596769",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > a",
+        "html": "<a href=\"blog\" class=\"gtm-home-footer-other\" data-aeq-probe=\"20\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "48c7b60153fa5353",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Mathematics?…\" data-aeq-probe=\"7\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "51b6dcce98a52a0d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(5) > a",
+        "html": "<a href=\"terms-of-service\" class=\"gtm-home-footer-other\" data-aeq-probe=\"23\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "52915b98e3c376c9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/engineering?…\" data-aeq-probe=\"6\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "54df360ee1faec3d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(8) > a",
+        "html": "<a href=\"imprint\" class=\"gtm-home-footer-other\" data-aeq-probe=\"26\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5b9a37f3f5847d0e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(4) > a",
+        "html": "<a href=\"deref/https%3A%2F%2Fexplore.researchgate.net?…\" class=\"gtm-home-footer-other\" data-aeq-probe=\"22\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "60f320995d55ad8d",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(9) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Astrophysics?…\" data-aeq-probe=\"14\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "70fc9f7dda0e80b9",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(6) > a",
+        "html": "<a href=\"scientific-recruitment?…\" class=\"gtm-home-footer-other\" data-aeq-probe=\"32\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7aa56e8be3dbcab4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(6) > a",
+        "html": "<a href=\"privacy-policy\" class=\"gtm-home-footer-other\" data-aeq-probe=\"24\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7db675313ba47ef4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(7) > a",
+        "html": "<a href=\"ip-policy\" class=\"gtm-home-footer-other\" data-aeq-probe=\"25\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "850fe93db9dd1323",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(3) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/biology?…\" data-aeq-probe=\"8\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "873797d19c110dde",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(4) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Computer-Science?…\" data-aeq-probe=\"9\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8d551b8777afda16",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > a",
+        "html": "<a href=\"directory/profiles\" class=\"gtm-home-footer-researcher-directory\" data-aeq-probe=\"27\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8d642f42f17c8bcb",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(7) > div > a",
+        "html": "<a href=\"signup.SignUp.html?…\" class=\"index-signup__join-btn-link gtm-new-index-page-join-btn-btf\" data-aeq-probe=\"16\"><div class=\"index-signup__join-btn\"><span class=\"index-signup__join-btn-label\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a029a90e3ea0bc06",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+        "html": "<a class=\"index-header__log-in\" href=\"login?…\" data-aeq-probe=\"1\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "aefcc259dfdfc2c4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(8) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Social-Science?…\" data-aeq-probe=\"13\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b061cc31ef26499b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > a",
+        "html": "<a href=\"directory/publications\" class=\"gtm-home-footer-publication-directory\" data-aeq-probe=\"29\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b202b4d3181dfdd8",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(5) > a",
+        "html": "<a href=\"https://www.researchgate.net/marketing-solutions?…\" class=\"gtm-home-footer-other\" data-aeq-probe=\"31\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d38c804a56e7e0dd",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > a",
+        "html": "<a href=\"/\" target=\"_top\" rel=\"noopener\" class=\"index-header__logo\" data-aeq-probe=\"0\"><img src=\"https://c5.rgstatic.net/m/419438641133902/images/icons/svgicons/new-index-logo.svg\" alt=\"ResearchGate\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d96932197b33a246",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > a",
+        "html": "<a href=\"topics\" class=\"gtm-home-footer-qa-directory\" data-aeq-probe=\"28\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "da9f4258bae2000a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(5) > a",
+        "html": "<a class=\"index-connect__keyword-badge\" href=\"topic/Climate-Change?…\" data-aeq-probe=\"10\"><span class=\"index-connect__keyword-name\">…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "dfca3f46d839b007",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "#rgw1_6469dd533f26b > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > a:nth-of-type(2)",
+        "html": "<a class=\"index-header__sign-up gtm-new-index-page-join-btn-atf\" href=\"signup.SignUp.html?…\" data-aeq-probe=\"2\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e86e0805d189d2a8",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > a",
+        "html": "<a href=\"jobs\" class=\"gtm-home-footer-other\" data-aeq-probe=\"30\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f5819f9fcb86c596",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(3) > a",
+        "html": "<a href=\"careers\" class=\"gtm-home-footer-other\" data-aeq-probe=\"21\"><span>…</span></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Flex.Item identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e5c59ee184fe3037",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search publications\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > input",
+        "html": "<input class=\"index-search-field__input\" placeholder=\"Search publications\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component IndexSearchField identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6b9e3c9d74aa2c09",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.researchgate.net/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

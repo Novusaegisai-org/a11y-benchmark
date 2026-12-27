@@ -1,0 +1,867 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:51:50.157Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "ff80c65e5ca00f11",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": ".big-data-text > h3",
+        "html": "<h3>…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h3> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "be79cbec90567376",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 7 links and 6 images, such as \"\", \"Terms of Use\" and \"Privacy Policy\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": "footer",
+        "html": "<footer class=\"content-info hidden-xs\" role=\"contentinfo\"> <div class=\"container\"> <div class=\"row margin-bottom-sm bordered\"> <div class=\"col-sm-4\"> <a href=\"https://premium.whitepages.com/\" target=\"_blank\" data-aeq-probe=\"9\"> <img src=\"https://about.whitepages.com/wp-content/uploads/2015/05/whitep…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <footer> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ce375a46da389e55",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "4079b5225e01e572",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn more\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": "div > div > div:nth-of-type(2) > div > div > a",
+        "html": "<a href=\"https://premium.whitepages.com/\" target=\"_blank\" class=\"btn btn--light\" data-aeq-probe=\"6\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7a1f9af3ac0ad517",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn more\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": "div > div > div:nth-of-type(3) > div > div > a",
+        "html": "<a href=\"https://www.whitepages.com/tenant-screening\" target=\"_blank\" class=\"btn btn--light\" data-aeq-probe=\"7\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[aria-current=\"page\"]",
+        "html": "<a href=\"https://about.whitepages.com/\" aria-current=\"page\">…</a>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".menu-our-team > a",
+        "html": "<a href=\"https://about.whitepages.com/team/\">…</a>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".menu-data-for-good > a",
+        "html": "<a href=\"https://about.whitepages.com/data-for-good/\">…</a>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".menu-careers > a",
+        "html": "<a href=\"https://about.whitepages.com/careers/\">…</a>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".menu-blog > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+        "html": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.whitepages.com/blog/\">…</a>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-6:nth-child(2) > .what-we-make-wrapper.what-we-make-wrapper--no-image > .what-we-do-content > .title",
+        "html": "<div class=\"title\">…</div>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-6:nth-child(2) > .what-we-make-wrapper.what-we-make-wrapper--no-image > .what-we-do-content > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-6:nth-child(2) > .what-we-make-wrapper.what-we-make-wrapper--no-image > .what-we-do-content > .btn--light.btn[target=\"_blank\"]",
+        "html": "<a href=\"https://premium.whitepages.com/\" target=\"_blank\" class=\"btn btn--light\">…</a>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-6:nth-child(3) > .what-we-make-wrapper.what-we-make-wrapper--no-image > .what-we-do-content > .title",
+        "html": "<div class=\"title\">…</div>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-6:nth-child(3) > .what-we-make-wrapper.what-we-make-wrapper--no-image > .what-we-do-content > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-6:nth-child(3) > .what-we-make-wrapper.what-we-make-wrapper--no-image > .what-we-do-content > .btn--light.btn[target=\"_blank\"]",
+        "html": "<a href=\"https://www.whitepages.com/tenant-screening\" target=\"_blank\" class=\"btn btn--light\">…</a>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".value_item:nth-child(1) > .item_content > .core-value-content > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".value_item:nth-child(1) > .item_content > .core-value-content > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".value_item:nth-child(2) > .item_content > .core-value-content > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".value_item:nth-child(2) > .item_content > .core-value-content > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".value_item:nth-child(3) > .item_content > .core-value-content > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".value_item:nth-child(3) > .item_content > .core-value-content > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".value_item:nth-child(4) > .item_content > .core-value-content > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".value_item:nth-child(4) > .item_content > .core-value-content > p",
+        "html": "<p>…</p>",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/",
+          "url": "https://about.whitepages.com/",
+          "scanned": true,
+          "at": "2026-12-27T11:51:50.134Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 102.15360100000004
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/",
+          "ms": 1599.5757199999998
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/",
+          "ms": 2079.9139139999997
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/",
+          "ms": 10.492017000000487
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/",
+          "ms": 666.8011059999999
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/",
+          "ms": 1405.3426960000006
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/",
+          "ms": 3.7409770000003846
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/",
+          "ms": 2.683791000000383
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/",
+          "ms": 2.865128999999797
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/",
+          "ms": 378.2574049999994
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/",
+          "ms": 2621.9668089999996
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/",
+          "ms": 2.7303330000013375
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/",
+          "ms": 1.3132480000003852
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/",
+          "ms": 1.7480539999996836
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/",
+          "ms": 9.906032999999297
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/",
+          "ms": 1.4342039999992267
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/",
+          "ms": 2.380343000000721
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/",
+          "ms": 1.5842659999998432
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/",
+          "ms": 1.7457500000000437
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/",
+          "ms": 0.9706310000001395
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/",
+          "ms": 4.443120000001727
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/",
+          "ms": 1.7666810000009718
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/",
+          "ms": 3.5167770000007295
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/",
+          "ms": 0.8807230000002164
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/",
+          "ms": 1.5961740000002465
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/",
+          "ms": 1.269034000000829
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/",
+          "ms": 1.6115220000010595
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/",
+          "ms": 317.2532890000002
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/",
+          "ms": 4.061320999999225
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/",
+          "ms": 21.423914000000877
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/",
+          "ms": 4.112262999999075
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/",
+          "ms": 1.4512789999989764
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 3.0725769999990007
+        }
+      ],
+      "totalMs": 9264.064701000003,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "be79cbec90567376",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 7 links and 6 images, such as \"\", \"Terms of Use\" and \"Privacy Policy\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": "footer",
+        "html": "<footer class=\"content-info hidden-xs\" role=\"contentinfo\"> <div class=\"container\"> <div class=\"row margin-bottom-sm bordered\"> <div class=\"col-sm-4\"> <a href=\"https://premium.whitepages.com/\" target=\"_blank\" data-aeq-probe=\"9\"> <img src=\"https://about.whitepages.com/wp-content/uploads/2015/05/whitep…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <footer> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4079b5225e01e572",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn more\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": "div > div > div:nth-of-type(2) > div > div > a",
+        "html": "<a href=\"https://premium.whitepages.com/\" target=\"_blank\" class=\"btn btn--light\" data-aeq-probe=\"6\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7a1f9af3ac0ad517",
+        "criterion": "2.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "Read the link in its surrounding context — the sentence, list item or card it sits in. WCAG 2.4.4 is Link Purpose IN CONTEXT, and a \"read more\" inside a card whose heading names the article may already satisfy it. This probe reads the accessible name alone.",
+        "detail": "this link's entire accessible name is \"Learn more\" — wording that names no destination on its own and depends on surrounding content this probe does not read (WCAG 2.4.4). A candidate for review, not a determined failure.",
+        "ruleId": "link-purpose-vague",
+        "impact": "moderate",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": "div > div > div:nth-of-type(3) > div > div > a",
+        "html": "<a href=\"https://www.whitepages.com/tenant-screening\" target=\"_blank\" class=\"btn btn--light\" data-aeq-probe=\"7\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ce375a46da389e55",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ff80c65e5ca00f11",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://about.whitepages.com/",
+        "journey": "page:/",
+        "selector": ".big-data-text > h3",
+        "html": "<h3>…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h3> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

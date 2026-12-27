@@ -1,0 +1,1014 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:45:09.546Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "b89fe9dae63a2621",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "p > small",
+        "html": "<small class=\"copyright\">…</small>",
+        "detail": "axe measured text #4c4c4c on #000000, 2.44:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <small> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a7fcfc5480a73a23",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "img[height=\"1\"]",
+        "html": "<img height=\"1\" width=\"1\" src=\"https://tags.bluekai.com/site/37360?…\" \"=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "fe03ecf2d5b02e40",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "img[height=\"1\"]",
+        "html": "<img height=\"1\" width=\"1\" src=\"https://tags.bluekai.com/site/37360?…\" \"=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "899eb79d18cb8b3e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#ctl00_GlobalBody_SignOnControl_SignInButton",
+        "html": "<a id=\"ctl00_GlobalBody_SignOnControl_SignInButton\" class=\"btn-cta full-width\" href=\"javascript://__doPostBack('ctl00$GlobalBody$SignOnControl$SignInButton','')\" data-aeq-probe=\"5\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ce480ef163df5f0f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 5 pieces of text, such as \"Level up your movie life with Fandango VIP:\", \"Buy Movies. Get Movies.\" and \"Insider Perks\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#Form1",
+        "html": "<form action=\"/account/signin\" id=\"Form1\"> <div class=\"aspNetHidden\"> <input type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\"> <input type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\"> <input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\"> </div> <sc",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <form> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "974941c5685193a0",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 pieces of text, such as \"Don't have a Fandango VIP Account?\" and \"Join now for free\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#registration-header > nav",
+        "html": "<nav role=\"navigation\" class=\"nav-bar\"> <div class=\"row\"> <div class=\"large-11 large-centered columns\"> <ul class=\"inline-items\"> <li class=\"site-logo\"> <a class=\"fandango-logo\" href=\"http://www.fandango.com/\" data-aeq-probe=\"0\"> <img src=\"https://images.fandango.com/r1.0.704/redesign/static/img/fan…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "83c7f14088f44731",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d900970c9c67e6d1",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#UsernameBox",
+        "html": "<input name=\"ctl00$GlobalBody$SignOnControl$UsernameBox\" type=\"text\" id=\"UsernameBox\" data-aeq-probe=\"2\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6d09a8f09500894f",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#PasswordBox",
+        "html": "<input name=\"ctl00$GlobalBody$SignOnControl$PasswordBox\" type=\"password\" id=\"PasswordBox\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".registration-mode > span",
+        "html": "<span>…</span>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".cta",
+        "html": "<a href=\"https://www.fandango.com/account/joinnow\" class=\"cta\">…</a>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".perks__header",
+        "html": "<div class=\"perks__header\">…</div>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#my-fandango > .perk__header",
+        "html": "<div class=\"perk__header\">…</div>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#insider-perks > .perk__header",
+        "html": "<div class=\"perk__header\">…</div>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#theater-rewards > .perk__header",
+        "html": "<div class=\"perk__header\">…</div>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#worry-free-tickets > .perk__header",
+        "html": "<div class=\"perk__header\">…</div>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".join-header",
+        "html": "<p class=\"join-header\">",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".page-header-emphasis",
+        "html": "<span class=\"page-header-emphasis\">…</span>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "label[for=\"UsernameBox\"]",
+        "html": "<label for=\"UsernameBox\">…</label>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#UsernameBox",
+        "html": "<input name=\"ctl00$GlobalBody$SignOnControl$UsernameBox\" type=\"text\" id=\"UsernameBox\">",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "label[for=\"PasswordBox\"]",
+        "html": "<label for=\"PasswordBox\">…</label>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#PasswordBox",
+        "html": "<input name=\"ctl00$GlobalBody$SignOnControl$PasswordBox\" type=\"password\" id=\"PasswordBox\">",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#ForgotPasswordLink",
+        "html": "<a id=\"ForgotPasswordLink\" href=\"forgotpassword\" class=\"secondary-cta\">…</a>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#ctl00_GlobalBody_SignOnControl_SignInButton",
+        "html": "<a id=\"ctl00_GlobalBody_SignOnControl_SignInButton\" class=\"btn-cta full-width\" href=\"javascript://__doPostBack('ctl00$GlobalBody$SignOnControl$SignInButton','')\">…</a>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a pseudo element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#googlePlusSignIn",
+        "html": "<div id=\"googlePlusSignIn\" class=\"social-login-button social-login-gplus\">…</div>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#facebookSignIn",
+        "html": "<div id=\"facebookSignIn\" class=\"social-login-button social-login-facebook\">…</div>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".medium-12 > small",
+        "html": "<small class=\"secondary-cta\">…<br>…</small>",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "reason": "Element's background color could not be determined due to a background gradient"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/account/signin",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/account/signin",
+          "url": "https://www.fandango.com/account/signin",
+          "scanned": true,
+          "at": "2026-12-27T11:45:09.506Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/account/signin": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/account/signin": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/account/signin",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/account/signin",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/account/signin",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/account/signin",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 145.914126
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/account/signin",
+          "ms": 2327.569003
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/account/signin",
+          "ms": 2075.4734049999997
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/account/signin",
+          "ms": 8.881341000000248
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/account/signin",
+          "ms": 959.8999560000002
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/account/signin",
+          "ms": 687.5789919999997
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/account/signin",
+          "ms": 4.8118100000001505
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/account/signin",
+          "ms": 3.1241640000007465
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/account/signin",
+          "ms": 3.643517999999858
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/account/signin",
+          "ms": 358.3263559999996
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/account/signin",
+          "ms": 4331.818239
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/account/signin",
+          "ms": 124.06436899999972
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/account/signin",
+          "ms": 3.8948980000004667
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/account/signin",
+          "ms": 10.727147999999943
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/account/signin",
+          "ms": 6.033758999999918
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/account/signin",
+          "ms": 5.150751000001037
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/account/signin",
+          "ms": 5.544788999999582
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/account/signin",
+          "ms": 3.76056299999982
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/account/signin",
+          "ms": 5.105085999999574
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/account/signin",
+          "ms": 3.440866000000824
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/account/signin",
+          "ms": 7.849153999999544
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/account/signin",
+          "ms": 4.43648100000064
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/account/signin",
+          "ms": 10.434002999998484
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/account/signin",
+          "ms": 3.1549979999999778
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/account/signin",
+          "ms": 4.4675029999998515
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/account/signin",
+          "ms": 5.151050999998915
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/account/signin",
+          "ms": 123.15663599999971
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/account/signin",
+          "ms": 281.86225399999967
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/account/signin",
+          "ms": 4.472969000000376
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/account/signin",
+          "ms": 62.17765299999883
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/account/signin",
+          "ms": 18.851512999999613
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/account/signin",
+          "ms": 5.649168000001737
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 3.214767000001302
+        }
+      ],
+      "totalMs": 11609.641289,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "a7fcfc5480a73a23",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "img[height=\"1\"]",
+        "html": "<img height=\"1\" width=\"1\" src=\"https://tags.bluekai.com/site/37360?…\" \"=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "974941c5685193a0",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 pieces of text, such as \"Don't have a Fandango VIP Account?\" and \"Join now for free\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#registration-header > nav",
+        "html": "<nav role=\"navigation\" class=\"nav-bar\"> <div class=\"row\"> <div class=\"large-11 large-centered columns\"> <ul class=\"inline-items\"> <li class=\"site-logo\"> <a class=\"fandango-logo\" href=\"http://www.fandango.com/\" data-aeq-probe=\"0\"> <img src=\"https://images.fandango.com/r1.0.704/redesign/static/img/fan…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ce480ef163df5f0f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 5 pieces of text, such as \"Level up your movie life with Fandango VIP:\", \"Buy Movies. Get Movies.\" and \"Insider Perks\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#Form1",
+        "html": "<form action=\"/account/signin\" id=\"Form1\"> <div class=\"aspNetHidden\"> <input type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\"> <input type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\"> <input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\"> </div> <sc",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <form> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b89fe9dae63a2621",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "p > small",
+        "html": "<small class=\"copyright\">…</small>",
+        "detail": "axe measured text #4c4c4c on #000000, 2.44:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <small> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "899eb79d18cb8b3e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#ctl00_GlobalBody_SignOnControl_SignInButton",
+        "html": "<a id=\"ctl00_GlobalBody_SignOnControl_SignInButton\" class=\"btn-cta full-width\" href=\"javascript://__doPostBack('ctl00$GlobalBody$SignOnControl$SignInButton','')\" data-aeq-probe=\"5\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6d09a8f09500894f",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#PasswordBox",
+        "html": "<input name=\"ctl00$GlobalBody$SignOnControl$PasswordBox\" type=\"password\" id=\"PasswordBox\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d900970c9c67e6d1",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "#UsernameBox",
+        "html": "<input name=\"ctl00$GlobalBody$SignOnControl$UsernameBox\" type=\"text\" id=\"UsernameBox\" data-aeq-probe=\"2\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fe03ecf2d5b02e40",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "img[height=\"1\"]",
+        "html": "<img height=\"1\" width=\"1\" src=\"https://tags.bluekai.com/site/37360?…\" \"=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "83c7f14088f44731",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.fandango.com/account/signin",
+        "journey": "page:/account/signin",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

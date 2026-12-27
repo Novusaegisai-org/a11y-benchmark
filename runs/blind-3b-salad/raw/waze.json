@@ -1,0 +1,830 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:51:39.998Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "061ce8403b017b92",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": ".style-module__hint___2OH8R",
+        "html": "<div class=\"style-module__hint___2OH8R\">…</div>",
+        "detail": "axe measured text #859ba6 on #ffffff, 2.9:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component x identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "751c546b287920c6",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": ".day-select__label",
+        "html": "<span class=\"day-select__label\">…</span>",
+        "detail": "axe measured text #859ba6 on #ffffff, 2.9:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component d identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "56b8f086698d8d9b",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": ".with_margin > span > a",
+        "html": "<a href=\"https://www.waze.com/rul?…\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "detail": "axe measured text #00a4eb on #ffffff, 2.79:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component a identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "9f750f812822eaa3",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "span:nth-child(2) > a",
+        "html": "<a href=\"https://www.waze.com/ul?…\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "detail": "axe measured text #00a4eb on #ffffff, 2.79:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component a identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "60edd16a2ffd30cc",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta content=\"width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0\" name=\"viewport\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "96c5fbf37e87613a",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5ef86269a47943c2",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"From\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div > input",
+        "html": "<input class=\"address-select__input input icon\" placeholder=\"From\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" autocomplete=\"off\" data-aeq-probe=\"0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d23227283a2a2e1d",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"To\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div > input",
+        "html": "<input class=\"address-select__input input icon\" placeholder=\"To\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" autocomplete=\"off\" data-aeq-probe=\"1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".style-module__free___1sg0h",
+        "html": "<div class=\"style-module__free___1sg0h\">…</div>",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "reason": "Element's background color could not be determined due to a background image"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/carpool/go",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/carpool/go",
+          "url": "https://www.waze.com/carpool/go",
+          "scanned": true,
+          "at": "2026-12-27T11:51:39.974Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/carpool/go": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/carpool/go": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/carpool/go",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/carpool/go",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/carpool/go",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/carpool/go",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 91.850031
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/carpool/go",
+          "ms": 173.134885
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/carpool/go",
+          "ms": 2048.940635
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/carpool/go",
+          "ms": 3.3840190000000803
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/carpool/go",
+          "ms": 749.6116889999998
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/carpool/go",
+          "ms": 639.8210410000002
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/carpool/go",
+          "ms": 1.8133660000003147
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/carpool/go",
+          "ms": 1.0303380000000288
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/carpool/go",
+          "ms": 1.415414999999939
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/carpool/go",
+          "ms": 364.6906709999994
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/carpool/go",
+          "ms": 1597.2340860000004
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/carpool/go",
+          "ms": 125.12258600000041
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/carpool/go",
+          "ms": 8.64107200000035
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/carpool/go",
+          "ms": 5.155149000000165
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/carpool/go",
+          "ms": 6.460197000000335
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/carpool/go",
+          "ms": 4.926946000000498
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/carpool/go",
+          "ms": 5.504057000000103
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/carpool/go",
+          "ms": 3.4314919999997073
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/carpool/go",
+          "ms": 3.4677990000000136
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/carpool/go",
+          "ms": 3.124385999999504
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/carpool/go",
+          "ms": 10.842602000000625
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/carpool/go",
+          "ms": 3.0125959999995757
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/carpool/go",
+          "ms": 7.697783999999956
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/carpool/go",
+          "ms": 3.1339660000003278
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/carpool/go",
+          "ms": 1.7898510000004535
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/carpool/go",
+          "ms": 1.685867000000144
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/carpool/go",
+          "ms": 115.77244600000085
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/carpool/go",
+          "ms": 279.1014009999999
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/carpool/go",
+          "ms": 4.1158570000006875
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/carpool/go",
+          "ms": 36.85553400000026
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/carpool/go",
+          "ms": 6.195313999999598
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/carpool/go",
+          "ms": 1.757658999999876
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.2899069999994026
+        }
+      ],
+      "totalMs": 6312.010644000003,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "061ce8403b017b92",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": ".style-module__hint___2OH8R",
+        "html": "<div class=\"style-module__hint___2OH8R\">…</div>",
+        "detail": "axe measured text #859ba6 on #ffffff, 2.9:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component x identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "56b8f086698d8d9b",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": ".with_margin > span > a",
+        "html": "<a href=\"https://www.waze.com/rul?…\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "detail": "axe measured text #00a4eb on #ffffff, 2.79:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component a identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "751c546b287920c6",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": ".day-select__label",
+        "html": "<span class=\"day-select__label\">…</span>",
+        "detail": "axe measured text #859ba6 on #ffffff, 2.9:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component d identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9f750f812822eaa3",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "span:nth-child(2) > a",
+        "html": "<a href=\"https://www.waze.com/ul?…\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "detail": "axe measured text #00a4eb on #ffffff, 2.79:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component a identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5ef86269a47943c2",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"From\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div > input",
+        "html": "<input class=\"address-select__input input icon\" placeholder=\"From\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" autocomplete=\"off\" data-aeq-probe=\"0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d23227283a2a2e1d",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"To\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div > input",
+        "html": "<input class=\"address-select__input input icon\" placeholder=\"To\" role=\"combobox\" aria-autocomplete=\"list\" aria-expanded=\"false\" autocomplete=\"off\" data-aeq-probe=\"1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component n identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "60edd16a2ffd30cc",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta content=\"width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0\" name=\"viewport\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "96c5fbf37e87613a",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.waze.com/carpool/go",
+        "journey": "page:/carpool/go",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

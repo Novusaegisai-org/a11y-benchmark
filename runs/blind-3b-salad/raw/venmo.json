@@ -1,0 +1,2485 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:51:10.132Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "17c9076e9131482d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": ".sign-in[href$=\"sign-in\"]",
+        "html": "<a href=\"/account/sign-in\" class=\"sign-in\">…</a>",
+        "detail": "axe measured text #3d95ce on #ffffff, 3.28:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=112826408465010308.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=112826408465010308.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=112826408465010308.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=13431457338289473.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=13431457338289473.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=13431457338289473.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=108752297161628553.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=108752297161628553.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=108752297161628553.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=17904019209667501.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=17904019209667501.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=17904019209667501.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=18205712105917913.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=18205712105917913.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=18205712105917913.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=19027381637420463.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=19027381637420463.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=19027381637420463.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=18037722359593468.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "7c61c0c0b1991d0f",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the heading genuinely empty, or does it carry a real accessible name axe could not resolve (e.g. an icon font with no text alternative)?",
+        "ruleId": "empty-heading",
+        "impact": "minor",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "h3[data-reactid=\".0.0.0.0.1\"]",
+        "html": "<h3 class=\"caption\"></h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7c69bf03fcbdc39f",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "h3[data-reactid=\".0.0.0.0.1\"]",
+        "html": "<h3 class=\"caption\"></h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "159b8a4d3a4b3678",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "acfd0d77240a43ed",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "figure > img",
+        "html": "<img src=\"https://cdn1.venmo.com/production/images/devices/nexus-marketing-site@1x.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0527dbf5035555cf",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": ".iphone",
+        "html": "<img class=\"iphone\" src=\"https://cdn1.venmo.com/production/images/devices/iphone6-marketing-site@1x.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "21e3c184ed0ce006",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": ".iphone-header",
+        "html": "<img class=\"iphone-header\" src=\"https://cdn1.venmo.com/production/images/devices/iphone-action-bar.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=112826408465010308.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=13431457338289473.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=108752297161628553.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=17904019209667501.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=18205712105917913.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=19027381637420463.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=18037722359593468.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "56d0281ab708567d",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "d80a4d4ed795a5ab",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": ".venmo",
+        "html": "<a href=\"/\" class=\"venmo asset-venmo-logo-blue\" alt=\"Venmo\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e4bf6f345ab13712",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2f183de59c9f9d4b",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "figure",
+        "html": "<figure class=\"android\"> <img src=\"https://cdn1.venmo.com/production/images/devices/nexus-marketing-site@1x.png\"> </figure>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <figure> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a18972273ecc1c2f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div > div > div > div:nth-of-type(2) > div > button",
+        "html": "<button class=\"ladda-button facebook button blue outline large\" data-aeq-probe=\"7\"><span class=\"ladda-label\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "787c9be5505987bf",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 10 links, 2 images and 15 pieces of text, such as \"Learn more\", \"How it works\" and \"Our Fees\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div > div > footer",
+        "html": "<footer> <div class=\"bottom large-screen\"> <div class=\"container\"> <div class=\"global-margin\"> <div class=\"row\"> <div class=\"section col-sm-2\"> <h4>…</h4> <ul> <li><a href=\"/about/product/\" data-aeq-probe=\"8\">…</a></li> <li><a href=\"\"/about/fees\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <footer> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "ae5aace8d5704d62",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 links, such as \"How Venmo Works\", \"Card\" and \"Contact Us\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "header",
+        "html": "<header> <div class=\"container\"> <div class=\"global-margin logged-out\"> <div class=\"row\"> <div class=\"col-md-12\"> <div class=\"vui-header-hamburger\"> <button id=\"header-hamburger-button\" type=\"button\"> <svg width=\"30\" height=\"20\"> <title>…</title> <g class=\"vui-header-hamburger_top\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <header> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "4f2e342fb2b7509d",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 control and 1 piece of text, such as \"Sign Up Now\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div",
+        "html": "<div class=\"col-md-8 col-md-offset-2 col-sm-8 col-sm-offset-2\"><button class=\"ladda-button facebook button blue outline large\" data-aeq-probe=\"7\"><span class=\"ladda-label\">…</span></button></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c02d582bba843021",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Amanda K paid Jordan K\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(1) > div > div > ul > li:nth-of-type(2) > div:nth-of-type(2)",
+        "html": "<div class=\"payment\"><p><span class=\"actor\">…</span><span class=\"action\"><span> </span><span>…</span><span",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c02d582bba843021",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Skye F paid John G\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(1) > div > div > ul > li:nth-of-type(3) > div:nth-of-type(2)",
+        "html": "<div class=\"payment\"><p><span class=\"actor\">…</span><span class=\"action\"><span> </span><span>…</span><span",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ffef2723aa8d5526",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "eaa22c70cedd3edb",
+        "criterion": "1.3.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this orientation is not essential to the content — WCAG 1.3.4 exempts a piano keyboard, a cheque-deposit camera, a virtual-reality view and their like, and nothing observable distinguishes an essential orientation from an imposed one.",
+        "detail": "in portrait orientation this page shows 158 characters of text against 982 in the other — most of the content is unavailable one way round (WCAG 1.3.4). A candidate for review, not a determined failure: a responsive layout legitimately hides some content on a narrow viewport, and 1.3.4 exempts content where one orientation is essential.",
+        "ruleId": "orientation-restricted",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".hide-mobile:nth-child(3) > li:nth-child(1) > a[href$=\"product/\"]",
+        "html": "<a href=\"/about/product/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".hide-mobile:nth-child(3) > li:nth-child(2) > a[href$=\"business\"]",
+        "html": "<a href=\"/business\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(3) > a[href$=\"card/\"]",
+        "html": "<a href=\"/card/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(4) > a[href$=\"security/\"]",
+        "html": "<a href=\"/about/security/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".contact-us-nav",
+        "html": "<a href=\"/contact-us/\" class=\"contact-us-nav\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "h1[data-reactid=\".0.0.0.0.0\"]",
+        "html": "<h1>…<br>…<br>…</h1>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-2.section:nth-child(1) > h4",
+        "html": "<h4>…</h4>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-2.section:nth-child(1) > ul > li:nth-child(1) > a[href$=\"product/\"]",
+        "html": "<a href=\"/about/product/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"fees/\"]",
+        "html": "<a href=\"/about/fees/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(3) > a[href$=\"business\"]",
+        "html": "<a href=\"/business\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(4) > a[href$=\"card/\"]",
+        "html": "<a href=\"/card/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(5) > a[href$=\"security/\"]",
+        "html": "<a href=\"/about/security/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(6) > a[href$=\"contact-us/\"]",
+        "html": "<a href=\"/contact-us/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-2.section:nth-child(2) > h4",
+        "html": "<h4>…</h4>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"team/\"]",
+        "html": "<a href=\"/team/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"jobs/\"]",
+        "html": "<a href=\"/jobs/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-2.section:nth-child(3) > h4",
+        "html": "<h4>…</h4>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"blog.venmo.com\"]",
+        "html": "<a href=\"http://blog.venmo.com/\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "li:nth-child(2) > a[target=\"_blank\"][rel=\"noopener noreferrer\"]",
+        "html": "<a href=\"https://help.venmo.com/hc/en-us\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"developers\"]",
+        "html": "<a href=\"https://venmo.com/developers\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-2.section:nth-child(4) > h4",
+        "html": "<h4>…</h4>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"us-user-agreement/\"]",
+        "html": "<a href=\"/legal/us-user-agreement/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"us-privacy-policy/\"]",
+        "html": "<a href=\"/legal/us-privacy-policy/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".col-sm-11 > p",
+        "html": "<p>…<a href=\"/legal/us-licenses/\">…</a>…</p>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"us-licenses/\"]",
+        "html": "<a href=\"/legal/us-licenses/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "a[href$=\"us-licenses/\"]",
+        "html": "<a href=\"/legal/us-licenses/\">…</a>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html>",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/",
+          "url": "https://venmo.com/",
+          "scanned": true,
+          "at": "2026-12-27T11:51:10.115Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 97.57113000000004
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/",
+          "ms": 108.81958199999997
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/",
+          "ms": 2040.994699
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/",
+          "ms": 3.1159279999997125
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/",
+          "ms": 958.3766979999996
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/",
+          "ms": 2036.7453000000005
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/",
+          "ms": 4.693609999999353
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/",
+          "ms": 2.9395600000007107
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/",
+          "ms": 3.124010999999882
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/",
+          "ms": 351.918686
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/",
+          "ms": 2678.2919170000005
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/",
+          "ms": 110.15168000000085
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/",
+          "ms": 1.3904419999998936
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/",
+          "ms": 3.9603299999998853
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/",
+          "ms": 0.9297540000006848
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/",
+          "ms": 1.5003920000017388
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/",
+          "ms": 3.280848000000333
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/",
+          "ms": 1.218683000000965
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/",
+          "ms": 4.087430999999924
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/",
+          "ms": 1.2373349999998027
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/",
+          "ms": 4.783058000000892
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/",
+          "ms": 1.338644999999815
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/",
+          "ms": 3.346802000000025
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/",
+          "ms": 0.8869519999989279
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/",
+          "ms": 1.1656810000004043
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/",
+          "ms": 1.262564000000566
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/",
+          "ms": 111.36648700000114
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/",
+          "ms": 263.62910700000066
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/",
+          "ms": 1.978943000000072
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/",
+          "ms": 20.916332999999213
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/",
+          "ms": 4.155351999999766
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/",
+          "ms": 1.6899849999990693
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.0779849999998987
+        }
+      ],
+      "totalMs": 8831.945910000006,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=112826408465010308.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=13431457338289473.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=108752297161628553.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=17904019209667501.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=18205712105917913.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=19027381637420463.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "02bd52b388cfdc08",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "img[data-reactid=\".2.$0=18037722359593468.2.1\"]",
+        "html": "<img class=\"globe\" src=\"https://s3.amazonaws.com/venmo/AudiencePublicIconFeed.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0527dbf5035555cf",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": ".iphone",
+        "html": "<img class=\"iphone\" src=\"https://cdn1.venmo.com/production/images/devices/iphone6-marketing-site@1x.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "21e3c184ed0ce006",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": ".iphone-header",
+        "html": "<img class=\"iphone-header\" src=\"https://cdn1.venmo.com/production/images/devices/iphone-action-bar.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "acfd0d77240a43ed",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "figure > img",
+        "html": "<img src=\"https://cdn1.venmo.com/production/images/devices/nexus-marketing-site@1x.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "eaa22c70cedd3edb",
+        "criterion": "1.3.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this orientation is not essential to the content — WCAG 1.3.4 exempts a piano keyboard, a cheque-deposit camera, a virtual-reality view and their like, and nothing observable distinguishes an essential orientation from an imposed one.",
+        "detail": "in portrait orientation this page shows 158 characters of text against 982 in the other — most of the content is unavailable one way round (WCAG 1.3.4). A candidate for review, not a determined failure: a responsive layout legitimately hides some content on a narrow viewport, and 1.3.4 exempts content where one orientation is essential.",
+        "ruleId": "orientation-restricted",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4f2e342fb2b7509d",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 control and 1 piece of text, such as \"Sign Up Now\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div",
+        "html": "<div class=\"col-md-8 col-md-offset-2 col-sm-8 col-sm-offset-2\"><button class=\"ladda-button facebook button blue outline large\" data-aeq-probe=\"7\"><span class=\"ladda-label\">…</span></button></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "787c9be5505987bf",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 10 links, 2 images and 15 pieces of text, such as \"Learn more\", \"How it works\" and \"Our Fees\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div > div > footer",
+        "html": "<footer> <div class=\"bottom large-screen\"> <div class=\"container\"> <div class=\"global-margin\"> <div class=\"row\"> <div class=\"section col-sm-2\"> <h4>…</h4> <ul> <li><a href=\"/about/product/\" data-aeq-probe=\"8\">…</a></li> <li><a href=\"\"/about/fees\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <footer> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ae5aace8d5704d62",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 links, such as \"How Venmo Works\", \"Card\" and \"Contact Us\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "header",
+        "html": "<header> <div class=\"container\"> <div class=\"global-margin logged-out\"> <div class=\"row\"> <div class=\"col-md-12\"> <div class=\"vui-header-hamburger\"> <button id=\"header-hamburger-button\" type=\"button\"> <svg width=\"30\" height=\"20\"> <title>…</title> <g class=\"vui-header-hamburger_top\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <header> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c02d582bba843021",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Amanda K paid Jordan K\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(1) > div > div > ul > li:nth-of-type(2) > div:nth-of-type(2)",
+        "html": "<div class=\"payment\"><p><span class=\"actor\">…</span><span class=\"action\"><span> </span><span>…</span><span",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c02d582bba843021",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Skye F paid John G\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Menu Button\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div:nth-of-type(1) > div > div > ul > li:nth-of-type(3) > div:nth-of-type(2)",
+        "html": "<div class=\"payment\"><p><span class=\"actor\">…</span><span class=\"action\"><span> </span><span>…</span><span",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "17c9076e9131482d",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": ".sign-in[href$=\"sign-in\"]",
+        "html": "<a href=\"/account/sign-in\" class=\"sign-in\">…</a>",
+        "detail": "axe measured text #3d95ce on #ffffff, 3.28:1, needs 4.5:1 (12.0pt (16px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=112826408465010308.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=13431457338289473.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=108752297161628553.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=17904019209667501.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=18205712105917913.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=19027381637420463.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "82b0df7c4a5aa8c0",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "abbr[data-reactid=\".2.$0=18037722359593468.2.0\"]",
+        "html": "<abbr class=\"timestamp\" title=\"Sun, Feb 2, 2020 4:57 PM\">…</abbr>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.5pt (10px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=112826408465010308.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=112826408465010308.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=13431457338289473.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=13431457338289473.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=108752297161628553.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=108752297161628553.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=17904019209667501.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=17904019209667501.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=18205712105917913.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=18205712105917913.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=19027381637420463.1.2.0\"]",
+        "html": "<span class=\"like\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cd405e7291b9e5d4",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "span[data-reactid=\".2.$0=19027381637420463.1.2.1\"]",
+        "html": "<span class=\"comment\">…</span>",
+        "detail": "axe measured text #8b8c8c on #ffffff, 3.37:1, needs 4.5:1 (7.9pt (10.5px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d80a4d4ed795a5ab",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": ".venmo",
+        "html": "<a href=\"/\" class=\"venmo asset-venmo-logo-blue\" alt=\"Venmo\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a18972273ecc1c2f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "div > div > div > div:nth-of-type(2) > div > button",
+        "html": "<button class=\"ladda-button facebook button blue outline large\" data-aeq-probe=\"7\"><span class=\"ladda-label\">…</span></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "159b8a4d3a4b3678",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e4bf6f345ab13712",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2f183de59c9f9d4b",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "figure",
+        "html": "<figure class=\"android\"> <img src=\"https://cdn1.venmo.com/production/images/devices/nexus-marketing-site@1x.png\"> </figure>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <figure> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "56d0281ab708567d",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "html",
+        "html": "<html>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ffef2723aa8d5526",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7c69bf03fcbdc39f",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "h3[data-reactid=\".0.0.0.0.1\"]",
+        "html": "<h3 class=\"caption\"></h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7c61c0c0b1991d0f",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the heading genuinely empty, or does it carry a real accessible name axe could not resolve (e.g. an icon font with no text alternative)?",
+        "ruleId": "empty-heading",
+        "impact": "minor",
+        "pageUrl": "https://venmo.com/",
+        "journey": "page:/",
+        "selector": "h3[data-reactid=\".0.0.0.0.1\"]",
+        "html": "<h3 class=\"caption\"></h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h3> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 3,
+      "rationale": "journey core (×3) × impact minor (×1) × traffic 1.00 = 3.00",
+      "resolvesInstances": null
+    }
+  ]
+}

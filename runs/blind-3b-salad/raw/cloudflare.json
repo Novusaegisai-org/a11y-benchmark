@@ -1,0 +1,1242 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:41:40.318Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "487090887b97b7e6",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(1) > h6",
+        "html": "<h6 class=\"widget-title\">…</h6>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "eb09e8b9da67624c",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "input[data-testid=\"login-input-email\"]",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea\" type=\"text\" name=\"email\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "f2d729318f6ffcaf",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "input[data-testid=\"login-input-password\"]",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea\" type=\"password\" name=\"password\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "137d1907c8fde1e8",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "html",
+        "html": "<html class=\"js localstorage geolocation canvas audio video texttrackapi track flexbox mediaqueries cssanimations blobconstructor blob-constructor formvalidation fieldsetdisabled no-csstrackrange no-cssrangeinput no-styleableinputrange details\" ...>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(1)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(2)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(3)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(4)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(5)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6d3f7b5453b239f2",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c87e85e73a6c5a8f",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".c_dm:nth-child(1)",
+        "html": "<div class=\"c_dm\"><h3 class=\"\"><span>…</span></h3></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "bf3299fe34fcc0fa",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 568px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #react-root > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(1) > input",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea\" type=\"text\" name=\"email\" data-aeq-probe=\"3\">",
+        "focusOrderRegion": "#react-root > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b6cdc4e2d80194de",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(1) > input",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea\" type=\"text\" name=\"email\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c53006fc452555b7",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <input> was covered by <svg> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "#remember_me",
+        "html": "<input type=\"checkbox\" name=\"remember_me\" class=\"c_ew c_dn c_ex c_do c_ey c_ez c_fa c_fb c_fc c_e c_dw c_fd c_bo c_fe c_ff c_fg c_at c_bt c_fh c_fi c_fj c_fk c_fl c_fm\" id=\"remember_me\" data-aeq-probe=\"5\">",
+        "obscuredBy": "svg",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "9a4fce0750904028",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 controls and 1 piece of text, such as \"English\" and \"Support\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "#react-root > div > header",
+        "html": "<header class=\"c_b c_c c_d c_e c_f c_g c_h c_i c_j c_k c_l c_m\"><div class=\"c_c\"><div><div class=\"c_p c_c c_q c_r c_s c_t c_u c_v c_w\"><svg class=\"c_x c_y c_z c_ab\" aria-label=\"Open the menu\"><path></path></svg></div><div style=\"\"box-sizing:\";;",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "1d8fd4461fe9222c",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "e8a368ee6000fbdb",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 2.95:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "#remember_me",
+        "html": "<input type=\"checkbox\" name=\"remember_me\" class=\"c_ew c_dn c_ex c_do c_ey c_ez c_fa c_fb c_fc c_e c_dw c_fd c_bo c_fe c_ff c_fg c_at c_bt c_fh c_fi c_fj c_fk c_fl c_fm user-success\" id=\"remember_me\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "26f84fc0040ee6c5",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(2) > input",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea user-success\" type=\"password\" name=\"password\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "aria-valid-attr-value",
+        "criterion": "4.1.2",
+        "selector": "svg[viewBox=\"0 0 704 240\"]",
+        "html": "<svg width=\"105px\" height=\"41px\" aria-labelledby=\"title desc\">",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "reason": "ARIA attributes must conform to valid values"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/login",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/login",
+          "url": "https://dash.cloudflare.com/login",
+          "scanned": true,
+          "at": "2026-12-27T11:41:40.248Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/login": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/login": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/login",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/login",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/login",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/login",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 147.16964700000005
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/login",
+          "ms": 2419.7550610000003
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/login",
+          "ms": 2088.282293
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/login",
+          "ms": 9.414176000000225
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/login",
+          "ms": 1187.8069829999995
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/login",
+          "ms": 2812.190974
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/login",
+          "ms": 4.418198999999731
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/login",
+          "ms": 2.7227210000000923
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/login",
+          "ms": 3.580997999999454
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/login",
+          "ms": 359.7550650000012
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/login",
+          "ms": 4502.201519
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/login",
+          "ms": 126.72653700000046
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/login",
+          "ms": 3.975539999999455
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/login",
+          "ms": 12.745734000000084
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/login",
+          "ms": 14.829445000001215
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/login",
+          "ms": 5.467661000000589
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/login",
+          "ms": 11.647859999999127
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/login",
+          "ms": 8.714770999999018
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/login",
+          "ms": 12.001646000000619
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/login",
+          "ms": 3.7522100000005594
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/login",
+          "ms": 13.491377000000284
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/login",
+          "ms": 4.810952000001635
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/login",
+          "ms": 14.743614999999409
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/login",
+          "ms": 4.467345999999452
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/login",
+          "ms": 4.384202999999616
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/login",
+          "ms": 5.73620099999971
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/login",
+          "ms": 129.0189960000007
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/login",
+          "ms": 299.8399160000008
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/login",
+          "ms": 3.9929680000004737
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/login",
+          "ms": 114.49765099999968
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/login",
+          "ms": 12.539069000000381
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/login",
+          "ms": 4.135710000000472
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 2.4613680000002205
+        }
+      ],
+      "totalMs": 14351.278412000005,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "eb09e8b9da67624c",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "input[data-testid=\"login-input-email\"]",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea\" type=\"text\" name=\"email\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f2d729318f6ffcaf",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "input[data-testid=\"login-input-password\"]",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea\" type=\"password\" name=\"password\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(1)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(2)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(3)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(4)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c85540646809cba6",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "listitem",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(5)",
+        "html": "<li class=\"footer-column\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9a4fce0750904028",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 controls and 1 piece of text, such as \"English\" and \"Support\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "#react-root > div > header",
+        "html": "<header class=\"c_b c_c c_d c_e c_f c_g c_h c_i c_j c_k c_l c_m\"><div class=\"c_c\"><div><div class=\"c_p c_c c_q c_r c_s c_t c_u c_v c_w\"><svg class=\"c_x c_y c_z c_ab\" aria-label=\"Open the menu\"><path></path></svg></div><div style=\"\"box-sizing:\";;",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e8a368ee6000fbdb",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 2.95:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "#remember_me",
+        "html": "<input type=\"checkbox\" name=\"remember_me\" class=\"c_ew c_dn c_ex c_do c_ey c_ez c_fa c_fb c_fc c_e c_dw c_fd c_bo c_fe c_ff c_fg c_at c_bt c_fh c_fi c_fj c_fk c_fl c_fm user-success\" id=\"remember_me\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c53006fc452555b7",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <input> was covered by <svg> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "#remember_me",
+        "html": "<input type=\"checkbox\" name=\"remember_me\" class=\"c_ew c_dn c_ex c_do c_ey c_ez c_fa c_fb c_fc c_e c_dw c_fd c_bo c_fe c_ff c_fg c_at c_bt c_fh c_fi c_fj c_fk c_fl c_fm\" id=\"remember_me\" data-aeq-probe=\"5\">",
+        "obscuredBy": "svg",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b6cdc4e2d80194de",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(1) > input",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea\" type=\"text\" name=\"email\" data-aeq-probe=\"3\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "26f84fc0040ee6c5",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(2) > input",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea user-success\" type=\"password\" name=\"password\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6d3f7b5453b239f2",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "137d1907c8fde1e8",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "html",
+        "html": "<html class=\"js localstorage geolocation canvas audio video texttrackapi track flexbox mediaqueries cssanimations blobconstructor blob-constructor formvalidation fieldsetdisabled no-csstrackrange no-cssrangeinput no-styleableinputrange details\" ...>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c87e85e73a6c5a8f",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".c_dm:nth-child(1)",
+        "html": "<div class=\"c_dm\"><h3 class=\"\"><span>…</span></h3></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bf3299fe34fcc0fa",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 568px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #react-root > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "div > div:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(1) > input",
+        "html": "<input class=\"c_b c_dn c_do c_dp c_dq c_dr c_ds c_j c_dt c_du c_dv c_bi c_dw c_dx c_dy c_dz c_ea\" type=\"text\" name=\"email\" data-aeq-probe=\"3\">",
+        "focusOrderRegion": "#react-root > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1d8fd4461fe9222c",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "487090887b97b7e6",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://dash.cloudflare.com/login",
+        "journey": "page:/login",
+        "selector": ".footer-column:nth-child(1) > h6",
+        "html": "<h6 class=\"widget-title\">…</h6>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FelaComponent identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

@@ -1,0 +1,1333 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:43:05.591Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "8d471818df7c0bfd",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "aria-hidden-focus",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "iframe[width=\"256\"] .rc-anchor-normal-footer",
+        "html": "<div class=\"rc-anchor-normal-footer\" aria-hidden=\"true\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "734f2aab64a97ee9",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "iframe[width=\"256\"] .rc-anchor-invisible-text > span",
+        "html": "<span>…<strong>…</strong></span>",
+        "detail": "axe measured text #ffffff on #4a90e2, 3.29:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "5b2786d14c51e52b",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "iframe[width=\"256\"] strong",
+        "html": "<strong>…</strong>",
+        "detail": "axe measured text #ffffff on #4a90e2, 3.29:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "109c11164c023664",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": ".no-margin-bottom.form-group.col-xs-12:nth-child(1) > h3",
+        "html": "<h3>…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h3> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "cebc2a84385f9ff4",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "html",
+        "html": "<html class=\"js flexbox flexboxle...\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2d70e0d3dfe41c15",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#telPrefix",
+        "html": "<input id=\"telPrefix\" name=\"telPrefix\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8f98656c4aa711c1",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#telSuffix",
+        "html": "<input id=\"telSuffix\" name=\"telSuffix\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ee4e1cafc11fb5e9",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "html",
+        "html": "<html class=\"js flexbox flexboxle...\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "8b1a9d2d42834ce2",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "h3 > a[target=\"_blank\"]",
+        "html": "<a href=\"../../portal/dmv/detail/online/appt/apptfaq#item\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a9722fdc1765088a",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "p:nth-child(10) > a[target=\"_blank\"]",
+        "html": "<a href=\"../../portal/dmv/detail/fo/offices/toc_fo\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "85ce68ab77c52b34",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#app_header",
+        "html": "<div id=\"app_header\"> <h1>…</h1> </div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "843401d8d4c60484",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 image, such as \"CA.gov\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#header",
+        "html": "<header id=\"header\" class=\"global-header\"> <div id=\"skip_to_content\" style=\"visibility: visible\"></div> <!-- --> <div class=\"branding\"> <div class=\"header-cagov-logo\"> <img src=\"/wasapp/../imageserver/theme/images/header-ca.gov.png\" alt=\"CA.gov\"> </div> <div class=\"header-organization-banner\"> <img …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1d72cb4a70d4e16e",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (site map link). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2c5917d8c6a6906a",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#officeId",
+        "html": "<select id=\"officeId\" name=\"officeId\" class=\"form-control inline\" data-aeq-probe=\"4\"> <option selected=\"\"></option> <option>…</option><option>…</option><option>…</option><option>…</option><option>…</option><option>…</option><option",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <select> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ca4c05280cc9b4bc",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#firstName",
+        "html": "<input id=\"firstName\" name=\"firstName\" style=\"text-transform:uppercase\" class=\"form-control alphaOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"15\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1687deecfcc4cd4e",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#lastName",
+        "html": "<input id=\"lastName\" name=\"lastName\" style=\"text-transform:uppercase\" class=\"form-control alphaOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"16\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1f54e0cd54e8e15a",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#areaCode",
+        "html": "<input id=\"areaCode\" name=\"telArea\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"17\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e003d67b5fc56f90",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#telPrefix",
+        "html": "<input id=\"telPrefix\" name=\"telPrefix\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"18\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "328498b8b762e738",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#telSuffix",
+        "html": "<input id=\"telSuffix\" name=\"telSuffix\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"19\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "58f5963ed4440169",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 11px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#officeId",
+        "html": "<select id=\"officeId\" name=\"officeId\" class=\"form-control inline\" data-aeq-probe=\"4\" style=\"font-size: 32px !important;\"> <option selected=\"\" style=\"font-size: 32px !important;\"></option> <option style=\"font-size: 32px !important;\">…</option><option style=\"font-size: 32px !important;\">…</option><opt…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <select> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "iframe[width=\"256\"] .rc-anchor-normal-footer > .rc-anchor-pt > a:nth-child(1)",
+        "html": "<a href=\"https://www.google.com/intl/en/policies/privacy/\" target=\"_blank\">…</a>",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "iframe[width=\"256\"] .rc-anchor-normal-footer > .rc-anchor-pt > a:nth-child(3)",
+        "html": "<a href=\"https://www.google.com/intl/en/policies/terms/\" target=\"_blank\">…</a>",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "iframe[width=\"256\"] .rc-anchor-invisible-text > .rc-anchor-pt > a:nth-child(1)",
+        "html": "<a href=\"https://www.google.com/intl/en/policies/privacy/\" target=\"_blank\">…</a>",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "iframe[width=\"256\"] .rc-anchor-invisible-text > .rc-anchor-pt > a:nth-child(3)",
+        "html": "<a href=\"https://www.google.com/intl/en/policies/terms/\" target=\"_blank\">…</a>",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".noPrint > p",
+        "html": "<p style=\"color:#e6e6e6; font-size:x-small; text-align:center;\">…</p>",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "iframe[width=\"256\"] html",
+        "html": "<html dir=\"ltr\" lang=\"en\">",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/wasapp/foa/officeVisit.do",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "url": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+          "scanned": true,
+          "at": "2026-12-27T11:43:05.541Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/wasapp/foa/officeVisit.do": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/wasapp/foa/officeVisit.do": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/wasapp/foa/officeVisit.do",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/wasapp/foa/officeVisit.do",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/wasapp/foa/officeVisit.do",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/wasapp/foa/officeVisit.do",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 119.42704199999991
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 2083.039863
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 2085.370692
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 9.62775000000056
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 1736.857118
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 2509.966886000001
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 4.947217000000819
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 3.289641000001211
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 3.443180999998731
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 386.49974999999904
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 2916.2730539999993
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 123.4942970000011
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 15.623081000001548
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 6.013489000000845
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 2.5137960000010935
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 4.49014200000056
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 6.763789999999062
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 4.092241000000286
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 5.402211999999054
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 3.9311760000000504
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 13.883812000000034
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 4.497953000000052
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 14.87345599999935
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 3.5536339999998745
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 4.301217000000179
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 6.997781000000032
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 125.2926550000011
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 334.7552969999997
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 4.237667000001238
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 72.4379540000009
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 8.765673999998398
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/wasapp/foa/officeVisit.do",
+          "ms": 3.3223310000012134
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 3.999848999999813
+        }
+      ],
+      "totalMs": 12631.985698000006,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "2d70e0d3dfe41c15",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#telPrefix",
+        "html": "<input id=\"telPrefix\" name=\"telPrefix\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8f98656c4aa711c1",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#telSuffix",
+        "html": "<input id=\"telSuffix\" name=\"telSuffix\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8b1a9d2d42834ce2",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "h3 > a[target=\"_blank\"]",
+        "html": "<a href=\"../../portal/dmv/detail/online/appt/apptfaq#item\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a9722fdc1765088a",
+        "criterion": "1.4.1",
+        "basis": "engine-tag",
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "p:nth-child(10) > a[target=\"_blank\"]",
+        "html": "<a href=\"../../portal/dmv/detail/fo/offices/toc_fo\" target=\"_blank\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "843401d8d4c60484",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 image, such as \"CA.gov\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#header",
+        "html": "<header id=\"header\" class=\"global-header\"> <div id=\"skip_to_content\" style=\"visibility: visible\"></div> <!-- --> <div class=\"branding\"> <div class=\"header-cagov-logo\"> <img src=\"/wasapp/../imageserver/theme/images/header-ca.gov.png\" alt=\"CA.gov\"> </div> <div class=\"header-organization-banner\"> <img …",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1687deecfcc4cd4e",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#lastName",
+        "html": "<input id=\"lastName\" name=\"lastName\" style=\"text-transform:uppercase\" class=\"form-control alphaOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"16\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1f54e0cd54e8e15a",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#areaCode",
+        "html": "<input id=\"areaCode\" name=\"telArea\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"17\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2c5917d8c6a6906a",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#officeId",
+        "html": "<select id=\"officeId\" name=\"officeId\" class=\"form-control inline\" data-aeq-probe=\"4\"> <option selected=\"\"></option> <option>…</option><option>…</option><option>…</option><option>…</option><option>…</option><option>…</option><option",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <select> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "328498b8b762e738",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#telSuffix",
+        "html": "<input id=\"telSuffix\" name=\"telSuffix\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"19\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ca4c05280cc9b4bc",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#firstName",
+        "html": "<input id=\"firstName\" name=\"firstName\" style=\"text-transform:uppercase\" class=\"form-control alphaOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"15\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e003d67b5fc56f90",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.61:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#telPrefix",
+        "html": "<input id=\"telPrefix\" name=\"telPrefix\" class=\"form-control inline numberOnly\" type=\"text\" autocomplete=\"none\" data-aeq-probe=\"18\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5b2786d14c51e52b",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "iframe[width=\"256\"] strong",
+        "html": "<strong>…</strong>",
+        "detail": "axe measured text #ffffff on #4a90e2, 3.29:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "734f2aab64a97ee9",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "iframe[width=\"256\"] .rc-anchor-invisible-text > span",
+        "html": "<span>…<strong>…</strong></span>",
+        "detail": "axe measured text #ffffff on #4a90e2, 3.29:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "58f5963ed4440169",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 11px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#officeId",
+        "html": "<select id=\"officeId\" name=\"officeId\" class=\"form-control inline\" data-aeq-probe=\"4\" style=\"font-size: 32px !important;\"> <option selected=\"\" style=\"font-size: 32px !important;\"></option> <option style=\"font-size: 32px !important;\">…</option><option style=\"font-size: 32px !important;\">…</option><opt…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <select> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cebc2a84385f9ff4",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "html",
+        "html": "<html class=\"js flexbox flexboxle...\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8d471818df7c0bfd",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "aria-hidden-focus",
+        "impact": "serious",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "iframe[width=\"256\"] .rc-anchor-normal-footer",
+        "html": "<div class=\"rc-anchor-normal-footer\" aria-hidden=\"true\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "85ce68ab77c52b34",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "#app_header",
+        "html": "<div id=\"app_header\"> <h1>…</h1> </div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ee4e1cafc11fb5e9",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "html",
+        "html": "<html class=\"js flexbox flexboxle...\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1d72cb4a70d4e16e",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (site map link). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "109c11164c023664",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://www.dmv.ca.gov/wasapp/foa/officeVisit.do",
+        "journey": "page:/wasapp/foa/officeVisit.do",
+        "selector": ".no-margin-bottom.form-group.col-xs-12:nth-child(1) > h3",
+        "html": "<h3>…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h3> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

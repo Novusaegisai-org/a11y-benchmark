@@ -1,0 +1,1853 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:47:43.709Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "98c5928db43a2b94",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__StyledDiv-sc-1wqccao-0 > h4",
+        "html": "<h4>…</h4>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h4> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "eb32165d7535d6cf",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "#footer-title-Company",
+        "html": "<h4 id=\"footer-title-Company\" class=\"styles__Text-sc-1uwqpif-0 dubjts\">…</h4>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Text identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "f0cd0f2843426d2e",
+        "criterion": "2.5.3",
+        "basis": "engine-tag",
+        "ruleId": "label-content-name-mismatch",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "#onetrust-policy-text > a",
+        "html": "<a href=\"https://linktr.ee/s/privacy-policy-cookie-notice\" aria-label=\"More information about your privacy\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      {
+        "id": "3b2a5f087ace17bc",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "html",
+        "html": "<html lang=\"en\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "ccd998079ccd0f51",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".ceUzEH > a[href=\"/\"]",
+        "html": "<a href=\"/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "47841ec3323adebd",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__LinkWrapper-sc-lvql0n-0.fvHVcB[target=\"_blank\"]:nth-child(1)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__LinkWrapper identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "47841ec3323adebd",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__LinkWrapper-sc-lvql0n-0.fvHVcB[target=\"_blank\"]:nth-child(2)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__LinkWrapper identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "5257c5d88aae79ca",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__StyledIconWrapper-sc-43yfzz-0.hMmGGJ.kZkFqo:nth-child(1) > a[href$=\"linktr.ee\"]",
+        "html": "<a href=\"https://linktr.ee/linktr.ee\" target=\"_blank\" rel=\"noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "21d28c668e340db2",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "a[href$=\"linktree_\"]",
+        "html": "<a href=\"https://twitter.com/linktree_\" target=\"_blank\" rel=\"noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6771058191a92e91",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "a[href$=\"@linktr.ee\"]",
+        "html": "<a href=\"https://tiktok.com/@linktr.ee\" target=\"_blank\" rel=\"noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "11a571dc83c8f10a",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__StyledIconWrapper-sc-43yfzz-0.hMmGGJ.kZkFqo:nth-child(4) > a[rel=\"noreferrer\"][target=\"_blank\"]",
+        "html": "<a href=\"https://instagram.com/linktr.ee\" target=\"_blank\" rel=\"noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "32e6b200f4d6b013",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".jOtZac.styles__Box-sc-c44u6a-0.box:nth-child(1)",
+        "html": "<div class=\"styles__Box-sc-c44u6a-0 jOtZac box\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "05aab1227306bbb3",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+        "html": "<a href=\"https://linktr.ee/login\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"6\"><div class=\"styles__Box-sc-c44u6a-0 kWybzH box styles__StyledBox-sc-1e53l68-3 ijNVzI\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "3b02ed7d57ae93be",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"https://linktr.ee/register\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"7\"><div class=\"styles__Box-sc-c44u6a-0 cWKmfC box styles__StyledBox-sc-1e53l68-3 lfWkBi\"><span class=\"styles__Text-sc-1uwqpif-0 gtNPYc\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c4e557d6c2759313",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > form > div:nth-of-type(2) > button",
+        "html": "<button tabindex=\"0\" class=\"styles__StyledButton-sc-1e53l68-2 gnfOKN\" data-aeq-probe=\"9\"><div class=\"styles__Box-sc-c44u6a-0 gPwHeC box styles__StyledBox-sc-1e53l68-3 dqsbgg\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledButton identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "5d4d50ff66306fa3",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "footer > div > div:nth-of-type(1) > div:nth-of-type(1) > nav > a:nth-of-type(1)",
+        "html": "<a class=\"styles__FooterLink-sc-15oqm2r-0 gQHsyf\" href=\"/blog/\" data-aeq-probe=\"10\"><p class=\"styles__Text-sc-1uwqpif-0 cpeqoh\">…</p></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "15610e481a5a224f",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "footer > div > div:nth-of-type(1) > div:nth-of-type(1) > nav > a:nth-of-type(2)",
+        "html": "<a class=\"styles__FooterLink-sc-15oqm2r-0 gQHsyf\" href=\"/blog/engineering/\" data-aeq-probe=\"11\"><p class=\"styles__Text-sc-1uwqpif-0 cpeqoh\">…</p></a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "321f1fdfecbd404a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > a",
+        "html": "<a href=\"https://linktr.ee/login\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"35\"><div class=\"styles__Box-sc-c44u6a-0 kWybzH box styles__StyledBox-sc-1e53l68-3 ijNVzI\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "89c68cfb7f82dca0",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > a",
+        "html": "<a href=\"https://linktr.ee/login\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"35\"><div class=\"styles__Box-sc-c44u6a-0 kWybzH box styles__StyledBox-sc-1e53l68-3 ijNVzI\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "f073e1b722a143b3",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"https://linktr.ee/register\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"36\"><div class=\"styles__Box-sc-c44u6a-0 gPwHeC box styles__StyledBox-sc-1e53l68-3 fNaGZs\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__NavItemAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "07e02c7b930562d1",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"https://linktr.ee/register\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"36\"><div class=\"styles__Box-sc-c44u6a-0 gPwHeC box styles__StyledBox-sc-1e53l68-3 fNaGZs\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__NavItemAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "558e103f7acfe1f4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(1)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\" data-aeq-probe=\"37\"><div class=\"styles__Box-sc-c44u6a-0 jdVEoC box styles__StyledBox-sc-lvql0n-1 ldLVvd\" width=\"143\"><svg><path 10.25-4.48 12.42h2l1.14-3.35h4",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "62286c0127b34a63",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(1)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\" data-aeq-probe=\"37\"><div class=\"styles__Box-sc-c44u6a-0 jdVEoC box styles__StyledBox-sc-lvql0n-1 ldLVvd\" width=\"143\"><svg><path 10.25-4.48 12.42h2l1.14-3.35h4",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "999da998f5136b37",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(2)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\" data-aeq-probe=\"38\"><div class=\"styles__Box-sc-c44u6a-0 iNdVHW box styles__StyledBox-sc-lvql0n-1 gSABOn\" width=\"158\"><svg><linearGradient id=\"play-a\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__LinkWrapper identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "bcc38ab3817ebbc3",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.ot-sdk-three> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(2)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\" data-aeq-probe=\"38\"><div class=\"styles__Box-sc-c44u6a-0 iNdVHW box styles__StyledBox-sc-lvql0n-1 gSABOn\" width=\"158\"><svg><linearGradient id=\"play-a\"",
+        "obscuredBy": "div.ot-sdk-three",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__LinkWrapper identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "29f853cc85a4f5b8",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.ot-sdk-three> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > a",
+        "html": "<a href=\"https://linktr.ee/linktr.ee\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"39\"><svg><path 0C10.745 0 0 10.745 0 24s10.745 24 24 24 24-10.745 24-24S37.255 0 24 0zm1.881 37.001h-3.762v-8.495h3.762v8.495zm8.707-13.622h-6.432l4.581 4.45-2.518 2.528L24 24.107l-6.22 6.25-2.518-2.518 4.581-4.45…",
+        "obscuredBy": "div.ot-sdk-three",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "c4a74876f03b6330",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"https://twitter.com/linktree_\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"40\"><svg><path 0c13.255 0 24 10.745 24 24S37.255 48 24 48 0 37.255 0 24 10.745 0 24 0zm12 16.368a9.663 9.663 0 0 1-2.827.794 5.042 5.042 0 0 0 2.165-2.794 9.687 9.687 0 0 1-3.127 1.225A4.867 4.867 0 0 0 28.617 1…",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "bdc55820f1ca16df",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > a",
+        "html": "<a href=\"https://tiktok.com/@linktr.ee\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"41\"><svg><path 0C10.745 0 0 10.745 0 24s10.745 24 24 24 24-10.745 24-24S37.255 0 24 0zm11.165 21.719a10.473 10.473 0 0 1-6.122-1.969v8.953c0 4.474-3.638 8.109-8.102 8.109a8.084 8.084 0 0 1-5.923-2.586l-.008-.005…",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ade0b51172e38bc9",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.ot-sdk-three> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > a",
+        "html": "<a href=\"https://instagram.com/linktr.ee\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"42\"><svg><path 0c13.255 0 24 10.745 24 24S37.255 48 24 48 0 37.255 0 24 10.745 0 24 0zm0 12.539c-3.113 0-3.503.013-4.726.069-1.22.056-2.054.25-2.783.533a5.615 5.615 0 0 0-2.03 1.322 5.624 5.624 0 0 0-1.322 2.0…",
+        "obscuredBy": "div.ot-sdk-three",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d5b65e4cdb7e4e95",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link, such as \"Discover\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(3)",
+        "html": "<div class=\"styles__Box-sc-c44u6a-0 jOtZac box\"><a class=\"styles__NavItemLink-sc-15vu1x4-1 joTYcK\" href=\"/s/creator/linktree-for-instagram/\" data-aeq-probe=\"3\"><div class=\"styles__Box-sc-c44u6a-0 dvjjgH box styles__NavItemBox-sc-15vu1x4-3 fCmAjB\"><span class=\"styles__Text-sc-1uwqpif-0 jkgbhJ\">…</spa…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b307ba646db9a276",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "aria-prohibited-attr",
+        "criterion": "4.1.2",
+        "selector": "div[aria-labelledby=\"footer-title-Company\"]",
+        "html": "<div class=\"styles__Box-sc-c44u6a-0 wrNff box\" aria-labelledby=\"footer-title-Company\">",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "reason": "aria-labelledby attribute is not well supported, but the elements referenced by aria-labelledby are visible in the page. Verify the label is not necessary."
+      },
+      {
+        "ruleId": "aria-prohibited-attr",
+        "criterion": "4.1.2",
+        "selector": "div[aria-labelledby=\"footer-title-Community\"]",
+        "html": "<div class=\"styles__Box-sc-c44u6a-0 wrNff box\" aria-labelledby=\"footer-title-Community\">",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "reason": "aria-labelledby attribute is not well supported, but the elements referenced by aria-labelledby are visible in the page. Verify the label is not necessary."
+      },
+      {
+        "ruleId": "aria-prohibited-attr",
+        "criterion": "4.1.2",
+        "selector": "div[aria-labelledby=\"footer-title-Support\"]",
+        "html": "<div class=\"styles__Box-sc-c44u6a-0 wrNff box\" aria-labelledby=\"footer-title-Support\">",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "reason": "aria-labelledby attribute is not well supported, but the elements referenced by aria-labelledby are visible in the page. Verify the label is not necessary."
+      },
+      {
+        "ruleId": "aria-prohibited-attr",
+        "criterion": "4.1.2",
+        "selector": "div[aria-labelledby=\"footer-title-Trust-&-Legal\"]",
+        "html": "<div class=\"styles__Box-sc-c44u6a-0 wrNff box\" aria-labelledby=\"footer-title-Trust-&-Legal\">",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "reason": "aria-labelledby attribute is not well supported, but the elements referenced by aria-labelledby are visible in the page. Verify the label is not necessary."
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/s/about/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/s/about/",
+          "url": "https://linktr.ee/s/about/",
+          "scanned": true,
+          "at": "2026-12-27T11:47:43.679Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/s/about/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/s/about/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/s/about/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/s/about/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/s/about/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/s/about/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 82.75692700000002
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/s/about/",
+          "ms": 50.42154799999997
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/s/about/",
+          "ms": 2140.221905
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/s/about/",
+          "ms": 10.024362999999994
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/s/about/",
+          "ms": 1164.710556
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/s/about/",
+          "ms": 3388.3157100000003
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/s/about/",
+          "ms": 1.7790690000001632
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/s/about/",
+          "ms": 0.9705679999997301
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/s/about/",
+          "ms": 0.9348149999996167
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/s/about/",
+          "ms": 370.73131399999966
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/s/about/",
+          "ms": 3173.7234769999995
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/s/about/",
+          "ms": 119.03613500000029
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/s/about/",
+          "ms": 4.913032000000385
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/s/about/",
+          "ms": 3.400970000000598
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/s/about/",
+          "ms": 11.200989999999365
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/s/about/",
+          "ms": 2.671897000000172
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/s/about/",
+          "ms": 4.846552000000884
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/s/about/",
+          "ms": 3.133831999999529
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/s/about/",
+          "ms": 3.728211999999985
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/s/about/",
+          "ms": 1.1823679999997694
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/s/about/",
+          "ms": 6.385179999999309
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/s/about/",
+          "ms": 2.246365999999398
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/s/about/",
+          "ms": 85.93216200000097
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/s/about/",
+          "ms": 1.3721199999999953
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/s/about/",
+          "ms": 1.456701000000976
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/s/about/",
+          "ms": 1.459740000000238
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/s/about/",
+          "ms": 116.77379500000097
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/s/about/",
+          "ms": 314.41841100000056
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/s/about/",
+          "ms": 2.2144229999994423
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/s/about/",
+          "ms": 68.45933800000057
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/s/about/",
+          "ms": 7.880956000000879
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/s/about/",
+          "ms": 2.249054999998407
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.8759329999993497
+        }
+      ],
+      "totalMs": 11150.42842,
+      "measuredSteps": 1
+    },
+    "consentOverlay": {
+      "detected": true,
+      "selector": "#onetrust-banner-sdk",
+      "viewportCoverage": 0.1498480902777778,
+      "blocksPage": false,
+      "matchedWords": [
+        "cookie"
+      ]
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "d5b65e4cdb7e4e95",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link, such as \"Discover\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(3)",
+        "html": "<div class=\"styles__Box-sc-c44u6a-0 jOtZac box\"><a class=\"styles__NavItemLink-sc-15vu1x4-1 joTYcK\" href=\"/s/creator/linktree-for-instagram/\" data-aeq-probe=\"3\"><div class=\"styles__Box-sc-c44u6a-0 dvjjgH box styles__NavItemBox-sc-15vu1x4-3 fCmAjB\"><span class=\"styles__Text-sc-1uwqpif-0 jkgbhJ\">…</spa…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "07e02c7b930562d1",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"https://linktr.ee/register\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"36\"><div class=\"styles__Box-sc-c44u6a-0 gPwHeC box styles__StyledBox-sc-1e53l68-3 fNaGZs\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__NavItemAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "15610e481a5a224f",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "footer > div > div:nth-of-type(1) > div:nth-of-type(1) > nav > a:nth-of-type(2)",
+        "html": "<a class=\"styles__FooterLink-sc-15oqm2r-0 gQHsyf\" href=\"/blog/engineering/\" data-aeq-probe=\"11\"><p class=\"styles__Text-sc-1uwqpif-0 cpeqoh\">…</p></a>",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "29f853cc85a4f5b8",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.ot-sdk-three> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > a",
+        "html": "<a href=\"https://linktr.ee/linktr.ee\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"39\"><svg><path 0C10.745 0 0 10.745 0 24s10.745 24 24 24 24-10.745 24-24S37.255 0 24 0zm1.881 37.001h-3.762v-8.495h3.762v8.495zm8.707-13.622h-6.432l4.581 4.45-2.518 2.528L24 24.107l-6.22 6.25-2.518-2.518 4.581-4.45…",
+        "obscuredBy": "div.ot-sdk-three",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5d4d50ff66306fa3",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "footer > div > div:nth-of-type(1) > div:nth-of-type(1) > nav > a:nth-of-type(1)",
+        "html": "<a class=\"styles__FooterLink-sc-15oqm2r-0 gQHsyf\" href=\"/blog/\" data-aeq-probe=\"10\"><p class=\"styles__Text-sc-1uwqpif-0 cpeqoh\">…</p></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "62286c0127b34a63",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(1)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\" data-aeq-probe=\"37\"><div class=\"styles__Box-sc-c44u6a-0 jdVEoC box styles__StyledBox-sc-lvql0n-1 ldLVvd\" width=\"143\"><svg><path 10.25-4.48 12.42h2l1.14-3.35h4",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "89c68cfb7f82dca0",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > a",
+        "html": "<a href=\"https://linktr.ee/login\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"35\"><div class=\"styles__Box-sc-c44u6a-0 kWybzH box styles__StyledBox-sc-1e53l68-3 ijNVzI\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "obscuredBy": "p",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ade0b51172e38bc9",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.ot-sdk-three> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > a",
+        "html": "<a href=\"https://instagram.com/linktr.ee\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"42\"><svg><path 0c13.255 0 24 10.745 24 24S37.255 48 24 48 0 37.255 0 24 10.745 0 24 0zm0 12.539c-3.113 0-3.503.013-4.726.069-1.22.056-2.054.25-2.783.533a5.615 5.615 0 0 0-2.03 1.322 5.624 5.624 0 0 0-1.322 2.0…",
+        "obscuredBy": "div.ot-sdk-three",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bcc38ab3817ebbc3",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div.ot-sdk-three> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(2)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\" data-aeq-probe=\"38\"><div class=\"styles__Box-sc-c44u6a-0 iNdVHW box styles__StyledBox-sc-lvql0n-1 gSABOn\" width=\"158\"><svg><linearGradient id=\"play-a\"",
+        "obscuredBy": "div.ot-sdk-three",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__LinkWrapper identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bdc55820f1ca16df",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > a",
+        "html": "<a href=\"https://tiktok.com/@linktr.ee\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"41\"><svg><path 0C10.745 0 0 10.745 0 24s10.745 24 24 24 24-10.745 24-24S37.255 0 24 0zm11.165 21.719a10.473 10.473 0 0 1-6.122-1.969v8.953c0 4.474-3.638 8.109-8.102 8.109a8.084 8.084 0 0 1-5.923-2.586l-.008-.005…",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c4a74876f03b6330",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <div> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"https://twitter.com/linktree_\" target=\"_blank\" rel=\"noreferrer\" data-aeq-probe=\"40\"><svg><path 0c13.255 0 24 10.745 24 24S37.255 48 24 48 0 37.255 0 24 10.745 0 24 0zm12 16.368a9.663 9.663 0 0 1-2.827.794 5.042 5.042 0 0 0 2.165-2.794 9.687 9.687 0 0 1-3.127 1.225A4.867 4.867 0 0 0 28.617 1…",
+        "obscuredBy": "div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "11a571dc83c8f10a",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__StyledIconWrapper-sc-43yfzz-0.hMmGGJ.kZkFqo:nth-child(4) > a[rel=\"noreferrer\"][target=\"_blank\"]",
+        "html": "<a href=\"https://instagram.com/linktr.ee\" target=\"_blank\" rel=\"noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "21d28c668e340db2",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "a[href$=\"linktree_\"]",
+        "html": "<a href=\"https://twitter.com/linktree_\" target=\"_blank\" rel=\"noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "47841ec3323adebd",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__LinkWrapper-sc-lvql0n-0.fvHVcB[target=\"_blank\"]:nth-child(1)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__LinkWrapper identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "47841ec3323adebd",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__LinkWrapper-sc-lvql0n-0.fvHVcB[target=\"_blank\"]:nth-child(2)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__LinkWrapper identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5257c5d88aae79ca",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__StyledIconWrapper-sc-43yfzz-0.hMmGGJ.kZkFqo:nth-child(1) > a[href$=\"linktr.ee\"]",
+        "html": "<a href=\"https://linktr.ee/linktr.ee\" target=\"_blank\" rel=\"noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6771058191a92e91",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "a[href$=\"@linktr.ee\"]",
+        "html": "<a href=\"https://tiktok.com/@linktr.ee\" target=\"_blank\" rel=\"noreferrer\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ccd998079ccd0f51",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".ceUzEH > a[href=\"/\"]",
+        "html": "<a href=\"/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "05aab1227306bbb3",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+        "html": "<a href=\"https://linktr.ee/login\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"6\"><div class=\"styles__Box-sc-c44u6a-0 kWybzH box styles__StyledBox-sc-1e53l68-3 ijNVzI\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "321f1fdfecbd404a",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > a",
+        "html": "<a href=\"https://linktr.ee/login\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"35\"><div class=\"styles__Box-sc-c44u6a-0 kWybzH box styles__StyledBox-sc-1e53l68-3 ijNVzI\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Link identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3b02ed7d57ae93be",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"https://linktr.ee/register\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"7\"><div class=\"styles__Box-sc-c44u6a-0 cWKmfC box styles__StyledBox-sc-1e53l68-3 lfWkBi\"><span class=\"styles__Text-sc-1uwqpif-0 gtNPYc\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "558e103f7acfe1f4",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(1)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\" data-aeq-probe=\"37\"><div class=\"styles__Box-sc-c44u6a-0 jdVEoC box styles__StyledBox-sc-lvql0n-1 ldLVvd\" width=\"143\"><svg><path 10.25-4.48 12.42h2l1.14-3.35h4",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "999da998f5136b37",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a:nth-of-type(2)",
+        "html": "<a href=\"https://linktree.app.link/LinktreeWebsite?…\" target=\"_blank\" tabindex=\"0\" class=\"styles__LinkWrapper-sc-lvql0n-0 fvHVcB\" data-aeq-probe=\"38\"><div class=\"styles__Box-sc-c44u6a-0 iNdVHW box styles__StyledBox-sc-lvql0n-1 gSABOn\" width=\"158\"><svg><linearGradient id=\"play-a\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__LinkWrapper identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c4e557d6c2759313",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > form > div:nth-of-type(2) > button",
+        "html": "<button tabindex=\"0\" class=\"styles__StyledButton-sc-1e53l68-2 gnfOKN\" data-aeq-probe=\"9\"><div class=\"styles__Box-sc-c44u6a-0 gPwHeC box styles__StyledBox-sc-1e53l68-3 dqsbgg\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__StyledButton identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f073e1b722a143b3",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <a> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > a",
+        "html": "<a href=\"https://linktr.ee/register\" target=\"_self\" tabindex=\"0\" class=\"styles__StyledAnchor-sc-1e53l68-1 glZjKI\" data-aeq-probe=\"36\"><div class=\"styles__Box-sc-c44u6a-0 gPwHeC box styles__StyledBox-sc-1e53l68-3 fNaGZs\"><span class=\"styles__Text-sc-1uwqpif-0 gUtBrO\">…</span></div></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__NavItemAnchor identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f0cd0f2843426d2e",
+        "criterion": "2.5.3",
+        "basis": "engine-tag",
+        "ruleId": "label-content-name-mismatch",
+        "impact": "serious",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "#onetrust-policy-text > a",
+        "html": "<a href=\"https://linktr.ee/s/privacy-policy-cookie-notice\" aria-label=\"More information about your privacy\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        },
+        "withinConsentOverlay": true
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "32e6b200f4d6b013",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".jOtZac.styles__Box-sc-c44u6a-0.box:nth-child(1)",
+        "html": "<div class=\"styles__Box-sc-c44u6a-0 jOtZac box\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Box identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3b2a5f087ace17bc",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "html",
+        "html": "<html lang=\"en\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b307ba646db9a276",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "98c5928db43a2b94",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": ".styles__StyledDiv-sc-1wqccao-0 > h4",
+        "html": "<h4>…</h4>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h4> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "eb32165d7535d6cf",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://linktr.ee/s/about/",
+        "journey": "page:/s/about/",
+        "selector": "#footer-title-Company",
+        "html": "<h4 id=\"footer-title-Company\" class=\"styles__Text-sc-1uwqpif-0 dubjts\">…</h4>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component styles__Text identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

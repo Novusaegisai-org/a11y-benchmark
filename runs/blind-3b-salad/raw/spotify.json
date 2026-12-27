@@ -1,0 +1,994 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:49:53.955Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "e0112a8f4631a200",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "a[data-ga-action=\"sign-up\"]",
+        "html": "<a href=\"https://www.spotify.com/us/signup/\" class=\"mh-header-secondary mh-tier-2 svelte-vf0pv9\">…</a>",
+        "detail": "axe measured text #d9dadc on #ffffff, 1.39:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e85cba19a5d1481f",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "a[data-ga-action=\"log-in\"]",
+        "html": "<a href=\"https://www.spotify.com/us/login/?…\" class=\"mh-header-secondary mh-tier-2 svelte-vf0pv9\"category\": \"menu\", \"action\": \"log-in\"}\">",
+        "detail": "axe measured text #d9dadc on #ffffff, 1.39:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5ee192ded4b96b1b",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "html",
+        "html": "<html lang=\"en\" dir=\"ltr\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "c8ad0367a8d089e1",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "ul[aria-label=\"Company\"]",
+        "html": "<ul aria-label=\"Company\" class=\"svelte-12qsmdh\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0625d8f03fbe6274",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "ul[aria-label=\"Communities\"]",
+        "html": "<ul aria-label=\"Communities\" class=\"svelte-12qsmdh\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "fe293128fc4ac785",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "ul[aria-label=\"Useful links\"]",
+        "html": "<ul aria-label=\"Useful links\" class=\"svelte-12qsmdh\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "79025c93d92162dd",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": ".SiteHero__Container-sc-6x22a7-0",
+        "html": "<div class=\"SiteHero__Container-sc-6x22a7-0 jnUqjL encore-muted-accent-set\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component SiteHero__Container identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "a7de1dd6ede3e82e",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<span> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "div > div:nth-of-type(3) > div:nth-of-type(1) > ul > li:nth-of-type(1) > span",
+        "html": "<span class=\"SideNav__NavItem-sc-14299a6-1 cdYnBe\" data-aeq-probe=\"7\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component SideNav__NavItem identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "f73d20167d6fd7c6",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<span> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "div > div:nth-of-type(3) > div:nth-of-type(1) > ul > li:nth-of-type(2) > span",
+        "html": "<span class=\"SideNav__NavItem-sc-14299a6-1 cdYnBe\" data-aeq-probe=\"8\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component SideNav__NavItem identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ee4561db4b8e025f",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<span> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "div > div:nth-of-type(3) > div:nth-of-type(1) > ul > li:nth-of-type(3) > span",
+        "html": "<span class=\"SideNav__NavItem-sc-14299a6-1 cdYnBe\" data-aeq-probe=\"9\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component SideNav__NavItem identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "d43b8b3e8851a669",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+        "detail": "at a 320px-wide viewport (the width WCAG 1.4.10 tests against), measured with the page loaded fresh at that size, text or controls in this element reach about 18px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+        "ruleId": "reflow-horizontal-scroll",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "#__next",
+        "html": "<div id=\"__next\"><div class=\"encore-light-theme\"><div><div> <header role=\"banner\" class=\"mh-header-hover mh-default-z-index svelte-1lwvhkp mh-transparent mh-fixed\"><a class=\"mh-skip-link svelte-1lwvhkp\" href=\"#start-of-content\">…</a> <div class=\"mh-container svelte-1lwvhkp\"><div class=\"mh-brand-wrap…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f382d79a9a4d65a1",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[data-ga-action=\"premium\"]",
+        "html": "<a href=\"https://www.spotify.com/us/premium/\" class=\"mh-header-primary svelte-vf0pv9\">…</a>",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "reason": "Element has a 1:1 contrast ratio with the background"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".mh-header-primary[href$=\"support.spotify.com/\"][data-ga-action=\"help\"]",
+        "html": "<a href=\"https://support.spotify.com/\" class=\"mh-header-primary svelte-vf0pv9\">…</a>",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "reason": "Element has a 1:1 contrast ratio with the background"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[data-ga-action=\"download\"]",
+        "html": "<a href=\"https://www.spotify.com/us/download/\" class=\"mh-header-primary svelte-vf0pv9\"category\": \"download\", \"action\": \"download\", \"label\": \"download-navbar\"}\">",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "reason": "Element has a 1:1 contrast ratio with the background"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/us/accessibility",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/us/accessibility",
+          "url": "https://www.spotify.com/us/accessibility",
+          "scanned": true,
+          "at": "2026-12-27T11:49:53.924Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/us/accessibility": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/us/accessibility": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/us/accessibility",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/us/accessibility",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/us/accessibility",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/us/accessibility",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 93.25419899999997
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/us/accessibility",
+          "ms": 106.78294599999992
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/us/accessibility",
+          "ms": 2111.905452
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/us/accessibility",
+          "ms": 3.129692999999861
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/us/accessibility",
+          "ms": 1129.9922970000002
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/us/accessibility",
+          "ms": 2651.073121
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/us/accessibility",
+          "ms": 1.8921259999997346
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/us/accessibility",
+          "ms": 1.5125690000004397
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/us/accessibility",
+          "ms": 1.2641470000007757
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/us/accessibility",
+          "ms": 1484.7385530000001
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/us/accessibility",
+          "ms": 4477.304682999999
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/us/accessibility",
+          "ms": 129.72599300000002
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/us/accessibility",
+          "ms": 10.661195000000589
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/us/accessibility",
+          "ms": 4.268432000000757
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/us/accessibility",
+          "ms": 10.72667999999976
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/us/accessibility",
+          "ms": 3.198793999999907
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/us/accessibility",
+          "ms": 4.7250459999995655
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/us/accessibility",
+          "ms": 3.2217450000007375
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/us/accessibility",
+          "ms": 3.557990000001155
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/us/accessibility",
+          "ms": 1.3982259999993403
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/us/accessibility",
+          "ms": 3.782954999998765
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/us/accessibility",
+          "ms": 1.4893950000005134
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/us/accessibility",
+          "ms": 95.13381200000003
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/us/accessibility",
+          "ms": 1.5286610000002838
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/us/accessibility",
+          "ms": 1.3369689999999537
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/us/accessibility",
+          "ms": 1.207951000000321
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/us/accessibility",
+          "ms": 113.71434799999952
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/us/accessibility",
+          "ms": 284.61204499999985
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/us/accessibility",
+          "ms": 8.721998999999414
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/us/accessibility",
+          "ms": 44.26043000000027
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/us/accessibility",
+          "ms": 11.22160199999962
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/us/accessibility",
+          "ms": 2.1658899999983987
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 0.873422999999093
+        }
+      ],
+      "totalMs": 12804.383366999999,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "a7de1dd6ede3e82e",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<span> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "div > div:nth-of-type(3) > div:nth-of-type(1) > ul > li:nth-of-type(1) > span",
+        "html": "<span class=\"SideNav__NavItem-sc-14299a6-1 cdYnBe\" data-aeq-probe=\"7\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component SideNav__NavItem identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ee4561db4b8e025f",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<span> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "div > div:nth-of-type(3) > div:nth-of-type(1) > ul > li:nth-of-type(3) > span",
+        "html": "<span class=\"SideNav__NavItem-sc-14299a6-1 cdYnBe\" data-aeq-probe=\"9\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component SideNav__NavItem identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f73d20167d6fd7c6",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<span> responds to a click but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "div > div:nth-of-type(3) > div:nth-of-type(1) > ul > li:nth-of-type(2) > span",
+        "html": "<span class=\"SideNav__NavItem-sc-14299a6-1 cdYnBe\" data-aeq-probe=\"8\">…</span>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component SideNav__NavItem identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0625d8f03fbe6274",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "ul[aria-label=\"Communities\"]",
+        "html": "<ul aria-label=\"Communities\" class=\"svelte-12qsmdh\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c8ad0367a8d089e1",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "ul[aria-label=\"Company\"]",
+        "html": "<ul aria-label=\"Company\" class=\"svelte-12qsmdh\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fe293128fc4ac785",
+        "criterion": "1.3.1",
+        "basis": "engine-tag",
+        "ruleId": "list",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "ul[aria-label=\"Useful links\"]",
+        "html": "<ul aria-label=\"Useful links\" class=\"svelte-12qsmdh\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d43b8b3e8851a669",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Decide whether this content genuinely requires two-dimensional layout. WCAG 1.4.10 exempts a data table, a map, a diagram or an image meant to be examined at scale, and this probe cannot tell one from an unresponsive layout.",
+        "detail": "at a 320px-wide viewport (the width WCAG 1.4.10 tests against), measured with the page loaded fresh at that size, text or controls in this element reach about 18px past the right edge, so reading them needs horizontal scrolling where they should have reflowed. A candidate for review, not a determined failure: a data table, map, diagram or image that genuinely needs two-dimensional layout is exempt under WCAG 1.4.10, and this probe cannot tell that apart from an unresponsive layout.",
+        "ruleId": "reflow-horizontal-scroll",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "#__next",
+        "html": "<div id=\"__next\"><div class=\"encore-light-theme\"><div><div> <header role=\"banner\" class=\"mh-header-hover mh-default-z-index svelte-1lwvhkp mh-transparent mh-fixed\"><a class=\"mh-skip-link svelte-1lwvhkp\" href=\"#start-of-content\">…</a> <div class=\"mh-container svelte-1lwvhkp\"><div class=\"mh-brand-wrap…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e0112a8f4631a200",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "a[data-ga-action=\"sign-up\"]",
+        "html": "<a href=\"https://www.spotify.com/us/signup/\" class=\"mh-header-secondary mh-tier-2 svelte-vf0pv9\">…</a>",
+        "detail": "axe measured text #d9dadc on #ffffff, 1.39:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e85cba19a5d1481f",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "a[data-ga-action=\"log-in\"]",
+        "html": "<a href=\"https://www.spotify.com/us/login/?…\" class=\"mh-header-secondary mh-tier-2 svelte-vf0pv9\"category\": \"menu\", \"action\": \"log-in\"}\">",
+        "detail": "axe measured text #d9dadc on #ffffff, 1.39:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5ee192ded4b96b1b",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "html",
+        "html": "<html lang=\"en\" dir=\"ltr\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "79025c93d92162dd",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": ".SiteHero__Container-sc-6x22a7-0",
+        "html": "<div class=\"SiteHero__Container-sc-6x22a7-0 jnUqjL encore-muted-accent-set\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component SiteHero__Container identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f382d79a9a4d65a1",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.spotify.com/us/accessibility",
+        "journey": "page:/us/accessibility",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

@@ -1,0 +1,1089 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:44:54.652Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "ef3aca8881c3f3c0",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "fbcc193c05fe118e",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 controls, such as \"FAQs, opens dialogs\" and \"Survey, opens dialogs\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Business account help\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#infcontainer > div > div > div",
+        "html": "<div><button id=\"ifhItem0\" class=\"ifh-list-item \" title=\"FAQs\" aria-label=\"FAQs, opens dialogs\" data-aeq-probe=\"16\"><img src=\"https://secureir.ebaystatic.com/pictures/aw/OCS_SelfService/Inflowhelp_Question_Blue_Icon.svg\" alt=\"FAQs\"></button><button id=\"ifhItem1\" class=\"ifh-list-item \" title=\"Experie…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Ja identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "ffecbf0828f2b9fd",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 image, such as \"FAQs\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Business account help\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#ifhItem0",
+        "html": "<button id=\"ifhItem0\" class=\"ifh-list-item \" title=\"FAQs\" aria-label=\"FAQs, opens dialogs\" data-aeq-probe=\"16\"><img src=\"https://secureir.ebaystatic.com/pictures/aw/OCS_SelfService/Inflowhelp_Question_Blue_Icon.svg\" alt=\"FAQs\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Ja identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "029f0759b1bed2ae",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 image, such as \"Experiencing issues?\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Business account help\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#ifhItem1",
+        "html": "<button id=\"ifhItem1\" class=\"ifh-list-item \" title=\"Experiencing issues?\" aria-label=\"Survey, opens dialogs\" data-aeq-probe=\"17\"><img src=\"https://secureir.ebaystatic.com/pictures/aw/OCS_SelfService/Inflowhelp_Feedback_Blue_Icon.svg\" alt=\"Experiencing issues?\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Ja identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "543387a53d4126e1",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d07a3d0cb4c359e8",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#firstname",
+        "html": "<input type=\"text\" id=\"firstname\" name=\"firstname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" firstname_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "81ea71dfc38209fa",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#lastname",
+        "html": "<input type=\"text\" id=\"lastname\" name=\"lastname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" lastname_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "524af1d23564cd95",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#Email",
+        "html": "<input type=\"text\" id=\"Email\" name=\"Email\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" Email_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "29db2411085c972a",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#password",
+        "html": "<input type=\"password\" id=\"password\" name=\"password\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" password_err\" aria-invalid=\"true\" autocomplete=\"off\" style=\"padding-right:28px;\" data-aeq-probe=\"9\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "49b48c96fdd1557f",
+        "criterion": "2.5.2",
+        "basis": "aequivia-mapping",
+        "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+        "detail": "this control handles touchstart and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+        "ruleId": "pointer-acts-on-down",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#firstname",
+        "html": "<input type=\"text\" id=\"firstname\" name=\"firstname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" firstname_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"6\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "b1e76fe7fd295e64",
+        "criterion": "2.5.2",
+        "basis": "aequivia-mapping",
+        "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+        "detail": "this control handles touchstart and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+        "ruleId": "pointer-acts-on-down",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#lastname",
+        "html": "<input type=\"text\" id=\"lastname\" name=\"lastname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" lastname_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"7\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "fc60fc2a9b991be3",
+        "criterion": "2.5.2",
+        "basis": "aequivia-mapping",
+        "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+        "detail": "this control handles touchstart and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+        "ruleId": "pointer-acts-on-down",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#Email",
+        "html": "<input type=\"text\" id=\"Email\" name=\"Email\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" Email_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"8\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "0cd2986a444ce1f9",
+        "criterion": "2.5.2",
+        "basis": "aequivia-mapping",
+        "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+        "detail": "this control handles touchstart and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+        "ruleId": "pointer-acts-on-down",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#password",
+        "html": "<input type=\"password\" id=\"password\" name=\"password\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" password_err\" aria-invalid=\"true\" autocomplete=\"off\" style=\"padding-right: 28px;\" data-aeq-probe=\"9\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#firstname",
+        "html": "<input type=\"text\" id=\"firstname\" name=\"firstname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\"\" aria-invalid=\"false\" autocomplete=\"on\">",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#lastname",
+        "html": "<input type=\"text\" id=\"lastname\" name=\"lastname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\"\" aria-invalid=\"false\" autocomplete=\"on\">",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#Email",
+        "html": "<input type=\"text\" id=\"Email\" name=\"Email\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\"\" aria-invalid=\"false\" autocomplete=\"on\">",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#password",
+        "html": "<input type=\"password\" id=\"password\" name=\"password\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\"\" aria-invalid=\"false\" autocomplete=\"off\" style=\"padding-right:28px;\">",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#gf-AdChoice",
+        "html": "<a href=\"https://www.ebay.com/adchoice\" id=\"gf-AdChoice\">…</a>",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "reason": "Element's background color could not be determined due to a background image"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/pa/crte",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/pa/crte",
+          "url": "https://signup.ebay.com/pa/crte",
+          "scanned": true,
+          "at": "2026-12-27T11:44:54.612Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/pa/crte": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/pa/crte": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/pa/crte",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/pa/crte",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/pa/crte",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/pa/crte",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 139.869638
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/pa/crte",
+          "ms": 263.96580400000005
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/pa/crte",
+          "ms": 2806.776468
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/pa/crte",
+          "ms": 10.495826000000307
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/pa/crte",
+          "ms": 1771.8474509999996
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/pa/crte",
+          "ms": 1967.1417609999999
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/pa/crte",
+          "ms": 4.727300999999898
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/pa/crte",
+          "ms": 4.261995000000752
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/pa/crte",
+          "ms": 4.459506000000147
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/pa/crte",
+          "ms": 362.54351600000064
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/pa/crte",
+          "ms": 3545.564996000001
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/pa/crte",
+          "ms": 145.44314399999894
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/pa/crte",
+          "ms": 277.8487699999987
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/pa/crte",
+          "ms": 6.630918000000747
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/pa/crte",
+          "ms": 14.834956999999122
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/pa/crte",
+          "ms": 5.25360400000136
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/pa/crte",
+          "ms": 8.367342999999892
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/pa/crte",
+          "ms": 3.981166999999914
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/pa/crte",
+          "ms": 6.342850999999428
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/pa/crte",
+          "ms": 3.8418350000010832
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/pa/crte",
+          "ms": 15.982669999999416
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/pa/crte",
+          "ms": 4.603750000000218
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/pa/crte",
+          "ms": 14.065645000000586
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/pa/crte",
+          "ms": 3.6339979999993375
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/pa/crte",
+          "ms": 4.697727999999188
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/pa/crte",
+          "ms": 6.050801999999749
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/pa/crte",
+          "ms": 154.80171800000062
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/pa/crte",
+          "ms": 328.9472829999995
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/pa/crte",
+          "ms": 3.8972849999991013
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/pa/crte",
+          "ms": 101.26154599999973
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/pa/crte",
+          "ms": 8.595021000000997
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/pa/crte",
+          "ms": 4.213603000000148
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.9074519999994664
+        }
+      ],
+      "totalMs": 12006.857351999999,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "029f0759b1bed2ae",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 image, such as \"Experiencing issues?\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Business account help\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#ifhItem1",
+        "html": "<button id=\"ifhItem1\" class=\"ifh-list-item \" title=\"Experiencing issues?\" aria-label=\"Survey, opens dialogs\" data-aeq-probe=\"17\"><img src=\"https://secureir.ebaystatic.com/pictures/aw/OCS_SelfService/Inflowhelp_Feedback_Blue_Icon.svg\" alt=\"Experiencing issues?\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Ja identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fbcc193c05fe118e",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 2 controls, such as \"FAQs, opens dialogs\" and \"Survey, opens dialogs\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Business account help\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#infcontainer > div > div > div",
+        "html": "<div><button id=\"ifhItem0\" class=\"ifh-list-item \" title=\"FAQs\" aria-label=\"FAQs, opens dialogs\" data-aeq-probe=\"16\"><img src=\"https://secureir.ebaystatic.com/pictures/aw/OCS_SelfService/Inflowhelp_Question_Blue_Icon.svg\" alt=\"FAQs\"></button><button id=\"ifhItem1\" class=\"ifh-list-item \" title=\"Experie…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Ja identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ffecbf0828f2b9fd",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 image, such as \"FAQs\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and opening the button \"Business account help\" did not reveal them. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#ifhItem0",
+        "html": "<button id=\"ifhItem0\" class=\"ifh-list-item \" title=\"FAQs\" aria-label=\"FAQs, opens dialogs\" data-aeq-probe=\"16\"><img src=\"https://secureir.ebaystatic.com/pictures/aw/OCS_SelfService/Inflowhelp_Question_Blue_Icon.svg\" alt=\"FAQs\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component Ja identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0cd2986a444ce1f9",
+        "criterion": "2.5.2",
+        "basis": "aequivia-mapping",
+        "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+        "detail": "this control handles touchstart and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+        "ruleId": "pointer-acts-on-down",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#password",
+        "html": "<input type=\"password\" id=\"password\" name=\"password\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" password_err\" aria-invalid=\"true\" autocomplete=\"off\" style=\"padding-right: 28px;\" data-aeq-probe=\"9\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "49b48c96fdd1557f",
+        "criterion": "2.5.2",
+        "basis": "aequivia-mapping",
+        "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+        "detail": "this control handles touchstart and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+        "ruleId": "pointer-acts-on-down",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#firstname",
+        "html": "<input type=\"text\" id=\"firstname\" name=\"firstname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" firstname_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"6\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b1e76fe7fd295e64",
+        "criterion": "2.5.2",
+        "basis": "aequivia-mapping",
+        "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+        "detail": "this control handles touchstart and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+        "ruleId": "pointer-acts-on-down",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#lastname",
+        "html": "<input type=\"text\" id=\"lastname\" name=\"lastname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" lastname_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"7\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fc60fc2a9b991be3",
+        "criterion": "2.5.2",
+        "basis": "aequivia-mapping",
+        "confirm": "check whether the function actually completes on the down-event, and if it does, whether it is one of the two things 2.5.2 permits: essential to complete on contact (a piano key, a drawing surface), or undoable afterwards. A handler existing does not by itself mean the function runs there.",
+        "detail": "this control handles touchstart and nothing — not the element, not any ancestor, and not the element itself natively — handles the pointer being released. Whatever it does, it does on contact, so a person who presses it by mistake cannot slide off and let go to take it back (WCAG 2.5.2).",
+        "ruleId": "pointer-acts-on-down",
+        "impact": "serious",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#Email",
+        "html": "<input type=\"text\" id=\"Email\" name=\"Email\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" Email_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"8\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "29db2411085c972a",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#password",
+        "html": "<input type=\"password\" id=\"password\" name=\"password\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" password_err\" aria-invalid=\"true\" autocomplete=\"off\" style=\"padding-right:28px;\" data-aeq-probe=\"9\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "524af1d23564cd95",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#Email",
+        "html": "<input type=\"text\" id=\"Email\" name=\"Email\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" Email_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "81ea71dfc38209fa",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#lastname",
+        "html": "<input type=\"text\" id=\"lastname\" name=\"lastname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" lastname_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d07a3d0cb4c359e8",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "#firstname",
+        "html": "<input type=\"text\" id=\"firstname\" name=\"firstname\" class=\"textbox__control textbox__control--underline qm-element-masked\" placeholder=\"\" aria-required=\"true\" aria-describedby=\" firstname_err\" aria-invalid=\"true\" autocomplete=\"on\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component i identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ef3aca8881c3f3c0",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "543387a53d4126e1",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://signup.ebay.com/pa/crte",
+        "journey": "page:/pa/crte",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

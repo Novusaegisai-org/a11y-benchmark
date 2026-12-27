@@ -1,0 +1,1968 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:46:26.583Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "2e832260c5df04a6",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the heading genuinely empty, or does it carry a real accessible name axe could not resolve (e.g. an icon font with no text alternative)?",
+        "ruleId": "empty-heading",
+        "impact": "minor",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#h7535",
+        "html": "<h2 class=\"sc-1bwb26k-1 dezcon\" id=\"h7535\"><a class=\"js_header-anchor\" id=\"\"></a><br><br><br><br></h2>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h2> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "87d26770f5c1c1ff",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "html",
+        "html": "<html name=\"top\" lang=\"en\" style=\"scroll-behavior:smooth\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ed72a9f943f50590",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": ".sc-17y8tyw-0",
+        "html": "<div class=\"sc-17y8tyw-0 hntPcA js_topbar\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "555fa8475b7008d1",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 10 links and 3 pieces of text, such as \"Home\", \"Latest\" and \"Gadgets\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#styled-global-nav > div > div:nth-of-type(2) > nav",
+        "html": "<nav class=\"sc-s18sc9-1 iWUifO\"><a class=\"sc-1out364-0 dPMosf sc-s18sc9-0 cvZOkg js_link\" href=\"//gizmodo.com/\" data-aeq-probe=\"16\"><span>…</span></a><a class=\"sc-1out364-0 dPMosf sc-s18sc9-0 cvZOkg js_link\"&quot;,&q",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a585b06891268c5e",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 links and 3 pieces of text, such as \"Send us a Tip!\", \"Shop\" and \"Subscribe\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#styled-global-nav > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "html": "<div class=\"sc-1e6db28-2 glVYqs\"><a href=\"https://gizmodo.com/how-to-tip-gizmodo-1843880833\" target=\"_blank\" class=\"sc-xpaln1-0 sc-xpaln1-1 iUotQO kzuWpx js_header-shop show\" data-aeq-probe=\"11\"><span class=\"sc-1e6db28-0 jwkwaZ\">…</span></a><a href=\"\"https://store.gizmodo\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "eaeab21db38234a8",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Search\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#styled-global-nav > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "html": "<div class=\"sc-1i6vmnn-8 hBBOMk\"><div class=\"sc-3263uo-2 jBJrHE scrollback-logo\"><a href=\"//gizmodo.com\" title=\"Gizmodo\" class=\"sc-8vrmk6-0 juvkso\"><svg width=\"36\" height=\"40\"><path",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "bd4118d784d74215",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"The A.V. Club\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(3) > div > ul > li:nth-of-type(1)",
+        "html": "<li class=\"sc-vuc0jk-2 gUiGVu\"><a class=\"sc-1out364-0 dPMosf js_link\" href=\"//avclub.com\" data-aeq-probe=\"0\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "da1b6cdcfe15498f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"The Onion\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(3) > div > ul > li:nth-of-type(11)",
+        "html": "<li class=\"sc-vuc0jk-2 gUiGVu\"><a class=\"sc-1out364-0 dPMosf js_link\" href=\"//theonion.com\" data-aeq-probe=\"9\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3d538da8cdc6a141",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7ca6b421b555c29f",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 28px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#styled-global-nav > div > div:nth-of-type(2) > nav",
+        "html": "<nav class=\"sc-s18sc9-1 iWUifO\" style=\"font-size: 32px !important;\"><a class=\"sc-1out364-0 dPMosf sc-s18sc9-0 cvZOkg js_link\" href=\"//gizmodo.com/\" data-aeq-probe=\"16\" style=\"font-size: 32px !important;\"><span style=\"font-size: 28px !important;\">…<",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7533",
+        "html": "<h2 class=\"sc-1bwb26k-1 dezcon\" id=\"h7533\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7534",
+        "html": "<h2 class=\"sc-1bwb26k-1 dezcon\" id=\"h7534\"><a class=\"js_header-anchor\" id=\"\"></a>…</h2>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(5)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(5) > span > .sc-145m8ut-0[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\"Embedded\",\"External\",\"https://g-omedia.com/editorial-policy/\",{\"metric25\":1}]]\" href=\"https://g-omedia.com/editorial-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7536 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(9)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\"><strong>…</strong>…<br></p>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(9) > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(10)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(10) > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href=\"mailto:mneschis@g-omedia.com\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"mailto://mneschis@g-omedia.com\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(11)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(11) > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"mailto:tipbox@gizmodo.com\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"mailto://tipbox@gizmodo.com\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "span:nth-child(3) > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\"Embedded\",\"Internal\",\"https://gizmodo.com/how-to-pitch-gizmodo-and-io9-1819155900\",{\"metric25\":1}]]\" href=\"https://gizmodo.com/how-to-pitch-gizmodo-and-io9-1819155900\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7537 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(14)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">…</p>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7538 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(16)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(16) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/rhettjonesgizmodo\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(17)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(17) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/blakemontgomery\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(18)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(18) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/thomasgermain\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(19)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(19) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/mackdegeurin\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(20)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(20) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/lropek\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(21)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"jodyserrano\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://kinja.com/jodyserrano\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7539 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(23)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(23) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/michelleehrhardt\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(24)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(24) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/andrewliszewski\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(25)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(25) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/florenceion\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7540 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(27)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(27) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/rosepastore\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(28)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(28) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/edcara\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(29)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(29) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/angelymercado\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(30)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(30) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/isaacschultz\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(31)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(31) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/mtaft\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7541 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(33)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(33) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/ursus-veritas\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(34)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(34) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/cherylvis\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(35)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(35) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/germainlussier\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(36)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(36) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/lcodega\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(37)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(37) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/sabinagraves\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(38)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(38) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/bricken\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7542 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(40)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(40) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/leannwallace\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(41)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(41) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/kylebarr\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(42)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(42) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/kevinhurler\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(43)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(43) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/laurenleffer\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(44)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(44) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/nikki-main\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(45)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(45) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/prabie\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7543",
+        "html": "<h3 class=\"sc-1bwb26k-1 dezcon\" id=\"h7543\"><a class=\"js_header-anchor\" id=\"\"></a>…</h3>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(47)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(47) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/georgedvorsky\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7544 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(49)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(49) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/artemsays\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7545 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(51)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">…<br></p>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(52)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">…</p>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(53)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">…</p>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#h7546 > strong",
+        "html": "<strong>…</strong>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(55)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(55) > span > .sc-145m8ut-0[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://www.facebook.com/gizmodo\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(56)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(56) > span > .sc-145m8ut-0[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://www.instagram.com/gizmodo/\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(57)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"Gizmodo\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://twitter.com/Gizmodo\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(58)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(58) > span > .sc-145m8ut-0[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://www.youtube.com/gizmodo\" target=\"_blank\" rel=\"noopener noreferrer\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(61)",
+        "html": "<p class=\"sc-77igqf-0 fnnahv\">…<span><a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/rss\">…</a></span></p>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".sc-145m8ut-0.jCErAQ[href$=\"rss\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/rss\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(5) > span > .sc-145m8ut-0[rel=\"noopener noreferrer\"][target=\"_blank\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\"Embedded\",\"External\",\"https://g-omedia.com/editorial-policy/\",{\"metric25\":1}]]\" href=\"https://g-omedia.com/editorial-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "a[href=\"mailto:mneschis@g-omedia.com\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"mailto://mneschis@g-omedia.com\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "a[href$=\"mailto:tipbox@gizmodo.com\"]",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"mailto://tipbox@gizmodo.com\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "span:nth-child(3) > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\"Embedded\",\"Internal\",\"https://gizmodo.com/how-to-pitch-gizmodo-and-io9-1819155900\",{\"metric25\":1}]]\" href=\"https://gizmodo.com/how-to-pitch-gizmodo-and-io9-1819155900\">",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(16) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/rhettjonesgizmodo\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(18) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/thomasgermain\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(19) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/mackdegeurin\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(20) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/lropek\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(25) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/florenceion\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(27) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/rosepastore\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(28) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/edcara\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(29) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/angelymercado\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(30) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/isaacschultz\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(31) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/mtaft\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(34) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/cherylvis\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(35) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/germainlussier\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(36) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/lcodega\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(37) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/sabinagraves\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(38) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/bricken\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(40) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/leannwallace\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(41) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/kylebarr\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(42) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/kevinhurler\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(43) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/laurenleffer\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(44) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/nikki-main\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": "p:nth-child(45) > span > .sc-145m8ut-0.jCErAQ.sc-1out364-0",
+        "html": "<a class=\"sc-1out364-0 dPMosf sc-145m8ut-0 jCErAQ js_link\" href=\"https://gizmodo.com/author/prabie\">…</a>",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/about",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/about",
+          "url": "https://gizmodo.com/about",
+          "scanned": true,
+          "at": "2026-12-27T11:46:26.544Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/about": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/about": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/about",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/about",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/about",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/about",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 119.32912999999996
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/about",
+          "ms": 88.43129800000008
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/about",
+          "ms": 2064.3954599999997
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/about",
+          "ms": 5.137512999999672
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/about",
+          "ms": 1565.9454529999998
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/about",
+          "ms": 4610.95297
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/about",
+          "ms": 4.7732579999992595
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/about",
+          "ms": 3.2091230000005453
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/about",
+          "ms": 3.2949589999989257
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/about",
+          "ms": 374.40982299999996
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/about",
+          "ms": 2444.214371
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/about",
+          "ms": 122.75658400000066
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/about",
+          "ms": 13.381857999998829
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/about",
+          "ms": 6.694781000000148
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/about",
+          "ms": 15.524788999999146
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/about",
+          "ms": 5.878083999999944
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/about",
+          "ms": 9.46430700000019
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/about",
+          "ms": 6.49619999999959
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/about",
+          "ms": 6.504840999999942
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/about",
+          "ms": 3.000632000001133
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/about",
+          "ms": 15.637055999999575
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/about",
+          "ms": 4.736007999999856
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/about",
+          "ms": 12.855741999999736
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/about",
+          "ms": 2.858922999999777
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/about",
+          "ms": 3.8809689999998227
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/about",
+          "ms": 3.8520210000006045
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/about",
+          "ms": 131.57433599999968
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/about",
+          "ms": 338.49086499999976
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/about",
+          "ms": 4.6369269999995595
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/about",
+          "ms": 108.69644999999946
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/about",
+          "ms": 13.265707000000475
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/about",
+          "ms": 3.968785000000935
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 2.5764690000014525
+        }
+      ],
+      "totalMs": 12120.825691999999,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "555fa8475b7008d1",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 10 links and 3 pieces of text, such as \"Home\", \"Latest\" and \"Gadgets\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#styled-global-nav > div > div:nth-of-type(2) > nav",
+        "html": "<nav class=\"sc-s18sc9-1 iWUifO\"><a class=\"sc-1out364-0 dPMosf sc-s18sc9-0 cvZOkg js_link\" href=\"//gizmodo.com/\" data-aeq-probe=\"16\"><span>…</span></a><a class=\"sc-1out364-0 dPMosf sc-s18sc9-0 cvZOkg js_link\"&quot;,&q",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a585b06891268c5e",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 links and 3 pieces of text, such as \"Send us a Tip!\", \"Shop\" and \"Subscribe\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#styled-global-nav > div > div:nth-of-type(1) > div:nth-of-type(1)",
+        "html": "<div class=\"sc-1e6db28-2 glVYqs\"><a href=\"https://gizmodo.com/how-to-tip-gizmodo-1843880833\" target=\"_blank\" class=\"sc-xpaln1-0 sc-xpaln1-1 iUotQO kzuWpx js_header-shop show\" data-aeq-probe=\"11\"><span class=\"sc-1e6db28-0 jwkwaZ\">…</span></a><a href=\"\"https://store.gizmodo\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bd4118d784d74215",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"The A.V. Club\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(3) > div > ul > li:nth-of-type(1)",
+        "html": "<li class=\"sc-vuc0jk-2 gUiGVu\"><a class=\"sc-1out364-0 dPMosf js_link\" href=\"//avclub.com\" data-aeq-probe=\"0\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "da1b6cdcfe15498f",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"The Onion\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "div:nth-of-type(2) > div:nth-of-type(3) > div > ul > li:nth-of-type(11)",
+        "html": "<li class=\"sc-vuc0jk-2 gUiGVu\"><a class=\"sc-1out364-0 dPMosf js_link\" href=\"//theonion.com\" data-aeq-probe=\"9\">…</a></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "eaeab21db38234a8",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Search\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#styled-global-nav > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "html": "<div class=\"sc-1i6vmnn-8 hBBOMk\"><div class=\"sc-3263uo-2 jBJrHE scrollback-logo\"><a href=\"//gizmodo.com\" title=\"Gizmodo\" class=\"sc-8vrmk6-0 juvkso\"><svg width=\"36\" height=\"40\"><path",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7ca6b421b555c29f",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 28px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#styled-global-nav > div > div:nth-of-type(2) > nav",
+        "html": "<nav class=\"sc-s18sc9-1 iWUifO\" style=\"font-size: 32px !important;\"><a class=\"sc-1out364-0 dPMosf sc-s18sc9-0 cvZOkg js_link\" href=\"//gizmodo.com/\" data-aeq-probe=\"16\" style=\"font-size: 32px !important;\"><span style=\"font-size: 28px !important;\">…<",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "87d26770f5c1c1ff",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "html",
+        "html": "<html name=\"top\" lang=\"en\" style=\"scroll-behavior:smooth\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ed72a9f943f50590",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": ".sc-17y8tyw-0",
+        "html": "<div class=\"sc-17y8tyw-0 hntPcA js_topbar\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3d538da8cdc6a141",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2e832260c5df04a6",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the heading genuinely empty, or does it carry a real accessible name axe could not resolve (e.g. an icon font with no text alternative)?",
+        "ruleId": "empty-heading",
+        "impact": "minor",
+        "pageUrl": "https://gizmodo.com/about",
+        "journey": "page:/about",
+        "selector": "#h7535",
+        "html": "<h2 class=\"sc-1bwb26k-1 dezcon\" id=\"h7535\"><a class=\"js_header-anchor\" id=\"\"></a><br><br><br><br></h2>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <h2> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 3,
+      "rationale": "journey core (×3) × impact minor (×1) × traffic 1.00 = 3.00",
+      "resolvesInstances": null
+    }
+  ]
+}

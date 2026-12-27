@@ -1,0 +1,3097 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:42:05.851Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "84f00e8ce3c3de8d",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "aria-command-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#search-button",
+        "html": "<div id=\"search-button\" class=\"search__button cnn-icon\" type=\"button\" role=\"button\"></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c0140b4100d11c5b",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "button-name",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".search-input__button",
+        "html": "<button type=\"submit\" class=\"search-input__button\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a9c12db16645ff69",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".copyright",
+        "html": "<span class=\"copyright\">",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "18529d3f153db00e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".m-copyright__links",
+        "html": "<a class=\"m-copyright__links\" href=\"http://www.turner.com/\" title=\"Turner Broadcasting System, Inc.\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c8406e9189646547",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_terms-of-use\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/terms\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "76f0732812995366",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_privacy-policy\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/privacy\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "24ca050148d98ce6",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_accessibility-cc\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/accessibility\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "de3a886a73caba56",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_adchoices\"]",
+        "html": "<a class=\"m-legal__links\" href=\"#\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7a7b2b4a0d45abde",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_about-us\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/about\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "45cd0840df3d6d3f",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_cnn-studio-tours\"]",
+        "html": "<a class=\"m-legal__links\" href=\"//tours.cnn.com\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "243da087dd220424",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_cnn-store\"]",
+        "html": "<a class=\"m-legal__links\" href=\"//store.cnn.com\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "62901260418ee1a1",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_newsletters\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/newsletters\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1a310dd8929c9d3a",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_transcripts\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/transcripts\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "4213106497edf97e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_license-footage\"]",
+        "html": "<a class=\"m-legal__links\" href=\"//collection.cnn.com\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f0af1dfa011c7014",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_cnn-newsource\"]",
+        "html": "<a class=\"m-legal__links\" href=\"http://cnnnewsource.com/\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7d2ebb248e703dc0",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "html",
+        "html": "<html class=\"js no-flash geolocat...\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "541a323499ae83c0",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "label[for=\"left_politics\"] > .brandLogo",
+        "html": "<img class=\"brandLogo\" src=\"//cdn.cnn.com/cnn/.e/img/4.0/logos/search_page/section_politics.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5e71f4b86eef55a1",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "label[for=\"left_health\"] > .brandLogo",
+        "html": "<img class=\"brandLogo\" src=\"//cdn.cnn.com/cnn/.e/img/4.0/logos/search_page/section_health.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0f0cd539ad6f65b0",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "label[for=\"left_entertainment\"] > .brandLogo",
+        "html": "<img class=\"brandLogo\" src=\"//cdn.cnn.com/cnn/.e/img/4.0/logos/search_page/section_entertainment.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c36d38a924479dff",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "label[for=\"left_style\"] > .brandLogo",
+        "html": "<img class=\"brandLogo\" src=\"//cdn.cnn.com/cnn/.e/img/4.0/logos/search_page/section_style.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "be26addc702882eb",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_politics\"] > .nav-menu__img-politics",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_politics.png\" class=\"nav-menu__img-politics\" style=\"width: 78.79px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "64efbbca63e3a3ea",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_health\"] > .nav-menu__img-health",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_health.png\" class=\"nav-menu__img-health\" style=\"width: 70px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3fa9416f16f05ba9",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_entertainment\"] > .nav-menu__img-entertainment",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_entertainment.png\" class=\"nav-menu__img-entertainment\" style=\"width: 132.5px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "876f1efad01cdc0f",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_style\"] > .nav-menu__img-style",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_style_new.png\" class=\"nav-menu__img-style\" style=\"width: 63px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "dced211c279467be",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_travel\"] > .nav-menu__img-travel",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_travel.png\" class=\"nav-menu__img-travel\" style=\"width: 57px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "beb377d27be62115",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_bleacher\"] > .nav-menu__img-bleacher",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_bleacher.png\" class=\"nav-menu__img-bleacher\" style=\"width: 81.85px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "b72bcbc2bcf58707",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".cnn-search__input",
+        "html": "<input type=\"text\" class=\"cnn-search__input\" placeholder=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ace55cd7031b92aa",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#left_politics",
+        "html": "<input type=\"radio\" id=\"left_politics\" name=\"section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7424f3348f797c34",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#left_health",
+        "html": "<input type=\"radio\" id=\"left_health\" name=\"section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "32a4f3770f4e8af5",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#left_entertainment",
+        "html": "<input type=\"radio\" id=\"left_entertainment\" name=\"section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "10228fb09299a369",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#left_style",
+        "html": "<input type=\"radio\" id=\"left_style\" name=\"section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6ec41f248e017aa1",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "html",
+        "html": "<html class=\"js no-flash geolocat...\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f7c6db0b523d11c7",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#logo",
+        "html": "<a href=\"/\" id=\"logo\" class=\"nav__logo\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1a0c353ef55aff22",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_politics\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/politics\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_politics.png\" class=\"nav-menu__img-politics\" style=\"width: 78.79px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e2b678e2cd2ab8bb",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_health\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/health\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_health.png\" class=\"nav-menu__img-health\" style=\"width: 70px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "b2734eeca76dccdb",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_entertainment\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/entertainment\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_entertainment.png\" class=\"nav-menu__img-entertainment\" style=\"width: 132.5px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "90228f4c9b4fe996",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_style\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/style\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_style_new.png\" class=\"nav-menu__img-style\" style=\"width: 63px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9847a3840f02120c",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_travel\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/travel\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_travel.png\" class=\"nav-menu__img-travel\" style=\"width: 57px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c7c6cf9ad0d3b035",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_bleacher\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"http://bleacherreport.com/\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_bleacher.png\" class=\"nav-menu__img-bleacher\" style=\"width: 81.85px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "325453f2e20a7924",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".logo",
+        "html": "<a class=\"logo\" href=\"/\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9bd706916c021273",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".nav-menu-links",
+        "html": "<div class=\"nav-menu-links\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "afad0f450d3492a3",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".banner-close-button",
+        "html": "<button class=\"optanon-alert-box-close banner-close-button\" aria-label=\"Close\" title=\"Close\" tabindex=\"3\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e368d61791083a79",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[aria-label=\"Privacy Policy\"]",
+        "html": "<a href=\"//www.cnn.com/privacy\" class=\"banner-policy-link\" tabindex=\"1\" aria-label=\"Privacy Policy\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "36aee9245d042326",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[aria-label=\"Terms of Use\"]",
+        "html": "<a href=\"//www.cnn.com/terms\" class=\"banner-policy-link\" tabindex=\"2\" aria-label=\"Terms of Use\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "9384b8c8607fa6d0",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <input> was covered by <span.nav-section__expand-icon> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#search-input-field",
+        "html": "<input class=\"search__input-field\" type=\"text\" placeholder=\"Search CNN...\" id=\"search-input-field\" name=\"q\" data-aeq-probe=\"16\">",
+        "obscuredBy": "span.nav-section__expand-icon",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "29d2ae3a27537566",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.edition-picker__current-edition> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#submit-button",
+        "html": "<button id=\"submit-button\" class=\"search__submit-button\" data-aeq-probe=\"17\">…</button>",
+        "obscuredBy": "div.edition-picker__current-edition",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "2f93a62f1df48232",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#nav > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > form > button",
+        "html": "<button class=\"js-edition-confirm edition-picker__confirm-button\" data-aeq-probe=\"21\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a248dbe67f055361",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > input",
+        "html": "<input type=\"text\" class=\"cnn-search__input\" placeholder=\"\" data-aeq-probe=\"22\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "48ce117583c10b2f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > button:nth-of-type(1)",
+        "html": "<button class=\"cnn-search__clear\" data-aeq-probe=\"23\">…<i class=\"icon icon--close\"></i></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f1dd85e0a83a6ba5",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > button:nth-of-type(2)",
+        "html": "<button class=\"cnn-search__button icon icon--search\" aria-label=\"Search\" data-aeq-probe=\"24\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c66452c3a671beac",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#searchInputFooter",
+        "html": "<input class=\"search-input__text\" type=\"text\" placeholder=\"Search CNN...\" id=\"searchInputFooter\" name=\"q\" data-aeq-probe=\"36\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7fc652c11cea212e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "footer > div:nth-of-type(1) > div:nth-of-type(2) > form > button",
+        "html": "<button type=\"submit\" class=\"search-input__button\" data-aeq-probe=\"37\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "af32bd792866388d",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p.banner-content> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(1) > ol:nth-of-type(2) > li > ol > li:nth-of-type(1) > a",
+        "html": "<a class=\"m-footer__link\" href=\"/specials/us/crime-and-justice\" data-aeq-probe=\"39\">…</a>",
+        "obscuredBy": "p.banner-content",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "4985dc4c949bab68",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p.banner-content> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(1) > ol:nth-of-type(9) > li > ol > li:nth-of-type(3) > a",
+        "html": "<a class=\"m-footer__link\" href=\"/specials/tech/mission-ahead\" data-aeq-probe=\"84\">…</a>",
+        "obscuredBy": "p.banner-content",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3c945ac6e9985324",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p.banner-content> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(1) > ol:nth-of-type(9) > li > ol > li:nth-of-type(4) > a",
+        "html": "<a class=\"m-footer__link\" href=\"/specials/tech/upstarts\" data-aeq-probe=\"85\">…</a>",
+        "obscuredBy": "p.banner-content",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "605f0f1469fcb80b",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 77 links and 70 pieces of text, such as \"Crime + Justice\", \"Energy + Environment\" and \"Extreme Weather\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "footer",
+        "html": "<footer class=\"l-footer\"><div class=\"l-footer__tools\"><div class=\"l-footer__tools--weather\"><div class=\"l-footer__weather weather__footer\" id=\"js-weather__footer\"><div class=\"weather__footer-content\"><a href=\"/weather\" class=\"el-weather__footer-link\" data-aeq-probe=\"35\"><span class=\"el-weather__foot…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <footer> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f0a4b5b8f6d3a818",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 6 pieces of text, such as \"Politics\", \"Health\" and \"Entertainment\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#nav > div:nth-of-type(2) > div:nth-of-type(2)",
+        "html": "<div class=\"nav-menu-links\"><a class=\"nav-menu-links__link\" href=\"/us\" data-aeq-probe=\"4\">…</a><a class=\"nav-menu-links__link\" href=\"/world\" data-aeq-probe=\"5\">…</a><a class=\"nav-menu-links__link\" href=\"/politics\" data-aeq-probe=\"6\">…</a><a class=\"\"nav-menu-links__link\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "37913ed190c71143",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 controls and 2 pieces of text, such as \"Set edition preference:\", \"Confirm\" and \"U.S.\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#nav > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > form",
+        "html": "<form class=\"edition-picker__radio-buttons\"><p class=\"edition-picker__radio-button-label\">…</p><label class=\"edition-picker__radio-button\"><input type=\"radio\" class=\"js-edition-option edition_domestic\" name=\"nav-edition\" data-aeq-probe=\"19\"><span for=\"edition_domestic\">…<",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <form> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e195cb13f4d7ca21",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 pieces of text, such as \"International\", \"Arabic\" and \"Español\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#nav > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div",
+        "html": "<div class=\"edition-picker__list\"><div class=\"js-edition-item edition-picker__list-item\">…</div><div class=\"js-edition-item edition-picker__list-item\">…</div><div class=\"js-edition-item edition-picker__list-item\">…</div><div class=\"\"js-edit\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d3b3b79bf8ef4653",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 control and 1 piece of text, such as \"Opinions\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(6)",
+        "html": "<li class=\"menu-item-on menu-item-social\" title=\"Social Media Cookies\"><p class=\"preference-menu-item\"><button role=\"tab\" aria-selected=\"false\" aria-controls=\"tab-30\" id=\"Social-Media\">…</button></p></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "16f1fa8a4aa1bc5d",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "af4f637b8d6049fd",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search CNN...\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#search-input-field",
+        "html": "<input class=\"search__input-field\" type=\"text\" placeholder=\"Search CNN...\" id=\"search-input-field\" name=\"q\" data-aeq-probe=\"16\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "fd39ea13e5c79a33",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search CNN...\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#searchInputFooter",
+        "html": "<input class=\"search-input__text\" type=\"text\" placeholder=\"Search CNN...\" id=\"searchInputFooter\" name=\"q\" data-aeq-probe=\"36\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "86125c29ae39792b",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 42px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > ul",
+        "html": "<ul class=\"n_search-drop facet_list sortOptions\" style=\"font-size: 30px !important;\"><li class=\"facet_item\" id=\"relevance\" style=\"font-size: 32px !important;\">…</li><li class=\"facet_item clicked\" id=\"newest\" style=\"font-size: 32px !important;\">…</li></ul>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "aria-prohibited-attr",
+        "criterion": "4.1.2",
+        "selector": ".usabilla_live_button_container",
+        "html": "<div class=\"usabilla_live_button_container\" tabindex=\"0\" style=\"height:0px;z-index:99999990;right:0px;top:50%;margin-top:-0px;position:fixed;width:0px\" aria-label=\"Usabilla Feedback Button\">",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "reason": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/search/",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/search/",
+          "url": "https://www.cnn.com/search/",
+          "scanned": true,
+          "at": "2026-12-27T11:42:05.790Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "2.1.2",
+      "2.4.11",
+      "2.4.7",
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/search/": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/search/": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-order-semantics",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/search/",
+        "check": "keyboard-reachable",
+        "criteria": [
+          "2.1.1"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "135 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/search/",
+        "check": "no-keyboard-trap",
+        "criteria": [
+          "2.1.2"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "135 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/search/",
+        "check": "focus-visible",
+        "criteria": [
+          "2.4.7"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "135 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/search/",
+        "check": "focus-obscured",
+        "criteria": [
+          "2.4.11"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "135 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/search/",
+        "check": "focus-order-backward-jump",
+        "criteria": [
+          "2.4.3"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "135 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/search/",
+        "check": "focus-removed-on-focus",
+        "criteria": [
+          "2.4.7"
+        ],
+        "reason": "keyboard-walk-incomplete",
+        "detail": "135 elements reached before the budget ran out"
+      },
+      {
+        "step": "page:/search/",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/search/",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/search/",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/search/",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 150.81491500000004
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/search/",
+          "ms": 536.2908500000001
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/search/",
+          "ms": 2057.448271
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/search/",
+          "ms": 9.607841999999891
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/search/",
+          "ms": 2398.511136
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/search/",
+          "ms": 9951.038449
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/search/",
+          "ms": 4.633219000001191
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/search/",
+          "ms": 3.6779270000006363
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/search/",
+          "ms": 3.257127999999284
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/search/",
+          "ms": 432.27003700000023
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/search/",
+          "ms": 5198.006150000001
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/search/",
+          "ms": 148.84148999999888
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/search/",
+          "ms": 19.958772000001773
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/search/",
+          "ms": 11.868279999998776
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/search/",
+          "ms": 2.422542999996949
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/search/",
+          "ms": 4.864104000000225
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/search/",
+          "ms": 18.96426900000006
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/search/",
+          "ms": 3.3884519999992335
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/search/",
+          "ms": 20.451584000002185
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/search/",
+          "ms": 3.5986310000007506
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/search/",
+          "ms": 20.160319999999047
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/search/",
+          "ms": 6.303492999999435
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/search/",
+          "ms": 14.09109300000273
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/search/",
+          "ms": 4.110758999999234
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/search/",
+          "ms": 3.738579999997455
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/search/",
+          "ms": 5.470033000001422
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/search/",
+          "ms": 164.69328600000154
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/search/",
+          "ms": 389.6805370000002
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/search/",
+          "ms": 4.186155999999755
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/search/",
+          "ms": 166.605818
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/search/",
+          "ms": 12.715267999999924
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/search/",
+          "ms": 8.802308000002085
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 3.9417820000016945
+        }
+      ],
+      "totalMs": 21784.413482000004,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "0f0cd539ad6f65b0",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "label[for=\"left_entertainment\"] > .brandLogo",
+        "html": "<img class=\"brandLogo\" src=\"//cdn.cnn.com/cnn/.e/img/4.0/logos/search_page/section_entertainment.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3fa9416f16f05ba9",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_entertainment\"] > .nav-menu__img-entertainment",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_entertainment.png\" class=\"nav-menu__img-entertainment\" style=\"width: 132.5px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "541a323499ae83c0",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "label[for=\"left_politics\"] > .brandLogo",
+        "html": "<img class=\"brandLogo\" src=\"//cdn.cnn.com/cnn/.e/img/4.0/logos/search_page/section_politics.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5e71f4b86eef55a1",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "label[for=\"left_health\"] > .brandLogo",
+        "html": "<img class=\"brandLogo\" src=\"//cdn.cnn.com/cnn/.e/img/4.0/logos/search_page/section_health.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "64efbbca63e3a3ea",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_health\"] > .nav-menu__img-health",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_health.png\" class=\"nav-menu__img-health\" style=\"width: 70px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "876f1efad01cdc0f",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_style\"] > .nav-menu__img-style",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_style_new.png\" class=\"nav-menu__img-style\" style=\"width: 63px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "be26addc702882eb",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_politics\"] > .nav-menu__img-politics",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_politics.png\" class=\"nav-menu__img-politics\" style=\"width: 78.79px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "beb377d27be62115",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_bleacher\"] > .nav-menu__img-bleacher",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_bleacher.png\" class=\"nav-menu__img-bleacher\" style=\"width: 81.85px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c36d38a924479dff",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "label[for=\"left_style\"] > .brandLogo",
+        "html": "<img class=\"brandLogo\" src=\"//cdn.cnn.com/cnn/.e/img/4.0/logos/search_page/section_style.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "dced211c279467be",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_travel\"] > .nav-menu__img-travel",
+        "html": "<img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_travel.png\" class=\"nav-menu__img-travel\" style=\"width: 57px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "10228fb09299a369",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#left_style",
+        "html": "<input type=\"radio\" id=\"left_style\" name=\"section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "32a4f3770f4e8af5",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#left_entertainment",
+        "html": "<input type=\"radio\" id=\"left_entertainment\" name=\"section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7424f3348f797c34",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#left_health",
+        "html": "<input type=\"radio\" id=\"left_health\" name=\"section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ace55cd7031b92aa",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#left_politics",
+        "html": "<input type=\"radio\" id=\"left_politics\" name=\"section\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b72bcbc2bcf58707",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "3.3.2"
+        ],
+        "ruleId": "label",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".cnn-search__input",
+        "html": "<input type=\"text\" class=\"cnn-search__input\" placeholder=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c0140b4100d11c5b",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "button-name",
+        "impact": "critical",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".search-input__button",
+        "html": "<button type=\"submit\" class=\"search-input__button\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "37913ed190c71143",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 controls and 2 pieces of text, such as \"Set edition preference:\", \"Confirm\" and \"U.S.\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#nav > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > form",
+        "html": "<form class=\"edition-picker__radio-buttons\"><p class=\"edition-picker__radio-button-label\">…</p><label class=\"edition-picker__radio-button\"><input type=\"radio\" class=\"js-edition-option edition_domestic\" name=\"nav-edition\" data-aeq-probe=\"19\"><span for=\"edition_domestic\">…<",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <form> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "605f0f1469fcb80b",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 77 links and 70 pieces of text, such as \"Crime + Justice\", \"Energy + Environment\" and \"Extreme Weather\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "footer",
+        "html": "<footer class=\"l-footer\"><div class=\"l-footer__tools\"><div class=\"l-footer__tools--weather\"><div class=\"l-footer__weather weather__footer\" id=\"js-weather__footer\"><div class=\"weather__footer-content\"><a href=\"/weather\" class=\"el-weather__footer-link\" data-aeq-probe=\"35\"><span class=\"el-weather__foot…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <footer> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d3b3b79bf8ef4653",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 control and 1 piece of text, such as \"Opinions\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > ul > li:nth-of-type(6)",
+        "html": "<li class=\"menu-item-on menu-item-social\" title=\"Social Media Cookies\"><p class=\"preference-menu-item\"><button role=\"tab\" aria-selected=\"false\" aria-controls=\"tab-30\" id=\"Social-Media\">…</button></p></li>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e195cb13f4d7ca21",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 3 pieces of text, such as \"International\", \"Arabic\" and \"Español\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#nav > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div",
+        "html": "<div class=\"edition-picker__list\"><div class=\"js-edition-item edition-picker__list-item\">…</div><div class=\"js-edition-item edition-picker__list-item\">…</div><div class=\"js-edition-item edition-picker__list-item\">…</div><div class=\"\"js-edit\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f0a4b5b8f6d3a818",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 6 pieces of text, such as \"Politics\", \"Health\" and \"Entertainment\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#nav > div:nth-of-type(2) > div:nth-of-type(2)",
+        "html": "<div class=\"nav-menu-links\"><a class=\"nav-menu-links__link\" href=\"/us\" data-aeq-probe=\"4\">…</a><a class=\"nav-menu-links__link\" href=\"/world\" data-aeq-probe=\"5\">…</a><a class=\"nav-menu-links__link\" href=\"/politics\" data-aeq-probe=\"6\">…</a><a class=\"\"nav-menu-links__link\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "18529d3f153db00e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".m-copyright__links",
+        "html": "<a class=\"m-copyright__links\" href=\"http://www.turner.com/\" title=\"Turner Broadcasting System, Inc.\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1a310dd8929c9d3a",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_transcripts\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/transcripts\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "243da087dd220424",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_cnn-store\"]",
+        "html": "<a class=\"m-legal__links\" href=\"//store.cnn.com\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "24ca050148d98ce6",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_accessibility-cc\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/accessibility\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4213106497edf97e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_license-footage\"]",
+        "html": "<a class=\"m-legal__links\" href=\"//collection.cnn.com\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "45cd0840df3d6d3f",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_cnn-studio-tours\"]",
+        "html": "<a class=\"m-legal__links\" href=\"//tours.cnn.com\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "62901260418ee1a1",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_newsletters\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/newsletters\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "76f0732812995366",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_privacy-policy\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/privacy\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7a7b2b4a0d45abde",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_about-us\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/about\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a9c12db16645ff69",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".copyright",
+        "html": "<span class=\"copyright\">",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <span> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c8406e9189646547",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_terms-of-use\"]",
+        "html": "<a class=\"m-legal__links\" href=\"/terms\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "de3a886a73caba56",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_adchoices\"]",
+        "html": "<a class=\"m-legal__links\" href=\"#\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f0af1dfa011c7014",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_cnn-newsource\"]",
+        "html": "<a class=\"m-legal__links\" href=\"http://cnnnewsource.com/\">…</a>",
+        "detail": "axe measured text #595959 on #0c0c0c, 2.79:1, needs 4.5:1 (9.0pt (12px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "86125c29ae39792b",
+        "criterion": "1.4.4",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this container is meant to show all of its text rather than truncating by design — a summary clamped to two lines looks identical to a regression here.",
+        "detail": "this element fit its text correctly at normal size, but clips about 42px of it once text is scaled to 200% — the size WCAG 1.4.4 requires content to survive. A reader who enlarged the text to be able to read it at all loses the end of this content instead. A candidate for review, not a determined failure: a container that truncates by design, unrelated to text size, looks identical here.",
+        "ruleId": "resize-text-clip",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > ul",
+        "html": "<ul class=\"n_search-drop facet_list sortOptions\" style=\"font-size: 30px !important;\"><li class=\"facet_item\" id=\"relevance\" style=\"font-size: 32px !important;\">…</li><li class=\"facet_item clicked\" id=\"newest\" style=\"font-size: 32px !important;\">…</li></ul>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <ul> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "29d2ae3a27537566",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <button> was covered by <div.edition-picker__current-edition> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#submit-button",
+        "html": "<button id=\"submit-button\" class=\"search__submit-button\" data-aeq-probe=\"17\">…</button>",
+        "obscuredBy": "div.edition-picker__current-edition",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3c945ac6e9985324",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p.banner-content> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(1) > ol:nth-of-type(9) > li > ol > li:nth-of-type(4) > a",
+        "html": "<a class=\"m-footer__link\" href=\"/specials/tech/upstarts\" data-aeq-probe=\"85\">…</a>",
+        "obscuredBy": "p.banner-content",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4985dc4c949bab68",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p.banner-content> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(1) > ol:nth-of-type(9) > li > ol > li:nth-of-type(3) > a",
+        "html": "<a class=\"m-footer__link\" href=\"/specials/tech/mission-ahead\" data-aeq-probe=\"84\">…</a>",
+        "obscuredBy": "p.banner-content",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9384b8c8607fa6d0",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <input> was covered by <span.nav-section__expand-icon> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#search-input-field",
+        "html": "<input class=\"search__input-field\" type=\"text\" placeholder=\"Search CNN...\" id=\"search-input-field\" name=\"q\" data-aeq-probe=\"16\">",
+        "obscuredBy": "span.nav-section__expand-icon",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "af32bd792866388d",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <a> was covered by <p.banner-content> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(1) > ol:nth-of-type(2) > li > ol > li:nth-of-type(1) > a",
+        "html": "<a class=\"m-footer__link\" href=\"/specials/us/crime-and-justice\" data-aeq-probe=\"39\">…</a>",
+        "obscuredBy": "p.banner-content",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "36aee9245d042326",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[aria-label=\"Terms of Use\"]",
+        "html": "<a href=\"//www.cnn.com/terms\" class=\"banner-policy-link\" tabindex=\"2\" aria-label=\"Terms of Use\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "afad0f450d3492a3",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".banner-close-button",
+        "html": "<button class=\"optanon-alert-box-close banner-close-button\" aria-label=\"Close\" title=\"Close\" tabindex=\"3\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e368d61791083a79",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "does the resulting focus order still match the visual and logical order of the page?",
+        "ruleId": "tabindex",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[aria-label=\"Privacy Policy\"]",
+        "html": "<a href=\"//www.cnn.com/privacy\" class=\"banner-policy-link\" tabindex=\"1\" aria-label=\"Privacy Policy\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1a0c353ef55aff22",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_politics\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/politics\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_politics.png\" class=\"nav-menu__img-politics\" style=\"width: 78.79px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "325453f2e20a7924",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".logo",
+        "html": "<a class=\"logo\" href=\"/\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "90228f4c9b4fe996",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_style\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/style\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_style_new.png\" class=\"nav-menu__img-style\" style=\"width: 63px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9847a3840f02120c",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_travel\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/travel\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_travel.png\" class=\"nav-menu__img-travel\" style=\"width: 57px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b2734eeca76dccdb",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_entertainment\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/entertainment\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_entertainment.png\" class=\"nav-menu__img-entertainment\" style=\"width: 132.5px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c7c6cf9ad0d3b035",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_bleacher\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"http://bleacherreport.com/\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_bleacher.png\" class=\"nav-menu__img-bleacher\" style=\"width: 81.85px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e2b678e2cd2ab8bb",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "a[data-analytics=\"footer_health\"]",
+        "html": "<a class=\"m-footer__title__link\" href=\"/health\"><img src=\"//cdn.cnn.com/cnn/.e1mo/img/4.0/logos/menu_health.png\" class=\"nav-menu__img-health\" style=\"width: 70px;\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f7c6db0b523d11c7",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#logo",
+        "html": "<a href=\"/\" id=\"logo\" class=\"nav__logo\"></a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "2f93a62f1df48232",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#nav > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > form > button",
+        "html": "<button class=\"js-edition-confirm edition-picker__confirm-button\" data-aeq-probe=\"21\">…</button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "48ce117583c10b2f",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > button:nth-of-type(1)",
+        "html": "<button class=\"cnn-search__clear\" data-aeq-probe=\"23\">…<i class=\"icon icon--close\"></i></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7fc652c11cea212e",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "footer > div:nth-of-type(1) > div:nth-of-type(2) > form > button",
+        "html": "<button type=\"submit\" class=\"search-input__button\" data-aeq-probe=\"37\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a248dbe67f055361",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > input",
+        "html": "<input type=\"text\" class=\"cnn-search__input\" placeholder=\"\" data-aeq-probe=\"22\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c66452c3a671beac",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#searchInputFooter",
+        "html": "<input class=\"search-input__text\" type=\"text\" placeholder=\"Search CNN...\" id=\"searchInputFooter\" name=\"q\" data-aeq-probe=\"36\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f1dd85e0a83a6ba5",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <button> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > button:nth-of-type(2)",
+        "html": "<button class=\"cnn-search__button icon icon--search\" aria-label=\"Search\" data-aeq-probe=\"24\"></button>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <button> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7d2ebb248e703dc0",
+        "criterion": "3.1.1",
+        "basis": "engine-tag",
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "html",
+        "html": "<html class=\"js no-flash geolocat...\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "af4f637b8d6049fd",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search CNN...\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#search-input-field",
+        "html": "<input class=\"search__input-field\" type=\"text\" placeholder=\"Search CNN...\" id=\"search-input-field\" name=\"q\" data-aeq-probe=\"16\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fd39ea13e5c79a33",
+        "criterion": "3.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Is there a visible label or instruction beside the field that stays on screen while the user types (even if not associated with it in the markup)? If not, 3.3.2 fails.",
+        "detail": "this field's only accessible name comes from its placeholder attribute (\"Search CNN...\") — no aria-label, aria-labelledby or associated <label> exists. That is a name (ACT e086e5 passes it for 4.1.2), but placeholder text disappears once a user starts typing, so unless a visible label sits beside the field there is no persistent label or instruction (WCAG 3.3.2). A candidate for review, not a determined failure.",
+        "ruleId": "placeholder-only-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#searchInputFooter",
+        "html": "<input class=\"search-input__text\" type=\"text\" placeholder=\"Search CNN...\" id=\"searchInputFooter\" name=\"q\" data-aeq-probe=\"36\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "84f00e8ce3c3de8d",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "aria-command-name",
+        "impact": "serious",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "#search-button",
+        "html": "<div id=\"search-button\" class=\"search__button cnn-icon\" type=\"button\" role=\"button\"></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6ec41f248e017aa1",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "html",
+        "html": "<html class=\"js no-flash geolocat...\" style=\"\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <html> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "9bd706916c021273",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": ".nav-menu-links",
+        "html": "<div class=\"nav-menu-links\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "16f1fa8a4aa1bc5d",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.cnn.com/search/",
+        "journey": "page:/search/",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

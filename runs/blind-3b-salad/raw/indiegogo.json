@@ -1,0 +1,1109 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:47:22.492Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "18f75696f28983b9",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "li[title=\"Indiegogo Help Center\"] > a[href$=\"en-us\"]",
+        "html": "<a href=\"/hc/en-us\">…</a>",
+        "detail": "axe measured text #eb1478 on #fafafa, 4.1:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "b1e3ccf53acf0ba8",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "li[title=\"Submit a request\"]",
+        "html": "<li title=\"Submit a request\">…</li>",
+        "detail": "axe measured text #eb1478 on #fafafa, 4.1:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5a48ff86eb67a64f",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": ".login-request > a[role=\"button\"]:nth-child(2)",
+        "html": "<a role=\"button\" id=\"contact-login-button\" href=\"https://support.indiegogo.com/hc/en-us/signin?…\">…</a>",
+        "detail": "axe measured text #ffffff on #eb1478, 4.28:1, needs 4.5:1 (10.5pt (14px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7a41e85c80d1801e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#contact-anonymous-button",
+        "html": "<a role=\"button\" id=\"contact-anonymous-button\">…</a>",
+        "detail": "axe measured text #ffffff on #eb1478, 4.28:1, needs 4.5:1 (10.5pt (14px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "d12185ed0fe9fa77",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#automaticAnswers span",
+        "html": "<span class=\"u-paddingTT\">…</span>",
+        "detail": "axe measured text #87929d on #ffffff, 3.16:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "4ff25a92bf638f51",
+        "criterion": "2.1.1",
+        "basis": "engine-tag",
+        "ruleId": "frame-focusable-content",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#automaticAnswers html",
+        "html": "<html lang=\"en-US\" dir=\"ltr\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "8009e28d0436de7d",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "img",
+        "html": "<img src=\"//theme.zdassets.com/theme_assets/44946/33e198cd95b2d65b88b05cc6ed9dd30e8081a312.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "531b51345ccbe540",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": ".logo > a",
+        "html": "<a href=\"https://support.indiegogo.com/hc/en-us\"> <span class=\"link-spanner\"></span> </a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "533330db72efe62d",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\" name=\"viewport\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "45a42b626152e8ab",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#automaticAnswers .AutomaticAnswersDesktop-message",
+        "html": "<p class=\"AutomaticAnswersDesktop-message AutomaticAnswersDesktop-solve u-paddingBM u-marginBN u-borderBottom\"><strong>…</strong><span class=\"u-paddingTT\">…</span></p>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "72786ced8d94dcaf",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> role=\"button\" is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#contact-anonymous-button",
+        "html": "<a role=\"button\" id=\"contact-anonymous-button\" data-aeq-probe=\"5\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6e14319d9a9f03fb",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Explore Indiegogo\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#user-nav",
+        "html": "<nav class=\"user-nav\" id=\"user-nav\"> <a href=\"https://www.indiegogo.com/explore\" class=\"nav-indiegogo garden-focus-visible\" target=\"_blank\" data-aeq-probe=\"0\">…</a> </nav>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "3f9b100b18133bb4",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Sign In\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "header",
+        "html": "<header class=\"header\"> <div class=\"logo-wrapper\"> <div class=\"logo\"> <img src=\"//theme.zdassets.com/theme_assets/44946/33e198cd95b2d65b88b05cc6ed9dd30e8081a312.png\"> <h2 id=\"logo-text\">…</h2> <a href=\"https://support.indiegogo.com/hc/en-us\" class=\"garden-focus-visible\"> <span class=\"link-spanner\"><…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "fc9e4ae2962e72e0",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (search). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "514ba8a668b9b3a0",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.3:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#query",
+        "html": "<input type=\"search\" name=\"query\" id=\"query\" placeholder=\"Search our help articles\" aria-label=\"Search\" data-aeq-probe=\"3\" class=\"garden-focus-visible\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#logo-text",
+        "html": "<h2 id=\"logo-text\">…</h2>",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "reason": "Element's background color could not be determined because it is overlapped by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "#query",
+        "html": "<input type=\"search\" name=\"query\" id=\"query\" placeholder=\"Search our help articles\" aria-label=\"Search\">",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "reason": "Element has no value; test color contrast with a value entered"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "html",
+        "html": "<html dir=\"ltr\" lang=\"en-US\">",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/hc/en-us/requests/new",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/hc/en-us/requests/new",
+          "url": "https://support.indiegogo.com/hc/en-us/requests/new?ticket_form_id=45336",
+          "scanned": true,
+          "at": "2026-12-27T11:47:22.458Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/hc/en-us/requests/new": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/hc/en-us/requests/new": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/hc/en-us/requests/new",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/hc/en-us/requests/new",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/hc/en-us/requests/new",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/hc/en-us/requests/new",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 163.40893199999994
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 1585.0727629999997
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 2105.0024419999995
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 3.174901999999747
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 757.4214230000007
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 605.2690300000004
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 4.765775999999278
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 3.663331000000653
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 3.427199999999175
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 364.79285900000013
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 4356.308713
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 122.18903800000044
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 6.0489120000002
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 5.5603399999999965
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 6.032223999998678
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 1.910900999999285
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 2.812289999999848
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 1.6633320000000822
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 1.9368680000006862
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 4.215897000000041
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 3.5897970000005444
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 1.1371449999987817
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 3.7201920000006794
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 0.9678590000003169
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 1.8660670000008395
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 1.9293089999991935
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 112.3381900000004
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 270.17223099999865
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 1.9206260000009934
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 14.681087000000844
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 6.102983999999196
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/hc/en-us/requests/new",
+          "ms": 2.0726269999995566
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 1.1847890000008192
+        }
+      ],
+      "totalMs": 10526.360075999999,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "8009e28d0436de7d",
+        "criterion": "1.1.1",
+        "basis": "engine-tag",
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "img",
+        "html": "<img src=\"//theme.zdassets.com/theme_assets/44946/33e198cd95b2d65b88b05cc6ed9dd30e8081a312.png\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <img> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "72786ced8d94dcaf",
+        "criterion": "2.1.1",
+        "basis": "aequivia-probe",
+        "detail": "<a> role=\"button\" is an interactive control but never received focus while tabbing through this page. A keyboard user cannot operate it.",
+        "ruleId": "keyboard-reachable",
+        "impact": "critical",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#contact-anonymous-button",
+        "html": "<a role=\"button\" id=\"contact-anonymous-button\" data-aeq-probe=\"5\">…</a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 12,
+      "rationale": "journey core (×3) × impact critical (×4) × traffic 1.00 = 12.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3f9b100b18133bb4",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Sign In\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "header",
+        "html": "<header class=\"header\"> <div class=\"logo-wrapper\"> <div class=\"logo\"> <img src=\"//theme.zdassets.com/theme_assets/44946/33e198cd95b2d65b88b05cc6ed9dd30e8081a312.png\"> <h2 id=\"logo-text\">…</h2> <a href=\"https://support.indiegogo.com/hc/en-us\" class=\"garden-focus-visible\"> <span class=\"link-spanner\"><…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <header> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6e14319d9a9f03fb",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 link and 1 piece of text, such as \"Explore Indiegogo\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#user-nav",
+        "html": "<nav class=\"user-nav\" id=\"user-nav\"> <a href=\"https://www.indiegogo.com/explore\" class=\"nav-indiegogo garden-focus-visible\" target=\"_blank\" data-aeq-probe=\"0\">…</a> </nav>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <nav> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "514ba8a668b9b3a0",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.3:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#query",
+        "html": "<input type=\"search\" name=\"query\" id=\"query\" placeholder=\"Search our help articles\" aria-label=\"Search\" data-aeq-probe=\"3\" class=\"garden-focus-visible\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "18f75696f28983b9",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "li[title=\"Indiegogo Help Center\"] > a[href$=\"en-us\"]",
+        "html": "<a href=\"/hc/en-us\">…</a>",
+        "detail": "axe measured text #eb1478 on #fafafa, 4.1:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5a48ff86eb67a64f",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": ".login-request > a[role=\"button\"]:nth-child(2)",
+        "html": "<a role=\"button\" id=\"contact-login-button\" href=\"https://support.indiegogo.com/hc/en-us/signin?…\">…</a>",
+        "detail": "axe measured text #ffffff on #eb1478, 4.28:1, needs 4.5:1 (10.5pt (14px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7a41e85c80d1801e",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#contact-anonymous-button",
+        "html": "<a role=\"button\" id=\"contact-anonymous-button\">…</a>",
+        "detail": "axe measured text #ffffff on #eb1478, 4.28:1, needs 4.5:1 (10.5pt (14px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "b1e3ccf53acf0ba8",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "li[title=\"Submit a request\"]",
+        "html": "<li title=\"Submit a request\">…</li>",
+        "detail": "axe measured text #eb1478 on #fafafa, 4.1:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <li> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "d12185ed0fe9fa77",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#automaticAnswers span",
+        "html": "<span class=\"u-paddingTT\">…</span>",
+        "detail": "axe measured text #87929d on #ffffff, 3.16:1, needs 4.5:1 (9.0pt (12px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4ff25a92bf638f51",
+        "criterion": "2.1.1",
+        "basis": "engine-tag",
+        "ruleId": "frame-focusable-content",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#automaticAnswers html",
+        "html": "<html lang=\"en-US\" dir=\"ltr\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "531b51345ccbe540",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": ".logo > a",
+        "html": "<a href=\"https://support.indiegogo.com/hc/en-us\"> <span class=\"link-spanner\"></span> </a>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <a> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "533330db72efe62d",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\" name=\"viewport\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "45a42b626152e8ab",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "#automaticAnswers .AutomaticAnswersDesktop-message",
+        "html": "<p class=\"AutomaticAnswersDesktop-message AutomaticAnswersDesktop-solve u-paddingBM u-marginBN u-borderBottom\"><strong>…</strong><span class=\"u-paddingTT\">…</span></p>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "fc9e4ae2962e72e0",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (search). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://support.indiegogo.com/hc/en-us/requests/new?…",
+        "journey": "page:/hc/en-us/requests/new",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

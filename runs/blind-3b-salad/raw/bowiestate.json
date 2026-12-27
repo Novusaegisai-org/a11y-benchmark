@@ -1,0 +1,1596 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:40:18.564Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "5e893f048ec7f764",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": ".royall-form-save > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #ffffff on #808080, 3.94:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <span> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "303744066527960b",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": ".preview > h3",
+        "html": "<h3>…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h3> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "f940b2eb3f75b6e2",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "59ef9e170e13139c",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "7562a448c7c4373c",
+        "criterion": "1.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Read these in the order a screen reader does (the DOM) and in the order they are shown. If the meaning or the instructions change, the order fails 1.3.2. Independent blocks, such as separate articles or a sidebar, may sit in any order.",
+        "detail": "this element is laid out as 2 columns, but built as 2 rows with one kind of content in each row (for example all the headlines, then all the text). A screen reader reads the DOM row by row, so each column's text is read apart from its own headline or image (WCAG F1). A candidate for review, not a determined failure: it fails 1.3.2 only if each column is meant to be read as one item.",
+        "ruleId": "reading-order-mismatch",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-202 > div",
+        "html": "<div class=\"question type_ethnicity field_ethnicity_hispanic\"> <div class=\"title rte-q-label\">…</div> <div id=\"q_202\" class=\" question type_radio ui-controlgroup\"> <div class=\"\"desc\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "67c6a00760cc1502",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-1",
+        "html": "<input autocomplete=\"off\" name=\"fname\" id=\"question-inputtext-1\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "cb1e5d92082ae6f1",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-644",
+        "html": "<input autocomplete=\"off\" name=\"lname\" id=\"question-inputtext-644\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "ac78545b775262ba",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone1-16",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_home_area\" id=\"question-telephone1-16\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Area Code\" data-aeq-probe=\"11\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e08956b1d82980fd",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone2-16",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_home_prefix\" id=\"question-telephone2-16\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Prefix\" data-aeq-probe=\"12\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "c697b06b9519cdb0",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone3-16",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_home_last4\" id=\"question-telephone3-16\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Last Four Digits\" data-aeq-probe=\"13\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e7fb2378b16555b3",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone1-26",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_cell_area\" id=\"question-telephone1-26\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Area Code\" data-aeq-probe=\"15\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "a1197b48ad28075a",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone2-26",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_cell_prefix\" id=\"question-telephone2-26\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Prefix\" data-aeq-probe=\"16\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "06a7c71390fb2bc9",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone3-26",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_cell_last4\" id=\"question-telephone3-26\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Last Four Digits\" data-aeq-probe=\"17\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "359c1afc14f47b75",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-645",
+        "html": "<input autocomplete=\"off\" name=\"email\" id=\"question-inputtext-645\" type=\"email\" class=\"question-field question-text\" data-aeq-probe=\"19\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6e48c436fd5cbe6b",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own country name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"country-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-select-572",
+        "html": "<select id=\"question-select-572\" class=\"question-field\" name=\"country_cd\" autocomplete=\"off\" data-aeq-probe=\"35\"> <optgroup> <option>…</option> <option id=\"q-s-o-572-1\">…</option> <option id=\"q-s-o-572-2\">…</option> <option id=\"q-s-o-572-3\">Al",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <select> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "224d4e9403c2a8a0",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own street address but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"street-address\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-648",
+        "html": "<input autocomplete=\"off\" name=\"addr1\" id=\"question-inputtext-648\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"36\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e9739229ee830dbd",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own address line2 but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"address-line2\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-568",
+        "html": "<input autocomplete=\"off\" name=\"addr2\" id=\"question-inputtext-568\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"37\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "f79755089d1e9c65",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own address level2 but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"address-level2\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-569",
+        "html": "<input autocomplete=\"off\" name=\"city\" id=\"question-inputtext-569\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"38\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "0eb1d360d6e8aa8a",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-1284810",
+        "html": "<input autocomplete=\"off\" name=\"emergency_contact_fname\" id=\"question-inputtext-1284810\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"50\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "65dbe36f9a021e5f",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-1284811",
+        "html": "<input autocomplete=\"off\" name=\"emergency_contact_lname\" id=\"question-inputtext-1284811\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"51\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "baf2302042d608d0",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone1-1284797",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_home_area\" id=\"question-telephone1-1284797\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Area Code\" data-aeq-probe=\"52\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "e3134b72a9e3bae1",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone2-1284797",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_home_prefix\" id=\"question-telephone2-1284797\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Prefix\" data-aeq-probe=\"53\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "1242baaaa34535d9",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone3-1284797",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_home_last4\" id=\"question-telephone3-1284797\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Last Four Digits\" data-aeq-probe=\"54\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "730eaa4b668cea7d",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone1-1284800",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_cell_area\" id=\"question-telephone1-1284800\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Area Code\" data-aeq-probe=\"55\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "5d69f8d90af57047",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone2-1284800",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_cell_prefix\" id=\"question-telephone2-1284800\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Prefix\" data-aeq-probe=\"56\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      {
+        "id": "6859b5fa2fa1e8f3",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone3-1284800",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_cell_last4\" id=\"question-telephone3-1284800\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Last Four Digits\" data-aeq-probe=\"57\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".preview > h3",
+        "html": "<h3>…</h3>",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(2)",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "p:nth-child(3)",
+        "html": "<p>…</p>",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".note",
+        "html": "<p class=\"note\">…<a href=\"login.htm\">…</a>…</p>",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "a[href$=\"login.htm\"]",
+        "html": "<a href=\"login.htm\">…</a>",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "reason": "Element's background color could not be determined due to a background image"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/apply/index.cfm",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/apply/index.cfm",
+          "url": "https://www.bowiestategrad.org/apply/index.cfm",
+          "scanned": true,
+          "at": "2026-12-27T11:40:18.509Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "unknown",
+      "level": "unsupported",
+      "note": "No supported framework was detected. Barriers are found and ranked normally; source attribution requires build-time markers, a React development build or a Svelte development build."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/apply/index.cfm": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/apply/index.cfm": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/apply/index.cfm",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/apply/index.cfm",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/apply/index.cfm",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/apply/index.cfm",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 157.16519600000004
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/apply/index.cfm",
+          "ms": 260.64702
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/apply/index.cfm",
+          "ms": 2098.5423720000003
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/apply/index.cfm",
+          "ms": 9.997415999999703
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/apply/index.cfm",
+          "ms": 2776.7283059999995
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 4039.56931
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 3.445052000000942
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 2.4776849999998376
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 1.6838749999988067
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 758.4768229999991
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 2038.283179
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 174.73185400000148
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 19.002596999998786
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 7.11368500000026
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 10.03852999999981
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/apply/index.cfm",
+          "ms": 7.677531000001181
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/apply/index.cfm",
+          "ms": 3.9072660000001633
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/apply/index.cfm",
+          "ms": 3.3854339999998047
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/apply/index.cfm",
+          "ms": 2.8341070000005857
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 5.825403000000733
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 14.122065999999904
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 9.259722999999212
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 12.563419000000067
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 2.128791999999521
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 2.1344279999993887
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 7.809624999999869
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 166.13829199999964
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 416.11507299999903
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 5.269091999998636
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 121.77335700000003
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/apply/index.cfm",
+          "ms": 18.686772999999448
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/apply/index.cfm",
+          "ms": 10.508926000000429
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 3.71353900000031
+        }
+      ],
+      "totalMs": 13171.755745999997,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "5e893f048ec7f764",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": ".royall-form-save > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #ffffff on #808080, 3.94:1, needs 4.5:1 (12.0pt (16px), bold weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <span> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "7562a448c7c4373c",
+        "criterion": "1.3.2",
+        "basis": "aequivia-mapping",
+        "confirm": "Read these in the order a screen reader does (the DOM) and in the order they are shown. If the meaning or the instructions change, the order fails 1.3.2. Independent blocks, such as separate articles or a sidebar, may sit in any order.",
+        "detail": "this element is laid out as 2 columns, but built as 2 rows with one kind of content in each row (for example all the headlines, then all the text). A screen reader reads the DOM row by row, so each column's text is read apart from its own headline or image (WCAG F1). A candidate for review, not a determined failure: it fails 1.3.2 only if each column is meant to be read as one item.",
+        "ruleId": "reading-order-mismatch",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-202 > div",
+        "html": "<div class=\"question type_ethnicity field_ethnicity_hispanic\"> <div class=\"title rte-q-label\">…</div> <div id=\"q_202\" class=\" question type_radio ui-controlgroup\"> <div class=\"\"desc\"",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <div> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "06a7c71390fb2bc9",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone3-26",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_cell_last4\" id=\"question-telephone3-26\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Last Four Digits\" data-aeq-probe=\"17\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "0eb1d360d6e8aa8a",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-1284810",
+        "html": "<input autocomplete=\"off\" name=\"emergency_contact_fname\" id=\"question-inputtext-1284810\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"50\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "1242baaaa34535d9",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone3-1284797",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_home_last4\" id=\"question-telephone3-1284797\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Last Four Digits\" data-aeq-probe=\"54\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "224d4e9403c2a8a0",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own street address but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"street-address\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-648",
+        "html": "<input autocomplete=\"off\" name=\"addr1\" id=\"question-inputtext-648\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"36\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "359c1afc14f47b75",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-645",
+        "html": "<input autocomplete=\"off\" name=\"email\" id=\"question-inputtext-645\" type=\"email\" class=\"question-field question-text\" data-aeq-probe=\"19\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "5d69f8d90af57047",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone2-1284800",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_cell_prefix\" id=\"question-telephone2-1284800\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Prefix\" data-aeq-probe=\"56\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "65dbe36f9a021e5f",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-1284811",
+        "html": "<input autocomplete=\"off\" name=\"emergency_contact_lname\" id=\"question-inputtext-1284811\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"51\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "67c6a00760cc1502",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-1",
+        "html": "<input autocomplete=\"off\" name=\"fname\" id=\"question-inputtext-1\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"4\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6859b5fa2fa1e8f3",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone3-1284800",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_cell_last4\" id=\"question-telephone3-1284800\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Last Four Digits\" data-aeq-probe=\"57\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6e48c436fd5cbe6b",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own country name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"country-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-select-572",
+        "html": "<select id=\"question-select-572\" class=\"question-field\" name=\"country_cd\" autocomplete=\"off\" data-aeq-probe=\"35\"> <optgroup> <option>…</option> <option id=\"q-s-o-572-1\">…</option> <option id=\"q-s-o-572-2\">…</option> <option id=\"q-s-o-572-3\">Al",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <select> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "730eaa4b668cea7d",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone1-1284800",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_cell_area\" id=\"question-telephone1-1284800\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Area Code\" data-aeq-probe=\"55\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "a1197b48ad28075a",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone2-26",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_cell_prefix\" id=\"question-telephone2-26\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Prefix\" data-aeq-probe=\"16\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ac78545b775262ba",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone1-16",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_home_area\" id=\"question-telephone1-16\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Area Code\" data-aeq-probe=\"11\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "baf2302042d608d0",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone1-1284797",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_home_area\" id=\"question-telephone1-1284797\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Area Code\" data-aeq-probe=\"52\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "c697b06b9519cdb0",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone3-16",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_home_last4\" id=\"question-telephone3-16\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Last Four Digits\" data-aeq-probe=\"13\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cb1e5d92082ae6f1",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-644",
+        "html": "<input autocomplete=\"off\" name=\"lname\" id=\"question-inputtext-644\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e08956b1d82980fd",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone2-16",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_home_prefix\" id=\"question-telephone2-16\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Prefix\" data-aeq-probe=\"12\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e3134b72a9e3bae1",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone2-1284797",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_emer_home_prefix\" id=\"question-telephone2-1284797\" type=\"tel\" title=\"Home Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Prefix\" data-aeq-probe=\"53\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e7fb2378b16555b3",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own tel but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"tel\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-telephone1-26",
+        "html": "<input class=\"question-field question-text\" name=\"phone_no_cell_area\" id=\"question-telephone1-26\" type=\"tel\" title=\"Cell Phone &lt;small&gt;(U.S. Domestic Numbers Only)&lt;/small&gt;: Area Code\" data-aeq-probe=\"15\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "e9739229ee830dbd",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own address line2 but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"address-line2\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-568",
+        "html": "<input autocomplete=\"off\" name=\"addr2\" id=\"question-inputtext-568\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"37\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f79755089d1e9c65",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own address level2 but carries autocomplete=\"off\"/\"on\", which identifies no purpose at all — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"address-level2\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "#question-inputtext-569",
+        "html": "<input autocomplete=\"off\" name=\"city\" id=\"question-inputtext-569\" type=\"text\" class=\"question-field question-text\" data-aeq-probe=\"38\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <input> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "f940b2eb3f75b6e2",
+        "criterion": "1.4.4",
+        "basis": "engine-tag",
+        "ruleId": "meta-viewport",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "meta[name=\"viewport\"]",
+        "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <meta> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "59ef9e170e13139c",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers only one recognised way to locate its own content (navigation). WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no <body> matching this element's id, class or attributes was found in the repository's HTML source"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "303744066527960b",
+        "criterion": "2.4.6",
+        "basis": "aequivia-mapping",
+        "confirm": "is the skipped level a real structural mistake, or a deliberate visual/typographic choice that does not affect the page's actual outline?",
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "pageUrl": "https://www.bowiestategrad.org/apply/index.cfm",
+        "journey": "page:/apply/index.cfm",
+        "selector": ".preview > h3",
+        "html": "<h3>…</h3>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <h3> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}

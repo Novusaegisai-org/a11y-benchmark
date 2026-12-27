@@ -1,0 +1,1479 @@
+{
+  "version": "0.6.3",
+  "at": "2026-12-27T11:42:18.805Z",
+  "scan": {
+    "barriers": [
+      {
+        "id": "3c745daaad6065cf",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "aria-hidden-focus",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "iframe[width=\"256\"] .rc-anchor-normal-footer",
+        "html": "<div class=\"rc-anchor-normal-footer\" aria-hidden=\"true\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "ccd610e5f2e49bb0",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "aria-toggle-field-name",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": ".Checkbox__Indicator-sc-1l7wlbz-4",
+        "html": "<div role=\"checkbox\" tabindex=\"0\" aria-checked=\"false\" class=\"Flex-sc-12n1bmd-0 Checkbox__Indicator-sc-1l7wlbz-4 djJMFQ\"></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "36ae7235c4001feb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": ".SignupForm__PasswordToggle-nyfjsa-4 > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #708598 on #ffffff, 3.82:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FormattedMessage identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "615bab3d83e5773b",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "iframe[width=\"256\"] .rc-anchor-invisible-text > span",
+        "html": "<span>…<strong>…</strong></span>",
+        "detail": "axe measured text #ffffff on #4a90e2, 3.29:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "99664e0b580b62a5",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "iframe[width=\"256\"] strong",
+        "html": "<strong>…</strong>",
+        "detail": "axe measured text #ffffff on #4a90e2, 3.29:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      {
+        "id": "eb137a1262e407a6",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "html",
+        "html": "<html lang=\"en\" style=\"--full-view-height: 720px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "11b05b99c8ecc1c8",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "a[href=\"/\"]",
+        "html": "<a href=\"/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "536e42a0b9e0f1ad",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": ".dSQqPT > .HeaderNavigation__NavItem-jjw8yr-6.hVJUkC.Flex-sc-12n1bmd-0",
+        "html": "<div class=\"Flex-sc-12n1bmd-0 HeaderNavigation__NavItem-jjw8yr-6 hVJUkC\"><a type=\"light\" href=\"/signin\" class=\"HeaderNavigation__LinkStyle-jjw8yr-9 HeaderNavigation__SignupLink-jjw8yr-10 inhqHH\">…</a></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "db141ac9d6613502",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 873px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #root > div > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div:nth-of-type(2) > div > div > nav > div:nth-of-type(2) > a",
+        "html": "<a href=\"/price\" type=\"light\" class=\"HeaderNavigation__LinkStyle-jjw8yr-9 hvtzBd\" data-aeq-probe=\"2\">…</a>",
+        "focusOrderRegion": "#root > div > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "abc8fe877da4e243",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 634px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #main, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "focusOrderRegion": "#main",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "523389e5a03ac68b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "21eea806fea67496",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <input> was covered by <div.Flex-sc-12n1bmd-0> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "obscuredBy": "div.Flex-sc-12n1bmd-0",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "f053d82aeae54de4",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Create your account\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "#main",
+        "html": "<div id=\"main\" class=\"Flex-sc-12n1bmd-0 Signup__Content-sc-16ozedv-0 hfOwKJ\"><h2 class=\"Signup__Heading-sc-16ozedv-2 iEHACU\">…</h2><div class=\"Flex-sc-12n1bmd-0 Signup__SignupFormContainer-sc-16ozedv-1 cSxZgu\"><div class=\"SignupForm__Container-nyfjsa-1 iSZZwj\"><form><div class=\"Flex-sc-12n1bmd-0 For…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "cfdfa6d93b1f6179",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      {
+        "id": "4534418000089b6e",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.15:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "8145097f48637d03",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.15:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(2) > div:nth-of-type(2) > input",
+        "html": "<input name=\"lastName\" placeholder=\"Last name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "3de537f9dacc2b11",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.15:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(2) > label > div:nth-of-type(2) > input",
+        "html": "<input type=\"email\" name=\"email\" placeholder=\"Your email address\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "6ef5c9e1777f1de4",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.15:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(3) > label > div:nth-of-type(2) > input",
+        "html": "<input type=\"password\" name=\"password\" placeholder=\"Choose a password\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "753e8fd68a4d104b",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "bf1980c5c6be51b8",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(2) > div:nth-of-type(2) > input",
+        "html": "<input name=\"lastName\" placeholder=\"Last name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "56530c59675f040b",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(2) > label > div:nth-of-type(2) > input",
+        "html": "<input type=\"email\" name=\"email\" placeholder=\"Your email address\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      {
+        "id": "83b66431e73c9fed",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(3) > label > div:nth-of-type(2) > input",
+        "html": "<input type=\"password\" name=\"password\" placeholder=\"Choose a password\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      }
+    ],
+    "unresolved": [
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "iframe[width=\"256\"] .rc-anchor-normal-footer > .rc-anchor-pt > a:nth-child(1)",
+        "html": "<a href=\"https://www.google.com/intl/en/policies/privacy/\" target=\"_blank\">…</a>",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "iframe[width=\"256\"] .rc-anchor-normal-footer > .rc-anchor-pt > a:nth-child(3)",
+        "html": "<a href=\"https://www.google.com/intl/en/policies/terms/\" target=\"_blank\">…</a>",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "iframe[width=\"256\"] .rc-anchor-invisible-text > .rc-anchor-pt > a:nth-child(1)",
+        "html": "<a href=\"https://www.google.com/intl/en/policies/privacy/\" target=\"_blank\">…</a>",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": "iframe[width=\"256\"] .rc-anchor-invisible-text > .rc-anchor-pt > a:nth-child(3)",
+        "html": "<a href=\"https://www.google.com/intl/en/policies/terms/\" target=\"_blank\">…</a>",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined due to a background image"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".Signup__Login-sc-16ozedv-3",
+        "html": "<div class=\"Signup__Login-sc-16ozedv-3 fzxFVN\">…<a href=\"/signin\">…</a></div>",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "color-contrast",
+        "criterion": "1.4.3",
+        "selector": ".Signup__Login-sc-16ozedv-3 > a[href$=\"signin\"]",
+        "html": "<a href=\"/signin\">…</a>",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "reason": "Element's background color could not be determined because it's partially obscured by another element"
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "criterion": "1.4.1",
+        "selector": ".Signup__Login-sc-16ozedv-3 > a[href$=\"signin\"]",
+        "html": "<a href=\"/signin\">…</a>",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "reason": "Element's foreground contrast ratio could not be determined"
+      },
+      {
+        "ruleId": "css-orientation-lock",
+        "criterion": "1.3.4",
+        "selector": "iframe[width=\"256\"] html",
+        "html": "<html dir=\"ltr\" lang=\"en\">",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "reason": "CSS Media queries must not lock display orientation"
+      }
+    ],
+    "journeyRun": {
+      "journey": "page:/signup",
+      "steps": [
+        {
+          "kind": "reached",
+          "step": "page:/signup",
+          "url": "https://www.coinbase.com/signup",
+          "scanned": true,
+          "at": "2026-12-27T11:42:18.766Z"
+        }
+      ],
+      "completed": true
+    },
+    "attribution": {
+      "framework": "react",
+      "level": "supported",
+      "note": "React development build: source attribution measured at 27 of 27 correct lines."
+    },
+    "criteriaExamined": [
+      "1.1.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.3.4",
+      "1.3.5",
+      "1.4.1",
+      "1.4.10",
+      "1.4.11",
+      "1.4.12",
+      "1.4.13",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "2.1.1",
+      "2.1.2",
+      "2.1.3",
+      "2.1.4",
+      "2.2.1",
+      "2.2.2",
+      "2.3.1",
+      "2.4.1",
+      "2.4.11",
+      "2.4.2",
+      "2.4.3",
+      "2.4.4",
+      "2.4.5",
+      "2.4.6",
+      "2.4.7",
+      "2.5.2",
+      "2.5.3",
+      "2.5.8",
+      "3.1.1",
+      "3.1.2",
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "3.3.8",
+      "4.1.2"
+    ],
+    "criteriaNotExamined": [
+      "3.2.3",
+      "3.2.4",
+      "3.2.6",
+      "3.3.7",
+      "4.1.3"
+    ],
+    "criteriaExaminedByStep": {
+      "page:/signup": [
+        "1.1.1",
+        "1.2.2",
+        "1.3.1",
+        "1.3.2",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.4.1",
+        "2.4.11",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.4.6",
+        "2.4.7",
+        "2.5.2",
+        "2.5.3",
+        "2.5.8",
+        "3.1.1",
+        "3.1.2",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.8",
+        "4.1.2"
+      ]
+    },
+    "checksRunByStep": {
+      "page:/signup": [
+        "accessible-auth-paste-blocked",
+        "accesskeys",
+        "alt-hidden-from-at",
+        "alt-is-filename",
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-allowed-role",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-dialog-name",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-tab-name",
+        "aria-text",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-treeitem-name",
+        "aria-valid-attr",
+        "aria-valid-attr-value",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "character-key-shortcut",
+        "color-contrast",
+        "content-on-hover-not-hoverable",
+        "css-orientation-lock",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "duplicate-id-aria",
+        "empty-heading",
+        "empty-table-header",
+        "error-identification",
+        "error-suggestion-generic",
+        "flashing-content",
+        "focus-obscured",
+        "focus-order-backward-jump",
+        "focus-order-semantics",
+        "focus-removed-on-focus",
+        "focus-visible",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-tested",
+        "frame-title",
+        "frame-title-unique",
+        "heading-order",
+        "hidden-content",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "image-redundant-alt",
+        "input-button-name",
+        "input-image-alt",
+        "input-purpose-unidentified",
+        "keyboard-reachable",
+        "label",
+        "label-content-name-mismatch",
+        "label-title-only",
+        "landmark-banner-is-top-level",
+        "landmark-contentinfo-is-top-level",
+        "landmark-main-is-top-level",
+        "landmark-no-duplicate-banner",
+        "landmark-no-duplicate-contentinfo",
+        "landmark-no-duplicate-main",
+        "landmark-one-main",
+        "landmark-unique",
+        "language-of-parts-mismatch",
+        "link-in-text-block",
+        "link-name",
+        "link-purpose-vague",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "meta-viewport-large",
+        "multiple-ways-insufficient",
+        "nested-interactive",
+        "no-autoplay-audio",
+        "no-keyboard-trap",
+        "nontext-contrast",
+        "object-alt",
+        "orientation-restricted",
+        "p-as-heading",
+        "page-has-heading-one",
+        "placeholder-only-name",
+        "pointer-acts-on-down",
+        "presentation-role-conflict",
+        "reading-order-mismatch",
+        "reflow-content-cut-off",
+        "reflow-content-lost",
+        "reflow-horizontal-scroll",
+        "reflow-vertical-text-scroll",
+        "region",
+        "resize-text-clip",
+        "role-img-alt",
+        "scope-attr-valid",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "skip-link",
+        "skip-link",
+        "summary-name",
+        "svg-img-alt",
+        "tabindex",
+        "table-duplicate-name",
+        "table-fake-caption",
+        "table-header-missing",
+        "target-size",
+        "td-has-header",
+        "td-headers-attr",
+        "text-spacing-clip",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "whitespace-columns"
+      ]
+    },
+    "incompleteChecks": [
+      {
+        "step": "page:/signup",
+        "check": "redundant-entry",
+        "criteria": [
+          "3.3.7"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/signup",
+        "check": "consistent-identification",
+        "criteria": [
+          "3.2.4"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/signup",
+        "check": "consistent-navigation-order",
+        "criteria": [
+          "3.2.3"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      },
+      {
+        "step": "page:/signup",
+        "check": "consistent-help-order",
+        "criteria": [
+          "3.2.6"
+        ],
+        "reason": "no-earlier-page-to-compare"
+      }
+    ],
+    "rulePackVersion": "axe-core-4.14.1+gen25.88f0dc76a468",
+    "engineVersion": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessC",
+    "buildMode": "preview",
+    "timings": {
+      "spans": [
+        {
+          "kind": "browser-launch",
+          "name": "browser-launch",
+          "ms": 141.61413700000003
+        },
+        {
+          "kind": "action",
+          "name": "action",
+          "step": "page:/signup",
+          "ms": 246.32090400000004
+        },
+        {
+          "kind": "settle",
+          "name": "settle",
+          "step": "page:/signup",
+          "ms": 3474.577118
+        },
+        {
+          "kind": "arrival",
+          "name": "arrival",
+          "step": "page:/signup",
+          "ms": 10.46969799999988
+        },
+        {
+          "kind": "rule-pack",
+          "name": "axe-core",
+          "step": "page:/signup",
+          "ms": 1253.5730480000002
+        },
+        {
+          "kind": "probe",
+          "name": "keyboardWalk",
+          "step": "page:/signup",
+          "ms": 1613.388766
+        },
+        {
+          "kind": "probe",
+          "name": "errorIdentificationWalk",
+          "step": "page:/signup",
+          "ms": 4.7936799999997675
+        },
+        {
+          "kind": "probe",
+          "name": "skipLinkWalk",
+          "step": "page:/signup",
+          "ms": 3.7474190000002636
+        },
+        {
+          "kind": "probe",
+          "name": "accessibleAuthWalk",
+          "step": "page:/signup",
+          "ms": 3.7743099999997867
+        },
+        {
+          "kind": "probe",
+          "name": "reflowWalk",
+          "step": "page:/signup",
+          "ms": 430.54027399999995
+        },
+        {
+          "kind": "probe",
+          "name": "contentLossWalk",
+          "step": "page:/signup",
+          "ms": 3137.388285000001
+        },
+        {
+          "kind": "probe",
+          "name": "textSpacingWalk",
+          "step": "page:/signup",
+          "ms": 122.18877799999973
+        },
+        {
+          "kind": "probe",
+          "name": "contentOnHoverWalk",
+          "step": "page:/signup",
+          "ms": 3.899729999999181
+        },
+        {
+          "kind": "probe",
+          "name": "multipleWaysWalk",
+          "step": "page:/signup",
+          "ms": 14.724254999999175
+        },
+        {
+          "kind": "probe",
+          "name": "languageOfPartsWalk",
+          "step": "page:/signup",
+          "ms": 9.056080000000293
+        },
+        {
+          "kind": "probe",
+          "name": "inventoryFields",
+          "step": "page:/signup",
+          "ms": 4.788383999999496
+        },
+        {
+          "kind": "probe",
+          "name": "readLinkIdentities",
+          "step": "page:/signup",
+          "ms": 6.145943999999872
+        },
+        {
+          "kind": "probe",
+          "name": "readNavigationOrder",
+          "step": "page:/signup",
+          "ms": 4.840014999999767
+        },
+        {
+          "kind": "probe",
+          "name": "readHelpOrder",
+          "step": "page:/signup",
+          "ms": 4.541095000000496
+        },
+        {
+          "kind": "probe",
+          "name": "tableStructureWalk",
+          "step": "page:/signup",
+          "ms": 3.9076590000004217
+        },
+        {
+          "kind": "probe",
+          "name": "readingOrderWalk",
+          "step": "page:/signup",
+          "ms": 12.550671000000875
+        },
+        {
+          "kind": "probe",
+          "name": "linkPurposeWalk",
+          "step": "page:/signup",
+          "ms": 4.848926999999094
+        },
+        {
+          "kind": "probe",
+          "name": "nonTextContrastWalk",
+          "step": "page:/signup",
+          "ms": 31.042247999999745
+        },
+        {
+          "kind": "probe",
+          "name": "placeholderNameWalk",
+          "step": "page:/signup",
+          "ms": 4.238769999999931
+        },
+        {
+          "kind": "probe",
+          "name": "imageAltWalk",
+          "step": "page:/signup",
+          "ms": 2.856694999998581
+        },
+        {
+          "kind": "probe",
+          "name": "inputPurposeWalk",
+          "step": "page:/signup",
+          "ms": 5.058199000000968
+        },
+        {
+          "kind": "probe",
+          "name": "resizeTextWalk",
+          "step": "page:/signup",
+          "ms": 118.6091520000009
+        },
+        {
+          "kind": "probe",
+          "name": "orientationWalk",
+          "step": "page:/signup",
+          "ms": 289.8561639999989
+        },
+        {
+          "kind": "probe",
+          "name": "flashWalk",
+          "step": "page:/signup",
+          "ms": 7.41562200000044
+        },
+        {
+          "kind": "probe",
+          "name": "pointerCancellationWalk",
+          "step": "page:/signup",
+          "ms": 64.23537100000067
+        },
+        {
+          "kind": "probe",
+          "name": "characterKeyWalk",
+          "step": "page:/signup",
+          "ms": 6.839249000000564
+        },
+        {
+          "kind": "probe",
+          "name": "consentOverlay",
+          "step": "page:/signup",
+          "ms": 3.1407380000000558
+        },
+        {
+          "kind": "attribution",
+          "name": "framework-detect",
+          "ms": 2.6738960000002407
+        }
+      ],
+      "totalMs": 11047.645281000001,
+      "measuredSteps": 1
+    }
+  },
+  "ranked": [
+    {
+      "barrier": {
+        "id": "f053d82aeae54de4",
+        "criterion": "1.4.10",
+        "basis": "aequivia-mapping",
+        "confirm": "Check whether this content is still available at 320px in a way this check could not open: a link to another page, a menu several levels deep, a different control. Moving content is not a failure; losing it is.",
+        "detail": "At 1280px wide this part of the page has 1 piece of text, such as \"Create your account\". At 320px wide (400% zoom), loaded afresh, they are not on the page, and the page has no menu or disclosure button this check could open. WCAG 1.4.10 lets content move behind a menu, a disclosure or a link to another page; it must not be lost. A candidate for review: a person confirms it is not available some other way.",
+        "ruleId": "reflow-content-lost",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "#main",
+        "html": "<div id=\"main\" class=\"Flex-sc-12n1bmd-0 Signup__Content-sc-16ozedv-0 hfOwKJ\"><h2 class=\"Signup__Heading-sc-16ozedv-2 iEHACU\">…</h2><div class=\"Flex-sc-12n1bmd-0 Signup__SignupFormContainer-sc-16ozedv-1 cSxZgu\"><div class=\"SignupForm__Container-nyfjsa-1 iSZZwj\"><form><div class=\"Flex-sc-12n1bmd-0 For…",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3de537f9dacc2b11",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.15:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(2) > label > div:nth-of-type(2) > input",
+        "html": "<input type=\"email\" name=\"email\" placeholder=\"Your email address\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "4534418000089b6e",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.15:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "6ef5c9e1777f1de4",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.15:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(3) > label > div:nth-of-type(2) > input",
+        "html": "<input type=\"password\" name=\"password\" placeholder=\"Choose a password\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "8145097f48637d03",
+        "criterion": "1.4.11",
+        "basis": "aequivia-probe",
+        "detail": "this control's visible border computes to 1.15:1 contrast against the background behind it — below the 3:1 WCAG 1.4.11 sets for a UI component's boundary, where nothing else (visible text, its own background) identifies it, measured against the nearest solid colour behind it (not an actual rendered pixel sample).",
+        "ruleId": "nontext-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(2) > div:nth-of-type(2) > input",
+        "html": "<input name=\"lastName\" placeholder=\"Last name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "36ae7235c4001feb",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": ".SignupForm__PasswordToggle-nyfjsa-4 > span",
+        "html": "<span>…</span>",
+        "detail": "axe measured text #708598 on #ffffff, 3.82:1, needs 4.5:1 (10.5pt (14px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component FormattedMessage identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "615bab3d83e5773b",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "iframe[width=\"256\"] .rc-anchor-invisible-text > span",
+        "html": "<span>…<strong>…</strong></span>",
+        "detail": "axe measured text #ffffff on #4a90e2, 3.29:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "99664e0b580b62a5",
+        "criterion": "1.4.3",
+        "basis": "engine-tag",
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "iframe[width=\"256\"] strong",
+        "html": "<strong>…</strong>",
+        "detail": "axe measured text #ffffff on #4a90e2, 3.29:1, needs 4.5:1 (9.8pt (13px), normal weight)",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "21eea806fea67496",
+        "criterion": "2.4.11",
+        "basis": "aequivia-probe",
+        "detail": "when focused, the centre of this <input> was covered by <div.Flex-sc-12n1bmd-0> — typically a sticky header, footer or banner.",
+        "ruleId": "focus-obscured",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "obscuredBy": "div.Flex-sc-12n1bmd-0",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "11b05b99c8ecc1c8",
+        "criterion": "2.4.4",
+        "basis": "engine-tag",
+        "alsoEvidences": [
+          "4.1.2"
+        ],
+        "ruleId": "link-name",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "a[href=\"/\"]",
+        "html": "<a href=\"/\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "523389e5a03ac68b",
+        "criterion": "2.4.7",
+        "basis": "aequivia-probe",
+        "detail": "focusing this <input> from the keyboard changed no computed style — no outline, shadow, border, colour or pseudo-element difference. A sighted keyboard user cannot tell where they are.",
+        "ruleId": "focus-visible",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "3c745daaad6065cf",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "aria-hidden-focus",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "iframe[width=\"256\"] .rc-anchor-normal-footer",
+        "html": "<div class=\"rc-anchor-normal-footer\" aria-hidden=\"true\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "no source information available for this node"
+        }
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "ccd610e5f2e49bb0",
+        "criterion": "4.1.2",
+        "basis": "engine-tag",
+        "ruleId": "aria-toggle-field-name",
+        "impact": "serious",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": ".Checkbox__Indicator-sc-1l7wlbz-4",
+        "html": "<div role=\"checkbox\" tabindex=\"0\" aria-checked=\"false\" class=\"Flex-sc-12n1bmd-0 Checkbox__Indicator-sc-1l7wlbz-4 djJMFQ\"></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 9,
+      "rationale": "journey core (×3) × impact serious (×3) × traffic 1.00 = 9.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "56530c59675f040b",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own email but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"email\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(2) > label > div:nth-of-type(2) > input",
+        "html": "<input type=\"email\" name=\"email\" placeholder=\"Your email address\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"7\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "753e8fd68a4d104b",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own given name but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"given-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "83b66431e73c9fed",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own current password or new password but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"current-password or new-password\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(3) > label > div:nth-of-type(2) > input",
+        "html": "<input type=\"password\" name=\"password\" placeholder=\"Choose a password\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"8\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "bf1980c5c6be51b8",
+        "criterion": "1.3.5",
+        "basis": "aequivia-mapping",
+        "confirm": "confirm this field collects the user's own information rather than a third party's — WCAG 1.3.5 covers only the former, and markup does not say whose information a field holds.",
+        "detail": "this field appears to collect the user's own family name but carries no autocomplete attribute — so a browser cannot autofill it and a personalisation tool cannot relabel it with the icon or wording that user relies on. Adding autocomplete=\"family-name\" identifies it (WCAG 1.3.5). A candidate for review, not a determined failure: 1.3.5 covers fields collecting information about the user, and whether this one does is an inference from its label.",
+        "ruleId": "input-purpose-unidentified",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(2) > div:nth-of-type(2) > input",
+        "html": "<input name=\"lastName\" placeholder=\"Last name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"6\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "536e42a0b9e0f1ad",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "is there another bypass mechanism — a skip link, or headings that serve the same purpose?",
+        "ruleId": "region",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": ".dSQqPT > .HeaderNavigation__NavItem-jjw8yr-6.hVJUkC.Flex-sc-12n1bmd-0",
+        "html": "<div class=\"Flex-sc-12n1bmd-0 HeaderNavigation__NavItem-jjw8yr-6 hVJUkC\"><a type=\"light\" href=\"/signin\" class=\"HeaderNavigation__LinkStyle-jjw8yr-9 HeaderNavigation__SignupLink-jjw8yr-10 inhqHH\">…</a></div>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "eb137a1262e407a6",
+        "criterion": "2.4.1",
+        "basis": "aequivia-mapping",
+        "confirm": "does a skip link exist and does it land somewhere useful?",
+        "ruleId": "landmark-one-main",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "html",
+        "html": "<html lang=\"en\" style=\"--full-view-height: 720px;\">",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <html> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "abc8fe877da4e243",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <input>, positioned about 634px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #main, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div > form > div:nth-of-type(1) > label:nth-of-type(1) > div:nth-of-type(2) > input",
+        "html": "<input name=\"firstName\" placeholder=\"First name\" class=\"Input__InputField-sc-1aoldbz-0 fJsTRE\" data-aeq-probe=\"5\">",
+        "focusOrderRegion": "#main",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "db141ac9d6613502",
+        "criterion": "2.4.3",
+        "basis": "aequivia-mapping",
+        "confirm": "Follow the tab order yourself from this control. A modal returning focus to its trigger, a multi-column layout, or a deliberate \"skip to results\" control all produce a real upward jump without being a defect.",
+        "detail": "pressing Tab moved focus to this <a>, positioned about 873px above the furthest point the walk had already reached. Tab order is a property of a container, not of one control: the two elements whose order disagrees both sit inside #root > div > div, which is where a correction belongs — a candidate for review under WCAG 2.4.3, not a determined failure.",
+        "ruleId": "focus-order-backward-jump",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "div:nth-of-type(2) > div > div > nav > div:nth-of-type(2) > a",
+        "html": "<a href=\"/price\" type=\"light\" class=\"HeaderNavigation__LinkStyle-jjw8yr-9 hvtzBd\" data-aeq-probe=\"2\">…</a>",
+        "focusOrderRegion": "#root > div > div",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "component t identified, but no source line is available"
+        },
+        "method": "fiber-owner-chain"
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    },
+    {
+      "barrier": {
+        "id": "cfdfa6d93b1f6179",
+        "criterion": "2.4.5",
+        "basis": "aequivia-mapping",
+        "confirm": "Confirm this page is not exempt under WCAG 2.4.5's own process-step exception — a checkout, sign-up or other single-purpose task flow — before treating the absence of a second way to locate content as a real failure.",
+        "detail": "this page offers none of the recognised ways to locate its own content — no search function, no multi-link navigation, no site map link. WCAG 2.4.5 expects at least two, unless this page is itself a step in a process, which this probe cannot determine.",
+        "ruleId": "multiple-ways-insufficient",
+        "impact": "moderate",
+        "pageUrl": "https://www.coinbase.com/signup",
+        "journey": "page:/signup",
+        "selector": "body",
+        "html": "<body>",
+        "location": {
+          "kind": "undetermined",
+          "reason": "no-evidence",
+          "detail": "a bare <body> with no id, class or attribute cannot be distinguished from any other element of the same tag"
+        }
+      },
+      "rank": 6,
+      "rationale": "journey core (×3) × impact moderate (×2) × traffic 1.00 = 6.00",
+      "resolvesInstances": null
+    }
+  ]
+}
