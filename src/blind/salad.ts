@@ -42,6 +42,35 @@ export function subjectsFromAppendix(text: string): { id: string; url: string }[
   return out;
 }
 
+/**
+ * The lost elements a reflow-content-lost finding names (28 Dec 2026: Aequivia names them by CSS
+ * path, "… has 2 links and 1 piece of text: <path>, <path> (and N more). At 320px …"). Empty for a
+ * finding from before that, which named the lost items by their words.
+ */
+export function lostPaths(detail: string): string[] {
+  const m = /^At 1280px wide this part of the page has [^:]*: (.*?)(?: \(and \d+ more\))?\. At 320px/.exec(detail);
+  return m ? m[1]!.split(', ').map(p => p.trim()).filter(Boolean) : [];
+}
+
+/**
+ * Element-level matching (28 Dec 2026, for a set after blind test 3b): an RAF is detected when a lost
+ * element a finding names is the RAF's element, contains it, or is inside it; never because it sits
+ * somewhere in a large region. A finding holds an RAF when one of its named elements does.
+ */
+export const MATCH_ELEMENTS_IN_PAGE = `({ xpaths, findings }) => {
+  const byXpath = xpaths.map(x => { try { return document.evaluate(x, document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue; } catch { return null; } });
+  const named = findings.map(paths => paths.map(p => { try { return document.querySelector(p); } catch { return null; } }).filter(Boolean));
+  const near = (a, b) => !!a && !!b && (a === b || a.contains(b) || b.contains(a));
+  return {
+    rafs: xpaths.length,
+    rafsUnresolved: byXpath.filter(n => !n).length,
+    rafsDetected: byXpath.filter(n => n && named.some(els => els.some(e => near(e, n)))).length,
+    findings: findings.length,
+    findingsUnresolved: named.filter(els => els.length === 0).length,
+    findingsHoldingRaf: named.filter(els => els.some(e => byXpath.some(n => near(e, n)))).length,
+  };
+}`;
+
 /** What is matched on one page: per RAF, whether a finding's region holds it; per finding, whether it holds any RAF. */
 export interface PageMatch {
   readonly rafs: number;

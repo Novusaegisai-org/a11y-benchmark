@@ -23,8 +23,8 @@ import { promisify } from 'node:util';
 import { chromium } from 'playwright';
 
 import { sha256File } from './bad.ts';
-import { MATCH_IN_PAGE, readRafs, subjectsFromAppendix, totals, type PageMatch } from './salad.ts';
-import { startReplay } from '../replay/replay-proxy.ts';
+import { lostPaths, MATCH_ELEMENTS_IN_PAGE, MATCH_IN_PAGE, readRafs, subjectsFromAppendix, totals, type PageMatch } from './salad.ts';
+import { mainDocument, startReplay } from '../replay/replay-proxy.ts';
 
 const run = promisify(execFile);
 
@@ -35,6 +35,10 @@ interface Registration {
   /** The rule ids that count as finding lost content: primary, then secondary. */
   readonly primaryRules: readonly string[];
   readonly secondaryRules: readonly string[];
+  /** Where each page's address comes from (28 Dec 2026): the appendix (blind test 3b) or the recording. */
+  readonly urlsFrom?: 'appendix' | 'recording';
+  /** Region containment (blind test 3b) or element-level matching on the lost elements a finding names. */
+  readonly match?: 'region' | 'element';
 }
 
 const args = process.argv.slice(2);
@@ -62,13 +66,14 @@ try {
   process.exit(1);
 }
 
-const subjects = subjectsFromAppendix(await readFile(join(data, 'appendix.txt'), 'utf8')).filter(s => !reg.exclude.includes(s.id));
 const gtDir = join(data, 'gt', 'Ground Truth');
 const cacheDir = join(data, 'caches', 'Subject Caches');
+const subjects = subjectsFromAppendix(await readFile(join(data, 'appendix.txt'), 'utf8')).filter(s => !reg.exclude.includes(s.id))
+  .map(s => (reg.urlsFrom === 'recording' ? { ...s, url: mainDocument(join(cacheDir, s.id)) ?? s.url } : s));
 const out = join('runs', label);
 await mkdir(join(out, 'raw'), { recursive: true });
 
-interface Barrier { readonly ruleId: string; readonly selector: string }
+interface Barrier { readonly ruleId: string; readonly selector: string; readonly detail?: string }
 const pages: { id: string; url: string; completed: boolean; replay: { hits: number; misses: number; tlsErrors: number }; matchLoad: { status: number | null; title: boolean; error?: string }; primary: PageMatch; secondary: PageMatch }[] = [];
 
 for (const s of subjects) {
@@ -90,6 +95,7 @@ for (const s of subjects) {
 
   const rafs = await readRafs(gtDir, s.id);
   const pick = (rules: readonly string[]) => (scan?.barriers ?? []).filter(b => rules.includes(b.ruleId)).map(b => b.selector);
+  const pickElements = (rules: readonly string[]) => (scan?.barriers ?? []).filter(b => rules.includes(b.ruleId)).map(b => lostPaths(b.detail ?? ''));
   const matchReplay = await startReplay(join(cacheDir, s.id));
   const browser = await chromium.launch({ proxy: { server: matchReplay.url, bypass: '<-loopback>' } });
   try {
@@ -101,10 +107,12 @@ for (const s of subjects) {
     } catch (e) {
       matchLoad = { status: null, title: false, error: String(e).split('\n')[0]!.slice(0, 160) };
     }
-    const match = new Function(`return ${MATCH_IN_PAGE}`)() as never;
     const xpaths = rafs.map(r => r.xpath);
-    const primary = await page.evaluate(match, { xpaths, selectors: pick(reg.primaryRules) } as never) as PageMatch;
-    const secondary = await page.evaluate(match, { xpaths, selectors: pick(reg.secondaryRules) } as never) as PageMatch;
+    const byElement = reg.match === 'element';
+    const match = new Function(`return ${byElement ? MATCH_ELEMENTS_IN_PAGE : MATCH_IN_PAGE}`)() as never;
+    const arg = (rules: readonly string[]) => (byElement ? { xpaths, findings: pickElements(rules) } : { xpaths, selectors: pick(rules) });
+    const primary = await page.evaluate(match, arg(reg.primaryRules) as never) as PageMatch;
+    const secondary = await page.evaluate(match, arg(reg.secondaryRules) as never) as PageMatch;
     pages.push({ id: s.id, url: s.url, completed: Boolean(scan?.journeyRun?.completed), replay: replayStats, matchLoad, primary, secondary });
   } finally {
     await browser.close();
